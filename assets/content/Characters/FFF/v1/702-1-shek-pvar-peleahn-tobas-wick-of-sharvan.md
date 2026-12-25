@@ -106,7 +106,7 @@ hm3:
     - {shortcode: alchemy, type: skill, system: {masteryLevel: 56, skillBase: {value: 16}}}
     - name: Arcane Discipline
       type: skill
-      data: {icon: sohl-none-icon-pentacle}
+      data: {icon: sohl-none-icon-skollpentacle}
       system: {masteryLevel: 90, skillBase: {value: 16}}
     - {shortcode: cookery, type: skill, system: {masteryLevel: 63, skillBase: {value: 14}}}
     - {shortcode: folklore, type: skill, system: {masteryLevel: 68, skillBase: {value: 15}}}

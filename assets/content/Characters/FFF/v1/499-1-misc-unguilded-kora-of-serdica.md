@@ -89,7 +89,7 @@ hm3:
       system: {shortcode: languagejarinesehodiri, masteryLevel: 47, skillBase: {value: 15}}
     - name: Old Jarin
       type: skill
-      data: {icon: sohl-none-icon-circle}
+      data: {icon: sohl-none-icon-delapouitecircle}
       system: {type: Ritual, masteryLevel: 75, ritual.piety: 98, skillBase: {value: 15}}
     - {shortcode: initiative, type: skill, system: {masteryLevel: 48, skillBase: {value: 12}}}
     - {shortcode: unarmed, type: skill, system: {masteryLevel: 46, skillBase: {value: 12}}}

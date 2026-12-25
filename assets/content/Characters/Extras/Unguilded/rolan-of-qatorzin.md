@@ -90,7 +90,7 @@ hm3:
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 60}}
     - name: Tribal
       type: skill
-      data: {icon: sohl-none-icon-circle}
+      data: {icon: sohl-none-icon-delapouitecircle}
       system: {type: Ritual, skillBase.value: 7, masteryLevel: 56, ritual.piety: 18}
     - {shortcode: pence, type: miscgear, system: {quantity: 0}}
     - {shortcode: pursebuckram, type: containergear}
