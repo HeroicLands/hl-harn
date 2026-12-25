@@ -9,5 +9,8 @@
     // Guidelines require. Its URLs are part of that text, so MD034 cannot be
     // satisfied without editing the notice, and an inline disable is not an
     // option either: a comment in a `pdf.front` file is typeset into the book.
-    "ignores": ["CHANGELOG.md", "book-front.md"],
+    //
+    // `licenses/` holds each source repository's licence and credits copied
+    // unchanged, so a finding there is fixed in no file this repository owns.
+    "ignores": ["CHANGELOG.md", "book-front.md", "licenses/**"],
 }

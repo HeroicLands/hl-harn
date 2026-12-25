@@ -23,3 +23,12 @@ CHANGELOG.md
 # producing repository shares; reformatting them to this repository's tabWidth
 # would make the copy differ from its source and re-diff on every re-vendor.
 assets/manifests/*.json
+
+# The adventures' prebuilt Adventure and Actor JSON (`packs[].prebuilt` in
+# package-build.config.yaml). The Foundry compendium tooling writes it with a
+# 2-space indent, and the shared configuration's 4 would rewrite every line on
+# each re-extract. Machine-written JSON belongs to the tool that writes it.
+assets/packs/
+
+# Each source repository's licence and credits, copied unchanged.
+licenses/
