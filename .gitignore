@@ -59,4 +59,18 @@ __pycache__/
 /cypress/videos/
 
 # Carried over from the merged repositories
+<<<<<<< HEAD
 /packs
+=======
+/_source/
+/venv/
+/dist/
+/package/
+/packs
+foundryconfig.json
+.cache
+>>>>>>> origin/main
+
+# Generated declarations and editor state
+/types/
+.idea/
