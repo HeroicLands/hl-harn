@@ -167,7 +167,6 @@ packageBuild:
         - Harn Fanon
 
     assets:
-        - { from: assets/artwork, to: assets/artwork }
         - { from: assets/simple-calendar, to: assets/simple-calendar }
         - { from: assets/hm-adv-br, to: assets/hm-adv-br }
         - { from: assets/hm-adv-sos, to: assets/hm-adv-sos }
