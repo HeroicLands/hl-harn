@@ -1,0 +1,232 @@
+# The Hârn setting in one module: the Ensemble NPCs under
+# `assets/content/Characters/Extras` and `Characters/FFF`, the Lythia
+# adventures as prebuilt Adventure and HârnMaster 3 Actor JSON beside their Song
+# of Heroic Lands cast notes, and the HârnMaster Kethira pieces (skills,
+# mystical abilities, mysteries, gear, characters and creatures).
+contentPackage: harn
+packageKind: modules
+userAgentUrl: https://www.heroiclands.org/
+
+authors:
+    - name: Tom Rodriguez
+      email: toasty@heroiclands.org
+      discord: toasty#8538
+
+stats:
+    lastModifiedBy: hlharnbuild00000
+
+compatibility:
+    minimum: "14.359"
+    verified: "14.367"
+
+# This module ships no `requiresSystem`, so a world loads whichever of these
+# packs matches the system it runs. `sohl` is pinned to 0.8.12, the minimum the
+# Kethira notes declare.
+systems:
+    hm3:
+        manifest: https://github.com/HeroicLands/HarnMaster-3-FoundryVTT/releases/download/v1.6.5/system.json
+        compatibility:
+            verified: "1.6.5"
+    sohl:
+        manifest: https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT/releases/download/v0.8.12/system.json
+        compatibility:
+            verified: "0.8.12"
+
+# A being's embedded items resolve against each system's own Item catalog and
+# against hl-commons, so `itemCatalog: true` extracts each release's packs as a
+# resolution source, pinned to the version beside it.
+relationships:
+    systems:
+        - id: sohl
+          type: system
+          manifest: https://github.com/HeroicLands/Song-of-Heroic-Lands-FoundryVTT/releases/download/v0.8.12/system.json
+          compatibility:
+              verified: "0.8.12"
+          itemCatalog: true
+        - id: hm3
+          type: system
+          manifest: https://github.com/HeroicLands/HarnMaster-3-FoundryVTT/releases/download/v1.6.5/system.json
+          compatibility:
+              verified: "1.6.5"
+          itemCatalog: true
+    requires:
+        - id: hl-commons
+          contentPackage: commons
+          type: module
+          manifest: https://github.com/HeroicLands/hl-commons/releases/download/v0.0.2/module.json
+          itemCatalog: true
+
+itemBuilders: [sohl, hm3]
+
+# Routing. A pack is chosen per document type and per system, and only one pack
+# of each type may be `default: true`:
+#
+# - `actors-hm3` is the default Actor pack, so a being note with no `pack:`
+#   compiles its HârnMaster 3 actor there. `adventure-actors-hm3` is the
+#   adventures' prebuilt HârnMaster 3 cast, and no note routes into it.
+# - `actors-sohl` is the only Song of Heroic Lands Actor pack, and so its
+#   default. The Kethira characters and creatures compile into it too.
+# - `items-sohl` is the default Item pack. The Kethira notes name their own
+#   Item pack with `pack:`.
+# - `journals` is undivided by system: a being's `{#appearance}` and
+#   `{#dossier}` prose compiles into a JournalEntry, which is not a
+#   system-specific document.
+#
+# The Adventure pack declares no `system`: an Adventure pack that names one is
+# hidden from every other system. `Adventure.fromSource()` silently empties
+# `actors` and `items` when a pack declares none, so actors are kept out of the
+# adventure documents entirely and ship from their own per-system Actor packs.
+packs:
+    - name: adventures
+      label: Adventures
+      type: Adventure
+      prebuilt: assets/packs/adventure
+    - name: actors-hm3
+      label: Actors (HârnMaster 3)
+      type: Actor
+      system: hm3
+      default: true
+    - name: adventure-actors-hm3
+      label: Adventure Actors (HârnMaster 3)
+      type: Actor
+      system: hm3
+      prebuilt: assets/packs/actors-hm3
+    - name: actors-sohl
+      label: Actors (Song of Heroic Lands)
+      type: Actor
+      system: sohl
+    - name: items-sohl
+      label: Items
+      type: Item
+      system: sohl
+      default: true
+    - name: characteristics
+      label: Characteristics
+      type: Item
+      system: sohl
+    - name: mysteries
+      label: Mysteries
+      type: Item
+      system: sohl
+    - name: gear
+      label: Gear
+      type: Item
+      system: sohl
+    - name: journals
+      label: Journals
+      type: JournalEntry
+      default: true
+
+# The HârnMaster Kethira book, built by `package-build release` and attached to
+# the Release. The selection and its order live in `book.yaml`, and `front`
+# carries the title page, which reproduces Keléstia's trademark notice because
+# the Fan Material Guidelines require it wherever this material is published.
+pdf:
+    books:
+        - id: kethira
+          title: HârnMaster Kethira Basic
+          subtitle: A Song of Heroic Lands Module
+          document: book.yaml
+          front:
+              - book-front.md
+          out: kethira
+    # The notice the Fan Material Guidelines require, printed at the foot of
+    # the title page.
+    license: |
+        This is unofficial Hârn fan material. Hârn®, HârnWorld®, and HârnMaster® are registered trademarks of Arien Crossby, licensed by Keléstia Productions Ltd (https://www.kelestia.com/). All related concepts and material are the property of Arien Crossby and Keléstia Productions Ltd (https://www.kelestia.com/). Used with permission.
+
+        For details, see the Kelestia.com Fanon Guidelines (https://www.kelestia.com/faq#n86).
+    # All three faces are named, because an unnamed one is not a default but a
+    # fallback: `sans` resolves to `serif` when it is absent, so the headings
+    # the renderer sets in the sans slot come out in the body face.
+    fonts:
+        serif: Libertinus Serif
+        sans: Libertinus Sans
+        mono: Libertinus Mono
+
+site:
+    assets: https://cdn.heroiclands.org
+
+    description: The Hârn setting for Foundry VTT. Over a thousand ready-made NPCs, adventures adapted from Lythia.com, and the mechanical pieces of HârnMaster Kethira.
+
+    notfound:
+        tagline: This site has no page at
+        sitenoun: site
+        links:
+            - title: Hârn
+              url: /
+              text: What the module carries, and how to install it.
+            - title: Modules
+              url: https://www.heroiclands.org/projects/foundry-vtt-modules/
+              text: The other modules published here.
+            - title: Lythia.com
+              url: https://www.lythia.com/
+              text: The fan site the adventures and the FFF characters come from.
+            - title: Keléstia Productions
+              url: https://www.kelestia.com/harnmaster
+              text: Where HârnMaster Kethira itself is bought.
+
+packageBuild:
+    shippingLicenses:
+        - Harn Fanon
+
+    assets:
+        - { from: assets/artwork, to: assets/artwork }
+        - { from: assets/simple-calendar, to: assets/simple-calendar }
+        - { from: assets/hm-adv-br, to: assets/hm-adv-br }
+        - { from: assets/hm-adv-sos, to: assets/hm-adv-sos }
+        - { from: assets/hm-cpn-earlsprogress, to: assets/hm-cpn-earlsprogress }
+        - { from: assets/hm-loc-charmic, to: assets/hm-loc-charmic }
+        - { from: assets/hm-loc-chewintin, to: assets/hm-loc-chewintin }
+        - { from: assets/hm-loc-drilen, to: assets/hm-loc-drilen }
+        - { from: assets/hm-loc-emerule, to: assets/hm-loc-emerule }
+        - { from: assets/hm-loc-erone, to: assets/hm-loc-erone }
+        - { from: assets/hm-loc-getha, to: assets/hm-loc-getha }
+        - { from: assets/hm-loc-hundholt, to: assets/hm-loc-hundholt }
+        - { from: assets/hm-loc-jedes, to: assets/hm-loc-jedes }
+        - { from: assets/hm-loc-ko, to: assets/hm-loc-ko }
+        - { from: assets/hm-loc-lethyl, to: assets/hm-loc-lethyl }
+        - { from: assets/hm-loc-ominstru, to: assets/hm-loc-ominstru }
+        - { from: assets/hm-loc-sbi, to: assets/hm-loc-sbi }
+        - { from: assets/hm-loc-tbb, to: assets/hm-loc-tbb }
+        - { from: lang, to: lang }
+        - { from: licenses, to: licenses }
+        - { from: LICENSE, to: LICENSE }
+        - { from: README.md, to: README.md }
+
+    lang:
+        sources: lang/*.json
+        help: >-
+            A dotted-prefix collision makes foundry.utils.expandObject throw, and
+            Foundry then drops the whole translation file. Make each key a leaf
+            OR a branch, never both.
+
+    manifest:
+        title: Hârn
+        descriptionHtml: >-
+            The Hârn setting for Foundry VTT: over a thousand ready-made NPCs,
+            adventures adapted from fan-written works on Lythia.com, and the
+            mechanical pieces of HârnMaster Kethira. Maps, journals and roll
+            tables carry no system data and import into any game system.
+        license: LICENSE
+        readme: README.md
+        languages:
+            - lang: en
+              name: English
+              path: lang/en.json
+        packFolders:
+            - name: Hârn
+              sorting: m
+              color: "#5b2c1d"
+              packs:
+                  - adventures
+                  - actors-hm3
+                  - adventure-actors-hm3
+                  - actors-sohl
+                  - items-sohl
+                  - characteristics
+                  - mysteries
+                  - gear
+                  - journals
+        flags:
+            allowBugReporter: true
