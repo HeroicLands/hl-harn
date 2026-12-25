@@ -8,6 +8,4 @@ mechanical entries, and they live in the compendiums rather than on a page.
 HârnMaster Kethira itself is what explains them, and it is bought from Keléstia
 Productions.
 
-This is unofficial Hârn fan material. Hârn®, HârnWorld®, and HârnMaster® are registered trademarks of Arien Crossby, licensed by Keléstia Productions Ltd (https://www.kelestia.com/). All related concepts and material are the property of Arien Crossby and Keléstia Productions Ltd (https://www.kelestia.com/). Used with permission.
-
-For details, see the Kelestia.com Fanon Guidelines (https://www.kelestia.com/faq#n86).
+This is unofficial Hârn fan material. Hârn®, HârnWorld® and HârnMaster® and the Hârn setting belong to their respective owners. Adapted works and images are by their authors and artists, used under Hârn Fanon.
