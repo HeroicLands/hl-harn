@@ -1,0 +1,22 @@
+---
+shortcode: ilvir
+name: {full: Ilvîr}
+type: affiliation
+subType: faithtradition
+description: "Ilvîr is a faith tradition."
+tags: []
+data:
+  icon: image-kpilvir
+  templatePriority: 0
+  packFolder: affiliations
+  pack: mysteries
+  governance:
+    ranks:
+      - {level: 0, title: Apostate, description: One who has renounced the faith.}
+      - {level: 1, title: Layperson, description: An ordinary layperson of the faith.}
+sohl: {system: {society: "", office: "", title: "", level: 1}}
+---
+
+Ilvîr is a faith tradition.
+
+Please see _HârnMaster and the World of Kethira_ documentation for more information.

@@ -1,0 +1,25 @@
+---
+shortcode: orbaaler
+name: {full: Orbáaler}
+type: skill
+subType: language
+description: "Orbáaler is a language."
+tags: []
+data:
+  icon: sohl-none-icon-speaking
+  templatePriority: 0
+  packFolder: languages
+  pack: characteristics
+sohl:
+  system:
+    skillBaseFormula: sb(attr.elo, attr.rea)
+    masteryLevelBase: 0
+    improveFlag: false
+    combatCategory: none
+    initSkillMult: 0
+    impairedByRoles: [vital, core]
+---
+
+Orbáaler is a language.
+
+Please see _HârnMaster and the World of Kethira_ documentation for more information.

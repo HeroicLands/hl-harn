@@ -1,0 +1,20 @@
+---
+shortcode: linen
+name: {full: "Linen, per sq yard"}
+type: miscgear
+description: "Light flax cloth, somewhat coarse, cheap colours; the common shift and shirt cloth."
+tags: [clothing]
+data:
+  kind: miscgear
+  icon: sohl-none-icon-delapouiterolledcloth
+  templatePriority: 0
+  packFolder: textile
+  craft: {skill: txtl, secondary: []}
+  category: cloth
+  pack: gear
+sohl: {system: {weightBase: 0.375, valueBase: 4, qualityBase: 0, durabilityBase: 5}}
+---
+
+Light flax cloth, somewhat coarse, cheap colours; the common shift and shirt cloth.
+
+Please see _HârnMaster and the World of Kethira_ documentation for more information.
