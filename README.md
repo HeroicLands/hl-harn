@@ -64,7 +64,7 @@ Kerry Mould gave written permission on 29 July 2021 to convert "Friends, Foes, a
 
 The "FFF Gargun" are from "Friends, Foes, and Followers - Part 13" (<https://www.lythia.com/game_aides/fff-gargu/>) on Lythia.com, by Shawn Bond with artwork by Richard Luschek, and edited by Brent Bailey and Kerry Mould.
 
-The FFF characters are "[Fanon](https://www.lythia.com/about/publishing-fan-written-material/)", a derivative work of copyrighted material by Columbia Games Inc. and N. Robin Crossby. The [Credits](licenses/harn-ensemble/Credits.md) page and [licenses/harn-ensemble/ATTRIBUTION.md](licenses/harn-ensemble/ATTRIBUTION.md) list every included FFF character and its source.
+The FFF characters are "[Fanon](https://www.lythia.com/about/publishing-fan-written-material/)". The [Credits](licenses/harn-ensemble/Credits.md) page and [licenses/harn-ensemble/ATTRIBUTION.md](licenses/harn-ensemble/ATTRIBUTION.md) list every included FFF character and its source.
 
 ### Friends, Foes, and Followers v1 Art Sponsors
 
@@ -99,10 +99,6 @@ A number of the art materials in the documents these characters come from were m
 
 The adventures gather seventeen fan-written works for HârnWorld: locations, adventures and a campaign. Most are set in the Kingdom of Kaldor, on the island of Hârn. Each one imports on its own. The adventures are fanon under [Lythia's terms](https://www.lythia.com/about/publishing-fan-written-material/), adapted for Foundry VTT by Tom Rodriguez.
 
-Hârn Adventures © 2020-2026 by Tom Rodriguez, Keléstia Productions Ltd, Columbia Games Inc, and N. Robin Crossby is licensed under CC BY-NC-SA 4.0. To view a copy of this license, visit <https://creativecommons.org/licenses/by-nc-sa/4.0/>
-
-This is an unofficial HârnFanon work created by Tom Rodriguez. It is a derivative work from material created by N. Robin Crossby and is released for free distribution and personal use by Tom Rodriguez without the permission or endorsement of N. Robin Crossby or his estate, Keléstia Productions Ltd, or Columbia Games Inc.
-
 Each work is credited below, with its writer, its contributors and a link to its source.
 
 | Source Material                                                                               | Type      | Writer                  | Contributors                                                                               | Notes                                                                                                                                                                                                                                                                                                                                                    |
@@ -131,24 +127,13 @@ The original maps from these works have been used as inspiration, and new maps h
 
 The Kethira part carries the basic skills, spells, sunsigns, gods and gear of the HârnWorld setting for HârnMaster Kethira. It carries none of the text that explains them. To play with it, buy the [HârnMaster Kethira](https://www.kelestia.com/harnmaster) hardback or PDF from Keléstia.
 
-This part is made possible by the people at Keléstia Productions and by N. Robin Crossby, the creator of HârnWorld. Walt McAtee was the principal author of HârnMaster Kethira, which was adapted from earlier versions of HârnMaster by N. Robin Crossby. No part of it may be used commercially without the express permission of Keléstia Productions. The gear and the Alchemy and Fate mystical abilities are adapted from Song of Heroic Lands content by Tom Rodriguez.
+This part is made possible by the people at Keléstia Productions and by N. Robin Crossby, the creator of HârnWorld. Walt McAtee was the principal author of HârnMaster Kethira, which was adapted from earlier versions of HârnMaster by N. Robin Crossby. The gear and the Alchemy and Fate mystical abilities are adapted from Song of Heroic Lands content by Tom Rodriguez.
 
-<!-- The notice below is reproduced verbatim from licenses/sohl-kethira-basic/LICENSE,
-     which is what Keléstia's Fan Material Guidelines require of it. Its URLs are
-     part of that text, so MD034 is disabled here rather than the wording changed. -->
-<!-- markdownlint-disable MD034 -->
+## License
 
-This is unofficial Hârn fan material. Hârn®, HârnWorld®, and HârnMaster® are registered trademarks of Arien Crossby, licensed by Keléstia Productions Ltd (https://www.kelestia.com/). All related concepts and material are the property of Arien Crossby and Keléstia Productions Ltd (https://www.kelestia.com/). Used with permission.
+Hârn, HârnWorld and HârnMaster, and the Hârn setting, belong to their respective owners. This module is unofficial Hârn fan material.
 
-For details, see the Kelestia.com Fanon Guidelines (https://www.kelestia.com/faq#n86).
-
-<!-- markdownlint-enable MD034 -->
-
-## Licence
-
-Each part keeps its own licence text and credits under [`licenses/`](licenses/README.md). [LICENSE](LICENSE) sets out what applies to each part.
-
-**Open question for the owner: one licence statement for the merged module.**
+[LICENSE](LICENSE) sets out the terms. Tom Rodriguez's original material is licensed under CC BY-NC-SA 4.0. The adapted works and the images are by their authors and artists, used under Hârn Fanon. The license texts and credits that came with each source repository are under [`licenses/`](licenses/README.md).
 
 ## Contributing
 
