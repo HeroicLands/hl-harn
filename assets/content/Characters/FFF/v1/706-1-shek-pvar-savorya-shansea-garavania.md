@@ -121,7 +121,7 @@ hm3:
     - {shortcode: neutral, type: skill, system: {masteryLevel: 80, skillBase: {value: 16}}}
     - name: Dispel
       type: spell
-      data: {icon: sohl-none-icon-pentacle}
+      data: {icon: sohl-none-icon-skollpentacle}
       system: {convocation: Neutral}
     - {shortcode: focus, type: spell}
     - {shortcode: maintain, type: spell}

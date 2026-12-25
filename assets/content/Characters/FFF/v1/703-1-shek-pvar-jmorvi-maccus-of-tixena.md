@@ -138,11 +138,11 @@ hm3:
     - {shortcode: sightofeneldir, type: spell}
     - name: Perfect Casting (unique spell)
       type: spell
-      data: {icon: sohl-none-icon-anvil}
+      data: {icon: sohl-none-icon-lorcanvil}
       system: {convocation: Jmorvi, level: 2}
     - name: Purification of Silver (unique spell)
       type: spell
-      data: {icon: sohl-none-icon-anvil}
+      data: {icon: sohl-none-icon-lorcanvil}
       system: {convocation: Jmorvi, level: 3}
     - {shortcode: fistofkuhan, type: spell}
     - {shortcode: barlscloak, type: spell}

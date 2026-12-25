@@ -75,14 +75,14 @@ hm3:
     - {shortcode: sword, type: skill, name: Mankar (Sword), system: {masteryLevel: 114}}
     - name: Bite
       type: skill
-      data: {icon: sohl-none-icon-fangs}
+      data: {icon: sohl-none-icon-skollfangs}
       system: {type: Combat, skillBase.value: 19, masteryLevel: 114}
     - {shortcode: herblore, type: skill, system: {masteryLevel: 70}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 60}}
     - {shortcode: Mankar, type: weapongear}
     - name: Bite
       type: weapongear
-      data: {icon: sohl-none-icon-fangs}
+      data: {icon: sohl-none-icon-skollfangs}
       system: {assocSkill: Bite, blunt: 1, edged: -1, piercing: 5}
     - {shortcode: HndArm, type: weapongear}
     - {shortcode: Head, type: weapongear}
