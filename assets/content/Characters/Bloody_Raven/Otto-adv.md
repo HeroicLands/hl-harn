@@ -1,66 +1,66 @@
 ---
-shortcode: ylina
-name: {full: "124-1 Viking Clansman LF - Ylina (Copy)"}
+shortcode: ottoadv
+name: {full: "115-1 Mercenary MF - Otto (Copy)"}
 type: being
 subType: npc
 tags: [draft]
 data:
-  icon: image-fff1241tok
-  tokenIcon: image-fff1241tok
-  id: RXHTNUzdnAujo5nS
+  icon: image-fff1151tok
+  tokenIcon: image-fff1151tok
+  id: 9F4ncmD6D49nHziu
   templatePriority: null
   archetypes: [warrior]
-  gender: female
-  occupation: "Shieldmaiden"
-  born: "694.77"
-  height: '5'' 7"'
-  weight: "119 lbs"
-  frame: scant
-  appearance: {eye_color: blue, hair_color: blonde, complexion: [], extra_features: []}
+  gender: male
+  occupation: "Mercenary (MF)"
+  born: "694.57"
+  height: '5'' 9"'
+  weight: "165 lbs"
+  frame: medium
+  appearance: {eye_color: hazel, hair_color: brown, complexion: [], extra_features: []}
   packFolder: bloodyraven
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 17}}
-    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 9}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 13}}
+    - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}
+    - {model: sohl-sohl-attribute-end, system: {scoreBase: 17}}
+    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 15}}
+    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 16}}
+    - {model: sohl-sohl-attribute-per, system: {scoreBase: 14}}
+    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 14}}
+    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 10}}
+    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 8}}
+    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 11}}
     - {model: sohl-sohl-attribute-rea, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 12}}
-    - {model: sohl-sohl-skill-archery, system: {masteryLevelBase: 63}}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 80}}
+    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 9}}
+    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 6}}
+    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 10}}
+    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 7}}
+    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 9}}
+    - {model: sohl-sohl-skill-archery, system: {initSkillMult: 1}}
+    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-chrm, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 54}}
+    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 78}}
     - {model: sohl-sohl-skill-cmd, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-cook, system: {masteryLevelBase: 46}}
+    - {model: sohl-sohl-skill-cook, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-dnce, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-dscr, system: {masteryLevelBase: 45}}
-    - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 35}}
-    - {model: sohl-sohl-skill-folklr, system: {initSkillMult: 1}}
+    - {model: sohl-sohl-skill-dscr, system: {masteryLevelBase: 46}}
+    - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 32}}
+    - {model: sohl-sohl-skill-folklr, system: {masteryLevelBase: 37}}
     - {model: sohl-sohl-skill-guil, system: {initSkillMult: 3}}
     - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 84}}
     - {model: sohl-sohl-skill-shok, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 57}}
-    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 73}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 70}}
-    - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 36}}
-    - {model: sohl-sohl-skill-ridg, system: {masteryLevelBase: 59}}
-    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 48}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 44}}
-    - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 56}}
+    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 43}}
+    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 64}}
+    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 78}}
+    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 102}}
+    - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 28}}
+    - {model: sohl-sohl-skill-ridg, system: {initSkillMult: 1}}
+    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 33}}
+    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 80}}
+    - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 70}}
     - {model: sohl-sohl-skill-spirit, system: {initSkillMult: 3}}
     - {model: sohl-sohl-skill-swim, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-thtcs, system: {initSkillMult: 1}}
-    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 69}}
+    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-bflkbite, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-bflkgrab, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-bflkheadbutt, system: {initSkillMult: 2}}
@@ -70,44 +70,48 @@ sohl:
     - {model: sohl-sohl-skill-bflkpunch, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-trip, system: {initSkillMult: 2}}
     - {model: sohl-sohl-mysticalability-sprt}
-    - model: sohl-sohl-skill-lang
-      name: "Language: Orbaalese"
-      system: {shortcode: langorbaalese, masteryLevelBase: 65}
-    - model: sohl-sohl-skill-lang
-      name: "Language: Jarinese"
-      system: {shortcode: langjarinese, masteryLevelBase: 60}
+    - {model: sohl-sohl-skill-acro, system: {masteryLevelBase: 66}}
+    - {model: sohl-sohl-skill-lgdm, system: {masteryLevelBase: 44}}
+    - model: sohl-sohl-skill-spirit
+      name: "Mental Conflict"
+      system: {shortcode: psimentalconflict, masteryLevelBase: 47}
     - model: sohl-sohl-skill-lang
       name: "Language: Hârnic"
-      system: {shortcode: langharnic, masteryLevelBase: 45}
-    - {model: sohl-sohl-skill-runic, name: "Script: Runic", system: {masteryLevelBase: 84}}
+      system: {shortcode: langharnic, masteryLevelBase: 81}
+    - model: sohl-sohl-skill-lang
+      name: "Language: Besha"
+      system: {shortcode: langbesha, masteryLevelBase: 81}
+    - model: sohl-sohl-skill-script
+      name: "Script: Lakise"
+      system: {shortcode: scriptlakise, masteryLevelBase: 83}
+    - model: sohl-sohl-skill-script
+      name: "Script: Neramic"
+      system: {shortcode: scriptneramic, masteryLevelBase: 83}
     - model: sohl-sohl-skill-ritual
-      name: "Sarajin"
-      system: {shortcode: sarajin, masteryLevelBase: 15}
-    - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 36}}
-    - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 46}}
-    - model: sohl-sohl-skill-anmcft
-      name: "Mulecraft (Animalcraft)"
-      system: {shortcode: anmcftanimalcrafmulecraft, masteryLevelBase: 45}
-    - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 42}}
+      name: "Naveh"
+      system: {shortcode: naveh, masteryLevelBase: 45}
+    - {model: sohl-sohl-skill-embl, system: {masteryLevelBase: 34}}
+    - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 27}}
+    - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 30}}
+    - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 58}}
+    - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 31}}
     - {model: sohl-sohl-containergear-beltpouchl3, name: "Coin purse, leather"}
-    - {model: sohl-sohl-weapongear-whmr}
+    - {model: sohl-sohl-weapongear-shrtswd}
     - {model: sohl-sohl-weapongear-dgr}
+    - {model: sohl-sohl-weapongear-taburi}
+    - {model: sohl-sohl-weapongear-spr}
     - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-wcxbw160, name: "Crossbow"}
-    - {model: sohl-sohl-projectilegear-bltstd, name: "Bolt", system: {quantity: 12}}
+    - {model: sohl-sohl-armorgear-ltunic}
+    - {model: sohl-sohl-armorgear-lleg}
     - {model: sohl-sohl-armorgear-ltkboot}
     - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
-    - {model: sohl-sohl-armorgear-lleg}
-    - {model: sohl-sohl-armorgear-ltunic}
-    - {model: sohl-sohl-armorgear-ccowl}
+    - {model: sohl-sohl-armorgear-kvamb}
+    - {model: sohl-sohl-armorgear-kcou, name: "Coudes, kurbul"}
+    - {model: sohl-sohl-armorgear-kknee}
     - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-armorgear-plvamb}
     - {model: sohl-sohl-armorgear-mbyr}
-    - model: sohl-sohl-containergear-beltpouchl3
-      name: "Beltpouch, leather"
-      system: {shortcode: beltpouchleather}
-    - {model: sohl-sohl-containergear-quiversmsh, name: "Quiver"}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 168}}
+    - {model: sohl-sohl-containergear-vialglassm, name: "Vial, glass", system: {quantity: 2}}
+    - {model: sohl-sohl-miscgear-pence, system: {quantity: 92}}
   system:
     body:
       structure:
@@ -445,77 +449,80 @@ sohl:
 # Appearance {#appearance}
 
 **Apparent Age**: Adult
-**Culture**: Viking
-**Social Class**: Freeman (guilded)
-**Height**: 5 ft 7 in
-**Frame**: Scant
-**Weight**: 119 lb
+**Culture**: Imperial
+**Social Class**: Freeman (unguilded)
+**Height**: 5 ft 9 in
+**Frame**: Medium
+**Weight**: 165 lb
 **Appearance**: Average
-**Hair Colour**: Blonde
-**Eye Colour**: Blue
+**Hair Colour**: Brown
+**Eye Colour**: Hazel
 **Voice**: Average
-**Apparent Occupation**: Weaponcrafter
-**Apparent Wealth**: Well off
-**Weapons**: Warhammer, dagger
+**Obvious Medical Traits**: Left handed
+**Apparent Occupation**: Mercenary
+**Apparent Wealth**: Moderate
+**Weapons**: Spear, short sword, and dagger
 **Armour**: Plate half-helm, mail byrnie, round shield
-**Companions**: One or two mules
 
 # Dossier {#dossier}
 
-**Title**: FFF 124-1 Viking Clansman LF
-**Birthday**: 17 Kelen 694
-**Appearance**: Age 25, height 5' 7", scant frame, weight 119 lb, size 5, average appearance, fair complexion, blonde hair, blue eyes
-**Size**: 5
-**Armor**: Leather knee boots and gauntlets; cloth leggings, tunic and hood; plate half-helm and vambraces; mail byrnie; Warhammer, keltan and round shield. Crossbow sometimes carried on her mule.
-**Other Equipment**: Belt pouch
-**Valuables**: 168d in silver in a money pouch
+**Title**: FFF 115-1 Mercenary MF
+**Birthday**: 27 Peonu 694
+**Appearance**: Age 25, height 5' 9", medium frame, weight 165 lb, average appearance, medium complexion, brown hair, hazel eyes
+**Medical/Psyche**: Left-handed
+**Size**: 6
+**Armor**: Cloth tunic and leggings; leather knee boots and gauntlets; kurbul vambraces, coudes and kneecops; plate half helm; mail byrnie; round shield, short sword, spear, dagger, two taburi. May be encountered with reduced and/or no armour, armed with Taburi, dagger, and/or short sword
+**Other Equipment**: Two vials of Gethepa poison, belt pouch
+**Valuables**: 92d in silver in a money pouch
 
 ## Biography
 
-Ylina is the product of an Orbaalese weaponcrafter and his Jarin war bride.
-Raised in the Sarajinian faith, Ylina became a shieldmaiden at age 15 after a
-drunken Ivinian sailor tried to take advantage of her and she killed him with
-his own shorkana. In 714, while visiting Lorkin, Ylina witnessed the brutality
-of Clan Geldestaar against the Jarin. She tried to intervene on the behalf of a
-Jarin woman, but was ultimately forced to flee Lorkin after killing one of Jaus
-Geldestaar's men.
+Otto is a product of the seedier aspects of the Thardic Republic. His parents
+were both Lia-Kavair and lay worshippers of Naveh in Shiran. Otto was trained as
+an assassin by the Naveh and made three kills at the order of the temple. If
+circumstances had been different, Otto may have been inducted into the
+priesthood, but he refused kill the victim of his fourth assignment. As a test
+of Otto's dedication to Naveh the temple had named his sister as his fourth
+victim, he refused. Otto was sentenced to the Herth-Akan and survived, killing
+all seven of his pursuers. After this, he chose to leave Tharda, but still waits
+for the day the temple decides to send others to kill him. Otto still possesses
+two vials of Gethepa poison.
 
-Since fleeing Lorkin Ylina has lost faith in Sarajin, stopped using her clan
-name, and started smuggling weapons to the Jarin. She has also honed her
-physical abilities into an impressive fighting trim, with almost no body fat.
-She is a creature of steel and whipcord, fuelled by anger. The only people she
-hates more than Clan Geldestaar are the Crimson Dancers. At a distance, Ylina is
-sometimes mistaken for an adolescent male.
+Since leaving Tharda, Otto has made his way as a mercenary, spending three years
+with a company in Rethem before moving on. He can be encountered almost anywhere
+in Hârn, but prefers to stay away from Tharda, especially Shiran. Since leaving
+the mercenary company, Otto has predominantly worked as a bodyguard to wealthy
+merchants.
 
-Ylina has contacts among the Jarin of Azadmere. They are the source of the
-weapons she smuggles to the Jarin of Orbaal. She has also gifted several
-Khuzan-made weapons to Noron to allow her and her goods safe passage through his
-territory. She typically moves weapons in small batches by mule, no more than
-one or two mules at a time. She usually portrays herself as a travelling
-weaponcrafter. Her skill in this area is not exceptional, but is adequate to
-keep up the pretence. She has been known to hire Taelda or others to help her
-move her cargo. Rebel groups pay her what they can and she sometimes moves
-stolen goods for them.
+He still enjoys "the Hunt" as he calls it, and if circumstances allow, will
+practice his stealth and stalking – only on one of these occasions has he
+actually taken the life of his target. Otto is considering his next move, with a
+goal of joining the ranks of the wealthy.
 
 ## Adventure Hooks
 
-We need weapons: PC Jarin rebels are put into contact with Ylina to procure
-weapons. She may ask them to help her with some task in return.
+Stalked: For whatever reason, Otto has chosen to practice "the Hunt" on one of
+the PCs. He will leave evidence that they could have been killed, but were left
+alive.
 
-Hunt the traitor: One of Ylina's deliveries was compromised. She is now on the
-run from the Orbaalese. The PCs could be the hunters, or aid her escape.
+Bodyguard: Otto is working as a bodyguard for a wealthy mercantyler the PCs have
+dealings with.
 
-In the Village: Ylina has set up her portable smithy in the PCs village. She is
-supposed to make contact with a rebel leader, but he is late. Ylina starts
-trying to find out what happened.
+Investigation: In a major city, PCs are hired to investigate sightings of
+someone creeping around at night. Or, the PCs encounter Otto while they
+themselves are creeping around at night.
 
-Recruits: Ylina has found out that Geldestaar clanhead and retainers are taking
-an overland route to another clanhold. Seeing an opportunity, Ylina is
-recruiting for an attack on the Geldestaar.
+The Grand Plan: Disguising his identity, Otto hires the PCs to break into the
+residence of his employer. This is a distraction so that Otto can remove
+valuables for himself, and kill his employer, blaming it on the PCs. He will
+then take over the business himself.
 
-Returning Home: Ylina has had a dream that her younger brother will die if he
-sets sail on the next full moon. She needs help getting through lands controlled
-by the Geldestaar, who have not forgotten her.
+Assassin: Someone has discovered Otto's talents and made him a very lucrative
+offer. Either one of the PCs can be the target, or someone that they work for or
+are otherwise associated with.
+
+Blackmail: Otto has been using blackmail against a wealthy noble, or merchant.
+PCs are hired to put a stop to the blackmailer, and recover the payments.
 
 ## Credits
 
@@ -534,19 +541,20 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   Intelligence, Scent from Smell); Perception is derived from Eyesight, Hearing
   and Smell, and Creativity, Empathy and Eloquence are solved from the HM3 skill
   bases of the skills SoHL shares.
-- Melee 73 is the mean of the HM3 weapon skills Axe 63, Warhammer (Axe) 86, Club
-  84, Dagger 53, Keltan (Dagger) 66, Shield 58, Round (Shield) 76, Spear 97.
-- Archery 63 is the mean of the HM3 bow skills Bow 50, Crossbow (Bow) 60,
-  Shortbow (Bow) 78.
-- HM3 skills carried under the SoHL skill nearest to them: Rhetoric 45 as
+- Mental Conflict (HM3 psionic, ML 47) is carried as a copy of the Spirit skill
+  at that mastery; SoHL has no psionic talents.
+- Melee 78 is the mean of the HM3 weapon skills Club 90, Dagger 84, Taburi
+  (Dagger) 84, Shield 59, Round (Shield) 78, Spear 91, Sword 60, Shortsword
+  (Sword) 80.
+- HM3 skills carried under the SoHL skill nearest to them: Rhetoric 46 as
   Discourse.
-- HM3 skills with no SoHL counterpart, left off the sheet: Condition 74, Oratory
-  31, Unarmed 42, Foraging 37.
+- HM3 skills with no SoHL counterpart, left off the sheet: Condition 82, Oratory
+  55, Unarmed 84, Foraging 78.
 - Gear carried under its HM3 name on the nearest catalogue item: Coin purse,
-  leather as the catalogue's Belt pouch, leather, sm; Crossbow as the
-  catalogue's Wooden Crossbow 160; Bolt (Crossbow) as the catalogue's Standard
-  Bolt; Leather Gauntlets as the catalogue's Leather Mantle; Beltpouch, leather
-  as the catalogue's Belt pouch, leather, sm; Quiver as the catalogue's Quiver,
-  sm (shoulder or hip).
+  leather as the catalogue's Belt pouch, leather, sm; Leather Gauntlets as the
+  catalogue's Leather Mantle; Coudes, kurbul as the catalogue's Kûrbúl Coudes;
+  Vial, glass as the catalogue's Vial, glass, medium.
+- HM3 gear with no SoHL counterpart, left off the sheet: Taburi (thrown), Spear
+  (thrown).
 - The body and movement are SoHL's Basic Folk; skills the HM3 actor does not
   state open at Basic Folk's initial mastery.

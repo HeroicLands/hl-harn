@@ -144,7 +144,7 @@ hm3:
     - {shortcode: veshastale, type: invocation}
     - name: Eyes of Dekjis
       type: invocation
-      data: {icon: harnensemble-none-icon-peoni}
+      data: {icon: harn-none-icon-peoni}
       system: {diety: Peoni, circle: 3}
     - {shortcode: houseinkamil, type: invocation}
     - {shortcode: krasulaswhisper, type: invocation}

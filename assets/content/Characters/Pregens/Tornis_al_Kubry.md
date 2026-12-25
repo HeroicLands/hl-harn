@@ -21,7 +21,7 @@ data:
     complexion: [clear]
     extra_features: []
   packFolder: characters
-  pack: characters
+  pack: actors-sohl
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

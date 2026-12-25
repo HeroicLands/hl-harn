@@ -1,7 +1,7 @@
 {
   "name": "322-2 Ostler - Giles of Gilam (Copy)",
   "type": "character",
-  "img": "modules/harn-adventures/images/fff3222tok.png",
+  "img": "modules/hl-harn/images/fff3222tok.png",
   "items": [
     {
       "type": "skill",
@@ -3138,7 +3138,7 @@
     }
   },
   "system": {
-    "bioImage": "modules/harn-adventures/images/fff3222.jpg",
+    "bioImage": "modules/hl-harn/images/fff3222.jpg",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Tarael",
@@ -3247,7 +3247,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/images/fff3222tok.png",
+      "src": "modules/hl-harn/images/fff3222tok.png",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",

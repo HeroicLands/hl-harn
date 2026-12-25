@@ -1,70 +1,70 @@
 ---
-shortcode: ealfricdefard
-name: {full: "127-1 Yeoman LB - Ealfric Defard (Copy)"}
+shortcode: gathricofdeschuadv
+name: {full: "417-1 Servant - Gathric of Deschu (Copy)"}
 type: being
 subType: npc
 tags: [draft]
 data:
-  icon: image-fff1271tok
-  tokenIcon: image-fff1271tok
-  id: vUqMJR4ZA2GLbaYi
+  icon: image-fff4171tok
+  tokenIcon: image-fff4171tok
+  id: PS3jP6AZSK4HTJO3
   templatePriority: null
-  archetypes: [skirmisher]
+  archetypes: [commoner]
   gender: male
-  occupation: "Yeoman Archer"
-  born: "687.228"
+  occupation: "Servant"
+  born: "690.322"
   height: '5'' 9"'
-  weight: "157 lbs"
-  frame: medium
+  weight: "173 lbs"
+  frame: heavy
   appearance:
-    eye_color: gray
-    hair_color: brown
+    eye_color: hazel
+    hair_color: blonde
     complexion: []
-    extra_features: [scar on right forearm, Moustache]
+    extra_features: [Broken nose, scars]
   packFolder: bloodyraven
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 17}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 13}}
+    - {model: sohl-sohl-attribute-str, system: {scoreBase: 17}}
+    - {model: sohl-sohl-attribute-end, system: {scoreBase: 9}}
+    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 12}}
+    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 14}}
     - {model: sohl-sohl-attribute-per, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 9}}
-    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 10}}
-    - {model: sohl-sohl-skill-archery, system: {masteryLevelBase: 92}}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 69}}
+    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 8}}
+    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 12}}
+    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 8}}
+    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 11}}
+    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 8}}
+    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 18}}
+    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 10}}
+    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 14}}
+    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 9}}
+    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 15}}
+    - {model: sohl-sohl-skill-archery, system: {initSkillMult: 1}}
+    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 54}}
     - {model: sohl-sohl-skill-chrm, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 79}}
+    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 62}}
     - {model: sohl-sohl-skill-cmd, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-cook, system: {initSkillMult: 2}}
+    - {model: sohl-sohl-skill-cook, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-dnce, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-dscr, system: {masteryLevelBase: 41}}
+    - {model: sohl-sohl-skill-dscr, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-draw, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-folklr, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-guil, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 73}}
+    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 48}}
     - {model: sohl-sohl-skill-shok, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 50}}
-    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 62}}
-    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 78}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 69}}
-    - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 33}}
-    - {model: sohl-sohl-skill-ridg, system: {masteryLevelBase: 66}}
-    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 33}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 51}}
-    - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 68}}
+    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 36}}
+    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 63}}
+    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 72}}
+    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 70}}
+    - {model: sohl-sohl-skill-pysn, system: {initSkillMult: 1}}
+    - {model: sohl-sohl-skill-ridg, system: {initSkillMult: 1}}
+    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 56}}
+    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 47}}
+    - {model: sohl-sohl-skill-srvl, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-spirit, system: {initSkillMult: 3}}
     - {model: sohl-sohl-skill-swim, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-thtcs, system: {initSkillMult: 1}}
-    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 76}}
+    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 58}}
     - {model: sohl-sohl-skill-bflkbite, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-bflkgrab, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-bflkheadbutt, system: {initSkillMult: 2}}
@@ -74,40 +74,29 @@ sohl:
     - {model: sohl-sohl-skill-bflkpunch, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-trip, system: {initSkillMult: 2}}
     - {model: sohl-sohl-mysticalability-sprt}
+    - model: sohl-sohl-skill-musc
+      name: "Drum (Musician)"
+      system: {shortcode: muscmusiciandrum, masteryLevelBase: 69}
     - model: sohl-sohl-skill-lang
       name: "Language: Hârnic"
-      system: {shortcode: langharnic, masteryLevelBase: 72}
+      system: {shortcode: langharnic, masteryLevelBase: 61}
     - model: sohl-sohl-skill-ritual
-      name: "Larani"
-      system: {shortcode: larani, masteryLevelBase: 12}
-    - {model: sohl-sohl-skill-agri, system: {masteryLevelBase: 60}}
-    - model: sohl-sohl-skill-agri
-      name: "Cowcraft (Agriculture)"
-      system: {shortcode: agriagriculturcowcraft, masteryLevelBase: 37}
-    - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 92}}
-    - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 40}}
-    - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 63}}
+      name: "Peoni"
+      system: {shortcode: peoni, masteryLevelBase: 12}
+    - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 26}}
+    - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 20}}
     - model: sohl-sohl-skill-anmcft
       name: "Horsecraft (Animalcraft)"
-      system: {shortcode: anmcftanimalcrafhorsecraft, masteryLevelBase: 44}
-    - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 63}}
-    - model: sohl-sohl-skill-wpnc
-      name: "Weaponcraft: Longbow"
-      system: {shortcode: wpnclongbow, masteryLevelBase: 86}
-    - {model: sohl-sohl-weapongear-rndsh}
+      system: {shortcode: anmcftanimalcrafhorsecraft, masteryLevelBase: 22}
+    - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 26}}
+    - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 42}}
+    - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-falcn}
-    - {model: sohl-sohl-weapongear-lbw50, name: "Longbow"}
+    - {model: sohl-sohl-weapongear-clb}
+    - {model: sohl-sohl-containergear-beltpouchl3, name: "Beltpouch, leather"}
     - {model: sohl-sohl-armorgear-ltunic}
     - {model: sohl-sohl-armorgear-lleg}
-    - {model: sohl-sohl-armorgear-qtnc, name: "Quilt Tunic"}
-    - {model: sohl-sohl-armorgear-ltcowl}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-projectilegear-arwstd, name: "Arrow", system: {quantity: 24}}
-    - {model: sohl-sohl-containergear-quiversmsh, name: "Quiver"}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Beltpouch, leather"}
+    - {model: sohl-sohl-armorgear-ltshoe}
     - {model: sohl-sohl-miscgear-pence, system: {quantity: 19}}
   system:
     body:
@@ -445,78 +434,77 @@ sohl:
 
 # Appearance {#appearance}
 
-**Apparent Age**: Middle aged
+**Apparent Age**: Adult
 **Culture**: Feudal
 **Social Class**: Freeman (unguilded)
 **Height**: 5 ft 9 in
-**Frame**: Medium
-**Weight**: 157 lb
+**Frame**: Heavy
+**Weight**: 173 lb
 **Appearance**: Attractive
-**Hair Colour**: Brown
-**Eye Colour**: Grey
-**Voice**: Average
-**Obvious Medical Traits**: Scar (right forearm)
-**Apparent Occupation**: Yeoman Archer
-**Apparent Wealth**: Some
-**Weapons**: Falchion, Dagger, Longbow
-**Armour**: Quilt byrnie, Ring cowl
-**Other obvious features**: Moustache
+**Hair Colour**: Blonde
+**Eye Colour**: Hazel
+**Voice**: Pleasant
+**Obvious Medical Traits**: Left handed
+**Apparent Occupation**: Manservant
+**Apparent Wealth**: Little
+**Weapons**: Club and dagger
+**Other obvious features**: Broken nose and scars
 
 # Dossier {#dossier}
 
-**Title**: FFF 127-1 Yeoman LB
-**Birthday**: 18 Halane 687
-**Appearance**: Age 32, height 5' 9", medium frame, weight 157 lb, attractive appearance, fair complexion, brown hair, grey eyes
-**Medical/Psyche**: Scar (right forearm)
-**Size**: 6
-**Armor**: Cloth tunic and leggings, quilt tunic and cowl, leather calf boots and gauntlets, plate half-helm; round shield, longbow, quiver with 24 arrows, falchion and dagger
+**Title**: FFF 417-1 Servant
+**Birthday**: 22 Navek 690
+**Appearance**: Age 29, height 5' 9", heavy frame, weight 173 lb, attractive appearance, fair complexion, blond hair, hazel eyes
+**Medical/Psyche**: Left handed
+**Size**: 7
+**Armor**: Average cloth tunic and leggings; Leather shoes; Club and dagger
 **Other Equipment**: Belt pouch
 **Valuables**: 19d in silver
 
 ## Biography
 
-Ealfric was born into war. His parents were minor nobility, cousins of Ranald
-Milaka. His father held a single manor in the Kingdom of Gemala, in what is now
-southern Kanday. His mother was four months pregnant when King Puril invaded.
-Ealfric's father was killed and his mother fled into hiding, taking refuge with
-a sympathetic yeoman. She died giving birth to him. Ealfric was adopted into the
-yeoman's clan and raised as their son. When he turned 18, they told him of the
-circumstances of his birth. He chose to leave the only family he had ever know
-and seek his fortune in the world, something which has made him very unpopular
-with his adopted siblings.
+Every wealth household has people like Gathric, a sturdy, hardworking servant.
+He has worked in the same house since he was sixteen, fetching water, cutting
+firewood, carrying parcels and escorting his mistress in her daily forays into
+town. His size and skill with a club make him a formidable escort for his
+employers and he can often be seen carrying a load of goods for them during the
+day or a torch during the night. He is also the jack-of-alltrades handyman,
+repairing broken items around the house. He sleeps in the kitchen near the fire
+and is a light sleeper waking at the slightest sound. His cudgel is always close
+at hand.
 
-He is a master archer, a skill he learned from his adopted father. He is also a
-bowyer and fletcher of considerable ability. For several years, Ealfric earned a
-comfortable living teaching archery, winning competitions and making bows. This
-bored him and so he sought work in the north. There, he participated in several
-seasons of skirmishing with the Copper Hook in the service of the Earl of
-Selvos. He earned a formidable reputation as an archer and skirmisher. The
-Rethemi even offered a sizable bounty for him by name. Eventually he left the
-Earl's service and drifted east, taking work as a mercenary.
+The second of five children, Gathric went to live with his maternal grandfather
+after his mother died and his father remarried. Twelve years old at the time, he
+and his stepmother hated each other openly, which made him unpopular with his
+father. His grandfather taught him to sing and play the drums. He is good enough
+that he is sometimes invited to sing and play at the local tavern.
 
-Ealfric is a passive soul, accepting things as they happen. He has a great sense
-of humour and a taste for bad puns. A mysterious aura surrounds him and he
-doesn't talk much about his past. Lately he has taken up the unusual practice of
-climbing trees and mountains. Ealfric claims he finds great peace in the trees
-or quiet mountainsides. He has also found gargun on occasion and earned
-considerable bounties for their heads.
+When he turned sixteen, his grandfather found him a job as a servant where he
+has worked for the last eleven years. A big lad, five foot nine inches with a
+heavy frame he weighs 173lbs. His fair complexion, blond hair, hazel eyes and
+good looks are marred only by a broken nose and scars on his forehead he earned
+in a bar brawl. He is left-handed and has rough calloused hands from regular
+heavy labour. He is kind and flirtatious with women, which has earned him a
+reputation as a ladies man and a girlfriend with an illegitimate baby daughter.
+He is careless, often not paying attention to his duties and is forgetful of the
+time. Since he was very young, Gathric has had the odd quirk of sneezing when he
+walks out into sunlight.
 
 ## Adventure Hooks
 
-Bows and Arrows. Longbows are not a common weapon, but are popular with PCs.
-Ealfric has set up shop and is selling longbows for an outrageous price. They
-are the best in many leagues. Ealfric offers to trade them two new bows if they
-do a small errand for him.
+Protective Escort: When a PC jostles an obviously wealthy woman in the market,
+they receive a shove and a growled warning to "back off" from Gathric.
 
-Recruiting. Ealfric has decided to go into business as a mercenary captain. He
-is looking for other bowmen to join his company. He already has a contract to
-escort a caravan in the same direction the PCs are going anyway.
+Source of Information: Gathric is hard up for money to feed his girlfriend and
+little girl. He is quite will ing to sell information about wealthy families
+houses he has been in.
 
-Patents of Nobility. Ealfric's adopted father gave him a document when he left
-home. It is a baptismal record from an itinerant Laranian priest who was present
-during his birth. If he can find this man, he can testify as to who Ealfric's
-true mother was. Then Ealfric can petition the royal court in Dyrisa to have his
-rightful status restored. He will be very grateful to those who help him.
+Out of Work Labourer: His employers have had enough of his lateness and
+flirtatious behaviour and let Gathric go. He is desperate for work. He has a
+strong back and a ready club for hire.
+
+Patron's Servant: The PCs new patron does not completely trust them. He sends
+his trusted servant Gathric along to watch them.
 
 ## Credits
 
@@ -535,17 +523,12 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   Intelligence, Scent from Smell); Perception is derived from Eyesight, Hearing
   and Smell, and Creativity, Empathy and Eloquence are solved from the HM3 skill
   bases of the skills SoHL shares.
-- Melee 78 is the mean of the HM3 weapon skills Dagger 86, Shield 65, Round
-  (Shield) 90, Sword 63, Falchion (Sword) 86.
-- Archery 92 is the mean of the HM3 bow skills Bow 75, Longbow (Bow) 110.
-- HM3 skills carried under the SoHL skill nearest to them: Rhetoric 41 as
-  Discourse; Hidework 63 as Hideworking.
-- HM3 skills with no SoHL counterpart, left off the sheet: Condition 78, Oratory
-  36, Unarmed 67, Foraging 70, Weatherlore 53.
-- Gear carried under its HM3 name on the nearest catalogue item: Longbow as the
-  catalogue's Longbow 50; Quilt Tunic as the catalogue's Quilted Tunic; Leather
-  Gauntlets as the catalogue's Leather Mantle; Arrow (Longbow) as the
-  catalogue's Standard Arrow; Quiver as the catalogue's Quiver, sm (shoulder or
-  hip); Beltpouch, leather as the catalogue's Belt pouch, leather, sm.
+- Melee 72 is the mean of the HM3 weapon skills Club 85, Dagger 58.
+- HM3 skills carried under the SoHL skill nearest to them: Rhetoric 36 as
+  Discourse; Hidework 20 as Hideworking; Woodcraft 36 as Woodworking.
+- HM3 skills with no SoHL counterpart, left off the sheet: Condition 70, Oratory
+  31, Unarmed 64.
+- Gear carried under its HM3 name on the nearest catalogue item: Beltpouch,
+  leather as the catalogue's Belt pouch, leather, sm.
 - The body and movement are SoHL's Basic Folk; skills the HM3 actor does not
   state open at Basic Folk's initial mastery.

@@ -6419,7 +6419,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/29bf5f81_A.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/29bf5f81_A.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6459,7 +6459,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/add9baaa_B.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/add9baaa_B.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6499,7 +6499,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/afe34607_C.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/afe34607_C.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6539,7 +6539,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/f2077640_D.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/f2077640_D.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6579,7 +6579,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/796593d_E.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/796593d_E.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6619,7 +6619,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/207d3476_F.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/207d3476_F.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6659,7 +6659,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/a4c0cd76_13.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/a4c0cd76_13.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6699,7 +6699,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/f4ed8040_59.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/f4ed8040_59.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6739,7 +6739,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/a26a4aaf_18.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/a26a4aaf_18.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6779,7 +6779,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/6f92adc4_20.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/6f92adc4_20.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6819,7 +6819,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/943fd265_52.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/943fd265_52.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6859,7 +6859,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/a52568af_54.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/a52568af_54.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6899,7 +6899,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/78bdfd11_30.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/78bdfd11_30.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6939,7 +6939,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/b2c95007_29.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/b2c95007_29.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6979,7 +6979,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/d1741b8c_8.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/d1741b8c_8.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7019,7 +7019,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/f96c2774_55.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/f96c2774_55.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7059,7 +7059,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/cc88b9bd_16.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/cc88b9bd_16.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7099,7 +7099,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/23c7d9af_32.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/23c7d9af_32.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7139,7 +7139,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/764b0f40_33.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/764b0f40_33.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7179,7 +7179,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/e56f94f6_26.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/e56f94f6_26.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7219,7 +7219,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/902f0409_12.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/902f0409_12.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7259,7 +7259,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/f6b10974_19.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/f6b10974_19.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7299,7 +7299,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/c6e408a8_24.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/c6e408a8_24.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7339,7 +7339,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/62e5ec17_10.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/62e5ec17_10.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7379,7 +7379,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/8bd9f23d_23.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/8bd9f23d_23.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7419,7 +7419,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/b30edda3_7.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/b30edda3_7.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7459,7 +7459,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/1e923eb2_22.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/1e923eb2_22.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7499,7 +7499,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/60cd6d9_9.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/60cd6d9_9.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7539,7 +7539,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/233b9d33_25.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/233b9d33_25.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7579,7 +7579,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/6476a12f_21.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/6476a12f_21.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7619,7 +7619,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/b0bfc4aa_39.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/b0bfc4aa_39.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7659,7 +7659,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/61ed6186_40.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/61ed6186_40.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7699,7 +7699,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/ed17509_38.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/ed17509_38.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7739,7 +7739,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/a29c2906_57.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/a29c2906_57.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7779,7 +7779,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/9fefcdb2_44.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/9fefcdb2_44.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7819,7 +7819,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/b0417544_37.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/b0417544_37.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7859,7 +7859,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/9fdfa01b_58.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/9fdfa01b_58.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7899,7 +7899,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/ab5433bc_28.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/ab5433bc_28.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7939,7 +7939,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/3426df07_43.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/3426df07_43.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7979,7 +7979,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/2f608781_45.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/2f608781_45.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8019,7 +8019,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/b8bd5ff4_46.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/b8bd5ff4_46.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8059,7 +8059,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/f9dcea43_47.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/f9dcea43_47.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8099,7 +8099,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/736716de_48.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/736716de_48.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8139,7 +8139,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/a7c633d_49.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/a7c633d_49.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8179,7 +8179,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/159d6165_34.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/159d6165_34.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8219,7 +8219,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/eeb1c001_56.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/eeb1c001_56.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8259,7 +8259,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/261e5c76_35.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/261e5c76_35.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8299,7 +8299,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/b96cc491_27.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/b96cc491_27.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8339,7 +8339,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/321d53aa_53.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/321d53aa_53.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8379,7 +8379,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/86354128_51.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/86354128_51.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8419,7 +8419,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/458679a8_42.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/458679a8_42.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8459,7 +8459,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/f7a89e40_15.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/f7a89e40_15.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8499,7 +8499,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/85388270_4.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/85388270_4.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8539,7 +8539,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/7aef8d5a_2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/7aef8d5a_2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8579,7 +8579,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/b9a898f7_3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/b9a898f7_3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8619,7 +8619,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/a05d517a_17.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/a05d517a_17.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8659,7 +8659,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/fc9e30e6_6.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/fc9e30e6_6.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8699,7 +8699,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/f17e18ad_5.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/f17e18ad_5.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8739,7 +8739,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/6d608a3c_11.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/6d608a3c_11.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8779,7 +8779,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/a29abe1b_14.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/a29abe1b_14.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8819,7 +8819,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/91f7bef1_1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/91f7bef1_1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8859,7 +8859,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/5f410632_31.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/5f410632_31.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8899,7 +8899,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/b92e22c3_50.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/b92e22c3_50.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8939,7 +8939,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/e28cd5b3_36.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/e28cd5b3_36.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8979,7 +8979,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/d4ee99e5_41.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/d4ee99e5_41.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -9021,7 +9021,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/compass-rose-black.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/compass-rose-black.svg",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -9129,7 +9129,7 @@
           "name": "Getha Area",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-getha/scenes/getha-area-player.webp",
+            "src": "modules/hl-harn/assets/hm-loc-getha/scenes/getha-area-player.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -9260,7 +9260,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/96667c0c_L6.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/96667c0c_L6.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -9302,7 +9302,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -9340,7 +9340,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -9649,7 +9649,7 @@
           "name": "Gatehouse Inn Cellar",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-getha/scenes/gatehouse-inn-cellar.webp",
+            "src": "modules/hl-harn/assets/hm-loc-getha/scenes/gatehouse-inn-cellar.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -10236,7 +10236,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/917072cb_G2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/917072cb_G2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10276,7 +10276,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/9d60568e_G1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/9d60568e_G1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10316,7 +10316,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/4c9ebb9_G4.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/4c9ebb9_G4.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10356,7 +10356,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/8090b55a_G5.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/8090b55a_G5.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10396,7 +10396,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/86929224_G3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/86929224_G3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10438,7 +10438,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -10476,7 +10476,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -12160,7 +12160,7 @@
           "name": "Gatehouse Inn Ground",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-getha/scenes/gatehouse-inn-ground.webp",
+            "src": "modules/hl-harn/assets/hm-loc-getha/scenes/gatehouse-inn-ground.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -12785,7 +12785,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/ff843ae6_G9.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/ff843ae6_G9.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -12825,7 +12825,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/24995a55_G8.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/24995a55_G8.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -12865,7 +12865,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/ad5f33a0_G7.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/ad5f33a0_G7.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -12907,7 +12907,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -14991,7 +14991,7 @@
           "name": "Gatehouse Inn Upper",
           "background": {
             "color": "#acc4dc",
-            "src": "modules/harn-adventures/assets/hm-loc-getha/scenes/gatehouse-inn-2nd.webp",
+            "src": "modules/hl-harn/assets/hm-loc-getha/scenes/gatehouse-inn-2nd.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -15879,7 +15879,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/d80ba912_K01.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/d80ba912_K01.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -15919,7 +15919,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/418b74e1_K02.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/418b74e1_K02.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -15959,7 +15959,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/efb5c22c_K03.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/efb5c22c_K03.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -15999,7 +15999,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/874137a3_K04.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/874137a3_K04.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -16039,7 +16039,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/9df63c5e_K05.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/9df63c5e_K05.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -16079,7 +16079,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/d652773d_K06.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/d652773d_K06.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -16119,7 +16119,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/6b49f898_K07.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/6b49f898_K07.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -16161,7 +16161,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/compass-rose-black.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/compass-rose-black.svg",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -16199,7 +16199,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -16237,7 +16237,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -16275,7 +16275,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -20259,7 +20259,7 @@
           "name": "Getha Keep Basement",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-getha/scenes/getha-keep-0.webp",
+            "src": "modules/hl-harn/assets/hm-loc-getha/scenes/getha-keep-0.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -21223,7 +21223,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/1ee6f761_K11.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/1ee6f761_K11.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -21263,7 +21263,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/fab02692_K12.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/fab02692_K12.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -21303,7 +21303,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/cf08f91b_K13.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/cf08f91b_K13.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -21343,7 +21343,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/8bbdb4d4_K14.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/8bbdb4d4_K14.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -21383,7 +21383,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/b3adf9bd_K15.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/b3adf9bd_K15.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -21423,7 +21423,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/c09ab9de_K16.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/c09ab9de_K16.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -21465,7 +21465,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/compass-rose-black.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/compass-rose-black.svg",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -21503,7 +21503,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -21541,7 +21541,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -21579,7 +21579,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -21617,7 +21617,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -21655,7 +21655,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -26314,7 +26314,7 @@
           "name": "Getha Keep First Floor",
           "background": {
             "color": "#acc4dc",
-            "src": "modules/harn-adventures/assets/hm-loc-getha/scenes/getha-keep-1.webp",
+            "src": "modules/hl-harn/assets/hm-loc-getha/scenes/getha-keep-1.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -26441,7 +26441,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/3423cfe6_K41.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/3423cfe6_K41.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -26481,7 +26481,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/dfe48ec5_K42.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/dfe48ec5_K42.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -26523,7 +26523,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/compass-rose-black.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/compass-rose-black.svg",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -26561,7 +26561,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -26599,7 +26599,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -28858,7 +28858,7 @@
           "name": "Getha Keep Roof and Towers",
           "background": {
             "color": "#acc4dc",
-            "src": "modules/harn-adventures/assets/hm-loc-getha/scenes/getha-keep-4.webp",
+            "src": "modules/hl-harn/assets/hm-loc-getha/scenes/getha-keep-4.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -29708,7 +29708,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/3b609270_K21.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/3b609270_K21.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -29748,7 +29748,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/2a500f_K22.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/2a500f_K22.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -29788,7 +29788,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/e33f375e_K23.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/e33f375e_K23.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -29828,7 +29828,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/9a9b93c5_K24.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/9a9b93c5_K24.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -29868,7 +29868,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/aa6cc72c_K25.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/aa6cc72c_K25.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -29908,7 +29908,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/ac647b9b_K26.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/ac647b9b_K26.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -29950,7 +29950,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/compass-rose-black.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/compass-rose-black.svg",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -29988,7 +29988,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -30026,7 +30026,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -30064,7 +30064,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -30102,7 +30102,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -35436,7 +35436,7 @@
           "name": "Getha Keep Second Floor",
           "background": {
             "color": "#acc4dc",
-            "src": "modules/harn-adventures/assets/hm-loc-getha/scenes/getha-keep-2.webp",
+            "src": "modules/hl-harn/assets/hm-loc-getha/scenes/getha-keep-2.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -36818,7 +36818,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/dd85d28f_K31.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/dd85d28f_K31.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -36858,7 +36858,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/5e050ff0_K32.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/5e050ff0_K32.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -36898,7 +36898,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/f8f6f4bd_K33.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/f8f6f4bd_K33.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -36938,7 +36938,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/117f5266_K34.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/117f5266_K34.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -36978,7 +36978,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/89bffe1b_K35.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/89bffe1b_K35.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -37018,7 +37018,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/cd1144ac_K36.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/cd1144ac_K36.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -37058,7 +37058,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/e5079e29_K37.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/e5079e29_K37.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -37100,7 +37100,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/compass-rose-black.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/compass-rose-black.svg",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -37138,7 +37138,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -37176,7 +37176,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -37214,7 +37214,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -37252,7 +37252,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -43436,7 +43436,7 @@
           "name": "Getha Keep Third Floor",
           "background": {
             "color": "#acc4dc",
-            "src": "modules/harn-adventures/assets/hm-loc-getha/scenes/getha-keep-3.webp",
+            "src": "modules/hl-harn/assets/hm-loc-getha/scenes/getha-keep-3.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -43567,7 +43567,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/96667c0c_L6.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/96667c0c_L6.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -43609,7 +43609,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -43647,7 +43647,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -43956,7 +43956,7 @@
           "name": "Leaky Bucket Cellar",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-getha/scenes/leaky-bucket-cellar.webp",
+            "src": "modules/hl-harn/assets/hm-loc-getha/scenes/leaky-bucket-cellar.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -44391,7 +44391,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/9fd530d_L1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/9fd530d_L1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -44431,7 +44431,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/b6376bd0_L2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/b6376bd0_L2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -44473,7 +44473,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -44511,7 +44511,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -45270,7 +45270,7 @@
           "name": "Leaky Bucket Inn Ground",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-getha/scenes/leaky-bucket-ground.webp",
+            "src": "modules/hl-harn/assets/hm-loc-getha/scenes/leaky-bucket-ground.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -45743,7 +45743,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/525c66ba_L4.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/525c66ba_L4.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -45783,7 +45783,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/badfed9_L5.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/badfed9_L5.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -45823,7 +45823,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/2aa27aff_L3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/2aa27aff_L3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -45865,7 +45865,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-getha/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -47249,7 +47249,7 @@
           "name": "Leaky Bucket Inn Upper",
           "background": {
             "color": "#acc4dc",
-            "src": "modules/harn-adventures/assets/hm-loc-getha/scenes/leaky-bucket-2nd.webp",
+            "src": "modules/hl-harn/assets/hm-loc-getha/scenes/leaky-bucket-2nd.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -47912,7 +47912,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/26ea1351_H1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/26ea1351_H1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -47952,7 +47952,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/68cf7984_H2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/68cf7984_H2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -47992,7 +47992,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/7927caeb_H3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/7927caeb_H3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -48032,7 +48032,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/ca298246_H4.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/ca298246_H4.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -48072,7 +48072,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/7ddee275_H5.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/7ddee275_H5.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -48112,7 +48112,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/97a90bb8_H6.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/97a90bb8_H6.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -48152,7 +48152,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/d1a05aef_H7.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/d1a05aef_H7.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -48192,7 +48192,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/4fa148ba_H8.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/4fa148ba_H8.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -50654,7 +50654,7 @@
           "name": "Temple of Halea Ground",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-getha/scenes/temple-of-halea-ground.webp",
+            "src": "modules/hl-harn/assets/hm-loc-getha/scenes/temple-of-halea-ground.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -51355,7 +51355,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/8f2e0d9_H9.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/8f2e0d9_H9.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -51395,7 +51395,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/904db84b_H10.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/904db84b_H10.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -51435,7 +51435,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/8638078a_H11.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/8638078a_H11.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -51475,7 +51475,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/a327e1e9_H12.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/a327e1e9_H12.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -53137,7 +53137,7 @@
           "name": "Temple of Halea Second",
           "background": {
             "color": "#acc4dc",
-            "src": "modules/harn-adventures/assets/hm-loc-getha/scenes/temple-of-halea-2nd.webp",
+            "src": "modules/hl-harn/assets/hm-loc-getha/scenes/temple-of-halea-2nd.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -53572,7 +53572,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/f35243a8_H13.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/f35243a8_H13.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -53612,7 +53612,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/adc3b767_H14.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/adc3b767_H14.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -53652,7 +53652,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/cc94d4f6_H15.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/cc94d4f6_H15.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -53692,7 +53692,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/6015e665_H16.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/6015e665_H16.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -53732,7 +53732,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-getha/journal-icon-numbers/2310e7e4_H17.svg",
+            "src": "modules/hl-harn/assets/hm-loc-getha/journal-icon-numbers/2310e7e4_H17.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -55544,7 +55544,7 @@
           "name": "Temple of Halea Third",
           "background": {
             "color": "#acc4dc",
-            "src": "modules/harn-adventures/assets/hm-loc-getha/scenes/temple-of-halea-3rd.webp",
+            "src": "modules/hl-harn/assets/hm-loc-getha/scenes/temple-of-halea-3rd.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },

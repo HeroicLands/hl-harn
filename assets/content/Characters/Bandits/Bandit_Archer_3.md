@@ -21,7 +21,7 @@ data:
     complexion: [clear]
     extra_features: [a scar running down the right leg]
   packFolder: characters
-  pack: characters
+  pack: actors-sohl
   occupation: Bandit Archer
 sohl:
   items:

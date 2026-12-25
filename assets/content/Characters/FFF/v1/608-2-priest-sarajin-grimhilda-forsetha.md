@@ -150,7 +150,7 @@ hm3:
     - {shortcode: idjarsmantle, type: invocation}
     - name: Talagaad's Honour
       type: invocation
-      data: {icon: harnensemble-none-icon-sarajin}
+      data: {icon: harn-none-icon-sarajin}
       system: {diety: Sarajin, circle: 4}
     - {shortcode: fakangsedge, type: invocation}
     - {shortcode: pence, type: miscgear, system: {quantity: 372}}

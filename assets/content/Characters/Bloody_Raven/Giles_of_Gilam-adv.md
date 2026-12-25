@@ -1,5 +1,5 @@
 ---
-shortcode: gilesofgilam
+shortcode: gilesofgilamadv
 name: {full: "322-2 Ostler - Giles of Gilam (Copy)"}
 type: being
 subType: npc

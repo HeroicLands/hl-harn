@@ -132,7 +132,7 @@ hm3:
     - {shortcode: morgathcommune, type: invocation}
     - name: Speak with the Dead
       type: invocation
-      data: {icon: harnensemble-none-icon-morgath}
+      data: {icon: harn-none-icon-morgath}
       system: {diety: Morgath, circle: 2}
     - {shortcode: necrosy, type: invocation}
     - {shortcode: heartofdarkness, type: invocation}

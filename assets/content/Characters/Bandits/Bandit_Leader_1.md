@@ -21,7 +21,7 @@ data:
     complexion: [clear]
     extra_features: [a scar on the left foot]
   packFolder: characters
-  pack: characters
+  pack: actors-sohl
   occupation: Bandit Leader
 sohl:
   items:

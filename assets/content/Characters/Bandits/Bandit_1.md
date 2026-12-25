@@ -21,7 +21,7 @@ data:
     complexion: [clear]
     extra_features: [hair parted down the middle]
   packFolder: characters
-  pack: characters
+  pack: actors-sohl
   occupation: Bandit
 sohl:
   items:

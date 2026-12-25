@@ -149,7 +149,7 @@ hm3:
     - {shortcode: sarajinpassageofthesoul, type: invocation}
     - name: Suerlji's Defence
       type: invocation
-      data: {icon: harnensemble-none-icon-sarajin}
+      data: {icon: harn-none-icon-sarajin}
       system: {diety: Sarajin, circle: 3}
     - {shortcode: sarajindivination, type: invocation}
     - {shortcode: eynwifsapple, type: invocation}

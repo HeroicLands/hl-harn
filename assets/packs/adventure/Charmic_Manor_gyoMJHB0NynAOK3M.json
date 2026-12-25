@@ -432,7 +432,7 @@
           "name": "Overview",
           "type": "text",
           "text": {
-            "content": "<p><span style=\"font-size:12pt\"><strong>Difficulty: Low to Moderate</strong></span></p>\n<p>The Bastard Baliff is a \"Adventure Module\"; it describes an adventure starting in Norther Kaldor (Gardiren and Charmic Manor), then proceeding south to Tashal and possibly down the Genin trail to Thay.</p>\n<p>This mini-adventure is suitable for use in any campaign as a fill-in between larger adventures, a side-track to generate some quick money or as an introduction to the service of Earl Curo of Gardiren. It is set in Kaldor, but can be easily adapted to suit any campaign location. It may be played at any time of the year.</p>\n<p>This module is based on the \"<a href=\"https://www.lythia.com/adventures/bastard-bailiff/\">The Bastard Bailiff</a>\" fanon; please see @UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.WVIv1Lqgiv95fDbj]{Credits} for more information.</p>\n<p> </p>\n<h2>Using this module with Non-HârnMaster systems</h2>\n<p>This module, with the exception of the Actors, is system-agnostic.  See the section below on NPCs for details about the villans who are provided as HârnMaster 3 Actors; these details may be used to generate appropriate statistics for your game system.</p>\n<p> </p>\n<h2>Lead-Ins</h2>\n<p><strong>Liegemen: </strong>Word arrives from Earl Curo that his bastard, half-brother Akitt Llack is declared outlaw and all loyal liegemen are to be on the lookout for him.</p>\n<p><strong>Bounty Hunters: </strong>The town crier reads news that Earl Curo has offered a reward for any man who will bring him Akitt Llack, dead or alive.</p>\n<p><strong>Dinner Guests: </strong>A fortunate encounter results in an invitation to dinner at Earl Curo’s hall. During dinner, a messenger arrives. Upon hearing of his bastard halfbrother’s betrayal, the Earl offers a bounty to any man who will track down the rogue who has betrayed him.</p>\n<p> </p>\n<h2>Setting</h2>\n<p style=\"box-sizing:border-box;user-select:text;color:#191813\">Beginning at Charmic Manor, Nephshire in the Kingdom of Kaldor, the trail of the reneged bailiff leads to the city of Tashal and from there to the Genin Trail. The GM may use this pursuit to lead PCs towards other adventures or have them end up back where they started.</p>\n<p style=\"box-sizing:border-box;user-select:text;color:#191813\">Alternately, the GM may begin the adventure at any small country manor, leading the PCs to a nearby major town and from there on a merry chase though back roads and down trade routes. The adventure is easily adapted to any manor and any great lord (Earl, Baron or Bishop).</p>\n<p style=\"box-sizing:border-box;user-select:text;color:#191813\"> </p>\n<h2 style=\"box-sizing:border-box;user-select:text;color:#191813\">Objective</h2>\n<p>The object of this adventure is quite straightforward, pursuit Akitt with all possible speed, following a chain of rumours and clues until he is caught. Once the PCs find Akitt they must decide what they are going to do. If they kill him, they need to take proof (preferably his head) back to the Earl. If they capture him, it could be a whole new adventure getting him back to Gardiren.</p>\n<p>If captured, Akitt will try and buy his freedom. It is up to the GM how much money he has skimmed from Charmic over the last five years. He has also been brokering timber and investing in enterprises in Tashal during that time. This may have increased or sharply decreased his fortunes at the GMs discretion. Upon return to Gardiren, Akitt will be tried and hung the same day.</p>\n<p> </p>\n<h2>Adventure Information</h2>\n<ul>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.eEvNHKCIvSkUWSUY]{Background}</li>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.6zKpXtPo6wYGmy99]{The Villain}</li>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.2Jea5R9OFTLxXu3W]{Timing}</li>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.yK5xYX6hCmAeaJMc]{Clues and Rumours}</li>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.uWi7SAt48Xgn7FeV]{The Truth}</li>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.40q24kt6TXSfS3FD]{Patron}</li>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.4fe4NO7xadIhQip9]{Options for an Expanded Adventure}</li>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.czYzac3OE5sHMMMu]{PC’s Motivation and Reward}</li>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.7DP2rMph0iRxmNip]{Afterward}</li>\n</ul>\n<p> </p>\n<h2>NPCs</h2>\n<p>The main villain and his cohort are detailed here.  Journal entries are provided for those using systems other than HârnMaster.</p>\n<table style=\"width:99.1477%;height:51px\" border=\"1\">\n<tbody>\n<tr style=\"height:17px\">\n<td style=\"width:16.2003%;height:17px\">Name</td>\n<td style=\"width:23.5315%;height:17px\">HârnMaster 3 Actor</td><td style=\"width:23.5315%;height:17px\">Song of Heroic Lands Actor</td>\n<td style=\"width:35.8771%;height:17px\">Journal Entry</td>\n</tr>\n<tr style=\"height:17px\">\n<td style=\"width:16.2003%;height:17px\">Akitt of Llack</td>\n<td style=\"width:23.5315%;height:17px\">@UUID[Compendium.harn-adventures.actors-hm3.Actor.P4I0HU5eOYoRyAz9]{Akitt of Llack}</td><td style=\"width:23.5315%;height:17px\">@UUID[Compendium.harn-adventures.actors-sohl.Actor.P4I0HU5eOYoRyAz9]{Akitt of Llack}</td>\n<td style=\"width:35.8771%;height:17px\">@UUID[JournalEntry.dWfSK1y3PVHYRY3v.JournalEntryPage.mePNMG6eXGQfNl9l]{Akitt of Llack}</td>\n</tr>\n<tr style=\"height:17px\">\n<td style=\"width:16.2003%;height:17px\">Lynd of Risene</td>\n<td style=\"width:23.5315%;height:17px\">@UUID[Compendium.harn-adventures.actors-hm3.Actor.4WCvAqYsmvMCrbad]{Lynd of Risene}</td><td style=\"width:23.5315%;height:17px\">@UUID[Compendium.harn-adventures.actors-sohl.Actor.4WCvAqYsmvMCrbad]{Lynd of Risene}</td>\n<td style=\"width:35.8771%;height:17px\">@UUID[JournalEntry.dWfSK1y3PVHYRY3v.JournalEntryPage.PENnnrm6jm5f7S6h]{Lynd of Risene}</td>\n</tr>\n<tr>\n<td style=\"width:16.2003%\">Naviel of Enthia</td>\n<td style=\"width:23.5315%\">@UUID[Compendium.harn-adventures.actors-hm3.Actor.g7SjH2sQ0VLiG8az]{Naviel of Enthia}</td><td style=\"width:23.5315%\">@UUID[Compendium.harn-adventures.actors-sohl.Actor.g7SjH2sQ0VLiG8az]{Naviel of Enthia}</td>\n<td style=\"width:35.8771%\">@UUID[JournalEntry.dWfSK1y3PVHYRY3v.JournalEntryPage.ulQyRk4ecDfwtLC5]{Naviel of Enthia}</td>\n</tr>\n<tr>\n<td style=\"width:16.2003%\">Kenric</td>\n<td style=\"width:23.5315%\">@UUID[Compendium.harn-adventures.actors-hm3.Actor.vWk5xjh3SXvhAoRh]{Kenric}</td><td style=\"width:23.5315%\">@UUID[Compendium.harn-adventures.actors-sohl.Actor.vWk5xjh3SXvhAoRh]{Kenric}</td>\n<td style=\"width:35.8771%\">@UUID[JournalEntry.dWfSK1y3PVHYRY3v.JournalEntryPage.iZeDO2hz3fOYdcQ4]{Kenric}</td>\n</tr>\n<tr>\n<td style=\"width:16.2003%\">Hedin</td>\n<td style=\"width:23.5315%\">@UUID[Compendium.harn-adventures.actors-hm3.Actor.f9uzZ7rXABnvFRCd]{Hedin}</td><td style=\"width:23.5315%\">@UUID[Compendium.harn-adventures.actors-sohl.Actor.f9uzZ7rXABnvFRCd]{Hedin}</td>\n<td style=\"width:35.8771%\">@UUID[JournalEntry.dWfSK1y3PVHYRY3v.JournalEntryPage.buEHKcJHqNgN3sy3]{Hedin}</td>\n</tr>\n</tbody>\n</table>",
+            "content": "<p><span style=\"font-size:12pt\"><strong>Difficulty: Low to Moderate</strong></span></p>\n<p>The Bastard Baliff is a \"Adventure Module\"; it describes an adventure starting in Norther Kaldor (Gardiren and Charmic Manor), then proceeding south to Tashal and possibly down the Genin trail to Thay.</p>\n<p>This mini-adventure is suitable for use in any campaign as a fill-in between larger adventures, a side-track to generate some quick money or as an introduction to the service of Earl Curo of Gardiren. It is set in Kaldor, but can be easily adapted to suit any campaign location. It may be played at any time of the year.</p>\n<p>This module is based on the \"<a href=\"https://www.lythia.com/adventures/bastard-bailiff/\">The Bastard Bailiff</a>\" fanon; please see @UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.WVIv1Lqgiv95fDbj]{Credits} for more information.</p>\n<p> </p>\n<h2>Using this module with Non-HârnMaster systems</h2>\n<p>This module, with the exception of the Actors, is system-agnostic.  See the section below on NPCs for details about the villans who are provided as HârnMaster 3 Actors; these details may be used to generate appropriate statistics for your game system.</p>\n<p> </p>\n<h2>Lead-Ins</h2>\n<p><strong>Liegemen: </strong>Word arrives from Earl Curo that his bastard, half-brother Akitt Llack is declared outlaw and all loyal liegemen are to be on the lookout for him.</p>\n<p><strong>Bounty Hunters: </strong>The town crier reads news that Earl Curo has offered a reward for any man who will bring him Akitt Llack, dead or alive.</p>\n<p><strong>Dinner Guests: </strong>A fortunate encounter results in an invitation to dinner at Earl Curo’s hall. During dinner, a messenger arrives. Upon hearing of his bastard halfbrother’s betrayal, the Earl offers a bounty to any man who will track down the rogue who has betrayed him.</p>\n<p> </p>\n<h2>Setting</h2>\n<p style=\"box-sizing:border-box;user-select:text;color:#191813\">Beginning at Charmic Manor, Nephshire in the Kingdom of Kaldor, the trail of the reneged bailiff leads to the city of Tashal and from there to the Genin Trail. The GM may use this pursuit to lead PCs towards other adventures or have them end up back where they started.</p>\n<p style=\"box-sizing:border-box;user-select:text;color:#191813\">Alternately, the GM may begin the adventure at any small country manor, leading the PCs to a nearby major town and from there on a merry chase though back roads and down trade routes. The adventure is easily adapted to any manor and any great lord (Earl, Baron or Bishop).</p>\n<p style=\"box-sizing:border-box;user-select:text;color:#191813\"> </p>\n<h2 style=\"box-sizing:border-box;user-select:text;color:#191813\">Objective</h2>\n<p>The object of this adventure is quite straightforward, pursuit Akitt with all possible speed, following a chain of rumours and clues until he is caught. Once the PCs find Akitt they must decide what they are going to do. If they kill him, they need to take proof (preferably his head) back to the Earl. If they capture him, it could be a whole new adventure getting him back to Gardiren.</p>\n<p>If captured, Akitt will try and buy his freedom. It is up to the GM how much money he has skimmed from Charmic over the last five years. He has also been brokering timber and investing in enterprises in Tashal during that time. This may have increased or sharply decreased his fortunes at the GMs discretion. Upon return to Gardiren, Akitt will be tried and hung the same day.</p>\n<p> </p>\n<h2>Adventure Information</h2>\n<ul>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.eEvNHKCIvSkUWSUY]{Background}</li>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.6zKpXtPo6wYGmy99]{The Villain}</li>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.2Jea5R9OFTLxXu3W]{Timing}</li>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.yK5xYX6hCmAeaJMc]{Clues and Rumours}</li>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.uWi7SAt48Xgn7FeV]{The Truth}</li>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.40q24kt6TXSfS3FD]{Patron}</li>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.4fe4NO7xadIhQip9]{Options for an Expanded Adventure}</li>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.czYzac3OE5sHMMMu]{PC’s Motivation and Reward}</li>\n<li>@UUID[JournalEntry.HD0hlurPhyfLRJQX.JournalEntryPage.7DP2rMph0iRxmNip]{Afterward}</li>\n</ul>\n<p> </p>\n<h2>NPCs</h2>\n<p>The main villain and his cohort are detailed here.  Journal entries are provided for those using systems other than HârnMaster.</p>\n<table style=\"width:99.1477%;height:51px\" border=\"1\">\n<tbody>\n<tr style=\"height:17px\">\n<td style=\"width:16.2003%;height:17px\">Name</td>\n<td style=\"width:23.5315%;height:17px\">HârnMaster 3 Actor</td><td style=\"width:23.5315%;height:17px\">Song of Heroic Lands Actor</td>\n<td style=\"width:35.8771%;height:17px\">Journal Entry</td>\n</tr>\n<tr style=\"height:17px\">\n<td style=\"width:16.2003%;height:17px\">Akitt of Llack</td>\n<td style=\"width:23.5315%;height:17px\">@UUID[Compendium.hl-harn.adventure-actors-hm3.Actor.P4I0HU5eOYoRyAz9]{Akitt of Llack}</td><td style=\"width:23.5315%;height:17px\">@UUID[Compendium.hl-harn.actors-sohl.Actor.P4I0HU5eOYoRyAz9]{Akitt of Llack}</td>\n<td style=\"width:35.8771%;height:17px\">@UUID[JournalEntry.dWfSK1y3PVHYRY3v.JournalEntryPage.mePNMG6eXGQfNl9l]{Akitt of Llack}</td>\n</tr>\n<tr style=\"height:17px\">\n<td style=\"width:16.2003%;height:17px\">Lynd of Risene</td>\n<td style=\"width:23.5315%;height:17px\">@UUID[Compendium.hl-harn.adventure-actors-hm3.Actor.4WCvAqYsmvMCrbad]{Lynd of Risene}</td><td style=\"width:23.5315%;height:17px\">@UUID[Compendium.hl-harn.actors-sohl.Actor.4WCvAqYsmvMCrbad]{Lynd of Risene}</td>\n<td style=\"width:35.8771%;height:17px\">@UUID[JournalEntry.dWfSK1y3PVHYRY3v.JournalEntryPage.PENnnrm6jm5f7S6h]{Lynd of Risene}</td>\n</tr>\n<tr>\n<td style=\"width:16.2003%\">Naviel of Enthia</td>\n<td style=\"width:23.5315%\">@UUID[Compendium.hl-harn.adventure-actors-hm3.Actor.g7SjH2sQ0VLiG8az]{Naviel of Enthia}</td><td style=\"width:23.5315%\">@UUID[Compendium.hl-harn.actors-sohl.Actor.g7SjH2sQ0VLiG8az]{Naviel of Enthia}</td>\n<td style=\"width:35.8771%\">@UUID[JournalEntry.dWfSK1y3PVHYRY3v.JournalEntryPage.ulQyRk4ecDfwtLC5]{Naviel of Enthia}</td>\n</tr>\n<tr>\n<td style=\"width:16.2003%\">Kenric</td>\n<td style=\"width:23.5315%\">@UUID[Compendium.hl-harn.adventure-actors-hm3.Actor.vWk5xjh3SXvhAoRh]{Kenric}</td><td style=\"width:23.5315%\">@UUID[Compendium.hl-harn.actors-sohl.Actor.vWk5xjh3SXvhAoRh]{Kenric}</td>\n<td style=\"width:35.8771%\">@UUID[JournalEntry.dWfSK1y3PVHYRY3v.JournalEntryPage.iZeDO2hz3fOYdcQ4]{Kenric}</td>\n</tr>\n<tr>\n<td style=\"width:16.2003%\">Hedin</td>\n<td style=\"width:23.5315%\">@UUID[Compendium.hl-harn.adventure-actors-hm3.Actor.f9uzZ7rXABnvFRCd]{Hedin}</td><td style=\"width:23.5315%\">@UUID[Compendium.hl-harn.actors-sohl.Actor.f9uzZ7rXABnvFRCd]{Hedin}</td>\n<td style=\"width:35.8771%\">@UUID[JournalEntry.dWfSK1y3PVHYRY3v.JournalEntryPage.buEHKcJHqNgN3sy3]{Hedin}</td>\n</tr>\n</tbody>\n</table>",
             "format": 1,
             "markdown": ""
           },
@@ -1013,7 +1013,7 @@
           "name": "Overview",
           "type": "text",
           "text": {
-            "content": "<p><img style=\"width:100%\" src=\"modules/harn-adventures/assets/hm-loc-charmic/images/charmic-village.webp\"></p>\n<p>Charmic is a \"Location Module\"; it is designed to depict the Charmic manor and village located in Kirsta Hundred, Nephshire, kingdom of Kaldor, on the island of Hârn in the <a href=\"https://columbiagames.com/harnworld/\">HârnWorld fantasy setting</a>; however, this manor and village could be adapted to exist anywhere in any fantasy setting.</p>\n<p>This module is based on the \"<a href=\"https://www.lythia.com/harnworld/settlements/charmic/\">Charmic</a>\" fanon; please see @UUID[JournalEntry.79fL6fQMcs8wddMa.JournalEntryPage.yFBqhJ3OBtJl1vVt]{Credits} for more information.</p>\n<p>This manor is held directly by the Earl of Neph and managed by a bailiff; until recently his bastard brother Akitt. It is a relatively new manor with huge potential, and grew very prosperous under its original bailiff. But in recent years, it has become a dark and dangerous place.</p>\n<p>This module details all of the households, including interior plans of the manor; plus illustrations by Richard Luschek.</p>\n<p> </p>\n<h2>Using this module with Non-HârnMaster systems</h2>\n<p>This entire module is system-agnostic.  See the section below on NPCs for details about the residents; these details may be used to generate appropriate statistics for your game system.</p>\n<p> </p>\n<h2>Using the Scenes</h2>\n<p>A number of scenes are provided representing maps. These scenes depict both internal and external areas; internal areas are generally set at a 5-foot grid spacing, while exterior areas use much larger scaling. The following subsections describe some common elements of these scenes.</p>\n<h3>Map Notes</h3>\n<p>The scenes make extensive use of Map Notes to provide detailed description of important areas in the scenes. To view these map notes, click on the \"bookmark icon\" in the canvas toolbar. Map notes are not visible to players, only to the GM.</p>\n<h3>Text and Markings</h3>\n<p>In various areas text and or markings have been provided in the scenes to assist the GM. Generally this information is set to only be visible to the GM.</p>\n<h3>Stairs</h3>\n<p>Some stairs may have an arrow indicating the direction the stairs descend. When present these arrows are visible to all players.</p>\n<h3>Lighting</h3>\n<p>To control ambient lighting, use the \"darkness\" setting for the scene.</p>\n<p>All scenes have been setup with Unrestricted Vision Range enabled, with a Vision Limitation Threshold set to 0.7. This allows all areas of the scene to be lit during the day, but vision is limited and lights are required at night.</p>\n<p>Internal lamps and candle lights have been placed in indoor areas. These lights have been set to enable when the \"darkness\" setting is ≥ 0.2, that is, just after things start becoming dim.</p>\n<p>Hârn has a cool climate, so all fireplaces and braziers are constantly lit.</p>\n<p> </p>\n<h2>Recommended Modules</h2>\n<p>The following modules, although not required, are highly recommended to enhance this module:</p>\n<p><strong>Compendium Folders: </strong>Due to the large number of journal entries in this module, these journal entries have been organized into sub-folders using Compendium Folders.  If Compendium Folders is not used, these will all show up as a single long list of Journal Entries in the compendium.  As long as you follow the links starting with the Overview journal entry, it should not be necessary to navigate the compendium, but if you want to navigate through the Journal Entries yourself, having Compendium Folders will greatly simplify this task.</p>\n<p><strong>Backgroundless Pins:</strong> The note icons all have a dark grey background; with this module, that background disappears.  This may increase your enjoyment of the maps.</p>\n<p> </p>\n<h2>Background Information</h2>\n<p>For historical, political, and recent events, see @UUID[JournalEntry.79fL6fQMcs8wddMa.JournalEntryPage.kALp8dK37nkwbkF4]{Settlement Overview}.</p>\n<p>For a sketch of life in Charmic village, see @UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.WOqVuEoqEyEBJm9q]{Charmic Village}.</p>\n<p>For HarnManor data on the settlement, see @UUID[JournalEntry.79fL6fQMcs8wddMa.JournalEntryPage.ZiHXSKEs4APOXvle]{Settlement Data}.</p>\n<p>There is far more to Koman of Torlis than anyone guesses: for details, see @UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.xSILQSV4tAuWRrAt]{[38] Villein (Koman of Clan Torlis)}.</p>\n<p> </p>\n<h2>Local Map</h2>\n<p>The following locations are all depicted in the Charmic Village scene.</p>\n<ul>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.3FrBgo6laAaoxCqO]{[A] Manor House}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.DrZbZ3qL5jnjN6y3]{[B] Manor Wood Lot}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.5AGlvF8JDg5kqlA2]{[C] Village Common}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.HY5Q7PzAnaffgfOe]{[D] Peonian Shrine}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.bKroYqli6OeTBPnw]{[E] Meadowland}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.uHxg3MPyOXSAl6YR]{[F] Bridge}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.1dEOpj3PeMR3L8UY]{[G] Track to Zernhol Manor}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.YFIaj59e4Kw9NVV2]{[H] Road to Umbrea Manor}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.pZ8eeOcFlCglkbj8]{[I] Timberwright's Yard}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.AkzQWbOFFhtbLbKN]{[J] Demesne Farm}</li>\n</ul>\n<p> </p>\n<h2>Timberwright's Yard</h2>\n<ul>\n<li>@UUID[JournalEntry.LTrdMSHIJUIJbyHY.JournalEntryPage.MirlZTNgCA3HXRlH]{[T1] Tool Shed}</li>\n<li>@UUID[JournalEntry.LTrdMSHIJUIJbyHY.JournalEntryPage.zSoiepXJKJwDXiWB]{[T2] Timberwright’s House}</li>\n<li>@UUID[JournalEntry.LTrdMSHIJUIJbyHY.JournalEntryPage.Gd12XpsiWYRh4xFO]{[T3] Drying House}</li>\n<li>@UUID[JournalEntry.LTrdMSHIJUIJbyHY.JournalEntryPage.fVbxRFWcDdQ5ugny]{[T4] Sawpit}</li>\n<li>@UUID[JournalEntry.LTrdMSHIJUIJbyHY.JournalEntryPage.kULbhirKAmVZTbp2]{[T5] Sawdust Pile}</li>\n</ul>\n<p> </p>\n<h2>Manor House</h2>\n<p><strong>Bailiff:</strong> @UUID[JournalEntry.79fL6fQMcs8wddMa.JournalEntryPage.Qz1xUhWYYn6I0e4k]{Sir Peart Tanush, Temporary Bailiff}</p>\n<h3>Manor Servants</h3>\n<p><span style=\"color:#191813\">There are currently only three servants at the manor: the cook, one domestic (see @UUID[JournalEntry.64DcGjkkvPnWNGXf.JournalEntryPage.nsxlAA8kNWzcgcWY]{[M7] Kitchen}) and a stable boy (see @UUID[JournalEntry.64DcGjkkvPnWNGXf.JournalEntryPage.Gyj3Kcz99ikE7tqc]{[M5] Stables}). Clan Morfan supported twelve plus three men-at-arms. The previous chamberlain, Adilan of Morad, was a free man and was so disgusted by what he saw, he left Akitt’s service shortly after the bailiff arrived. He settled in Gardiren. He is well known to the people of Charmic and could do a great deal to help set things to right. The other domestics were fired by Lord Akitt for being too expensive. Most of them still live in the village. They would be more than happy to return to their old jobs, if they could be convince the new lord is better than the old one (not a difficult task, especially if the new bailiff hired Adilan as his chamberlain).</span></p>\n<p> </p>\n<h2>NPCs</h2>\n<table border=\"1\">\n<tbody>\n<tr>\n<th style=\"width:3em\">Loc</th>\n<th style=\"width:10em\">Name</th>\n<th>Journal</th>\n</tr>\n<tr>\n<td>Manor</td>\n<td>Sir Peart Tanush</td>\n<td>@UUID[JournalEntry.79fL6fQMcs8wddMa.JournalEntryPage.Qz1xUhWYYn6I0e4k]{Sir Peart Tanush, Temporary Bailiff}</td>\n</tr>\n<tr>\n<td>1</td>\n<td>Girn of Valada</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.8bRTPB2XJhjkGQYF]{[1] Cottar (Girn of Clan Valada)}</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Eld of Kralis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.xn5csoCgj1USaq8F]{[2] Villein (Eld of Clan Kralis)}</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Varyl of Drengen</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.DQmVvwRE1bVG5C2K]{[3] Metalsmith (Varyl of Clan Drengen)}</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Umis of Kralis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.phJQM9Jj61YCN4R2]{[4] Half-Villein (Umis of Clan Kralis)}</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Barane of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.BFFP94PZMO4gNNNl]{[5] Half-Villein (Barane of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Weryn of Alit</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.o0gAAUdWgKS8U8t5]{[6] Yeoman (MF) (Weryn of Clan Ailt)}</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Maras of Drebor</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.7IQdfg6z5gNUITNO]{[7] Half-Villein (Maras of Clan Drebor)}</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Soben of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.RTkHfMvVONTAzZgg]{[8] Yeoman (MF) (Soben of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>9</td>\n<td>Torka of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.hYz7q15pI2YJldE8]{[9] Villein (Tokra of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>10</td>\n<td>Krisi of Drebor</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.W1vhsiCAC7wbT3NX]{[10] Villein (Krisi of Clan Drebor)}</td>\n</tr>\n<tr>\n<td>11</td>\n<td>Brilan of Kyfa</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.1qZ2VLhQh0TvqhKc]{[11] Cottar (Brilan of Clan Kyfa)}</td>\n</tr>\n<tr>\n<td>12</td>\n<td>Virisla of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.6frzhtIyJJVD0h6k]{[12] Half-Villein (Virisla of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>13</td>\n<td>Ailarn of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.FNaxu57dugiwKjTc]{[13] Cottar (Ailarn of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>14</td>\n<td>Muir of Torlis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.bF2bTXDwek4YvSRN]{[14] Villein-Woodward (Muir of Clan Torlis)}</td>\n</tr>\n<tr>\n<td>15</td>\n<td>Ulstin of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.L2K8Wuw3K4cStPlA]{[15] Villein (Ulstin of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>16</td>\n<td>Eadil of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.KmWuririJNzdkM6K]{[16] Cottar (Eadil of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>17</td>\n<td>Seld of Sarion</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.ohp4TaE4O0p530fT]{[17] Cottar (Seld of Clan Sarion)}</td>\n</tr>\n<tr>\n<td>18</td>\n<td>Witol of Sarion</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.4Ln4PYFs06BeJH3U]{[18] Cottar (Witol of Clan Sarion)}</td>\n</tr>\n<tr>\n<td>19</td>\n<td>Harquey of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.TqfZEqPiqufsoujh]{[19] Villein-Herder (Harquey of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>20</td>\n<td>Arsain of Torlis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.H2gl1V06LWyYE9lL]{[20] Cottar (Arsain of Clan Torlis)}</td>\n</tr>\n<tr>\n<td>21</td>\n<td>Deren of Kleve</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.ICL8bLf2JoLFkWNW]{[21] Miller (Deren of Clan Kleve)}</td>\n</tr>\n<tr>\n<td>22</td>\n<td>Col of Drebor</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.pw4bK5Xir4M6N12U]{[22] Villein (Col of Clan Drebor)}</td>\n</tr>\n<tr>\n<td>23</td>\n<td>Mabisi of Drebor</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.lfCHQMYAmUyOlgc8]{[23] Villein (Mabisi of Clan Drebor)}</td>\n</tr>\n<tr>\n<td>24</td>\n<td>Glebe (Father Perras)</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.YHUdZVGpXiX6RIPG]{[24] Glebe (Father Perras)}</td>\n</tr>\n<tr>\n<td>25</td>\n<td>Ithar of Kralis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.L7q6Qlc45zfwEyQP]{[25] Half-Villein (Ithar of Clan Kralis)}</td>\n</tr>\n<tr>\n<td>26</td>\n<td>Baralis of Torlis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.hzVo1sbwzPBKOgeX]{[26] Villein (Baralis of Clan Torlis)}</td>\n</tr>\n<tr>\n<td>27</td>\n<td>Undryn of Ailt</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.RToFPE0RLRto94EA]{[27] Cottar (Undryn of Clan Ailt)}</td>\n</tr>\n<tr>\n<td>28</td>\n<td>Aslen of Torlis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.MtDAeS4577sqolDw]{[28] Cottar (Aslen of Clan Torlis)}</td>\n</tr>\n<tr>\n<td>29</td>\n<td>Jodion of Drebor</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.Z8UYayt8efB11Akg]{[29] Villein–Reeve (Jodion of Clan Drebor)}</td>\n</tr>\n<tr>\n<td>30</td>\n<td>Anrorian of Drebor</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.0JpM6EVWleAUW2Ln]{[30] Half-Villein (Anrorian of Clan Drebor)}</td>\n</tr>\n<tr>\n<td>31</td>\n<td>Arath of Narad</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.IM0gHuTm4ysE91MC]{[31] Cottar (Arath of Clan Narad)}</td>\n</tr>\n<tr>\n<td>32</td>\n<td>Kloril of Ibin</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.wrstErZ7IdTOgcNU]{[32] Cottar-Beadle (Kloril of Clan Ibin)}</td>\n</tr>\n<tr>\n<td>33</td>\n<td>Endaen of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.yfRbadgPaJhefW5m]{[33] Cottar (Endaen of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>34</td>\n<td>Ulyn of Ailt</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.4CULYJP2fWGCoHb0]{[34] Half-Villein (Ulyn of Clan Ailt)}</td>\n</tr>\n<tr>\n<td>35</td>\n<td>Narus of Drebor</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.vJMPZUQC9oqxDmYp]{[35] Villein (Narus of Clan Drebor)}</td>\n</tr>\n<tr>\n<td>36</td>\n<td>Raena of Kralis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.u9sdZwJ0oQln47OE]{[36] Half-Villein (Raena of Clan Kralis)}</td>\n</tr>\n<tr>\n<td>37</td>\n<td>Aenan of Korien</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.MDCuo6GoMO6adTMB]{[37] Woodcrafter (Aenan of Clan Korien)}</td>\n</tr>\n<tr>\n<td>38</td>\n<td>Koman of Torlis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.xSILQSV4tAuWRrAt]{[38] Villein (Koman of Clan Torlis)}</td>\n</tr>\n<tr>\n<td>39</td>\n<td>Arge of Kralis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.3Uz6T1K9UmhWOKvx]{[39] Villein (Arge of Clan Kralis)}</td>\n</tr>\n<tr>\n<td>40</td>\n<td>Uldon of Torlis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.apU5voXXpSs3BbQ4]{[40] Half-Villein (Uldon of Clan Torlis)}</td>\n</tr>\n<tr>\n<td>41</td>\n<td>Nae of Sarion</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.rZ5KCg5UXQiNwv8T]{[41] Farmer (Nae of Clan Sarion)}</td>\n</tr>\n</tbody>\n</table>\n<p> </p>\n<p> </p>",
+            "content": "<p><img style=\"width:100%\" src=\"modules/hl-harn/assets/hm-loc-charmic/images/charmic-village.webp\"></p>\n<p>Charmic is a \"Location Module\"; it is designed to depict the Charmic manor and village located in Kirsta Hundred, Nephshire, kingdom of Kaldor, on the island of Hârn in the <a href=\"https://columbiagames.com/harnworld/\">HârnWorld fantasy setting</a>; however, this manor and village could be adapted to exist anywhere in any fantasy setting.</p>\n<p>This module is based on the \"<a href=\"https://www.lythia.com/harnworld/settlements/charmic/\">Charmic</a>\" fanon; please see @UUID[JournalEntry.79fL6fQMcs8wddMa.JournalEntryPage.yFBqhJ3OBtJl1vVt]{Credits} for more information.</p>\n<p>This manor is held directly by the Earl of Neph and managed by a bailiff; until recently his bastard brother Akitt. It is a relatively new manor with huge potential, and grew very prosperous under its original bailiff. But in recent years, it has become a dark and dangerous place.</p>\n<p>This module details all of the households, including interior plans of the manor; plus illustrations by Richard Luschek.</p>\n<p> </p>\n<h2>Using this module with Non-HârnMaster systems</h2>\n<p>This entire module is system-agnostic.  See the section below on NPCs for details about the residents; these details may be used to generate appropriate statistics for your game system.</p>\n<p> </p>\n<h2>Using the Scenes</h2>\n<p>A number of scenes are provided representing maps. These scenes depict both internal and external areas; internal areas are generally set at a 5-foot grid spacing, while exterior areas use much larger scaling. The following subsections describe some common elements of these scenes.</p>\n<h3>Map Notes</h3>\n<p>The scenes make extensive use of Map Notes to provide detailed description of important areas in the scenes. To view these map notes, click on the \"bookmark icon\" in the canvas toolbar. Map notes are not visible to players, only to the GM.</p>\n<h3>Text and Markings</h3>\n<p>In various areas text and or markings have been provided in the scenes to assist the GM. Generally this information is set to only be visible to the GM.</p>\n<h3>Stairs</h3>\n<p>Some stairs may have an arrow indicating the direction the stairs descend. When present these arrows are visible to all players.</p>\n<h3>Lighting</h3>\n<p>To control ambient lighting, use the \"darkness\" setting for the scene.</p>\n<p>All scenes have been setup with Unrestricted Vision Range enabled, with a Vision Limitation Threshold set to 0.7. This allows all areas of the scene to be lit during the day, but vision is limited and lights are required at night.</p>\n<p>Internal lamps and candle lights have been placed in indoor areas. These lights have been set to enable when the \"darkness\" setting is ≥ 0.2, that is, just after things start becoming dim.</p>\n<p>Hârn has a cool climate, so all fireplaces and braziers are constantly lit.</p>\n<p> </p>\n<h2>Recommended Modules</h2>\n<p>The following modules, although not required, are highly recommended to enhance this module:</p>\n<p><strong>Compendium Folders: </strong>Due to the large number of journal entries in this module, these journal entries have been organized into sub-folders using Compendium Folders.  If Compendium Folders is not used, these will all show up as a single long list of Journal Entries in the compendium.  As long as you follow the links starting with the Overview journal entry, it should not be necessary to navigate the compendium, but if you want to navigate through the Journal Entries yourself, having Compendium Folders will greatly simplify this task.</p>\n<p><strong>Backgroundless Pins:</strong> The note icons all have a dark grey background; with this module, that background disappears.  This may increase your enjoyment of the maps.</p>\n<p> </p>\n<h2>Background Information</h2>\n<p>For historical, political, and recent events, see @UUID[JournalEntry.79fL6fQMcs8wddMa.JournalEntryPage.kALp8dK37nkwbkF4]{Settlement Overview}.</p>\n<p>For a sketch of life in Charmic village, see @UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.WOqVuEoqEyEBJm9q]{Charmic Village}.</p>\n<p>For HarnManor data on the settlement, see @UUID[JournalEntry.79fL6fQMcs8wddMa.JournalEntryPage.ZiHXSKEs4APOXvle]{Settlement Data}.</p>\n<p>There is far more to Koman of Torlis than anyone guesses: for details, see @UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.xSILQSV4tAuWRrAt]{[38] Villein (Koman of Clan Torlis)}.</p>\n<p> </p>\n<h2>Local Map</h2>\n<p>The following locations are all depicted in the Charmic Village scene.</p>\n<ul>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.3FrBgo6laAaoxCqO]{[A] Manor House}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.DrZbZ3qL5jnjN6y3]{[B] Manor Wood Lot}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.5AGlvF8JDg5kqlA2]{[C] Village Common}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.HY5Q7PzAnaffgfOe]{[D] Peonian Shrine}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.bKroYqli6OeTBPnw]{[E] Meadowland}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.uHxg3MPyOXSAl6YR]{[F] Bridge}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.1dEOpj3PeMR3L8UY]{[G] Track to Zernhol Manor}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.YFIaj59e4Kw9NVV2]{[H] Road to Umbrea Manor}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.pZ8eeOcFlCglkbj8]{[I] Timberwright's Yard}</li>\n<li>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.AkzQWbOFFhtbLbKN]{[J] Demesne Farm}</li>\n</ul>\n<p> </p>\n<h2>Timberwright's Yard</h2>\n<ul>\n<li>@UUID[JournalEntry.LTrdMSHIJUIJbyHY.JournalEntryPage.MirlZTNgCA3HXRlH]{[T1] Tool Shed}</li>\n<li>@UUID[JournalEntry.LTrdMSHIJUIJbyHY.JournalEntryPage.zSoiepXJKJwDXiWB]{[T2] Timberwright’s House}</li>\n<li>@UUID[JournalEntry.LTrdMSHIJUIJbyHY.JournalEntryPage.Gd12XpsiWYRh4xFO]{[T3] Drying House}</li>\n<li>@UUID[JournalEntry.LTrdMSHIJUIJbyHY.JournalEntryPage.fVbxRFWcDdQ5ugny]{[T4] Sawpit}</li>\n<li>@UUID[JournalEntry.LTrdMSHIJUIJbyHY.JournalEntryPage.kULbhirKAmVZTbp2]{[T5] Sawdust Pile}</li>\n</ul>\n<p> </p>\n<h2>Manor House</h2>\n<p><strong>Bailiff:</strong> @UUID[JournalEntry.79fL6fQMcs8wddMa.JournalEntryPage.Qz1xUhWYYn6I0e4k]{Sir Peart Tanush, Temporary Bailiff}</p>\n<h3>Manor Servants</h3>\n<p><span style=\"color:#191813\">There are currently only three servants at the manor: the cook, one domestic (see @UUID[JournalEntry.64DcGjkkvPnWNGXf.JournalEntryPage.nsxlAA8kNWzcgcWY]{[M7] Kitchen}) and a stable boy (see @UUID[JournalEntry.64DcGjkkvPnWNGXf.JournalEntryPage.Gyj3Kcz99ikE7tqc]{[M5] Stables}). Clan Morfan supported twelve plus three men-at-arms. The previous chamberlain, Adilan of Morad, was a free man and was so disgusted by what he saw, he left Akitt’s service shortly after the bailiff arrived. He settled in Gardiren. He is well known to the people of Charmic and could do a great deal to help set things to right. The other domestics were fired by Lord Akitt for being too expensive. Most of them still live in the village. They would be more than happy to return to their old jobs, if they could be convince the new lord is better than the old one (not a difficult task, especially if the new bailiff hired Adilan as his chamberlain).</span></p>\n<p> </p>\n<h2>NPCs</h2>\n<table border=\"1\">\n<tbody>\n<tr>\n<th style=\"width:3em\">Loc</th>\n<th style=\"width:10em\">Name</th>\n<th>Journal</th>\n</tr>\n<tr>\n<td>Manor</td>\n<td>Sir Peart Tanush</td>\n<td>@UUID[JournalEntry.79fL6fQMcs8wddMa.JournalEntryPage.Qz1xUhWYYn6I0e4k]{Sir Peart Tanush, Temporary Bailiff}</td>\n</tr>\n<tr>\n<td>1</td>\n<td>Girn of Valada</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.8bRTPB2XJhjkGQYF]{[1] Cottar (Girn of Clan Valada)}</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Eld of Kralis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.xn5csoCgj1USaq8F]{[2] Villein (Eld of Clan Kralis)}</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Varyl of Drengen</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.DQmVvwRE1bVG5C2K]{[3] Metalsmith (Varyl of Clan Drengen)}</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Umis of Kralis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.phJQM9Jj61YCN4R2]{[4] Half-Villein (Umis of Clan Kralis)}</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Barane of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.BFFP94PZMO4gNNNl]{[5] Half-Villein (Barane of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Weryn of Alit</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.o0gAAUdWgKS8U8t5]{[6] Yeoman (MF) (Weryn of Clan Ailt)}</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Maras of Drebor</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.7IQdfg6z5gNUITNO]{[7] Half-Villein (Maras of Clan Drebor)}</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Soben of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.RTkHfMvVONTAzZgg]{[8] Yeoman (MF) (Soben of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>9</td>\n<td>Torka of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.hYz7q15pI2YJldE8]{[9] Villein (Tokra of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>10</td>\n<td>Krisi of Drebor</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.W1vhsiCAC7wbT3NX]{[10] Villein (Krisi of Clan Drebor)}</td>\n</tr>\n<tr>\n<td>11</td>\n<td>Brilan of Kyfa</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.1qZ2VLhQh0TvqhKc]{[11] Cottar (Brilan of Clan Kyfa)}</td>\n</tr>\n<tr>\n<td>12</td>\n<td>Virisla of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.6frzhtIyJJVD0h6k]{[12] Half-Villein (Virisla of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>13</td>\n<td>Ailarn of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.FNaxu57dugiwKjTc]{[13] Cottar (Ailarn of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>14</td>\n<td>Muir of Torlis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.bF2bTXDwek4YvSRN]{[14] Villein-Woodward (Muir of Clan Torlis)}</td>\n</tr>\n<tr>\n<td>15</td>\n<td>Ulstin of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.L2K8Wuw3K4cStPlA]{[15] Villein (Ulstin of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>16</td>\n<td>Eadil of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.KmWuririJNzdkM6K]{[16] Cottar (Eadil of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>17</td>\n<td>Seld of Sarion</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.ohp4TaE4O0p530fT]{[17] Cottar (Seld of Clan Sarion)}</td>\n</tr>\n<tr>\n<td>18</td>\n<td>Witol of Sarion</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.4Ln4PYFs06BeJH3U]{[18] Cottar (Witol of Clan Sarion)}</td>\n</tr>\n<tr>\n<td>19</td>\n<td>Harquey of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.TqfZEqPiqufsoujh]{[19] Villein-Herder (Harquey of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>20</td>\n<td>Arsain of Torlis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.H2gl1V06LWyYE9lL]{[20] Cottar (Arsain of Clan Torlis)}</td>\n</tr>\n<tr>\n<td>21</td>\n<td>Deren of Kleve</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.ICL8bLf2JoLFkWNW]{[21] Miller (Deren of Clan Kleve)}</td>\n</tr>\n<tr>\n<td>22</td>\n<td>Col of Drebor</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.pw4bK5Xir4M6N12U]{[22] Villein (Col of Clan Drebor)}</td>\n</tr>\n<tr>\n<td>23</td>\n<td>Mabisi of Drebor</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.lfCHQMYAmUyOlgc8]{[23] Villein (Mabisi of Clan Drebor)}</td>\n</tr>\n<tr>\n<td>24</td>\n<td>Glebe (Father Perras)</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.YHUdZVGpXiX6RIPG]{[24] Glebe (Father Perras)}</td>\n</tr>\n<tr>\n<td>25</td>\n<td>Ithar of Kralis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.L7q6Qlc45zfwEyQP]{[25] Half-Villein (Ithar of Clan Kralis)}</td>\n</tr>\n<tr>\n<td>26</td>\n<td>Baralis of Torlis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.hzVo1sbwzPBKOgeX]{[26] Villein (Baralis of Clan Torlis)}</td>\n</tr>\n<tr>\n<td>27</td>\n<td>Undryn of Ailt</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.RToFPE0RLRto94EA]{[27] Cottar (Undryn of Clan Ailt)}</td>\n</tr>\n<tr>\n<td>28</td>\n<td>Aslen of Torlis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.MtDAeS4577sqolDw]{[28] Cottar (Aslen of Clan Torlis)}</td>\n</tr>\n<tr>\n<td>29</td>\n<td>Jodion of Drebor</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.Z8UYayt8efB11Akg]{[29] Villein–Reeve (Jodion of Clan Drebor)}</td>\n</tr>\n<tr>\n<td>30</td>\n<td>Anrorian of Drebor</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.0JpM6EVWleAUW2Ln]{[30] Half-Villein (Anrorian of Clan Drebor)}</td>\n</tr>\n<tr>\n<td>31</td>\n<td>Arath of Narad</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.IM0gHuTm4ysE91MC]{[31] Cottar (Arath of Clan Narad)}</td>\n</tr>\n<tr>\n<td>32</td>\n<td>Kloril of Ibin</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.wrstErZ7IdTOgcNU]{[32] Cottar-Beadle (Kloril of Clan Ibin)}</td>\n</tr>\n<tr>\n<td>33</td>\n<td>Endaen of Heryla</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.yfRbadgPaJhefW5m]{[33] Cottar (Endaen of Clan Heryla)}</td>\n</tr>\n<tr>\n<td>34</td>\n<td>Ulyn of Ailt</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.4CULYJP2fWGCoHb0]{[34] Half-Villein (Ulyn of Clan Ailt)}</td>\n</tr>\n<tr>\n<td>35</td>\n<td>Narus of Drebor</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.vJMPZUQC9oqxDmYp]{[35] Villein (Narus of Clan Drebor)}</td>\n</tr>\n<tr>\n<td>36</td>\n<td>Raena of Kralis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.u9sdZwJ0oQln47OE]{[36] Half-Villein (Raena of Clan Kralis)}</td>\n</tr>\n<tr>\n<td>37</td>\n<td>Aenan of Korien</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.MDCuo6GoMO6adTMB]{[37] Woodcrafter (Aenan of Clan Korien)}</td>\n</tr>\n<tr>\n<td>38</td>\n<td>Koman of Torlis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.xSILQSV4tAuWRrAt]{[38] Villein (Koman of Clan Torlis)}</td>\n</tr>\n<tr>\n<td>39</td>\n<td>Arge of Kralis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.3Uz6T1K9UmhWOKvx]{[39] Villein (Arge of Clan Kralis)}</td>\n</tr>\n<tr>\n<td>40</td>\n<td>Uldon of Torlis</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.apU5voXXpSs3BbQ4]{[40] Half-Villein (Uldon of Clan Torlis)}</td>\n</tr>\n<tr>\n<td>41</td>\n<td>Nae of Sarion</td>\n<td>@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.rZ5KCg5UXQiNwv8T]{[41] Farmer (Nae of Clan Sarion)}</td>\n</tr>\n</tbody>\n</table>\n<p> </p>\n<p> </p>",
             "format": 1,
             "markdown": ""
           },
@@ -1509,7 +1509,7 @@
       "pages": [
         {
           "name": "Charmic Village Image",
-          "src": "modules/harn-adventures/assets/hm-loc-charmic/images/charmic-village.webp",
+          "src": "modules/hl-harn/assets/hm-loc-charmic/images/charmic-village.webp",
           "type": "image",
           "image": {
             "caption": "Charmic Village"
@@ -1547,14 +1547,14 @@
         },
         {
           "name": "Charmic Village",
-          "src": "modules/harn-adventures/assets/hm-loc-charmic/images/charmic-village.webp",
+          "src": "modules/hl-harn/assets/hm-loc-charmic/images/charmic-village.webp",
           "type": "text",
           "image": {
             "caption": "Charmic Village"
           },
           "_id": "WOqVuEoqEyEBJm9q",
           "text": {
-            "content": "<p><img style=\"width:100%\" src=\"modules/harn-adventures/assets/hm-loc-charmic/images/charmic-village.webp\"></p>\n<p>Charmic village is a fair sized community. It has fortyone households consisting of 34 unfree serfs (13 villeins, 9 half-villeins, and 12 cottars), one free farmer, three guildsmen, two yeomen and one priest of Peoni.</p>\n<p>The village grew up along the main road. The Peonian church was built later and now the village is expanding along the road to the mill. The square is the centre of the village and the two of the guildsmen have their homes opening onto it. The mill is a rare Kaldoric example of a wind powered mill. Wind power was chosen due to the unpredictable volume of water in the stream and the steady breeze that always flows down the valley. The manor house is built along the banks of the stream and a moat, now rather silted, encircles it.</p>\n<p>The community consists of six main clans and a number of individual families. Lord Akitt used the clan ties to great effect, meting out punishments against the whole clan to force them to keep their own members in line. Few will runaway or rebel when their aunt or grandmother will be killed in retribution. Those without clan ties were even more vulnerable as they had no one to turn to for assistance or support. Most ended up becoming yes-men and lackeys for Lord Akitt out of shear survival. The three craftsmen (miller, metalsmith and woodcrafter) would normally have been safe from the worst excesses of the lord of the manor, but Akitt was ruthless to the point of demanding hostages every time they left the manor. He also sent one of his lackeys along with them to report their every move. Lord Akitt and his men kept a tight rein on everything that happened in the village, including killing one boy and taking the arm of his father for standing up to them.</p>\n<h2>Economics and Agrarian Life</h2>\n<p>Northern Kaldor has been settled since the days of the Kingdom of Serelind. However, this manor is relatively new and is still being developed. Charmic has 2060 gross acres, 432 wooded, leaving 1628 cleared acres. Of this, 799 acres support tenants and 829 acres are demesne. Prior to the arrival of Lord Akitt, this was an very productive fief, as it sits on rich alluvial topsoil.</p>\n<p>The manor is extremely rundown. The peasants have been taxed and worked to the very limit. The manor buildings require a long list of repairs. The fief itself requires a lot of work. The roads are badly rutted and barely passable. The recent lack of maintenance and general neglect has greatly reduced its productivity. Under the rule of Clan Morfan, the manor had a fief index of 1.10. Under Lord Akitt, that value fell to 0.85, a sign of serious neglect.</p>\n<p>The manor demesne used to support a large herd of cattle and sheep, but Lord Akitt sold them off as being too labour intensive. The cattle herd has dwindled to just twelve cows and one, rather old, bull. The sheep herd is also down, though the price of wool convinced Akitt to keep forty sheep and five rams. Starvation and high taxes have thinned the numbers of villager’s animals almost to nothing. A few pigs and one or two jealously protected goats are all that remain. The people of the village are generally thin and malnourished, with a few notable exceptions, mostly Akitt’s lackeys. The villagers are downtrodden and will not meet the eye of a noble or anyone else in authority.</p>\n<p>A side effect of the starvation is fewer children or old people. Most of them died off during a series of hard winters with little or no food and the bad harvest in the fall of 719TR. The villagers hope that a new lord will find some way to get them through the winter, but it has been long since they had any hope. A new lord will have to work hard to earn their trust.</p>",
+            "content": "<p><img style=\"width:100%\" src=\"modules/hl-harn/assets/hm-loc-charmic/images/charmic-village.webp\"></p>\n<p>Charmic village is a fair sized community. It has fortyone households consisting of 34 unfree serfs (13 villeins, 9 half-villeins, and 12 cottars), one free farmer, three guildsmen, two yeomen and one priest of Peoni.</p>\n<p>The village grew up along the main road. The Peonian church was built later and now the village is expanding along the road to the mill. The square is the centre of the village and the two of the guildsmen have their homes opening onto it. The mill is a rare Kaldoric example of a wind powered mill. Wind power was chosen due to the unpredictable volume of water in the stream and the steady breeze that always flows down the valley. The manor house is built along the banks of the stream and a moat, now rather silted, encircles it.</p>\n<p>The community consists of six main clans and a number of individual families. Lord Akitt used the clan ties to great effect, meting out punishments against the whole clan to force them to keep their own members in line. Few will runaway or rebel when their aunt or grandmother will be killed in retribution. Those without clan ties were even more vulnerable as they had no one to turn to for assistance or support. Most ended up becoming yes-men and lackeys for Lord Akitt out of shear survival. The three craftsmen (miller, metalsmith and woodcrafter) would normally have been safe from the worst excesses of the lord of the manor, but Akitt was ruthless to the point of demanding hostages every time they left the manor. He also sent one of his lackeys along with them to report their every move. Lord Akitt and his men kept a tight rein on everything that happened in the village, including killing one boy and taking the arm of his father for standing up to them.</p>\n<h2>Economics and Agrarian Life</h2>\n<p>Northern Kaldor has been settled since the days of the Kingdom of Serelind. However, this manor is relatively new and is still being developed. Charmic has 2060 gross acres, 432 wooded, leaving 1628 cleared acres. Of this, 799 acres support tenants and 829 acres are demesne. Prior to the arrival of Lord Akitt, this was an very productive fief, as it sits on rich alluvial topsoil.</p>\n<p>The manor is extremely rundown. The peasants have been taxed and worked to the very limit. The manor buildings require a long list of repairs. The fief itself requires a lot of work. The roads are badly rutted and barely passable. The recent lack of maintenance and general neglect has greatly reduced its productivity. Under the rule of Clan Morfan, the manor had a fief index of 1.10. Under Lord Akitt, that value fell to 0.85, a sign of serious neglect.</p>\n<p>The manor demesne used to support a large herd of cattle and sheep, but Lord Akitt sold them off as being too labour intensive. The cattle herd has dwindled to just twelve cows and one, rather old, bull. The sheep herd is also down, though the price of wool convinced Akitt to keep forty sheep and five rams. Starvation and high taxes have thinned the numbers of villager’s animals almost to nothing. A few pigs and one or two jealously protected goats are all that remain. The people of the village are generally thin and malnourished, with a few notable exceptions, mostly Akitt’s lackeys. The villagers are downtrodden and will not meet the eye of a noble or anyone else in authority.</p>\n<p>A side effect of the starvation is fewer children or old people. Most of them died off during a series of hard winters with little or no food and the bad harvest in the fall of 719TR. The villagers hope that a new lord will find some way to get them through the winter, but it has been long since they had any hope. A new lord will have to work hard to earn their trust.</p>",
             "format": 1
           },
           "video": {
@@ -2441,7 +2441,7 @@
         },
         {
           "name": "[24] Glebe (Father Perras) Image",
-          "src": "modules/harn-adventures/assets/hm-loc-charmic/images/father-perras.webp",
+          "src": "modules/hl-harn/assets/hm-loc-charmic/images/father-perras.webp",
           "type": "image",
           "image": {
             "caption": "[24] Glebe (Father Perras)"
@@ -2479,14 +2479,14 @@
         },
         {
           "name": "[24] Glebe (Father Perras)",
-          "src": "modules/harn-adventures/assets/hm-loc-charmic/images/father-perras.webp",
+          "src": "modules/hl-harn/assets/hm-loc-charmic/images/father-perras.webp",
           "type": "text",
           "image": {
             "caption": "[24] Glebe (Father Perras)"
           },
           "_id": "YHUdZVGpXiX6RIPG",
           "text": {
-            "content": "<p><img style=\"width:35%;float:left;margin-right:5px\" src=\"modules/harn-adventures/assets/hm-loc-charmic/images/father-perras.webp\"></p>\n<p>For five years, Father Perras preached the gospel of Peoni: Everyone has their station; we must endure; Peoni will send the Earl. In the end, he was forced to take matters into his own hands after he presided over the burial of six children in just one week. He is working closely with Sir Peart and praying hard that the Earl will send a good bailiff to lead them. His support is vital to ruling the manor.</p>\n<p>The village glebe is large, a result of generous support from Clan Morfan over many years. It includes an orchard with apple trees and a large chapel. The priest lives in a small complex of buildings behind the chapel. They include a small tithe barn (completely empty), a pig sty (vacant for three years) and a humble house for Father Perras (built by the parishioners).</p>\n<p>Besides the orchard, there is a large stand of beech nut trees that predate the village. They were left uncut when the village was founded. By tradition, the nuts are collected and shared by the whole community. When he had a pig, Father Perras used to let her forage in the little stand of trees. The area was also a popular playground for the children of the village before the famine and cold winters took most of their lives. It is now deserted and has an eerie, foreboding feeling.</p>\n<p>Between the woods and the road is the village cemetery, much fuller than it was only five years ago. Dozens of mounds with little piles of stones or crude stick markers mark fresh graves. It is all the villagers can afford. The villagers avoid the graveyard by night. People talk of seeing two ghostly figures, a boy and a girl, walking hand in hand through the cemetery. It is rumoured to be the children of Virisla (@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.6frzhtIyJJVD0h6k]{[12] Half-Villein (Virisla of Clan Heryla)}) who the residents believe strangled his children in their sleep.</p>",
+            "content": "<p><img style=\"width:35%;float:left;margin-right:5px\" src=\"modules/hl-harn/assets/hm-loc-charmic/images/father-perras.webp\"></p>\n<p>For five years, Father Perras preached the gospel of Peoni: Everyone has their station; we must endure; Peoni will send the Earl. In the end, he was forced to take matters into his own hands after he presided over the burial of six children in just one week. He is working closely with Sir Peart and praying hard that the Earl will send a good bailiff to lead them. His support is vital to ruling the manor.</p>\n<p>The village glebe is large, a result of generous support from Clan Morfan over many years. It includes an orchard with apple trees and a large chapel. The priest lives in a small complex of buildings behind the chapel. They include a small tithe barn (completely empty), a pig sty (vacant for three years) and a humble house for Father Perras (built by the parishioners).</p>\n<p>Besides the orchard, there is a large stand of beech nut trees that predate the village. They were left uncut when the village was founded. By tradition, the nuts are collected and shared by the whole community. When he had a pig, Father Perras used to let her forage in the little stand of trees. The area was also a popular playground for the children of the village before the famine and cold winters took most of their lives. It is now deserted and has an eerie, foreboding feeling.</p>\n<p>Between the woods and the road is the village cemetery, much fuller than it was only five years ago. Dozens of mounds with little piles of stones or crude stick markers mark fresh graves. It is all the villagers can afford. The villagers avoid the graveyard by night. People talk of seeing two ghostly figures, a boy and a girl, walking hand in hand through the cemetery. It is rumoured to be the children of Virisla (@UUID[JournalEntry.zhwcK5xXatRfQwrv.JournalEntryPage.6frzhtIyJJVD0h6k]{[12] Half-Villein (Virisla of Clan Heryla)}) who the residents believe strangled his children in their sleep.</p>",
             "format": 1,
             "markdown": ""
           },
@@ -3008,7 +3008,7 @@
           "name": "[38] Villein (Koman of Clan Torlis)",
           "type": "text",
           "text": {
-            "content": "<p><img style=\"width:35%;float:left;margin-right:5px\" src=\"modules/harn-adventures/assets/hm-loc-charmic/images/koman-of-torlis.webp\"></p>\n<p>Koman is forty-three years old and an adopted member of Clan Torlis. He came to the village thirty-nine years ago in the care of an old man and woman. He grew up and married into the clan and he and his wife have two grown sons, one of whom is married. Koman also supports two of his wife’s sisters. Unknown to all but Koman, he is actually from Rethem. He is the bastard son of Kedrel Norgalen and Tamasyne Lerek and has letters of acknowledgement and a number of strange artefacts in an iron box buried under his bed. He was spirited out of kingdom by loyal servants of his father to escape the clutches of Regent Puril. Koman has no desire to resurrect this past, but he was trained with a sword in secret as a young man and will fight to protect his family. He is Peonian.</p>",
+            "content": "<p><img style=\"width:35%;float:left;margin-right:5px\" src=\"modules/hl-harn/assets/hm-loc-charmic/images/koman-of-torlis.webp\"></p>\n<p>Koman is forty-three years old and an adopted member of Clan Torlis. He came to the village thirty-nine years ago in the care of an old man and woman. He grew up and married into the clan and he and his wife have two grown sons, one of whom is married. Koman also supports two of his wife’s sisters. Unknown to all but Koman, he is actually from Rethem. He is the bastard son of Kedrel Norgalen and Tamasyne Lerek and has letters of acknowledgement and a number of strange artefacts in an iron box buried under his bed. He was spirited out of kingdom by loyal servants of his father to escape the clutches of Regent Puril. Koman has no desire to resurrect this past, but he was trained with a sword in secret as a young man and will fight to protect his family. He is Peonian.</p>",
             "format": 1
           },
           "_id": "xSILQSV4tAuWRrAt",
@@ -3265,7 +3265,7 @@
         },
         {
           "name": "[D] Peonian Shrine Image",
-          "src": "modules/harn-adventures/assets/hm-loc-charmic/images/peonian-shrine.webp",
+          "src": "modules/hl-harn/assets/hm-loc-charmic/images/peonian-shrine.webp",
           "type": "image",
           "image": {
             "caption": "[D] Peonian Shrine"
@@ -3303,14 +3303,14 @@
         },
         {
           "name": "[D] Peonian Shrine",
-          "src": "modules/harn-adventures/assets/hm-loc-charmic/images/peonian-shrine.webp",
+          "src": "modules/hl-harn/assets/hm-loc-charmic/images/peonian-shrine.webp",
           "type": "text",
           "image": {
             "caption": "[D] Peonian Shrine"
           },
           "_id": "HY5Q7PzAnaffgfOe",
           "text": {
-            "content": "<p><img style=\"width:100%\" src=\"modules/harn-adventures/assets/hm-loc-charmic/images/peonian-shrine.webp\"></p>\n<p>Little more than a stack of field stone and a few donations, this shrine is typical of the Peonian shrines that dot the Kaldoric countryside.</p>",
+            "content": "<p><img style=\"width:100%\" src=\"modules/hl-harn/assets/hm-loc-charmic/images/peonian-shrine.webp\"></p>\n<p>Little more than a stack of field stone and a few donations, this shrine is typical of the Peonian shrines that dot the Kaldoric countryside.</p>",
             "format": 1
           },
           "video": {
@@ -3490,7 +3490,7 @@
         },
         {
           "name": "[I] Timberwright's Yard Image",
-          "src": "modules/harn-adventures/assets/hm-loc-charmic/images/timberwrights-yard.webp",
+          "src": "modules/hl-harn/assets/hm-loc-charmic/images/timberwrights-yard.webp",
           "type": "image",
           "image": {
             "caption": "[I] Timberwright's Yard"
@@ -3528,14 +3528,14 @@
         },
         {
           "name": "[I] Timberwright's Yard",
-          "src": "modules/harn-adventures/assets/hm-loc-charmic/images/timberwrights-yard.webp",
+          "src": "modules/hl-harn/assets/hm-loc-charmic/images/timberwrights-yard.webp",
           "type": "text",
           "image": {
             "caption": "[I] Timberwright's Yard"
           },
           "_id": "pZ8eeOcFlCglkbj8",
           "text": {
-            "content": "<p><img style=\"width:100%\" src=\"modules/harn-adventures/assets/hm-loc-charmic/images/timberwrights-yard.webp\"></p>\n<p><span style=\"color:#191813\">The yard includes the finest house in the village. Until Lynd left, it was the hub of activity in the village. Now it is eerily quiet. The temporary bailiff is currently staying here.</span></p>\n<p>Lynd’s yard is in the centre of the village. The site was chosen for its easy access for wagons and to get the maximum work out of the serfs. Some of the wood came from the Charmic Manor wood lot, but most of it came from the King’s forest outside the manor boundaries. The villagers hopes that the King’s Forester would find out and put and end to Lynd and Akitt were dashed when they saw the man accept a large bribe from the cousins and ride away with a big smile on his face (GM Note: The Earl will want to know this and definitely bring it to the attention of the King. This may lead to a second search…for the Forester.).</p>\n<ul>\n<li>@UUID[JournalEntry.LTrdMSHIJUIJbyHY.JournalEntryPage.MirlZTNgCA3HXRlH]{[T1] Tool Shed}</li>\n<li>@UUID[JournalEntry.LTrdMSHIJUIJbyHY.JournalEntryPage.zSoiepXJKJwDXiWB]{[T2] Timberwright’s House}</li>\n<li>@UUID[JournalEntry.LTrdMSHIJUIJbyHY.JournalEntryPage.Gd12XpsiWYRh4xFO]{[T3] Drying House}</li>\n</ul>",
+            "content": "<p><img style=\"width:100%\" src=\"modules/hl-harn/assets/hm-loc-charmic/images/timberwrights-yard.webp\"></p>\n<p><span style=\"color:#191813\">The yard includes the finest house in the village. Until Lynd left, it was the hub of activity in the village. Now it is eerily quiet. The temporary bailiff is currently staying here.</span></p>\n<p>Lynd’s yard is in the centre of the village. The site was chosen for its easy access for wagons and to get the maximum work out of the serfs. Some of the wood came from the Charmic Manor wood lot, but most of it came from the King’s forest outside the manor boundaries. The villagers hopes that the King’s Forester would find out and put and end to Lynd and Akitt were dashed when they saw the man accept a large bribe from the cousins and ride away with a big smile on his face (GM Note: The Earl will want to know this and definitely bring it to the attention of the King. This may lead to a second search…for the Forester.).</p>\n<ul>\n<li>@UUID[JournalEntry.LTrdMSHIJUIJbyHY.JournalEntryPage.MirlZTNgCA3HXRlH]{[T1] Tool Shed}</li>\n<li>@UUID[JournalEntry.LTrdMSHIJUIJbyHY.JournalEntryPage.zSoiepXJKJwDXiWB]{[T2] Timberwright’s House}</li>\n<li>@UUID[JournalEntry.LTrdMSHIJUIJbyHY.JournalEntryPage.Gd12XpsiWYRh4xFO]{[T3] Drying House}</li>\n</ul>",
             "format": 1,
             "markdown": ""
           },
@@ -4179,7 +4179,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/5e8f5783_M8.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/5e8f5783_M8.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4219,7 +4219,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/a79d821e_M7.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/a79d821e_M7.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4259,7 +4259,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/caff3759_M6.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/caff3759_M6.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4299,7 +4299,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/d715438c_M5.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/d715438c_M5.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4339,7 +4339,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/cfc346d7_M4.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/cfc346d7_M4.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4379,7 +4379,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/53d32c82_M3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/53d32c82_M3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4419,7 +4419,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/c94e8b8d_M2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/c94e8b8d_M2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4459,7 +4459,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/f6e63350_M1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/f6e63350_M1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4499,7 +4499,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/d59cb538_M9.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/d59cb538_M9.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -5859,7 +5859,7 @@
           "name": "Charmic Manor",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/scenes/charmic-manor.webp",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/scenes/charmic-manor.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -5951,7 +5951,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/add9baaa_B.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/add9baaa_B.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -5991,7 +5991,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/796593d_E.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/796593d_E.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6031,7 +6031,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/18fec9c_H.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/18fec9c_H.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6071,7 +6071,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/21e39912_J.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/21e39912_J.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6111,7 +6111,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/207d3476_F.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/207d3476_F.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6151,7 +6151,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/afe34607_C.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/afe34607_C.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6191,7 +6191,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/f2077640_D.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/f2077640_D.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6231,7 +6231,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/1d9a7533_G.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/1d9a7533_G.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6271,7 +6271,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/ca5b5469_I.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/ca5b5469_I.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6311,7 +6311,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/29bf5f81_A.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/29bf5f81_A.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6351,7 +6351,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/6f92adc4_20.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/6f92adc4_20.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6391,7 +6391,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/23c7d9af_32.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/23c7d9af_32.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6431,7 +6431,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/764b0f40_33.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/764b0f40_33.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6471,7 +6471,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/b96cc491_27.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/b96cc491_27.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6511,7 +6511,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/7aef8d5a_2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/7aef8d5a_2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6551,7 +6551,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/a05d517a_17.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/a05d517a_17.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6591,7 +6591,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/85388270_4.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/85388270_4.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6631,7 +6631,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/f17e18ad_5.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/f17e18ad_5.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6671,7 +6671,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/b30edda3_7.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/b30edda3_7.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6711,7 +6711,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/cc88b9bd_16.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/cc88b9bd_16.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6751,7 +6751,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/ed17509_38.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/ed17509_38.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6791,7 +6791,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/e28cd5b3_36.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/e28cd5b3_36.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6831,7 +6831,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/ab5433bc_28.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/ab5433bc_28.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6871,7 +6871,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/b0bfc4aa_39.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/b0bfc4aa_39.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6911,7 +6911,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/d1741b8c_8.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/d1741b8c_8.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6951,7 +6951,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/6476a12f_21.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/6476a12f_21.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6991,7 +6991,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/c6e408a8_24.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/c6e408a8_24.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7031,7 +7031,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/60cd6d9_9.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/60cd6d9_9.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7071,7 +7071,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/62e5ec17_10.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/62e5ec17_10.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7111,7 +7111,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/902f0409_12.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/902f0409_12.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7151,7 +7151,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/a4c0cd76_13.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/a4c0cd76_13.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7191,7 +7191,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/a29abe1b_14.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/a29abe1b_14.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7231,7 +7231,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/f6b10974_19.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/f6b10974_19.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7271,7 +7271,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/a26a4aaf_18.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/a26a4aaf_18.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7311,7 +7311,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/f7a89e40_15.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/f7a89e40_15.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7351,7 +7351,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/6d608a3c_11.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/6d608a3c_11.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7391,7 +7391,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/91f7bef1_1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/91f7bef1_1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7431,7 +7431,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/b0417544_37.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/b0417544_37.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7471,7 +7471,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/1e923eb2_22.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/1e923eb2_22.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7511,7 +7511,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/8bd9f23d_23.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/8bd9f23d_23.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7551,7 +7551,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/233b9d33_25.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/233b9d33_25.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7591,7 +7591,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/e56f94f6_26.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/e56f94f6_26.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7631,7 +7631,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/61ed6186_40.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/61ed6186_40.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7671,7 +7671,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/d4ee99e5_41.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/d4ee99e5_41.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7711,7 +7711,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/261e5c76_35.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/261e5c76_35.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7751,7 +7751,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/b2c95007_29.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/b2c95007_29.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7791,7 +7791,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/b9a898f7_3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/b9a898f7_3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7831,7 +7831,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/159d6165_34.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/159d6165_34.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7871,7 +7871,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/78bdfd11_30.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/78bdfd11_30.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7911,7 +7911,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/fc9e30e6_6.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/fc9e30e6_6.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7951,7 +7951,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/5f410632_31.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/5f410632_31.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8057,7 +8057,7 @@
           "name": "Charmic Village",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/scenes/village-map.webp",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/scenes/village-map.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -8340,7 +8340,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/4aacd2c5_T1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/4aacd2c5_T1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8380,7 +8380,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/a16b9f88_T2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/a16b9f88_T2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8420,7 +8420,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/be186427_T3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/be186427_T3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8460,7 +8460,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/e6d5f992_T4.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/e6d5f992_T4.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8500,7 +8500,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/journal-icon-numbers/be17e21_T5.svg",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/journal-icon-numbers/be17e21_T5.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8544,7 +8544,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/scenes/Tree_Green_A3_6x5.webp",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/scenes/Tree_Green_A3_6x5.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -8584,7 +8584,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/scenes/Tree_Green_A4_5x6.webp",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/scenes/Tree_Green_A4_5x6.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -9213,7 +9213,7 @@
           "name": "Timberwright's Yard",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-charmic/scenes/timberwrights-yard.webp",
+            "src": "modules/hl-harn/assets/hm-loc-charmic/scenes/timberwrights-yard.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },

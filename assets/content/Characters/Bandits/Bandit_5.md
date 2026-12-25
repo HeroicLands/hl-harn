@@ -21,7 +21,7 @@ data:
     complexion: [clear]
     extra_features: [pixie-style cut hair, a tattoo of a horse on the thigh]
   packFolder: characters
-  pack: characters
+  pack: actors-sohl
   occupation: Bandit
 sohl:
   items:

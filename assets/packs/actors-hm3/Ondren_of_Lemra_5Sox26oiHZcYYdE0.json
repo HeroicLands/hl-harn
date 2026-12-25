@@ -2,7 +2,7 @@
   "_id": "5Sox26oiHZcYYdE0",
   "name": "Ondren of Lemra",
   "type": "character",
-  "img": "modules/harn-adventures/images/ondrenoflemrahead.webp",
+  "img": "modules/hl-harn/images/ondrenoflemrahead.webp",
   "items": [
     {
       "_id": "47vU74DY9WbgeVin",
@@ -3179,7 +3179,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/images/ondrenoflemra.webp",
+    "bioImage": "modules/hl-harn/images/ondrenoflemra.webp",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Angberelius",
@@ -3285,7 +3285,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/images/ondrenoflemratok.webp",
+      "src": "modules/hl-harn/images/ondrenoflemratok.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

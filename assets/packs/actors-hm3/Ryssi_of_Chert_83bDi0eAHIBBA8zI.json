@@ -2,7 +2,7 @@
   "_id": "83bDi0eAHIBBA8zI",
   "name": "Ryssi of Chert",
   "type": "character",
-  "img": "modules/harn-adventures/images/ryssiofcherthead.webp",
+  "img": "modules/hl-harn/images/ryssiofcherthead.webp",
   "items": [
     {
       "_id": "47vU74DY9WbgeVin",
@@ -3691,7 +3691,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/images/ryssiofchert.webp",
+    "bioImage": "modules/hl-harn/images/ryssiofchert.webp",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Aralius",
@@ -3797,7 +3797,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/images/ryssiofcherttok.webp",
+      "src": "modules/hl-harn/images/ryssiofcherttok.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

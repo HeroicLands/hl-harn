@@ -2,7 +2,7 @@
   "_id": "MLzzfHa8A3VBqyQ2",
   "name": "Kalas of Delsin",
   "type": "character",
-  "img": "modules/harn-adventures/images/kalasofdelsinhead.webp",
+  "img": "modules/hl-harn/images/kalasofdelsinhead.webp",
   "items": [
     {
       "_id": "47vU74DY9WbgeVin",
@@ -3630,7 +3630,7 @@
     "core": {}
   },
   "system": {
-    "bioImage": "modules/harn-adventures/images/kalasofdelsin.webp",
+    "bioImage": "modules/hl-harn/images/kalasofdelsin.webp",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Masara",
@@ -3736,7 +3736,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/images/kalasofdelsintok.webp",
+      "src": "modules/hl-harn/images/kalasofdelsintok.webp",
       "tint": "#ffffff",
       "scaleX": 1,
       "scaleY": 1,

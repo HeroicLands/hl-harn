@@ -1,70 +1,66 @@
 ---
-shortcode: bjarrpelerom
-name: {full: "608-1 Priest Sarajin - Bjarr Pelerom (Copy)"}
+shortcode: ylinaadv
+name: {full: "124-1 Viking Clansman LF - Ylina (Copy)"}
 type: being
 subType: npc
 tags: [draft]
 data:
-  icon: image-fff6081tok
-  tokenIcon: image-fff6081tok
-  id: ZaO4uLCVCdynvtNI
+  icon: image-fff1241tok
+  tokenIcon: image-fff1241tok
+  id: RXHTNUzdnAujo5nS
   templatePriority: null
-  archetypes: [cleric]
-  gender: male
-  occupation: "Runemaster"
-  born: "677.244"
-  height: '5'' 11"'
-  weight: "165 lbs"
-  frame: medium
-  appearance:
-    eye_color: blue
-    hair_color: "dark_blonde"
-    complexion: []
-    extra_features: [Missing his right arm below the elbow, Moustache, beard]
+  archetypes: [warrior]
+  gender: female
+  occupation: "Shieldmaiden"
+  born: "694.77"
+  height: '5'' 7"'
+  weight: "119 lbs"
+  frame: scant
+  appearance: {eye_color: blue, hair_color: blonde, complexion: [], extra_features: []}
   packFolder: bloodyraven
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 9}}
+    - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}
+    - {model: sohl-sohl-attribute-end, system: {scoreBase: 16}}
+    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 14}}
     - {model: sohl-sohl-attribute-agl, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 10}}
-    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 14}}
+    - {model: sohl-sohl-attribute-per, system: {scoreBase: 18}}
+    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 17}}
+    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 9}}
+    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 16}}
+    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 13}}
+    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 12}}
     - {model: sohl-sohl-attribute-cre, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 15}}
-    - {model: sohl-sohl-skill-archery, system: {initSkillMult: 1}}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 52}}
+    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 12}}
+    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 12}}
+    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 11}}
+    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 12}}
+    - {model: sohl-sohl-skill-archery, system: {masteryLevelBase: 63}}
+    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 80}}
     - {model: sohl-sohl-skill-chrm, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 29}}
+    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 54}}
     - {model: sohl-sohl-skill-cmd, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-cook, system: {initSkillMult: 2}}
+    - {model: sohl-sohl-skill-cook, system: {masteryLevelBase: 46}}
     - {model: sohl-sohl-skill-dnce, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-dscr, system: {masteryLevelBase: 68}}
-    - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 31}}
-    - {model: sohl-sohl-skill-folklr, system: {masteryLevelBase: 45}}
+    - {model: sohl-sohl-skill-dscr, system: {masteryLevelBase: 45}}
+    - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 35}}
+    - {model: sohl-sohl-skill-folklr, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-guil, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 90}}
+    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 84}}
     - {model: sohl-sohl-skill-shok, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 78}}
-    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 49}}
-    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 67}}
-    - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 32}}
-    - {model: sohl-sohl-skill-ridg, system: {masteryLevelBase: 40}}
-    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 46}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 48}}
-    - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 52}}
+    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 60}}
+    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 57}}
+    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 73}}
+    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 70}}
+    - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 36}}
+    - {model: sohl-sohl-skill-ridg, system: {masteryLevelBase: 59}}
+    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 48}}
+    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 44}}
+    - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 56}}
     - {model: sohl-sohl-skill-spirit, system: {initSkillMult: 3}}
     - {model: sohl-sohl-skill-swim, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-thtcs, system: {initSkillMult: 1}}
-    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 48}}
+    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 69}}
     - {model: sohl-sohl-skill-bflkbite, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-bflkgrab, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-bflkheadbutt, system: {initSkillMult: 2}}
@@ -74,128 +70,44 @@ sohl:
     - {model: sohl-sohl-skill-bflkpunch, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-trip, system: {initSkillMult: 2}}
     - {model: sohl-sohl-mysticalability-sprt}
-    - model: sohl-sohl-skill-spirit
-      name: "Mental Conflict"
-      system: {shortcode: psimentalconflict, masteryLevelBase: 71}
-    - model: sohl-sohl-skill-lang
-      name: "Language: Ivinian"
-      system: {shortcode: langivinian, masteryLevelBase: 76}
     - model: sohl-sohl-skill-lang
       name: "Language: Orbaalese"
-      system: {shortcode: langorbaalese, masteryLevelBase: 55}
+      system: {shortcode: langorbaalese, masteryLevelBase: 65}
+    - model: sohl-sohl-skill-lang
+      name: "Language: Jarinese"
+      system: {shortcode: langjarinese, masteryLevelBase: 60}
     - model: sohl-sohl-skill-lang
       name: "Language: Hârnic"
-      system: {shortcode: langharnic, masteryLevelBase: 38}
-    - {model: sohl-sohl-skill-runic, name: "Script: Runic", system: {masteryLevelBase: 83}}
+      system: {shortcode: langharnic, masteryLevelBase: 45}
+    - {model: sohl-sohl-skill-runic, name: "Script: Runic", system: {masteryLevelBase: 84}}
     - model: sohl-sohl-skill-ritual
       name: "Sarajin"
-      system: {shortcode: sarajin, masteryLevelBase: 59}
-    - {model: sohl-sohl-skill-embl, system: {masteryLevelBase: 29}}
-    - model: sohl-sohl-skill-folklr
-      name: "Folklore: Ivinian"
-      system: {shortcode: folklrivinian, masteryLevelBase: 50}
-    - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 31}}
-    - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-skill-pilt, system: {masteryLevelBase: 34}}
-    - {model: sohl-sohl-mysticalability-runecft, system: {masteryLevelBase: 63}}
-    - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 36}}
-    - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 25}}
-    - name: "Prayer to Elkyri"
-      type: mysticalability
-      system:
-        shortcode: prayertoelkyri
-        subType: divineincantation
-        assocSkillCode: sarajin
-        assocAffiliationCode: sarajin
-        levelBase: 1
-    - name: "Baptism"
-      type: mysticalability
-      system:
-        shortcode: baptism
-        subType: divineincantation
-        assocSkillCode: sarajin
-        assocAffiliationCode: sarajin
-        levelBase: 2
-    - name: "Blessing"
-      type: mysticalability
-      system:
-        shortcode: blessing
-        subType: divineincantation
-        assocSkillCode: sarajin
-        assocAffiliationCode: sarajin
-        levelBase: 2
-    - name: "Commune"
-      type: mysticalability
-      system:
-        shortcode: commune
-        subType: divineincantation
-        assocSkillCode: sarajin
-        assocAffiliationCode: sarajin
-        levelBase: 2
-    - name: "Liturgy"
-      type: mysticalability
-      system:
-        shortcode: liturgy
-        subType: divineincantation
-        assocSkillCode: sarajin
-        assocAffiliationCode: sarajin
-        levelBase: 2
-    - name: "Marriage"
-      type: mysticalability
-      system:
-        shortcode: marriage
-        subType: divineincantation
-        assocSkillCode: sarajin
-        assocAffiliationCode: sarajin
-        levelBase: 2
-    - name: "Passage of the Soul"
-      type: mysticalability
-      system:
-        shortcode: passageofthesoul
-        subType: divineincantation
-        assocSkillCode: sarajin
-        assocAffiliationCode: sarajin
-        levelBase: 2
-    - name: "Suerlji's Defence"
-      type: mysticalability
-      system:
-        shortcode: suerljisdefence
-        subType: divineincantation
-        assocSkillCode: sarajin
-        assocAffiliationCode: sarajin
-        levelBase: 3
-    - name: "Divination"
-      type: mysticalability
-      system:
-        shortcode: divination
-        subType: divineincantation
-        assocSkillCode: sarajin
-        assocAffiliationCode: sarajin
-        levelBase: 4
-    - name: "Eynwif's Apple"
-      type: mysticalability
-      system:
-        shortcode: eynwifsapple
-        subType: divineincantation
-        assocSkillCode: sarajin
-        assocAffiliationCode: sarajin
-        levelBase: 4
-    - name: "Fakang's Edge"
-      type: mysticalability
-      system:
-        shortcode: fakangsedge
-        subType: divineincantation
-        assocSkillCode: sarajin
-        assocAffiliationCode: sarajin
-        levelBase: 5
-    - {model: sohl-sohl-weapongear-dgr, name: "Keltan"}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Beltpouch, leather"}
-    - {model: sohl-sohl-armorgear-wtunic}
-    - {model: sohl-sohl-armorgear-wleg}
-    - {model: sohl-sohl-armorgear-wclk}
+      system: {shortcode: sarajin, masteryLevelBase: 15}
+    - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 36}}
+    - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 46}}
+    - model: sohl-sohl-skill-anmcft
+      name: "Mulecraft (Animalcraft)"
+      system: {shortcode: anmcftanimalcrafmulecraft, masteryLevelBase: 45}
+    - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 42}}
+    - {model: sohl-sohl-containergear-beltpouchl3, name: "Coin purse, leather"}
+    - {model: sohl-sohl-weapongear-whmr}
+    - {model: sohl-sohl-weapongear-dgr}
+    - {model: sohl-sohl-weapongear-rndsh}
+    - {model: sohl-sohl-weapongear-wcxbw160, name: "Crossbow"}
+    - {model: sohl-sohl-projectilegear-bltstd, name: "Bolt", system: {quantity: 12}}
     - {model: sohl-sohl-armorgear-ltkboot}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 116}}
+    - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
+    - {model: sohl-sohl-armorgear-lleg}
+    - {model: sohl-sohl-armorgear-ltunic}
+    - {model: sohl-sohl-armorgear-ccowl}
+    - {model: sohl-sohl-armorgear-plhhelm}
+    - {model: sohl-sohl-armorgear-plvamb}
+    - {model: sohl-sohl-armorgear-mbyr}
+    - model: sohl-sohl-containergear-beltpouchl3
+      name: "Beltpouch, leather"
+      system: {shortcode: beltpouchleather}
+    - {model: sohl-sohl-containergear-quiversmsh, name: "Quiver"}
+    - {model: sohl-sohl-miscgear-pence, system: {quantity: 168}}
   system:
     body:
       structure:
@@ -532,82 +444,78 @@ sohl:
 
 # Appearance {#appearance}
 
-**Apparent Age**: Middle aged
+**Apparent Age**: Adult
 **Culture**: Viking
-**Social Class**: Freeman (unguilded)
-**Height**: 5 ft 11 in
-**Frame**: Medium
-**Weight**: 165 lb
-**Appearance**: Attractive
-**Hair Colour**: Light brown/blonde
+**Social Class**: Freeman (guilded)
+**Height**: 5 ft 7 in
+**Frame**: Scant
+**Weight**: 119 lb
+**Appearance**: Average
+**Hair Colour**: Blonde
 **Eye Colour**: Blue
-**Voice**: Pleasant
-**Obvious Medical Traits**: Missing his right arm below the elbow
-**Apparent Occupation**: Not obvious
-**Apparent Wealth**: Moderate
-**Weapons**: Handaxe, Keltan
-**Other obvious features**: Moustache and beard
+**Voice**: Average
+**Apparent Occupation**: Weaponcrafter
+**Apparent Wealth**: Well off
+**Weapons**: Warhammer, dagger
+**Armour**: Plate half-helm, mail byrnie, round shield
+**Companions**: One or two mules
 
 # Dossier {#dossier}
 
-**Title**: FFF 608-1 Priest Sarajin
-**Birthday**: 4 Savor 677
-**Appearance**: Age 42, height 5' 11", medium frame, weight 165 lb, attractive appearance, fair complexion, blond hair, blue eyes
-**Medical/Psyche**: Narcissist, psychopath, missing right arm below the elbow
-**Size**: 6
-**Armor**: Wool tunic and leggings, Wool cloak embroidered with runes, leather knee boots, handaxe and keltan.
+**Title**: FFF 124-1 Viking Clansman LF
+**Birthday**: 17 Kelen 694
+**Appearance**: Age 25, height 5' 7", scant frame, weight 119 lb, size 5, average appearance, fair complexion, blonde hair, blue eyes
+**Size**: 5
+**Armor**: Leather knee boots and gauntlets; cloth leggings, tunic and hood; plate half-helm and vambraces; mail byrnie; Warhammer, keltan and round shield. Crossbow sometimes carried on her mule.
 **Other Equipment**: Belt pouch
-**Valuables**: 116d in silver
-**Notes**: For information on Runemasters see the article by Aaron Kavli <http://www.lythia.com/harnworld/runemasters-ivinia/>
+**Valuables**: 168d in silver in a money pouch
 
 ## Biography
 
-Bjarr was born to a minor retainer of Clan Baelin in Altenhus, Menglana. Like
-his father, he became a Huscarl at age 16. In 698TR, he was sent with an
-expedition to collect overdue tribute. Combat ensued. During the battle, Bjarr
-came face to face with a veteran huscarl. He was overmatched and a blow severed
-his right arm between the wrist and elbow. Fighting on, he blinded his opponent
-with the spurting blood and killing him with an axe.
+Ylina is the product of an Orbaalese weaponcrafter and his Jarin war bride.
+Raised in the Sarajinian faith, Ylina became a shieldmaiden at age 15 after a
+drunken Ivinian sailor tried to take advantage of her and she killed him with
+his own shorkana. In 714, while visiting Lorkin, Ylina witnessed the brutality
+of Clan Geldestaar against the Jarin. She tried to intervene on the behalf of a
+Jarin woman, but was ultimately forced to flee Lorkin after killing one of Jaus
+Geldestaar's men.
 
-Although severely injured, Bjarr's bravery was credited with breaking the line
-and winning the battle. Quick thinking by one of his companions cauterised the
-wound with red-hot steel. After several weeks' recovery, Bjarr was shocked to
-discover the valhakar was dismissing him from his service because he was now
-missing a hand.
+Since fleeing Lorkin Ylina has lost faith in Sarajin, stopped using her clan
+name, and started smuggling weapons to the Jarin. She has also honed her
+physical abilities into an impressive fighting trim, with almost no body fat.
+She is a creature of steel and whipcord, fuelled by anger. The only people she
+hates more than Clan Geldestaar are the Crimson Dancers. At a distance, Ylina is
+sometimes mistaken for an adolescent male.
 
-Fortunately, Bjarr's heroism was brought to the attention of the local
-Sarajinian priest, a member of Clan Aymen. He agreed to adopt the young man and
-train him as a cleric. After several years of training, the old priest trusted
-him enough to reveal a carefully guarded secret; he was a Runemaster, able to
-divine the future. Impressed with Bjarr's dedication, courage and powerful
-spiritual abilities he had decided to pass on his skills to Bjarr.
-
-In 708TR, just as Bjarr was really beginning to make progress, his master came
-into conflict with the Clan Baelin supported Order of the Pillar of Fire. Three
-weeks later, the priest was killed in the street. Bjarr only barely escaped with
-his life. He fled, first to Aymen clanhouse in Vulenheim. Unfortunately, the
-Agrikans in Altenhus sent word to their temple there and he was forced to flee
-again.
-
-After several years moving from temple to temple in Menglana, he finally decided
-to immigrate to Orbaal. After a short while there, he decided to strike out
-again and see more of Hârn. He has some money, but he depends on the charity of
-Sarajin temples or the money he earns divining the future with his runes. He has
-a burning hatred of Agrikans.
+Ylina has contacts among the Jarin of Azadmere. They are the source of the
+weapons she smuggles to the Jarin of Orbaal. She has also gifted several
+Khuzan-made weapons to Noron to allow her and her goods safe passage through his
+territory. She typically moves weapons in small batches by mule, no more than
+one or two mules at a time. She usually portrays herself as a travelling
+weaponcrafter. Her skill in this area is not exceptional, but is adequate to
+keep up the pretence. She has been known to hire Taelda or others to help her
+move her cargo. Rebel groups pay her what they can and she sometimes moves
+stolen goods for them.
 
 ## Adventure Hooks
 
-A Common Foe. The PCs are planning an action against Agrikans. Bjarr hears tell
-of this and comes to offer his assistance. The GM may use his runecasting skill
-to direct the PCs in a specific direction.
+We need weapons: PC Jarin rebels are put into contact with Ylina to procure
+weapons. She may ask them to help her with some task in return.
 
-Foreign Witch. Short of funds, Bjarr tried to use runecasting to earn some
-money. One of the locals doesn't like his predictions and denounces him as a
-witch. Only steps ahead of the mob, he begs the PCs to hide him.
+Hunt the traitor: One of Ylina's deliveries was compromised. She is now on the
+run from the Orbaalese. The PCs could be the hunters, or aid her escape.
 
-Guide. The PCs are travelling to Orbaal and need a guide/translator. Bjarr
-offers his services. The runes tell him there is something important about one
-of the PCs.
+In the Village: Ylina has set up her portable smithy in the PCs village. She is
+supposed to make contact with a rebel leader, but he is late. Ylina starts
+trying to find out what happened.
+
+Recruits: Ylina has found out that Geldestaar clanhead and retainers are taking
+an overland route to another clanhold. Seeing an opportunity, Ylina is
+recruiting for an attack on the Geldestaar.
+
+Returning Home: Ylina has had a dream that her younger brother will die if he
+sets sail on the next full moon. She needs help getting through lands controlled
+by the Geldestaar, who have not forgotten her.
 
 ## Credits
 
@@ -626,20 +534,19 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   Intelligence, Scent from Smell); Perception is derived from Eyesight, Hearing
   and Smell, and Creativity, Empathy and Eloquence are solved from the HM3 skill
   bases of the skills SoHL shares.
-- Mental Conflict (HM3 psionic, ML 71) is carried as a copy of the Spirit skill
-  at that mastery; SoHL has no psionic talents.
-- Melee 60 is the mean of the HM3 weapon skills Axe 57, Handaxe (Axe) 74, Dagger
-  59, Keltan (Dagger) 68, Sword 48, Broadsword (Sword) 56.
-- HM3 skills carried under the SoHL skill nearest to them: Rhetoric 68 as
+- Melee 73 is the mean of the HM3 weapon skills Axe 63, Warhammer (Axe) 86, Club
+  84, Dagger 53, Keltan (Dagger) 66, Shield 58, Round (Shield) 76, Spear 97.
+- Archery 63 is the mean of the HM3 bow skills Bow 50, Crossbow (Bow) 60,
+  Shortbow (Bow) 78.
+- HM3 skills carried under the SoHL skill nearest to them: Rhetoric 45 as
   Discourse.
-- Where two HM3 skills land on one SoHL skill the higher mastery is kept:
-  Runelore (Runecraft) 63 over Runecraft 55.
-- HM3 skills with no SoHL counterpart, left off the sheet: Condition 76, Oratory
-  55, Unarmed 48, Foraging 48, Weatherlore 48.
-- Invocations are carried as divine incantations at the circle HM3 states,
-  tested against the ritual skill named for the deity.
-- Gear carried under its HM3 name on the nearest catalogue item: Keltan as the
-  catalogue's Dagger; Beltpouch, leather as the catalogue's Belt pouch, leather,
-  sm.
+- HM3 skills with no SoHL counterpart, left off the sheet: Condition 74, Oratory
+  31, Unarmed 42, Foraging 37.
+- Gear carried under its HM3 name on the nearest catalogue item: Coin purse,
+  leather as the catalogue's Belt pouch, leather, sm; Crossbow as the
+  catalogue's Wooden Crossbow 160; Bolt (Crossbow) as the catalogue's Standard
+  Bolt; Leather Gauntlets as the catalogue's Leather Mantle; Beltpouch, leather
+  as the catalogue's Belt pouch, leather, sm; Quiver as the catalogue's Quiver,
+  sm (shoulder or hip).
 - The body and movement are SoHL's Basic Folk; skills the HM3 actor does not
   state open at Basic Folk's initial mastery.

@@ -3216,7 +3216,7 @@
           "name": "Overview",
           "type": "text",
           "text": {
-            "content": "<p>Hundholt is a \"Location Module\"; it is designed to depict the Hundholt manor and village located in Fethael Hundred, Nephshire, kingdom of Kaldor, on the island of Hârn in the <a href=\"https://columbiagames.com/harnworld/\">HârnWorld fantasy setting</a>; however, this manor and village could be adapted to exist anywhere in any fantasy setting.</p>\n<p>This module is based on the \"<a href=\"https://www.lythia.com/harnworld/settlements/hundholt/\">Hundholt</a>\" fanon; please see @UUID[JournalEntry.g3mWO2NdIqMTsL82.JournalEntryPage.GT94wWLxKoVI1cVN]{Credits} for more information.</p>\n<p>This module details all of the households, including interior plans of the manor and the Ranwyn farm.</p>\n<p> </p>\n<h2>Using this module with Non-HârnMaster systems</h2>\n<p>This entire module is system-agnostic, with the exception of the knight forester Actors.  Descriptions of each of these NPCs has been provided so they can be adapted to other game systems.  See the section below on NPCs for details about the residents; these details may be used to generate appropriate statistics for your game system.</p>\n<p> </p>\n<h2>Using the Scenes</h2>\n<p>A number of scenes are provided representing maps. These scenes depict both internal and external areas; internal areas are generally set at a 5-foot grid spacing, while exterior areas use much larger scaling. The following subsections describe some common elements of these scenes.</p>\n<h3>Map Notes</h3>\n<p>The scenes make extensive use of Map Notes to provide detailed description of important areas in the scenes. To view these map notes, click on the \"bookmark icon\" in the canvas toolbar. Map notes are not visible to players, only to the GM.</p>\n<h3>Text and Markings</h3>\n<p>In various areas text and or markings have been provided in the scenes to assist the GM. Generally this information is set to only be visible to the GM.</p>\n<h3>Stairs</h3>\n<p>Some stairs may have an arrow indicating the direction the stairs descend. When present these arrows are visible to all players.</p>\n<h3>Lighting</h3>\n<p>To control ambient lighting, use the \"darkness\" setting for the scene.</p>\n<p>All scenes have been setup with Unrestricted Vision Range enabled, with a Vision Limitation Threshold set to 0.7. This allows all areas of the scene to be lit during the day, but vision is limited and lights are required at night.</p>\n<p>Internal lamps and candle lights have been placed in indoor areas. These lights have been set to enable when the \"darkness\" setting is ≥ 0.2, that is, just after things start becoming dim.</p>\n<p>Hârn has a cool climate, so all fireplaces and braziers are constantly lit.</p>\n<p> </p>\n<h2>Recommended Modules</h2>\n<p>The following modules, although not required, are highly recommended to enhance this module:</p>\n<p><strong>Compendium Folders: </strong>Due to the large number of journal entries in this module, these journal entries have been organized into sub-folders using Compendium Folders. If Compendium Folders is not used, these will all show up as a single long list of Journal Entries in the compendium. As long as you follow the links starting with the Overview journal entry, it should not be necessary to navigate the compendium, but if you want to navigate through the Journal Entries yourself, having Compendium Folders will greatly simplify this task.</p>\n<p><strong>Backgroundless Pins:</strong> The map note icons all have a dark grey background; with this module, that background disappears. This may increase your enjoyment of the maps.</p>\n<p> </p>\n<h2>Background Information</h2>\n<p>For historical, political, and recent events, see @UUID[JournalEntry.g3mWO2NdIqMTsL82.JournalEntryPage.FRpO8uQEeGrCikg8]{Settlement Overview}.</p>\n<p>For general information on the legal system, see @UUID[JournalEntry.g3mWO2NdIqMTsL82.JournalEntryPage.k0Pmx7Fgh2rv0lO5]{The Law}.</p>\n<p>For local adventures in and around Hundholt, see @UUID[JournalEntry.g3mWO2NdIqMTsL82.JournalEntryPage.g0ca632DDPugI5IN]{Adventure Hooks}.</p>\n<p> </p>\n<h2>Manor House</h2>\n<p>The Hundholt settlement has a fortified manor, detailed in @UUID[JournalEntry.SHllfy4a6dIAzjAG.JournalEntryPage.OYaZ9eEc0jlr5k7q]{Hundholt Manor}.</p>\n<h3>Ground Floor</h3>\n<ul>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.2JbPbVZivauzRWCM]{[A1] Manor Gate}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.W7sYj3cHsp6Vfn6M]{[B1] Stables}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.glky8UWxlva2FVEh]{[B2] Ostler's Workshop}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.3TlEPYcSIHVYE6go]{[C1] Wardens' Common Room}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.PBbtL99p0LTIFT08]{[D1] Courtroom}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.5lGm6dLl3yYsX8PF]{[D2] Office of the Clerk of the Hundred}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.d8xttwvs0nTXBPWR]{[D3] Senior Provost}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.GAGJwNo7FdlUsDGM]{[D4] Provosts}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.zh1WcbbNFrrpSPPu]{[D5] Punishment Yard}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.B5HBvV9UOytKfuLH]{[E1] Kitchen}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.hv7RgheksN0MajLR]{[E2] Vegetable Garden}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.hHZewHQ07P9czboG]{[E3] Privy Pit}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.lI5ipw6LJ4JVT7Gt]{[F] Brew House}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.7EeyAX6Ut8MLABg0]{[G1] Tithe Barn}</li>\n</ul>\n<h3>Upper Floor</h3>\n<ul>\n<li>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.DxuwlQ5uCIShYVue]{[A2] Sentry Room}</li>\n<li>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.kChfTGDJCNaJCLMS]{[C2] Domestics' Quarters}</li>\n<li>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.4LKQPg1eskyqUSiH]{[D6] Chamberlain}</li>\n<li>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.HWLF1gER0Fk6RBZK]{[D7] Prisoners' Quarters}</li>\n<li>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.cQv0UjfmaYjkVUQ9]{[D8] Manor Hall}</li>\n<li>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.vxIo7uwHvx74Qjfp]{[D9] Special Bailiff}</li>\n</ul>\n<h3>Top Floor</h3>\n<ul>\n<li>@UUID[JournalEntry.7FzRQ0bC1l9PpvAz.JournalEntryPage.Re5vUdJVHZlkTnnh]{[A3] Watch Post}</li>\n<li>@UUID[JournalEntry.7FzRQ0bC1l9PpvAz.JournalEntryPage.GFUDQUoKGk0D1r1d]{[C3] Bailiff's Chambers}</li>\n</ul>\n<h3>Roof</h3>\n<ul>\n<li>@UUID[JournalEntry.Brk6PbBphM6zmqRo.JournalEntryPage.t7Qk8DBTvcpbHrII]{[C4] Watch Post}</li>\n</ul>\n<p> </p>\n<h2>Ranwyn Farm</h2>\n<p>The knights foresters have taken up residence in @UUID[JournalEntry.R0WCvQbFCiSW3Ma2.JournalEntryPage.oIm7efTmxtL78Hho]{Ranwyn's Farm}, which is occupied by Forester Royal Oldial Urdel.  See @UUID[JournalEntry.g3mWO2NdIqMTsL82.JournalEntryPage.g0ca632DDPugI5IN]{Adventure Hooks} for more information.</p>\n<p> </p>\n<h2>Village Residents</h2>\n<table style=\"width:99.1477%;height:968px\" border=\"1\">\n<thead>\n<tr>\n<th style=\"width:5em\">Loc</th>\n<th style=\"width:10em\">Name</th>\n<th style=\"width:25em\">Journal</th>\n<th>HârnMaster 3 Actor</th><th>Song of Heroic Lands Actor</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Manor</td>\n<td><span style=\"background-color:rgba(0, 0, 0, 0.05)\">Sir Haradoc Indama</span></td>\n<td><span style=\"background-color:rgba(0, 0, 0, 0.05)\">@UUID[JournalEntry.e4m4EpqBscYNSdWK.JournalEntryPage.M8LuCJQ9Vf3R2e86]{Sir Haradoc Indama}</span></td>\n<td><span style=\"background-color:rgba(0, 0, 0, 0.05)\"> </span></td><td><span style=\"background-color:rgba(0, 0, 0, 0.05)\"> </span></td>\n</tr>\n<tr>\n<td>Manor</td>\n<td>Lady Balsha Indama</td>\n<td>@UUID[JournalEntry.e4m4EpqBscYNSdWK.JournalEntryPage.JtcVqpFY0Nuu5Wtz]{Lady Balsha Indama}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td>Caras Urdel</td>\n<td>@UUID[JournalEntry.e4m4EpqBscYNSdWK.JournalEntryPage.xfKT3oa5nofgvM9y]{Lady Balsha's Maid Caras Urdel}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td>Arith Ernisch</td>\n<td>@UUID[JournalEntry.e4m4EpqBscYNSdWK.JournalEntryPage.GF40pts1EvtZkMVT]{Squire Arith Ernisch}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td>Gaslen Ailt</td>\n<td>@UUID[JournalEntry.e4m4EpqBscYNSdWK.JournalEntryPage.JsjFxSNeKy5CeO6K]{Valet Gaslen Ailt}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td><span style=\"color:#191813\">Liranal Urdel</span></td>\n<td>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.d8xttwvs0nTXBPWR]{[D3] Senior Provost}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td>Latin Tyun<span style=\"color:#191813\"><br></span></td>\n<td>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.B5HBvV9UOytKfuLH]{[E1] Kitchen}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td>Harvis Urdel<span style=\"color:#191813\"><br></span></td>\n<td>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.GAGJwNo7FdlUsDGM]{[D4] Provosts}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td>Lemwyn Berma<span style=\"color:#191813\"><br></span></td>\n<td>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.GAGJwNo7FdlUsDGM]{[D4] Provosts}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td><span style=\"background-color:rgba(255, 255, 255, 0.2)\">Manor</span></td>\n<td>Dorena Kleve<span style=\"color:#191813\"><br></span></td>\n<td>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.kChfTGDJCNaJCLMS]{[C2] Domestics' Quarters}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td><span style=\"color:#191813\">Sorynë Krandar</span></td>\n<td>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.kChfTGDJCNaJCLMS]{[C2] Domestics' Quarters}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td><span style=\"background-color:rgba(255, 255, 255, 0.2)\">Manor</span></td>\n<td><span style=\"color:#191813\">Marsi Loyril</span></td>\n<td>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.4LKQPg1eskyqUSiH]{[D6] Chamberlain}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td><span style=\"color:#191813\">Pulon Banada</span></td>\n<td>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.HWLF1gER0Fk6RBZK]{[D7] Prisoners' Quarters}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td><span style=\"background-color:rgba(255, 255, 255, 0.2)\">Manor</span></td>\n<td><span style=\"color:#191813\">Sardarn Kyfa</span></td>\n<td>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.HWLF1gER0Fk6RBZK]{[D7] Prisoners' Quarters}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td><span style=\"color:#191813\">Parga Jenatribë</span></td>\n<td>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.HWLF1gER0Fk6RBZK]{[D7] Prisoners' Quarters}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td><span style=\"background-color:rgba(255, 255, 255, 0.2)\">Manor</span></td>\n<td><span style=\"color:#191813\">Sir Yebrin Lournay</span></td>\n<td>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.vxIo7uwHvx74Qjfp]{[D9] Special Bailiff}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td><span style=\"background-color:rgba(255, 255, 255, 0.2)\">Ranwyn</span></td>\n<td><span style=\"color:#191813\">Ervaen Banadar</span></td>\n<td>@UUID[JournalEntry.bzchQj9ibtfhvanq.JournalEntryPage.6da2PuccaMjPJtYL]{Ervaen Banadar}</td>\n<td>@UUID[Compendium.harn-adventures.actors-hm3.Actor.4sJJ5XKikUhAc75I]{Ervaen Bandar}</td><td>@UUID[Compendium.harn-adventures.actors-sohl.Actor.4sJJ5XKikUhAc75I]{Ervaen Bandar}</td>\n</tr>\n<tr>\n<td>Ranwyn<span style=\"background-color:rgba(255, 255, 255, 0.2)\"><br></span></td>\n<td><span style=\"color:#191813\">Kevan Losteriel</span></td>\n<td>@UUID[JournalEntry.bzchQj9ibtfhvanq.JournalEntryPage.63wWn1Y5YJWLdIVu]{Kevan Losteriel}</td>\n<td>@UUID[Compendium.harn-adventures.actors-hm3.Actor.9Ki4IXtolnus8RXt]{Kevan Losteriel}</td><td>@UUID[Compendium.harn-adventures.actors-sohl.Actor.9Ki4IXtolnus8RXt]{Kevan Losteriel}</td>\n</tr>\n<tr>\n<td>Ranwyn<span style=\"background-color:rgba(255, 255, 255, 0.2)\"><br></span></td>\n<td><span style=\"color:#191813\">Arlin Cybrela</span></td>\n<td>@UUID[JournalEntry.bzchQj9ibtfhvanq.JournalEntryPage.lD0wDmCe0M9F8zVB]{Arlin Cybrela}</td>\n<td>@UUID[Compendium.harn-adventures.actors-hm3.Actor.dMv5NHVfVt9gqlUS]{Arlin Cybrela}</td><td>@UUID[Compendium.harn-adventures.actors-sohl.Actor.dMv5NHVfVt9gqlUS]{Arlin Cybrela}</td>\n</tr>\n<tr>\n<td>Ranwyn<span style=\"background-color:rgba(255, 255, 255, 0.2)\"><br></span></td>\n<td><span style=\"color:#191813\">Milis Arlain<br></span></td>\n<td>@UUID[JournalEntry.bzchQj9ibtfhvanq.JournalEntryPage.ig2fQubHkf35E9Yq]{Milis Arlain}</td>\n<td>@UUID[Compendium.harn-adventures.actors-hm3.Actor.ToXvrXmag7MCfqJ9]{Millis Arlain}</td><td>@UUID[Compendium.harn-adventures.actors-sohl.Actor.ToXvrXmag7MCfqJ9]{Millis Arlain}</td>\n</tr>\n<tr>\n<td>1</td>\n<td>Jarin Loyril</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.JfVqEPNGTYQhlwLm]{[1] Villein Jarin Loyril}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>2</td>\n<td>Craen Tolonan</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.plrPvjXYUiugESYi]{[2] Villein Craen Tolonan}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>3</td>\n<td>Lunda Awensel</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.2JZujHYKBvwnWheQ]{[3] Villein Lunda Awensel}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>4</td>\n<td>Hobril Nelt</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.6lBTsYNIgRBzwDug]{[4] Villein (Beadle) Hobril Nelt}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>5</td>\n<td>Laed Tyun</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.01ZvyUJVuPnxkeiy]{[5] Villein Laed Tyun}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>6</td>\n<td>Kered Churil</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.q1Ie4TVpkfpR6MKz]{[6] Half-Villein (Reeve) Kered Churil}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>7</td>\n<td>Durris Tyun</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.9DoQkPhdj7NNGG0S]{[7] Half-Villein Durris Tyun}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>8</td>\n<td>Ereda Tyun</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.hPz0xJpwDiA1pM0h]{[8] Half-Villein Ereda Tyun}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>9</td>\n<td>Tambrin Darion</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.KUd46Vb5MScdec93]{[9] Metalsmith Tambrin Darion}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>10</td>\n<td>Synë Urdel</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.nCdvTqiV8jkkBNG7]{[10] Yeoman (Longbow) Synë Urdel}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>11</td>\n<td>Dyrdal Urdel</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.6vk6k2BBMkcAkmGq]{[11] Yeoman (Clerk) Dyrdal Urdel}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>12</td>\n<td>Bilan Urdel</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.wjESR71VpdWDSVZ1]{[12] Yeoman Bilan Urdel}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>13</td>\n<td>Jorisi Ailt</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.pXdcvtxUrLF0jYnd]{[13] Litigant Jorisi Ailt}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>14</td>\n<td><span style=\"color:#191813\">Medaen Darion</span></td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.X14Bu789qGBPASYE]{[14] The Broken Wheel Inn}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>15</td>\n<td>Pesera Arsarl</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.XO4Of7WuhZvoF6Ek]{[15] Villein Pesera Arsarl}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>16</td>\n<td>Giran Churil</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.8tDW8bosrXxOYPP4]{[16] Villein (Woodward) Giran Churil}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>17</td>\n<td>Tirag Arsarl</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.GolmcD2XwBNSHBMn]{[17] Cottar Tirag Arsarl}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>18</td>\n<td>Undil Drelin</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.Bb7vAUxP27i13AJG]{[18] Half-Villein Undil Drelin}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>19</td>\n<td>Yorag Krabel</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.pHWtxwbxu9cBthBw]{[19] Cottar Yorag Krabel}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>20</td>\n<td>Sherin Awensel</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.CBMnne3gX4SlpHvX]{[20] Cottar Sherin Awensel}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>21</td>\n<td>Medil Krabel</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.O8qocKIk5eWubivR]{[21] Cottar Medil Krabel}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>22</td>\n<td>Kaenyn Churil</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.54ppB8DlqVnF15nY]{[22] Cottar (Herder) Kaenyn Churil}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>23</td>\n<td>Stisan Loyril</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.cFwGoqaiT0SPJrRz]{[23] Cottar Stisan Loyril}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>24</td>\n<td>Beldis Oralis</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.0DflekKmVlKO9TX3]{[24] Cottar Beldis Oralis}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>25</td>\n<td>Turn Tolonan</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.ncNh6zV9MGuWROuR]{[25] Cottar Turn Tolonan}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>26</td>\n<td>Irdar Churil</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.sCK6IyW1MMQ0eKt8]{[26] Cottar Irdar Churil}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>27</td>\n<td>Garal Krandar</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.LoDvlAEx9P3ApIcz]{[27] Cottar Garal Krandar}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>28</td>\n<td>Tarast Churil</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.mmrfaFv5aKo9RVPE]{[28] Cottar Tarast Churil}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>29</td>\n<td>Thargen Asaka</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.FSAjTk7DfRWKZRaS]{[29] Half-Villein Thargen Asaka}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>30</td>\n<td>Everard Tyun</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.4du7Kll5V3GEY1mp]{[30] Cottar Everard Tyun}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>31</td>\n<td>Varan Etine</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.HbLx3YcBFx0NOnhx]{[31] Miller Varan Etine}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>32, Ranwyn</td>\n<td>Oldial Urdel</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.dIuDCW4aSDDvwFd0]{[32] Ranwyn Farm (Forester Royal Oldial Urdel)}</td>\n<td> </td><td> </td>\n</tr>\n</tbody>\n</table>\n<p> </p>\n<p> </p>",
+            "content": "<p>Hundholt is a \"Location Module\"; it is designed to depict the Hundholt manor and village located in Fethael Hundred, Nephshire, kingdom of Kaldor, on the island of Hârn in the <a href=\"https://columbiagames.com/harnworld/\">HârnWorld fantasy setting</a>; however, this manor and village could be adapted to exist anywhere in any fantasy setting.</p>\n<p>This module is based on the \"<a href=\"https://www.lythia.com/harnworld/settlements/hundholt/\">Hundholt</a>\" fanon; please see @UUID[JournalEntry.g3mWO2NdIqMTsL82.JournalEntryPage.GT94wWLxKoVI1cVN]{Credits} for more information.</p>\n<p>This module details all of the households, including interior plans of the manor and the Ranwyn farm.</p>\n<p> </p>\n<h2>Using this module with Non-HârnMaster systems</h2>\n<p>This entire module is system-agnostic, with the exception of the knight forester Actors.  Descriptions of each of these NPCs has been provided so they can be adapted to other game systems.  See the section below on NPCs for details about the residents; these details may be used to generate appropriate statistics for your game system.</p>\n<p> </p>\n<h2>Using the Scenes</h2>\n<p>A number of scenes are provided representing maps. These scenes depict both internal and external areas; internal areas are generally set at a 5-foot grid spacing, while exterior areas use much larger scaling. The following subsections describe some common elements of these scenes.</p>\n<h3>Map Notes</h3>\n<p>The scenes make extensive use of Map Notes to provide detailed description of important areas in the scenes. To view these map notes, click on the \"bookmark icon\" in the canvas toolbar. Map notes are not visible to players, only to the GM.</p>\n<h3>Text and Markings</h3>\n<p>In various areas text and or markings have been provided in the scenes to assist the GM. Generally this information is set to only be visible to the GM.</p>\n<h3>Stairs</h3>\n<p>Some stairs may have an arrow indicating the direction the stairs descend. When present these arrows are visible to all players.</p>\n<h3>Lighting</h3>\n<p>To control ambient lighting, use the \"darkness\" setting for the scene.</p>\n<p>All scenes have been setup with Unrestricted Vision Range enabled, with a Vision Limitation Threshold set to 0.7. This allows all areas of the scene to be lit during the day, but vision is limited and lights are required at night.</p>\n<p>Internal lamps and candle lights have been placed in indoor areas. These lights have been set to enable when the \"darkness\" setting is ≥ 0.2, that is, just after things start becoming dim.</p>\n<p>Hârn has a cool climate, so all fireplaces and braziers are constantly lit.</p>\n<p> </p>\n<h2>Recommended Modules</h2>\n<p>The following modules, although not required, are highly recommended to enhance this module:</p>\n<p><strong>Compendium Folders: </strong>Due to the large number of journal entries in this module, these journal entries have been organized into sub-folders using Compendium Folders. If Compendium Folders is not used, these will all show up as a single long list of Journal Entries in the compendium. As long as you follow the links starting with the Overview journal entry, it should not be necessary to navigate the compendium, but if you want to navigate through the Journal Entries yourself, having Compendium Folders will greatly simplify this task.</p>\n<p><strong>Backgroundless Pins:</strong> The map note icons all have a dark grey background; with this module, that background disappears. This may increase your enjoyment of the maps.</p>\n<p> </p>\n<h2>Background Information</h2>\n<p>For historical, political, and recent events, see @UUID[JournalEntry.g3mWO2NdIqMTsL82.JournalEntryPage.FRpO8uQEeGrCikg8]{Settlement Overview}.</p>\n<p>For general information on the legal system, see @UUID[JournalEntry.g3mWO2NdIqMTsL82.JournalEntryPage.k0Pmx7Fgh2rv0lO5]{The Law}.</p>\n<p>For local adventures in and around Hundholt, see @UUID[JournalEntry.g3mWO2NdIqMTsL82.JournalEntryPage.g0ca632DDPugI5IN]{Adventure Hooks}.</p>\n<p> </p>\n<h2>Manor House</h2>\n<p>The Hundholt settlement has a fortified manor, detailed in @UUID[JournalEntry.SHllfy4a6dIAzjAG.JournalEntryPage.OYaZ9eEc0jlr5k7q]{Hundholt Manor}.</p>\n<h3>Ground Floor</h3>\n<ul>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.2JbPbVZivauzRWCM]{[A1] Manor Gate}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.W7sYj3cHsp6Vfn6M]{[B1] Stables}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.glky8UWxlva2FVEh]{[B2] Ostler's Workshop}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.3TlEPYcSIHVYE6go]{[C1] Wardens' Common Room}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.PBbtL99p0LTIFT08]{[D1] Courtroom}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.5lGm6dLl3yYsX8PF]{[D2] Office of the Clerk of the Hundred}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.d8xttwvs0nTXBPWR]{[D3] Senior Provost}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.GAGJwNo7FdlUsDGM]{[D4] Provosts}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.zh1WcbbNFrrpSPPu]{[D5] Punishment Yard}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.B5HBvV9UOytKfuLH]{[E1] Kitchen}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.hv7RgheksN0MajLR]{[E2] Vegetable Garden}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.hHZewHQ07P9czboG]{[E3] Privy Pit}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.lI5ipw6LJ4JVT7Gt]{[F] Brew House}</li>\n<li>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.7EeyAX6Ut8MLABg0]{[G1] Tithe Barn}</li>\n</ul>\n<h3>Upper Floor</h3>\n<ul>\n<li>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.DxuwlQ5uCIShYVue]{[A2] Sentry Room}</li>\n<li>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.kChfTGDJCNaJCLMS]{[C2] Domestics' Quarters}</li>\n<li>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.4LKQPg1eskyqUSiH]{[D6] Chamberlain}</li>\n<li>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.HWLF1gER0Fk6RBZK]{[D7] Prisoners' Quarters}</li>\n<li>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.cQv0UjfmaYjkVUQ9]{[D8] Manor Hall}</li>\n<li>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.vxIo7uwHvx74Qjfp]{[D9] Special Bailiff}</li>\n</ul>\n<h3>Top Floor</h3>\n<ul>\n<li>@UUID[JournalEntry.7FzRQ0bC1l9PpvAz.JournalEntryPage.Re5vUdJVHZlkTnnh]{[A3] Watch Post}</li>\n<li>@UUID[JournalEntry.7FzRQ0bC1l9PpvAz.JournalEntryPage.GFUDQUoKGk0D1r1d]{[C3] Bailiff's Chambers}</li>\n</ul>\n<h3>Roof</h3>\n<ul>\n<li>@UUID[JournalEntry.Brk6PbBphM6zmqRo.JournalEntryPage.t7Qk8DBTvcpbHrII]{[C4] Watch Post}</li>\n</ul>\n<p> </p>\n<h2>Ranwyn Farm</h2>\n<p>The knights foresters have taken up residence in @UUID[JournalEntry.R0WCvQbFCiSW3Ma2.JournalEntryPage.oIm7efTmxtL78Hho]{Ranwyn's Farm}, which is occupied by Forester Royal Oldial Urdel.  See @UUID[JournalEntry.g3mWO2NdIqMTsL82.JournalEntryPage.g0ca632DDPugI5IN]{Adventure Hooks} for more information.</p>\n<p> </p>\n<h2>Village Residents</h2>\n<table style=\"width:99.1477%;height:968px\" border=\"1\">\n<thead>\n<tr>\n<th style=\"width:5em\">Loc</th>\n<th style=\"width:10em\">Name</th>\n<th style=\"width:25em\">Journal</th>\n<th>HârnMaster 3 Actor</th><th>Song of Heroic Lands Actor</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Manor</td>\n<td><span style=\"background-color:rgba(0, 0, 0, 0.05)\">Sir Haradoc Indama</span></td>\n<td><span style=\"background-color:rgba(0, 0, 0, 0.05)\">@UUID[JournalEntry.e4m4EpqBscYNSdWK.JournalEntryPage.M8LuCJQ9Vf3R2e86]{Sir Haradoc Indama}</span></td>\n<td><span style=\"background-color:rgba(0, 0, 0, 0.05)\"> </span></td><td><span style=\"background-color:rgba(0, 0, 0, 0.05)\"> </span></td>\n</tr>\n<tr>\n<td>Manor</td>\n<td>Lady Balsha Indama</td>\n<td>@UUID[JournalEntry.e4m4EpqBscYNSdWK.JournalEntryPage.JtcVqpFY0Nuu5Wtz]{Lady Balsha Indama}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td>Caras Urdel</td>\n<td>@UUID[JournalEntry.e4m4EpqBscYNSdWK.JournalEntryPage.xfKT3oa5nofgvM9y]{Lady Balsha's Maid Caras Urdel}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td>Arith Ernisch</td>\n<td>@UUID[JournalEntry.e4m4EpqBscYNSdWK.JournalEntryPage.GF40pts1EvtZkMVT]{Squire Arith Ernisch}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td>Gaslen Ailt</td>\n<td>@UUID[JournalEntry.e4m4EpqBscYNSdWK.JournalEntryPage.JsjFxSNeKy5CeO6K]{Valet Gaslen Ailt}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td><span style=\"color:#191813\">Liranal Urdel</span></td>\n<td>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.d8xttwvs0nTXBPWR]{[D3] Senior Provost}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td>Latin Tyun<span style=\"color:#191813\"><br></span></td>\n<td>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.B5HBvV9UOytKfuLH]{[E1] Kitchen}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td>Harvis Urdel<span style=\"color:#191813\"><br></span></td>\n<td>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.GAGJwNo7FdlUsDGM]{[D4] Provosts}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td>Lemwyn Berma<span style=\"color:#191813\"><br></span></td>\n<td>@UUID[JournalEntry.Z5QIrqhgRjVoN26v.JournalEntryPage.GAGJwNo7FdlUsDGM]{[D4] Provosts}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td><span style=\"background-color:rgba(255, 255, 255, 0.2)\">Manor</span></td>\n<td>Dorena Kleve<span style=\"color:#191813\"><br></span></td>\n<td>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.kChfTGDJCNaJCLMS]{[C2] Domestics' Quarters}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td><span style=\"color:#191813\">Sorynë Krandar</span></td>\n<td>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.kChfTGDJCNaJCLMS]{[C2] Domestics' Quarters}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td><span style=\"background-color:rgba(255, 255, 255, 0.2)\">Manor</span></td>\n<td><span style=\"color:#191813\">Marsi Loyril</span></td>\n<td>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.4LKQPg1eskyqUSiH]{[D6] Chamberlain}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td><span style=\"color:#191813\">Pulon Banada</span></td>\n<td>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.HWLF1gER0Fk6RBZK]{[D7] Prisoners' Quarters}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td><span style=\"background-color:rgba(255, 255, 255, 0.2)\">Manor</span></td>\n<td><span style=\"color:#191813\">Sardarn Kyfa</span></td>\n<td>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.HWLF1gER0Fk6RBZK]{[D7] Prisoners' Quarters}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>Manor</td>\n<td><span style=\"color:#191813\">Parga Jenatribë</span></td>\n<td>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.HWLF1gER0Fk6RBZK]{[D7] Prisoners' Quarters}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td><span style=\"background-color:rgba(255, 255, 255, 0.2)\">Manor</span></td>\n<td><span style=\"color:#191813\">Sir Yebrin Lournay</span></td>\n<td>@UUID[JournalEntry.RwFP3UVrI1NY6z9L.JournalEntryPage.vxIo7uwHvx74Qjfp]{[D9] Special Bailiff}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td><span style=\"background-color:rgba(255, 255, 255, 0.2)\">Ranwyn</span></td>\n<td><span style=\"color:#191813\">Ervaen Banadar</span></td>\n<td>@UUID[JournalEntry.bzchQj9ibtfhvanq.JournalEntryPage.6da2PuccaMjPJtYL]{Ervaen Banadar}</td>\n<td>@UUID[Compendium.hl-harn.adventure-actors-hm3.Actor.4sJJ5XKikUhAc75I]{Ervaen Bandar}</td><td>@UUID[Compendium.hl-harn.actors-sohl.Actor.4sJJ5XKikUhAc75I]{Ervaen Bandar}</td>\n</tr>\n<tr>\n<td>Ranwyn<span style=\"background-color:rgba(255, 255, 255, 0.2)\"><br></span></td>\n<td><span style=\"color:#191813\">Kevan Losteriel</span></td>\n<td>@UUID[JournalEntry.bzchQj9ibtfhvanq.JournalEntryPage.63wWn1Y5YJWLdIVu]{Kevan Losteriel}</td>\n<td>@UUID[Compendium.hl-harn.adventure-actors-hm3.Actor.9Ki4IXtolnus8RXt]{Kevan Losteriel}</td><td>@UUID[Compendium.hl-harn.actors-sohl.Actor.9Ki4IXtolnus8RXt]{Kevan Losteriel}</td>\n</tr>\n<tr>\n<td>Ranwyn<span style=\"background-color:rgba(255, 255, 255, 0.2)\"><br></span></td>\n<td><span style=\"color:#191813\">Arlin Cybrela</span></td>\n<td>@UUID[JournalEntry.bzchQj9ibtfhvanq.JournalEntryPage.lD0wDmCe0M9F8zVB]{Arlin Cybrela}</td>\n<td>@UUID[Compendium.hl-harn.adventure-actors-hm3.Actor.dMv5NHVfVt9gqlUS]{Arlin Cybrela}</td><td>@UUID[Compendium.hl-harn.actors-sohl.Actor.dMv5NHVfVt9gqlUS]{Arlin Cybrela}</td>\n</tr>\n<tr>\n<td>Ranwyn<span style=\"background-color:rgba(255, 255, 255, 0.2)\"><br></span></td>\n<td><span style=\"color:#191813\">Milis Arlain<br></span></td>\n<td>@UUID[JournalEntry.bzchQj9ibtfhvanq.JournalEntryPage.ig2fQubHkf35E9Yq]{Milis Arlain}</td>\n<td>@UUID[Compendium.hl-harn.adventure-actors-hm3.Actor.ToXvrXmag7MCfqJ9]{Millis Arlain}</td><td>@UUID[Compendium.hl-harn.actors-sohl.Actor.ToXvrXmag7MCfqJ9]{Millis Arlain}</td>\n</tr>\n<tr>\n<td>1</td>\n<td>Jarin Loyril</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.JfVqEPNGTYQhlwLm]{[1] Villein Jarin Loyril}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>2</td>\n<td>Craen Tolonan</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.plrPvjXYUiugESYi]{[2] Villein Craen Tolonan}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>3</td>\n<td>Lunda Awensel</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.2JZujHYKBvwnWheQ]{[3] Villein Lunda Awensel}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>4</td>\n<td>Hobril Nelt</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.6lBTsYNIgRBzwDug]{[4] Villein (Beadle) Hobril Nelt}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>5</td>\n<td>Laed Tyun</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.01ZvyUJVuPnxkeiy]{[5] Villein Laed Tyun}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>6</td>\n<td>Kered Churil</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.q1Ie4TVpkfpR6MKz]{[6] Half-Villein (Reeve) Kered Churil}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>7</td>\n<td>Durris Tyun</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.9DoQkPhdj7NNGG0S]{[7] Half-Villein Durris Tyun}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>8</td>\n<td>Ereda Tyun</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.hPz0xJpwDiA1pM0h]{[8] Half-Villein Ereda Tyun}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>9</td>\n<td>Tambrin Darion</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.KUd46Vb5MScdec93]{[9] Metalsmith Tambrin Darion}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>10</td>\n<td>Synë Urdel</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.nCdvTqiV8jkkBNG7]{[10] Yeoman (Longbow) Synë Urdel}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>11</td>\n<td>Dyrdal Urdel</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.6vk6k2BBMkcAkmGq]{[11] Yeoman (Clerk) Dyrdal Urdel}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>12</td>\n<td>Bilan Urdel</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.wjESR71VpdWDSVZ1]{[12] Yeoman Bilan Urdel}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>13</td>\n<td>Jorisi Ailt</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.pXdcvtxUrLF0jYnd]{[13] Litigant Jorisi Ailt}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>14</td>\n<td><span style=\"color:#191813\">Medaen Darion</span></td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.X14Bu789qGBPASYE]{[14] The Broken Wheel Inn}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>15</td>\n<td>Pesera Arsarl</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.XO4Of7WuhZvoF6Ek]{[15] Villein Pesera Arsarl}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>16</td>\n<td>Giran Churil</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.8tDW8bosrXxOYPP4]{[16] Villein (Woodward) Giran Churil}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>17</td>\n<td>Tirag Arsarl</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.GolmcD2XwBNSHBMn]{[17] Cottar Tirag Arsarl}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>18</td>\n<td>Undil Drelin</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.Bb7vAUxP27i13AJG]{[18] Half-Villein Undil Drelin}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>19</td>\n<td>Yorag Krabel</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.pHWtxwbxu9cBthBw]{[19] Cottar Yorag Krabel}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>20</td>\n<td>Sherin Awensel</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.CBMnne3gX4SlpHvX]{[20] Cottar Sherin Awensel}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>21</td>\n<td>Medil Krabel</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.O8qocKIk5eWubivR]{[21] Cottar Medil Krabel}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>22</td>\n<td>Kaenyn Churil</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.54ppB8DlqVnF15nY]{[22] Cottar (Herder) Kaenyn Churil}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>23</td>\n<td>Stisan Loyril</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.cFwGoqaiT0SPJrRz]{[23] Cottar Stisan Loyril}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>24</td>\n<td>Beldis Oralis</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.0DflekKmVlKO9TX3]{[24] Cottar Beldis Oralis}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>25</td>\n<td>Turn Tolonan</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.ncNh6zV9MGuWROuR]{[25] Cottar Turn Tolonan}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>26</td>\n<td>Irdar Churil</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.sCK6IyW1MMQ0eKt8]{[26] Cottar Irdar Churil}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>27</td>\n<td>Garal Krandar</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.LoDvlAEx9P3ApIcz]{[27] Cottar Garal Krandar}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>28</td>\n<td>Tarast Churil</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.mmrfaFv5aKo9RVPE]{[28] Cottar Tarast Churil}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>29</td>\n<td>Thargen Asaka</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.FSAjTk7DfRWKZRaS]{[29] Half-Villein Thargen Asaka}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>30</td>\n<td>Everard Tyun</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.4du7Kll5V3GEY1mp]{[30] Cottar Everard Tyun}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>31</td>\n<td>Varan Etine</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.HbLx3YcBFx0NOnhx]{[31] Miller Varan Etine}</td>\n<td> </td><td> </td>\n</tr>\n<tr>\n<td>32, Ranwyn</td>\n<td>Oldial Urdel</td>\n<td>@UUID[JournalEntry.OEcadxNrg6tgJLOx.JournalEntryPage.dIuDCW4aSDDvwFd0]{[32] Ranwyn Farm (Forester Royal Oldial Urdel)}</td>\n<td> </td><td> </td>\n</tr>\n</tbody>\n</table>\n<p> </p>\n<p> </p>",
             "format": 1,
             "markdown": ""
           },
@@ -4018,7 +4018,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/5c74e08_E1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/5c74e08_E1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4060,7 +4060,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/c6e8de4a_D4.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/c6e8de4a_D4.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4102,7 +4102,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/28800437_D3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/28800437_D3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4144,7 +4144,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/cc1dd288_D2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/cc1dd288_D2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4186,7 +4186,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/37a76e25_D1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/37a76e25_D1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4228,7 +4228,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/8d3f62ca_C1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/8d3f62ca_C1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4270,7 +4270,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/c60e5c9_D5.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/c60e5c9_D5.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4312,7 +4312,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/fdfdf2a5_E2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/fdfdf2a5_E2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4354,7 +4354,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/2c90052_E3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/2c90052_E3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4396,7 +4396,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/461b3cb6_F.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/461b3cb6_F.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4438,7 +4438,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/6841509e_G1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/6841509e_G1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4480,7 +4480,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/638aa194_A1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/638aa194_A1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4522,7 +4522,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/979961af_B1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/979961af_B1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4564,7 +4564,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/5395e74a_B2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/5395e74a_B2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4606,7 +4606,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -4644,7 +4644,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -4682,7 +4682,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -4720,7 +4720,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -4758,7 +4758,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -4796,7 +4796,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -4834,7 +4834,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -4872,7 +4872,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Draft_Horse_Large_Beast_01.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Draft_Horse_Large_Beast_01.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -4910,7 +4910,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Draft_Horse_Large_Beast_10.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Draft_Horse_Large_Beast_10.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -4948,7 +4948,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Draft_Horse_Large_Beast_13.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Draft_Horse_Large_Beast_13.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -8657,7 +8657,7 @@
           "name": "Hundholt Manor Ground",
           "background": {
             "color": "#312d00",
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/scenes/hundholt-manor-ground.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/scenes/hundholt-manor-ground.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -8751,7 +8751,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/7150e9a5_C4.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/7150e9a5_C4.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8963,7 +8963,7 @@
           "name": "Hundholt Manor Roof",
           "background": {
             "color": "#acc4dc",
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/scenes/hundholt-manor-roof.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/scenes/hundholt-manor-roof.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -9172,7 +9172,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/12f0bb90_C3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/12f0bb90_C3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -9214,7 +9214,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/46bd7066_A3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/46bd7066_A3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -9256,7 +9256,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -9940,7 +9940,7 @@
           "name": "Hundholt Manor Top",
           "background": {
             "color": "#acc4dc",
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/scenes/hundholt-manor-top.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/scenes/hundholt-manor-top.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -10453,7 +10453,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/b8c5922d_D9.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/b8c5922d_D9.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10495,7 +10495,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/bb44de1e_D8.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/bb44de1e_D8.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10537,7 +10537,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/adf7a42b_D7.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/adf7a42b_D7.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10579,7 +10579,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/ed5d1fc_D6.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/ed5d1fc_D6.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10621,7 +10621,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/5defe62f_C2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/5defe62f_C2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10663,7 +10663,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/8622a4c1_A2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/8622a4c1_A2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10705,7 +10705,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -10743,7 +10743,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -10781,7 +10781,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -10819,7 +10819,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -10857,7 +10857,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -10895,7 +10895,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -13179,7 +13179,7 @@
           "name": "Hundholt Manor Upper",
           "background": {
             "color": "#acc4dc",
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/scenes/hundholt-manor-upper.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/scenes/hundholt-manor-upper.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -13616,7 +13616,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/3f82cb9f_R1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/3f82cb9f_R1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -13658,7 +13658,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/e14b91fa_R2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/e14b91fa_R2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -13700,7 +13700,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/f5edd45d_R3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/f5edd45d_R3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -13742,7 +13742,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/60a0d278_R4.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/60a0d278_R4.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -13784,7 +13784,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/68639f6b_R5.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/68639f6b_R5.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -13826,7 +13826,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/6cc79a16_R6.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/6cc79a16_R6.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -13868,7 +13868,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/8ca9a089_R7.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/8ca9a089_R7.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -13910,7 +13910,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/e01520c4_R8.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/e01520c4_R8.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -13952,7 +13952,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -13990,7 +13990,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Draft_Horse_Large_Beast_01.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Draft_Horse_Large_Beast_01.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -14028,7 +14028,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Draft_Horse_Large_Beast_13.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Draft_Horse_Large_Beast_13.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -14066,7 +14066,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Draft_Horse_Large_Beast_10.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Draft_Horse_Large_Beast_10.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -14104,7 +14104,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Draft_Horse_Large_Beast_01.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Draft_Horse_Large_Beast_01.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -14142,7 +14142,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Pig_Medium_Beast_Beast_01.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Pig_Medium_Beast_Beast_01.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -14180,7 +14180,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Pig_Medium_Beast_Beast_04.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Pig_Medium_Beast_Beast_04.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -14218,7 +14218,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Pig_Medium_Beast_Beast_04.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Pig_Medium_Beast_Beast_04.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -14256,7 +14256,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Goat_Medium_Beast_02.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Goat_Medium_Beast_02.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -14294,7 +14294,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Goat_Medium_Beast_01.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Goat_Medium_Beast_01.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -14332,7 +14332,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Chicken_Tiny_Beast_02.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Chicken_Tiny_Beast_02.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -14370,7 +14370,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Chicken_Tiny_Beast_02.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Chicken_Tiny_Beast_02.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -14408,7 +14408,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Chicken_Tiny_Beast_02.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Chicken_Tiny_Beast_02.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -14446,7 +14446,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Chicken_Tiny_Beast_03.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Chicken_Tiny_Beast_03.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -14484,7 +14484,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Chicken_Tiny_Beast_04.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Chicken_Tiny_Beast_04.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -14522,7 +14522,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/Chicken_Tiny_Beast_04.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/Chicken_Tiny_Beast_04.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -16206,7 +16206,7 @@
           "name": "Rawyn Farm Ground",
           "background": {
             "color": "#312d00",
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/scenes/rawyn-farm-ground.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/scenes/rawyn-farm-ground.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -16377,7 +16377,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/d467f1a7_R9.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/d467f1a7_R9.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -16419,7 +16419,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -16853,7 +16853,7 @@
           "name": "Rawyn Farm Upper",
           "background": {
             "color": "#acc4dc",
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/scenes/rawyn-farm-upper.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/scenes/rawyn-farm-upper.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -16947,7 +16947,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/1723fdc9_1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/1723fdc9_1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -16989,7 +16989,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/80df0f52_2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/80df0f52_2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17031,7 +17031,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/a6961337_3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/a6961337_3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17073,7 +17073,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/9106ca90_4.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/9106ca90_4.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17115,7 +17115,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/aa2e982d_5.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/aa2e982d_5.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17157,7 +17157,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/c4d37f66_6.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/c4d37f66_6.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17199,7 +17199,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/e2fb413b_7.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/e2fb413b_7.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17241,7 +17241,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/65c7a374_8.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/65c7a374_8.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17283,7 +17283,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/f67e00a1_9.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/f67e00a1_9.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17325,7 +17325,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/ddd4e17_10.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/ddd4e17_10.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17367,7 +17367,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/789d24a4_11.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/789d24a4_11.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17409,7 +17409,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/2806bd91_12.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/2806bd91_12.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17451,7 +17451,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/c8052db6_13.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/c8052db6_13.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17493,7 +17493,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/11b8b823_14.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/11b8b823_14.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17535,7 +17535,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/e62088a0_15.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/e62088a0_15.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17577,7 +17577,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/8b1d0332_17.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/8b1d0332_17.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17619,7 +17619,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/2a2ec7d_16.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/2a2ec7d_16.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17661,7 +17661,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/154912ff_18.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/154912ff_18.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17703,7 +17703,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/f5ac1cdc_20.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/f5ac1cdc_20.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17745,7 +17745,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/7b39c28c_19.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/7b39c28c_19.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17787,7 +17787,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/c245857f_21.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/c245857f_21.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17829,7 +17829,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/9c57615a_22.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/9c57615a_22.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17871,7 +17871,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/c8f970fd_23.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/c8f970fd_23.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17913,7 +17913,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/ff79fb0b_25.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/ff79fb0b_25.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17955,7 +17955,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/1aea936_26.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/1aea936_26.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -17997,7 +17997,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/1c8e8c58_24.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/1c8e8c58_24.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -18039,7 +18039,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/c0fb37a9_27.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/c0fb37a9_27.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -18081,7 +18081,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/cba0b224_28.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/cba0b224_28.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -18123,7 +18123,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/7a5851c7_29.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/7a5851c7_29.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -18165,7 +18165,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/8751bc29_30.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/8751bc29_30.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -18207,7 +18207,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/d600dcda_31.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/d600dcda_31.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -18249,7 +18249,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/journal-icon-numbers/889c09ff_32.svg",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/journal-icon-numbers/889c09ff_32.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -18461,7 +18461,7 @@
           "name": "Hundholt Village",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-hundholt/scenes/hundholt-village.webp",
+            "src": "modules/hl-harn/assets/hm-loc-hundholt/scenes/hundholt-village.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },

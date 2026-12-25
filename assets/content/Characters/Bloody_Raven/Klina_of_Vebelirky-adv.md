@@ -1,70 +1,70 @@
 ---
-shortcode: husraasofkjalis
-name: {full: "329-1 Shipwright - Husraas of Kjalis (Copy)"}
+shortcode: klinaofvebelirkyadv
+name: {full: "313-1 Jeweller - Klina of Vebelirky (Copy)"}
 type: being
 subType: npc
 tags: [draft]
 data:
-  icon: image-fff3291tok
-  tokenIcon: image-fff3291tok
-  id: gJNJO3Tb6GoSJ4ym
+  icon: image-fff3131tok
+  tokenIcon: image-fff3131tok
+  id: OSRYolUabOIcaMvr
   templatePriority: null
   archetypes: [artisan]
   gender: male
-  occupation: "Shipwright"
-  born: "687.358"
-  height: "6'"
-  weight: "153 lbs"
+  occupation: "Jeweller"
+  born: "665.130"
+  height: '5'' 8"'
+  weight: "138 lbs"
   frame: light
   appearance:
     eye_color: hazel
-    hair_color: "dark_blonde"
+    hair_color: gray
     complexion: []
-    extra_features: [Moustache, beard]
+    extra_features: [Beard, moustache]
   packFolder: bloodyraven
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 15}}
+    - {model: sohl-sohl-attribute-str, system: {scoreBase: 8}}
+    - {model: sohl-sohl-attribute-end, system: {scoreBase: 12}}
     - {model: sohl-sohl-attribute-dex, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 11}}
+    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 18}}
     - {model: sohl-sohl-attribute-per, system: {scoreBase: 9}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 15}}
+    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 5}}
+    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 7}}
+    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 12}}
+    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 18}}
+    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 16}}
     - {model: sohl-sohl-attribute-cre, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 9}}
-    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 10}}
-    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 8}}
+    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 13}}
+    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 14}}
+    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 16}}
+    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 11}}
     - {model: sohl-sohl-skill-archery, system: {initSkillMult: 1}}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 44}}
+    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 31}}
     - {model: sohl-sohl-skill-chrm, system: {initSkillMult: 3}}
     - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 53}}
     - {model: sohl-sohl-skill-cmd, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-cook, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-dnce, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-dscr, system: {masteryLevelBase: 48}}
-    - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 46}}
+    - {model: sohl-sohl-skill-dscr, system: {masteryLevelBase: 80}}
+    - {model: sohl-sohl-skill-draw, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-folklr, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-guil, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 86}}
+    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 82}}
     - {model: sohl-sohl-skill-shok, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 56}}
-    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 71}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 63}}
-    - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 29}}
-    - {model: sohl-sohl-skill-ridg, system: {initSkillMult: 1}}
-    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 36}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 45}}
-    - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 68}}
+    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 83}}
+    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 58}}
+    - {model: sohl-sohl-skill-melee, system: {initSkillMult: 2}}
+    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 90}}
+    - {model: sohl-sohl-skill-pysn, system: {initSkillMult: 1}}
+    - {model: sohl-sohl-skill-ridg, system: {masteryLevelBase: 38}}
+    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 39}}
+    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 42}}
+    - {model: sohl-sohl-skill-srvl, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-spirit, system: {initSkillMult: 3}}
     - {model: sohl-sohl-skill-swim, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-thtcs, system: {initSkillMult: 1}}
-    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 54}}
+    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 43}}
     - {model: sohl-sohl-skill-bflkbite, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-bflkgrab, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-bflkheadbutt, system: {initSkillMult: 2}}
@@ -75,40 +75,38 @@ sohl:
     - {model: sohl-sohl-skill-trip, system: {initSkillMult: 2}}
     - {model: sohl-sohl-mysticalability-sprt}
     - model: sohl-sohl-skill-lang
-      name: "Language: Ivinian"
-      system: {shortcode: langivinian, masteryLevelBase: 73}
-    - model: sohl-sohl-skill-lang
-      name: "Language: Orbaalese"
-      system: {shortcode: langorbaalese, masteryLevelBase: 73}
-    - model: sohl-sohl-skill-lang
       name: "Language: Hârnic"
-      system: {shortcode: langharnic, masteryLevelBase: 44}
-    - {model: sohl-sohl-skill-runic, name: "Script: Runic", system: {masteryLevelBase: 83}}
+      system: {shortcode: langharnic, masteryLevelBase: 75}
+    - model: sohl-sohl-skill-lang
+      name: "Language: High Azeryani"
+      system: {shortcode: langhighazeryani, masteryLevelBase: 62}
+    - model: sohl-sohl-skill-lang
+      name: "Language: Low Azeryani"
+      system: {shortcode: langlowazeryani, masteryLevelBase: 61}
+    - model: sohl-sohl-skill-script
+      name: "Script: Lakise"
+      system: {shortcode: scriptlakise, masteryLevelBase: 85}
+    - model: sohl-sohl-skill-script
+      name: "Script: Ayaran"
+      system: {shortcode: scriptayaran, masteryLevelBase: 70}
     - model: sohl-sohl-skill-ritual
-      name: "Sarajin"
-      system: {shortcode: sarajin, masteryLevelBase: 13}
-    - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 29}}
-    - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 32}}
-    - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 46}}
-    - {model: sohl-sohl-skill-pilt, system: {masteryLevelBase: 34}}
-    - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 66}}
-    - {model: sohl-sohl-skill-shpw, system: {masteryLevelBase: 99}}
-    - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 58}}
-    - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 37}}
-    - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 66}}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-dgr, name: "Keltan"}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Beltpouch, leather"}
-    - {model: sohl-sohl-armorgear-vtunic}
-    - {model: sohl-sohl-armorgear-wleg}
-    - {model: sohl-sohl-armorgear-wcap}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-armorgear-qcoat, name: "Quilted Byrnie"}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 220}}
-    - {model: sohl-sohl-miscgear-gldcrwn}
+      name: "Halea"
+      system: {shortcode: halea, masteryLevelBase: 11}
+    - {model: sohl-sohl-mysticalability-alch, system: {masteryLevelBase: 27}}
+    - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 90}}
+    - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 38}}
+    - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 56}}
+    - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 61}}
+    - model: sohl-sohl-skill-mtlc
+      name: "Gold Gold & Silversmith 15 Silversmith (Metalcraft)"
+      system: {shortcode: mtlcmetalcraftgoldgoldsi, masteryLevelBase: 82}
+    - {model: sohl-sohl-containergear-bpchsmslk, name: "Beltpouch, silk"}
+    - {model: sohl-sohl-armorgear-vrobe}
+    - {model: sohl-sohl-armorgear-ltcap}
+    - {model: sohl-sohl-armorgear-vleg}
+    - {model: sohl-sohl-armorgear-ltshoe}
+    - {model: sohl-sohl-miscgear-pence, system: {quantity: 254}}
+    - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 3}}
   system:
     body:
       structure:
@@ -445,78 +443,78 @@ sohl:
 
 # Appearance {#appearance}
 
-**Apparent Age**: Middle aged
-**Culture**: Viking
+**Apparent Age**: Elderly
+**Culture**: Imperial
 **Social Class**: Freeman (guilded)
-**Height**: 6 ft
+**Height**: 5 ft 8 in
 **Frame**: Light
-**Weight**: 153 lb
-**Appearance**: Attractive
-**Hair Colour**: Dark blonde
+**Weight**: 138 lb
+**Appearance**: Plain
+**Hair Colour**: Grey
 **Eye Colour**: Hazel
-**Voice**: Unpleasant
-**Obvious Medical Traits**: Stutterer
-**Apparent Occupation**: Shipwright
-**Apparent Wealth**: Rich
-**Weapons**: Handaxe, Broadsword, Keltan
-**Companions**: Two pack mules
-**Other obvious features**: Moustache and beard
+**Voice**: Average
+**Obvious Medical Traits**: Constantly sneezing around dogs and cats
+**Apparent Occupation**: Jeweller
+**Apparent Wealth**: Wealthy
+**Companions**: Two well-armed bodyguards
+**Other obvious features**: Beard and moustache
 
 # Dossier {#dossier}
 
-**Title**: FFF 329-1 Shipwright
-**Birthday**: 28 Morgat 687
-**Appearance**: Age 32, height 6' 0", light frame, weight 153 lb, attractive appearance, fair complexion, dark blond hair, hazel eyes
-**Medical/Psyche**: Stutterer
+**Title**: FFF 313-1 Jeweller
+**Birthday**: 10 Larane 665
+**Appearance**: Age 54, height 5' 8", light frame, weight 138 lb, plain appearance, medium complexion, grey hair, hazel eyes
+**Medical/Psyche**: Allergy (dogs and cats)
 **Size**: 6
-**Armor**: Fine cloth tunic and leggings, wool cap, leather calf boots, very fine handaxe (WQ 15) and keltan. Add plate half-helm, quilted leather byrnie (APV 6, 6, 4, 6), broadsword and round shield if he has time to prepare.
+**Armor**: Fine cloth robe and leather hat trimmed with fur, fine cloth leggings and leather shoes
 **Other Equipment**: Belt pouch
-**Valuables**: £1 in gold, 220d in silver
+**Valuables**: £3 in raw gold, £2 in unmounted gems, 254d in silver coins, £5 in finished jewellery (gold, silver and gems)
 
 ## Biography
 
-Husraas is currently "between" positions. Born into a successful clan, he
-entered the family shipwright business at twelve. He showed tremendous natural
-talent and promise, developing swiftly over the next seven years. He had no
-problem graduating to journeyman. He travelled widely, collecting twelve
-recommendations in just two years, making him a master shipwright in his own
-right. Not wanting to return to Ivinia, he travelled to Orbaal where he accepted
-a position with Master Taareskeld in Geldeheim as a bonded master.
+Born in Paran, shortly after the Thardic League annexed it, Klinla is the
+bastard son of a senior official and a jeweller's daughter. Though he was the
+eldest grandchild of the jeweller, his bastard status made him unpopular even as
+a child. He was brought up in the family business, but always had to work twice
+as hard for half the recognition. He completed his apprenticeship and left Paran
+to become a journeyman. His departure was not mourned and his grandfather made
+his status clear "I have clothed you, fed you and given you a trade for the sake
+of my daughter. You are eighteen; I owe you nothing more. Never return, I
+declare our relationship concluded."
 
-A creative, inventive, innovative and artistic master, Husraas was soon at odds
-with his boss over the best way to complete several projects. Unfortunately,
-when Husraas gets excited or stressed, he has a very severe stutter. Master
-Taareskeld frequently used Husraas' speech impediment to mock him, belittle his
-ideas and imply that he was stupid. A brilliant shipwright, this infuriated
-Husraas. Finally, the two came to blows and had to be physically separated by
-the journeymen. Husraas packed up his belongings and left the next morning.
+Klinla has travelled extensively throughout Hârn and Lythia, including spending
+almost twenty years living in Azeryan. He earned the title master jeweller and
+has made a considerable fortune trading gold, silver and gems. His exquisitely
+crafted jewellery is in great demand among the wealthy and elite of Hârn.
+Perhaps because of the rejection by his family, a somewhat homely appearance and
+squinty eyes, Klinla compensates by being an exceptionally friendly man. He has
+a knack for being warm and comforting, quickly putting new acquaintances and
+customers at ease. He is well known as an honest and upstanding businessman. His
+word is his bond and he has many friends in high places as a result.
 
-Desperate to depart as quickly as possible, he refused to wait for the next ship
-and instead joined a merchant caravan heading south overland. Trained as a
-huscarl in his youth, Husraas signed on as a caravan guard in return for wages
-and free food. He has some vague ideas about perhaps heading south to Melderyn
-or east to Tharda, Kanday or Rethem. At this point he just wants to get as far
-away from Geldeheim as he can. No one in the caravan is aware he is actually a
-shipwright. He has two pack mules loaded with his personal belongings including
-letters of reference and his large collection of tools.
+Klinla travels continuously from city to city, with significant amounts of
+precious metals and gems. Because of this, he hires only the best and most
+reliable sellswords to provide security for his goods and act as his bodyguards.
+He pays top wages and rewards loyalty highly. His network of contacts includes
+wealthy guildsmen and nobility. He rarely stays in inns, as he has dozens of
+standing invitations to stay with his many satisfied customers.
 
 ## Adventure Hooks
 
-A Port for Kaldor. The PCs patron is planning to send them on an expedition to
-Tuleme Falls to assess its suitability as a seaport. The only shipwright in
-Tashal wants nothing to do with the project. The PCs need an expert who can
-evaluate its suitability as a port and a shipyard. Rumour has it there is an
-Ivinian shipwright staying at the Temple of Sarajin.
+Replacement Bodyguards. Klinla needs to replace or augment some of his
+bodyguards. If the PCs have a reputation for honesty and a letter of
+recommendation from someone he trusts, Klinla might consider hiring them. He
+will also have at least two additional sellswords of long employ and proven
+loyalty.
 
-Ship's Carpenter. Husraas has accepted the lowly position of ships carpenter on
-the PCs' ship or the one they are travelling on. They strike up a friendship. He
-is highly skilled and very unhappy. He is open to offers.
+Rich Prize. Rumour has it that Klinla is travelling with a particularly large
+amount of jewellery destined for an Earl in Kaldor. Barbarians killed some of
+his guards and his wagons are less guarded than usual. Klinla himself would
+fetch a handsome ransom.
 
-What is he doing? Over several months, the PCs encounter Husraas several times
-in different towns and cities. He has no visible means of support, but seems to
-have lots of money. He spends most of his time socializing with soldiers,
-drawing and making notes about castles, politics and conditions. He is very
-friendly, too friendly.
+Portable Wealth. The PCs have recently come into a large amount of money. It has
+proved awkward to transport and they are looking to convert it into jewellery.
+Klinla comes recommended as an honest dealer.
 
 ## Credits
 
@@ -535,15 +533,11 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   Intelligence, Scent from Smell); Perception is derived from Eyesight, Hearing
   and Smell, and Creativity, Empathy and Eloquence are solved from the HM3 skill
   bases of the skills SoHL shares.
-- Melee 71 is the mean of the HM3 weapon skills Axe 67, Handaxe (Axe) 94, Dagger
-  54, Keltan (Dagger) 68, Shield 63, Round (Shield) 86, Sword 59, Broadsword
-  (Sword) 78.
-- HM3 skills carried under the SoHL skill nearest to them: Rhetoric 48 as
-  Discourse; Woodcraft 66 as Woodworking.
-- HM3 skills with no SoHL counterpart, left off the sheet: Condition 84, Oratory
-  29, Unarmed 62, Foraging 57.
-- Gear carried under its HM3 name on the nearest catalogue item: Keltan as the
-  catalogue's Dagger; Beltpouch, leather as the catalogue's Belt pouch, leather,
-  sm; Quilted Byrnie as the catalogue's Quilted Coat.
+- HM3 skills carried under the SoHL skill nearest to them: Rhetoric 80 as
+  Discourse.
+- HM3 skills with no SoHL counterpart, left off the sheet: Condition 58, Oratory
+  32, Unarmed 62, Mining 30.
+- Gear carried under its HM3 name on the nearest catalogue item: Beltpouch, silk
+  as the catalogue's Belt pouch, silk, sm.
 - The body and movement are SoHL's Basic Folk; skills the HM3 actor does not
   state open at Basic Folk's initial mastery.

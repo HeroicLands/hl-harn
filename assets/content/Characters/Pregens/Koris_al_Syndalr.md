@@ -21,7 +21,7 @@ data:
     complexion: [scarred]
     extra_features: [a deep ragged scar across the left cheek]
   packFolder: characters
-  pack: characters
+  pack: actors-sohl
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 17}}

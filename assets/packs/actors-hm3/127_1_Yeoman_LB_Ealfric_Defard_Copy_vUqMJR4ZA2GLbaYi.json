@@ -1,7 +1,7 @@
 {
   "name": "127-1 Yeoman LB - Ealfric Defard (Copy)",
   "type": "character",
-  "img": "modules/harn-adventures/images/fff1271tok.png",
+  "img": "modules/hl-harn/images/fff1271tok.png",
   "items": [
     {
       "type": "skill",
@@ -3650,7 +3650,7 @@
     }
   },
   "system": {
-    "bioImage": "modules/harn-adventures/images/fff1271.jpg",
+    "bioImage": "modules/hl-harn/images/fff1271.jpg",
     "species": "Human",
     "fatigue": 0,
     "sunsign": "Tarael",
@@ -3759,7 +3759,7 @@
       "priority": 0
     },
     "texture": {
-      "src": "modules/harn-adventures/images/fff1271tok.png",
+      "src": "modules/hl-harn/images/fff1271tok.png",
       "scaleX": 1,
       "scaleY": 1,
       "tint": "#ffffff",

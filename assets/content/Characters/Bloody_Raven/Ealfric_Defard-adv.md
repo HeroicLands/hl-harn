@@ -1,70 +1,70 @@
 ---
-shortcode: klinaofvebelirky
-name: {full: "313-1 Jeweller - Klina of Vebelirky (Copy)"}
+shortcode: ealfricdefardadv
+name: {full: "127-1 Yeoman LB - Ealfric Defard (Copy)"}
 type: being
 subType: npc
 tags: [draft]
 data:
-  icon: image-fff3131tok
-  tokenIcon: image-fff3131tok
-  id: OSRYolUabOIcaMvr
+  icon: image-fff1271tok
+  tokenIcon: image-fff1271tok
+  id: vUqMJR4ZA2GLbaYi
   templatePriority: null
-  archetypes: [artisan]
+  archetypes: [skirmisher]
   gender: male
-  occupation: "Jeweller"
-  born: "665.130"
-  height: '5'' 8"'
-  weight: "138 lbs"
-  frame: light
+  occupation: "Yeoman Archer"
+  born: "687.228"
+  height: '5'' 9"'
+  weight: "157 lbs"
+  frame: medium
   appearance:
-    eye_color: hazel
-    hair_color: gray
+    eye_color: gray
+    hair_color: brown
     complexion: []
-    extra_features: [Beard, moustache]
+    extra_features: [scar on right forearm, Moustache]
   packFolder: bloodyraven
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 9}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 5}}
-    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 7}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 11}}
-    - {model: sohl-sohl-skill-archery, system: {initSkillMult: 1}}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 31}}
+    - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}
+    - {model: sohl-sohl-attribute-end, system: {scoreBase: 14}}
+    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 17}}
+    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 13}}
+    - {model: sohl-sohl-attribute-per, system: {scoreBase: 14}}
+    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 14}}
+    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 15}}
+    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 14}}
+    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 13}}
+    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 14}}
+    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 9}}
+    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 12}}
+    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 11}}
+    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 11}}
+    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 10}}
+    - {model: sohl-sohl-skill-archery, system: {masteryLevelBase: 92}}
+    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 69}}
     - {model: sohl-sohl-skill-chrm, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 53}}
+    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 79}}
     - {model: sohl-sohl-skill-cmd, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-cook, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-dnce, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-dscr, system: {masteryLevelBase: 80}}
+    - {model: sohl-sohl-skill-dscr, system: {masteryLevelBase: 41}}
     - {model: sohl-sohl-skill-draw, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-folklr, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-guil, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 82}}
+    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 73}}
     - {model: sohl-sohl-skill-shok, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 83}}
-    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 58}}
-    - {model: sohl-sohl-skill-melee, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 90}}
-    - {model: sohl-sohl-skill-pysn, system: {initSkillMult: 1}}
-    - {model: sohl-sohl-skill-ridg, system: {masteryLevelBase: 38}}
-    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 39}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-skill-srvl, system: {initSkillMult: 1}}
+    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 50}}
+    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 62}}
+    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 78}}
+    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 69}}
+    - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 33}}
+    - {model: sohl-sohl-skill-ridg, system: {masteryLevelBase: 66}}
+    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 33}}
+    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 51}}
+    - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 68}}
     - {model: sohl-sohl-skill-spirit, system: {initSkillMult: 3}}
     - {model: sohl-sohl-skill-swim, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-thtcs, system: {initSkillMult: 1}}
-    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 43}}
+    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 76}}
     - {model: sohl-sohl-skill-bflkbite, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-bflkgrab, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-bflkheadbutt, system: {initSkillMult: 2}}
@@ -76,37 +76,39 @@ sohl:
     - {model: sohl-sohl-mysticalability-sprt}
     - model: sohl-sohl-skill-lang
       name: "Language: Hârnic"
-      system: {shortcode: langharnic, masteryLevelBase: 75}
-    - model: sohl-sohl-skill-lang
-      name: "Language: High Azeryani"
-      system: {shortcode: langhighazeryani, masteryLevelBase: 62}
-    - model: sohl-sohl-skill-lang
-      name: "Language: Low Azeryani"
-      system: {shortcode: langlowazeryani, masteryLevelBase: 61}
-    - model: sohl-sohl-skill-script
-      name: "Script: Lakise"
-      system: {shortcode: scriptlakise, masteryLevelBase: 85}
-    - model: sohl-sohl-skill-script
-      name: "Script: Ayaran"
-      system: {shortcode: scriptayaran, masteryLevelBase: 70}
+      system: {shortcode: langharnic, masteryLevelBase: 72}
     - model: sohl-sohl-skill-ritual
-      name: "Halea"
-      system: {shortcode: halea, masteryLevelBase: 11}
-    - {model: sohl-sohl-mysticalability-alch, system: {masteryLevelBase: 27}}
-    - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 90}}
-    - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 38}}
-    - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 56}}
-    - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 61}}
-    - model: sohl-sohl-skill-mtlc
-      name: "Gold Gold & Silversmith 15 Silversmith (Metalcraft)"
-      system: {shortcode: mtlcmetalcraftgoldgoldsi, masteryLevelBase: 82}
-    - {model: sohl-sohl-containergear-bpchsmslk, name: "Beltpouch, silk"}
-    - {model: sohl-sohl-armorgear-vrobe}
-    - {model: sohl-sohl-armorgear-ltcap}
-    - {model: sohl-sohl-armorgear-vleg}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 254}}
-    - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 3}}
+      name: "Larani"
+      system: {shortcode: larani, masteryLevelBase: 12}
+    - {model: sohl-sohl-skill-agri, system: {masteryLevelBase: 60}}
+    - model: sohl-sohl-skill-agri
+      name: "Cowcraft (Agriculture)"
+      system: {shortcode: agriagriculturcowcraft, masteryLevelBase: 37}
+    - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 92}}
+    - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 40}}
+    - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 63}}
+    - model: sohl-sohl-skill-anmcft
+      name: "Horsecraft (Animalcraft)"
+      system: {shortcode: anmcftanimalcrafhorsecraft, masteryLevelBase: 44}
+    - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 63}}
+    - model: sohl-sohl-skill-wpnc
+      name: "Weaponcraft: Longbow"
+      system: {shortcode: wpnclongbow, masteryLevelBase: 86}
+    - {model: sohl-sohl-weapongear-rndsh}
+    - {model: sohl-sohl-weapongear-dgr}
+    - {model: sohl-sohl-weapongear-falcn}
+    - {model: sohl-sohl-weapongear-lbw50, name: "Longbow"}
+    - {model: sohl-sohl-armorgear-ltunic}
+    - {model: sohl-sohl-armorgear-lleg}
+    - {model: sohl-sohl-armorgear-qtnc, name: "Quilt Tunic"}
+    - {model: sohl-sohl-armorgear-ltcowl}
+    - {model: sohl-sohl-armorgear-ltcboot}
+    - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
+    - {model: sohl-sohl-armorgear-plhhelm}
+    - {model: sohl-sohl-projectilegear-arwstd, name: "Arrow", system: {quantity: 24}}
+    - {model: sohl-sohl-containergear-quiversmsh, name: "Quiver"}
+    - {model: sohl-sohl-containergear-beltpouchl3, name: "Beltpouch, leather"}
+    - {model: sohl-sohl-miscgear-pence, system: {quantity: 19}}
   system:
     body:
       structure:
@@ -443,78 +445,78 @@ sohl:
 
 # Appearance {#appearance}
 
-**Apparent Age**: Elderly
-**Culture**: Imperial
-**Social Class**: Freeman (guilded)
-**Height**: 5 ft 8 in
-**Frame**: Light
-**Weight**: 138 lb
-**Appearance**: Plain
-**Hair Colour**: Grey
-**Eye Colour**: Hazel
+**Apparent Age**: Middle aged
+**Culture**: Feudal
+**Social Class**: Freeman (unguilded)
+**Height**: 5 ft 9 in
+**Frame**: Medium
+**Weight**: 157 lb
+**Appearance**: Attractive
+**Hair Colour**: Brown
+**Eye Colour**: Grey
 **Voice**: Average
-**Obvious Medical Traits**: Constantly sneezing around dogs and cats
-**Apparent Occupation**: Jeweller
-**Apparent Wealth**: Wealthy
-**Companions**: Two well-armed bodyguards
-**Other obvious features**: Beard and moustache
+**Obvious Medical Traits**: Scar (right forearm)
+**Apparent Occupation**: Yeoman Archer
+**Apparent Wealth**: Some
+**Weapons**: Falchion, Dagger, Longbow
+**Armour**: Quilt byrnie, Ring cowl
+**Other obvious features**: Moustache
 
 # Dossier {#dossier}
 
-**Title**: FFF 313-1 Jeweller
-**Birthday**: 10 Larane 665
-**Appearance**: Age 54, height 5' 8", light frame, weight 138 lb, plain appearance, medium complexion, grey hair, hazel eyes
-**Medical/Psyche**: Allergy (dogs and cats)
+**Title**: FFF 127-1 Yeoman LB
+**Birthday**: 18 Halane 687
+**Appearance**: Age 32, height 5' 9", medium frame, weight 157 lb, attractive appearance, fair complexion, brown hair, grey eyes
+**Medical/Psyche**: Scar (right forearm)
 **Size**: 6
-**Armor**: Fine cloth robe and leather hat trimmed with fur, fine cloth leggings and leather shoes
+**Armor**: Cloth tunic and leggings, quilt tunic and cowl, leather calf boots and gauntlets, plate half-helm; round shield, longbow, quiver with 24 arrows, falchion and dagger
 **Other Equipment**: Belt pouch
-**Valuables**: £3 in raw gold, £2 in unmounted gems, 254d in silver coins, £5 in finished jewellery (gold, silver and gems)
+**Valuables**: 19d in silver
 
 ## Biography
 
-Born in Paran, shortly after the Thardic League annexed it, Klinla is the
-bastard son of a senior official and a jeweller's daughter. Though he was the
-eldest grandchild of the jeweller, his bastard status made him unpopular even as
-a child. He was brought up in the family business, but always had to work twice
-as hard for half the recognition. He completed his apprenticeship and left Paran
-to become a journeyman. His departure was not mourned and his grandfather made
-his status clear "I have clothed you, fed you and given you a trade for the sake
-of my daughter. You are eighteen; I owe you nothing more. Never return, I
-declare our relationship concluded."
+Ealfric was born into war. His parents were minor nobility, cousins of Ranald
+Milaka. His father held a single manor in the Kingdom of Gemala, in what is now
+southern Kanday. His mother was four months pregnant when King Puril invaded.
+Ealfric's father was killed and his mother fled into hiding, taking refuge with
+a sympathetic yeoman. She died giving birth to him. Ealfric was adopted into the
+yeoman's clan and raised as their son. When he turned 18, they told him of the
+circumstances of his birth. He chose to leave the only family he had ever know
+and seek his fortune in the world, something which has made him very unpopular
+with his adopted siblings.
 
-Klinla has travelled extensively throughout Hârn and Lythia, including spending
-almost twenty years living in Azeryan. He earned the title master jeweller and
-has made a considerable fortune trading gold, silver and gems. His exquisitely
-crafted jewellery is in great demand among the wealthy and elite of Hârn.
-Perhaps because of the rejection by his family, a somewhat homely appearance and
-squinty eyes, Klinla compensates by being an exceptionally friendly man. He has
-a knack for being warm and comforting, quickly putting new acquaintances and
-customers at ease. He is well known as an honest and upstanding businessman. His
-word is his bond and he has many friends in high places as a result.
+He is a master archer, a skill he learned from his adopted father. He is also a
+bowyer and fletcher of considerable ability. For several years, Ealfric earned a
+comfortable living teaching archery, winning competitions and making bows. This
+bored him and so he sought work in the north. There, he participated in several
+seasons of skirmishing with the Copper Hook in the service of the Earl of
+Selvos. He earned a formidable reputation as an archer and skirmisher. The
+Rethemi even offered a sizable bounty for him by name. Eventually he left the
+Earl's service and drifted east, taking work as a mercenary.
 
-Klinla travels continuously from city to city, with significant amounts of
-precious metals and gems. Because of this, he hires only the best and most
-reliable sellswords to provide security for his goods and act as his bodyguards.
-He pays top wages and rewards loyalty highly. His network of contacts includes
-wealthy guildsmen and nobility. He rarely stays in inns, as he has dozens of
-standing invitations to stay with his many satisfied customers.
+Ealfric is a passive soul, accepting things as they happen. He has a great sense
+of humour and a taste for bad puns. A mysterious aura surrounds him and he
+doesn't talk much about his past. Lately he has taken up the unusual practice of
+climbing trees and mountains. Ealfric claims he finds great peace in the trees
+or quiet mountainsides. He has also found gargun on occasion and earned
+considerable bounties for their heads.
 
 ## Adventure Hooks
 
-Replacement Bodyguards. Klinla needs to replace or augment some of his
-bodyguards. If the PCs have a reputation for honesty and a letter of
-recommendation from someone he trusts, Klinla might consider hiring them. He
-will also have at least two additional sellswords of long employ and proven
-loyalty.
+Bows and Arrows. Longbows are not a common weapon, but are popular with PCs.
+Ealfric has set up shop and is selling longbows for an outrageous price. They
+are the best in many leagues. Ealfric offers to trade them two new bows if they
+do a small errand for him.
 
-Rich Prize. Rumour has it that Klinla is travelling with a particularly large
-amount of jewellery destined for an Earl in Kaldor. Barbarians killed some of
-his guards and his wagons are less guarded than usual. Klinla himself would
-fetch a handsome ransom.
+Recruiting. Ealfric has decided to go into business as a mercenary captain. He
+is looking for other bowmen to join his company. He already has a contract to
+escort a caravan in the same direction the PCs are going anyway.
 
-Portable Wealth. The PCs have recently come into a large amount of money. It has
-proved awkward to transport and they are looking to convert it into jewellery.
-Klinla comes recommended as an honest dealer.
+Patents of Nobility. Ealfric's adopted father gave him a document when he left
+home. It is a baptismal record from an itinerant Laranian priest who was present
+during his birth. If he can find this man, he can testify as to who Ealfric's
+true mother was. Then Ealfric can petition the royal court in Dyrisa to have his
+rightful status restored. He will be very grateful to those who help him.
 
 ## Credits
 
@@ -533,11 +535,17 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   Intelligence, Scent from Smell); Perception is derived from Eyesight, Hearing
   and Smell, and Creativity, Empathy and Eloquence are solved from the HM3 skill
   bases of the skills SoHL shares.
-- HM3 skills carried under the SoHL skill nearest to them: Rhetoric 80 as
-  Discourse.
-- HM3 skills with no SoHL counterpart, left off the sheet: Condition 58, Oratory
-  32, Unarmed 62, Mining 30.
-- Gear carried under its HM3 name on the nearest catalogue item: Beltpouch, silk
-  as the catalogue's Belt pouch, silk, sm.
+- Melee 78 is the mean of the HM3 weapon skills Dagger 86, Shield 65, Round
+  (Shield) 90, Sword 63, Falchion (Sword) 86.
+- Archery 92 is the mean of the HM3 bow skills Bow 75, Longbow (Bow) 110.
+- HM3 skills carried under the SoHL skill nearest to them: Rhetoric 41 as
+  Discourse; Hidework 63 as Hideworking.
+- HM3 skills with no SoHL counterpart, left off the sheet: Condition 78, Oratory
+  36, Unarmed 67, Foraging 70, Weatherlore 53.
+- Gear carried under its HM3 name on the nearest catalogue item: Longbow as the
+  catalogue's Longbow 50; Quilt Tunic as the catalogue's Quilted Tunic; Leather
+  Gauntlets as the catalogue's Leather Mantle; Arrow (Longbow) as the
+  catalogue's Standard Arrow; Quiver as the catalogue's Quiver, sm (shoulder or
+  hip); Beltpouch, leather as the catalogue's Belt pouch, leather, sm.
 - The body and movement are SoHL's Basic Folk; skills the HM3 actor does not
   state open at Basic Folk's initial mastery.

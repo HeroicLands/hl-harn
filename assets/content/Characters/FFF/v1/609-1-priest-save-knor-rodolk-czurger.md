@@ -161,7 +161,7 @@ hm3:
     - {shortcode: navehconsecration, type: invocation}
     - name: "Exorcism V; Save K'nor: Light of Uhla"
       type: invocation
-      data: {icon: harnensemble-none-icon-naveh}
+      data: {icon: harn-none-icon-naveh}
       system: {diety: Naveh, circle: 2}
     - {shortcode: wisdomofthesheaalaecor, type: invocation}
     - {shortcode: altheaslamp, type: invocation}

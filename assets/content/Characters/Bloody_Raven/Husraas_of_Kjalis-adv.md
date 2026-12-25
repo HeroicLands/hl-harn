@@ -1,66 +1,70 @@
 ---
-shortcode: otto
-name: {full: "115-1 Mercenary MF - Otto (Copy)"}
+shortcode: husraasofkjalisadv
+name: {full: "329-1 Shipwright - Husraas of Kjalis (Copy)"}
 type: being
 subType: npc
 tags: [draft]
 data:
-  icon: image-fff1151tok
-  tokenIcon: image-fff1151tok
-  id: 9F4ncmD6D49nHziu
+  icon: image-fff3291tok
+  tokenIcon: image-fff3291tok
+  id: gJNJO3Tb6GoSJ4ym
   templatePriority: null
-  archetypes: [warrior]
+  archetypes: [artisan]
   gender: male
-  occupation: "Mercenary (MF)"
-  born: "694.57"
-  height: '5'' 9"'
-  weight: "165 lbs"
-  frame: medium
-  appearance: {eye_color: hazel, hair_color: brown, complexion: [], extra_features: []}
+  occupation: "Shipwright"
+  born: "687.358"
+  height: "6'"
+  weight: "153 lbs"
+  frame: light
+  appearance:
+    eye_color: hazel
+    hair_color: "dark_blonde"
+    complexion: []
+    extra_features: [Moustache, beard]
   packFolder: bloodyraven
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 17}}
+    - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}
+    - {model: sohl-sohl-attribute-end, system: {scoreBase: 15}}
     - {model: sohl-sohl-attribute-dex, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 10}}
+    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 11}}
+    - {model: sohl-sohl-attribute-per, system: {scoreBase: 9}}
+    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 8}}
+    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 13}}
     - {model: sohl-sohl-attribute-aur, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 9}}
-    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 6}}
-    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 10}}
-    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 7}}
-    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 9}}
+    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 15}}
+    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 15}}
+    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 15}}
+    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 9}}
+    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 11}}
+    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 10}}
+    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 8}}
     - {model: sohl-sohl-skill-archery, system: {initSkillMult: 1}}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 75}}
+    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 44}}
     - {model: sohl-sohl-skill-chrm, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 78}}
+    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 53}}
     - {model: sohl-sohl-skill-cmd, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-cook, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-dnce, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-dscr, system: {masteryLevelBase: 46}}
-    - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 32}}
-    - {model: sohl-sohl-skill-folklr, system: {masteryLevelBase: 37}}
+    - {model: sohl-sohl-skill-dscr, system: {masteryLevelBase: 48}}
+    - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 46}}
+    - {model: sohl-sohl-skill-folklr, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-guil, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 84}}
+    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 86}}
     - {model: sohl-sohl-skill-shok, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 43}}
-    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 64}}
-    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 78}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 102}}
-    - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 28}}
+    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 42}}
+    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 56}}
+    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 71}}
+    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 63}}
+    - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 29}}
     - {model: sohl-sohl-skill-ridg, system: {initSkillMult: 1}}
-    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 33}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 80}}
-    - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 70}}
+    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 36}}
+    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 45}}
+    - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 68}}
     - {model: sohl-sohl-skill-spirit, system: {initSkillMult: 3}}
     - {model: sohl-sohl-skill-swim, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-thtcs, system: {initSkillMult: 1}}
-    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 75}}
+    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 54}}
     - {model: sohl-sohl-skill-bflkbite, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-bflkgrab, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-bflkheadbutt, system: {initSkillMult: 2}}
@@ -70,48 +74,41 @@ sohl:
     - {model: sohl-sohl-skill-bflkpunch, system: {initSkillMult: 2}}
     - {model: sohl-sohl-skill-trip, system: {initSkillMult: 2}}
     - {model: sohl-sohl-mysticalability-sprt}
-    - {model: sohl-sohl-skill-acro, system: {masteryLevelBase: 66}}
-    - {model: sohl-sohl-skill-lgdm, system: {masteryLevelBase: 44}}
-    - model: sohl-sohl-skill-spirit
-      name: "Mental Conflict"
-      system: {shortcode: psimentalconflict, masteryLevelBase: 47}
+    - model: sohl-sohl-skill-lang
+      name: "Language: Ivinian"
+      system: {shortcode: langivinian, masteryLevelBase: 73}
+    - model: sohl-sohl-skill-lang
+      name: "Language: Orbaalese"
+      system: {shortcode: langorbaalese, masteryLevelBase: 73}
     - model: sohl-sohl-skill-lang
       name: "Language: Hârnic"
-      system: {shortcode: langharnic, masteryLevelBase: 81}
-    - model: sohl-sohl-skill-lang
-      name: "Language: Besha"
-      system: {shortcode: langbesha, masteryLevelBase: 81}
-    - model: sohl-sohl-skill-script
-      name: "Script: Lakise"
-      system: {shortcode: scriptlakise, masteryLevelBase: 83}
-    - model: sohl-sohl-skill-script
-      name: "Script: Neramic"
-      system: {shortcode: scriptneramic, masteryLevelBase: 83}
+      system: {shortcode: langharnic, masteryLevelBase: 44}
+    - {model: sohl-sohl-skill-runic, name: "Script: Runic", system: {masteryLevelBase: 83}}
     - model: sohl-sohl-skill-ritual
-      name: "Naveh"
-      system: {shortcode: naveh, masteryLevelBase: 45}
-    - {model: sohl-sohl-skill-embl, system: {masteryLevelBase: 34}}
-    - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 27}}
-    - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 30}}
-    - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 58}}
-    - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 31}}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Coin purse, leather"}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-taburi}
-    - {model: sohl-sohl-weapongear-spr}
+      name: "Sarajin"
+      system: {shortcode: sarajin, masteryLevelBase: 13}
+    - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 29}}
+    - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 32}}
+    - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 46}}
+    - {model: sohl-sohl-skill-pilt, system: {masteryLevelBase: 34}}
+    - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 66}}
+    - {model: sohl-sohl-skill-shpw, system: {masteryLevelBase: 99}}
+    - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 58}}
+    - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 37}}
+    - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 66}}
     - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-armorgear-ltunic}
-    - {model: sohl-sohl-armorgear-lleg}
-    - {model: sohl-sohl-armorgear-ltkboot}
-    - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
-    - {model: sohl-sohl-armorgear-kvamb}
-    - {model: sohl-sohl-armorgear-kcou, name: "Coudes, kurbul"}
-    - {model: sohl-sohl-armorgear-kknee}
+    - {model: sohl-sohl-weapongear-dgr, name: "Keltan"}
+    - {model: sohl-sohl-weapongear-brdswd}
+    - {model: sohl-sohl-weapongear-haxe}
+    - {model: sohl-sohl-containergear-beltpouchl3, name: "Beltpouch, leather"}
+    - {model: sohl-sohl-armorgear-vtunic}
+    - {model: sohl-sohl-armorgear-wleg}
+    - {model: sohl-sohl-armorgear-wcap}
+    - {model: sohl-sohl-armorgear-ltcboot}
     - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-armorgear-mbyr}
-    - {model: sohl-sohl-containergear-vialglassm, name: "Vial, glass", system: {quantity: 2}}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 92}}
+    - {model: sohl-sohl-armorgear-qcoat, name: "Quilted Byrnie"}
+    - {model: sohl-sohl-miscgear-pence, system: {quantity: 220}}
+    - {model: sohl-sohl-miscgear-gldcrwn}
   system:
     body:
       structure:
@@ -448,81 +445,78 @@ sohl:
 
 # Appearance {#appearance}
 
-**Apparent Age**: Adult
-**Culture**: Imperial
-**Social Class**: Freeman (unguilded)
-**Height**: 5 ft 9 in
-**Frame**: Medium
-**Weight**: 165 lb
-**Appearance**: Average
-**Hair Colour**: Brown
+**Apparent Age**: Middle aged
+**Culture**: Viking
+**Social Class**: Freeman (guilded)
+**Height**: 6 ft
+**Frame**: Light
+**Weight**: 153 lb
+**Appearance**: Attractive
+**Hair Colour**: Dark blonde
 **Eye Colour**: Hazel
-**Voice**: Average
-**Obvious Medical Traits**: Left handed
-**Apparent Occupation**: Mercenary
-**Apparent Wealth**: Moderate
-**Weapons**: Spear, short sword, and dagger
-**Armour**: Plate half-helm, mail byrnie, round shield
+**Voice**: Unpleasant
+**Obvious Medical Traits**: Stutterer
+**Apparent Occupation**: Shipwright
+**Apparent Wealth**: Rich
+**Weapons**: Handaxe, Broadsword, Keltan
+**Companions**: Two pack mules
+**Other obvious features**: Moustache and beard
 
 # Dossier {#dossier}
 
-**Title**: FFF 115-1 Mercenary MF
-**Birthday**: 27 Peonu 694
-**Appearance**: Age 25, height 5' 9", medium frame, weight 165 lb, average appearance, medium complexion, brown hair, hazel eyes
-**Medical/Psyche**: Left-handed
+**Title**: FFF 329-1 Shipwright
+**Birthday**: 28 Morgat 687
+**Appearance**: Age 32, height 6' 0", light frame, weight 153 lb, attractive appearance, fair complexion, dark blond hair, hazel eyes
+**Medical/Psyche**: Stutterer
 **Size**: 6
-**Armor**: Cloth tunic and leggings; leather knee boots and gauntlets; kurbul vambraces, coudes and kneecops; plate half helm; mail byrnie; round shield, short sword, spear, dagger, two taburi. May be encountered with reduced and/or no armour, armed with Taburi, dagger, and/or short sword
-**Other Equipment**: Two vials of Gethepa poison, belt pouch
-**Valuables**: 92d in silver in a money pouch
+**Armor**: Fine cloth tunic and leggings, wool cap, leather calf boots, very fine handaxe (WQ 15) and keltan. Add plate half-helm, quilted leather byrnie (APV 6, 6, 4, 6), broadsword and round shield if he has time to prepare.
+**Other Equipment**: Belt pouch
+**Valuables**: £1 in gold, 220d in silver
 
 ## Biography
 
-Otto is a product of the seedier aspects of the Thardic Republic. His parents
-were both Lia-Kavair and lay worshippers of Naveh in Shiran. Otto was trained as
-an assassin by the Naveh and made three kills at the order of the temple. If
-circumstances had been different, Otto may have been inducted into the
-priesthood, but he refused kill the victim of his fourth assignment. As a test
-of Otto's dedication to Naveh the temple had named his sister as his fourth
-victim, he refused. Otto was sentenced to the Herth-Akan and survived, killing
-all seven of his pursuers. After this, he chose to leave Tharda, but still waits
-for the day the temple decides to send others to kill him. Otto still possesses
-two vials of Gethepa poison.
+Husraas is currently "between" positions. Born into a successful clan, he
+entered the family shipwright business at twelve. He showed tremendous natural
+talent and promise, developing swiftly over the next seven years. He had no
+problem graduating to journeyman. He travelled widely, collecting twelve
+recommendations in just two years, making him a master shipwright in his own
+right. Not wanting to return to Ivinia, he travelled to Orbaal where he accepted
+a position with Master Taareskeld in Geldeheim as a bonded master.
 
-Since leaving Tharda, Otto has made his way as a mercenary, spending three years
-with a company in Rethem before moving on. He can be encountered almost anywhere
-in Hârn, but prefers to stay away from Tharda, especially Shiran. Since leaving
-the mercenary company, Otto has predominantly worked as a bodyguard to wealthy
-merchants.
+A creative, inventive, innovative and artistic master, Husraas was soon at odds
+with his boss over the best way to complete several projects. Unfortunately,
+when Husraas gets excited or stressed, he has a very severe stutter. Master
+Taareskeld frequently used Husraas' speech impediment to mock him, belittle his
+ideas and imply that he was stupid. A brilliant shipwright, this infuriated
+Husraas. Finally, the two came to blows and had to be physically separated by
+the journeymen. Husraas packed up his belongings and left the next morning.
 
-He still enjoys "the Hunt" as he calls it, and if circumstances allow, will
-practice his stealth and stalking – only on one of these occasions has he
-actually taken the life of his target. Otto is considering his next move, with a
-goal of joining the ranks of the wealthy.
+Desperate to depart as quickly as possible, he refused to wait for the next ship
+and instead joined a merchant caravan heading south overland. Trained as a
+huscarl in his youth, Husraas signed on as a caravan guard in return for wages
+and free food. He has some vague ideas about perhaps heading south to Melderyn
+or east to Tharda, Kanday or Rethem. At this point he just wants to get as far
+away from Geldeheim as he can. No one in the caravan is aware he is actually a
+shipwright. He has two pack mules loaded with his personal belongings including
+letters of reference and his large collection of tools.
 
 ## Adventure Hooks
 
-Stalked: For whatever reason, Otto has chosen to practice "the Hunt" on one of
-the PCs. He will leave evidence that they could have been killed, but were left
-alive.
+A Port for Kaldor. The PCs patron is planning to send them on an expedition to
+Tuleme Falls to assess its suitability as a seaport. The only shipwright in
+Tashal wants nothing to do with the project. The PCs need an expert who can
+evaluate its suitability as a port and a shipyard. Rumour has it there is an
+Ivinian shipwright staying at the Temple of Sarajin.
 
-Bodyguard: Otto is working as a bodyguard for a wealthy mercantyler the PCs have
-dealings with.
+Ship's Carpenter. Husraas has accepted the lowly position of ships carpenter on
+the PCs' ship or the one they are travelling on. They strike up a friendship. He
+is highly skilled and very unhappy. He is open to offers.
 
-Investigation: In a major city, PCs are hired to investigate sightings of
-someone creeping around at night. Or, the PCs encounter Otto while they
-themselves are creeping around at night.
-
-The Grand Plan: Disguising his identity, Otto hires the PCs to break into the
-residence of his employer. This is a distraction so that Otto can remove
-valuables for himself, and kill his employer, blaming it on the PCs. He will
-then take over the business himself.
-
-Assassin: Someone has discovered Otto's talents and made him a very lucrative
-offer. Either one of the PCs can be the target, or someone that they work for or
-are otherwise associated with.
-
-Blackmail: Otto has been using blackmail against a wealthy noble, or merchant.
-PCs are hired to put a stop to the blackmailer, and recover the payments.
+What is he doing? Over several months, the PCs encounter Husraas several times
+in different towns and cities. He has no visible means of support, but seems to
+have lots of money. He spends most of his time socializing with soldiers,
+drawing and making notes about castles, politics and conditions. He is very
+friendly, too friendly.
 
 ## Credits
 
@@ -541,20 +535,15 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   Intelligence, Scent from Smell); Perception is derived from Eyesight, Hearing
   and Smell, and Creativity, Empathy and Eloquence are solved from the HM3 skill
   bases of the skills SoHL shares.
-- Mental Conflict (HM3 psionic, ML 47) is carried as a copy of the Spirit skill
-  at that mastery; SoHL has no psionic talents.
-- Melee 78 is the mean of the HM3 weapon skills Club 90, Dagger 84, Taburi
-  (Dagger) 84, Shield 59, Round (Shield) 78, Spear 91, Sword 60, Shortsword
-  (Sword) 80.
-- HM3 skills carried under the SoHL skill nearest to them: Rhetoric 46 as
-  Discourse.
-- HM3 skills with no SoHL counterpart, left off the sheet: Condition 82, Oratory
-  55, Unarmed 84, Foraging 78.
-- Gear carried under its HM3 name on the nearest catalogue item: Coin purse,
-  leather as the catalogue's Belt pouch, leather, sm; Leather Gauntlets as the
-  catalogue's Leather Mantle; Coudes, kurbul as the catalogue's Kûrbúl Coudes;
-  Vial, glass as the catalogue's Vial, glass, medium.
-- HM3 gear with no SoHL counterpart, left off the sheet: Taburi (thrown), Spear
-  (thrown).
+- Melee 71 is the mean of the HM3 weapon skills Axe 67, Handaxe (Axe) 94, Dagger
+  54, Keltan (Dagger) 68, Shield 63, Round (Shield) 86, Sword 59, Broadsword
+  (Sword) 78.
+- HM3 skills carried under the SoHL skill nearest to them: Rhetoric 48 as
+  Discourse; Woodcraft 66 as Woodworking.
+- HM3 skills with no SoHL counterpart, left off the sheet: Condition 84, Oratory
+  29, Unarmed 62, Foraging 57.
+- Gear carried under its HM3 name on the nearest catalogue item: Keltan as the
+  catalogue's Dagger; Beltpouch, leather as the catalogue's Belt pouch, leather,
+  sm; Quilted Byrnie as the catalogue's Quilted Coat.
 - The body and movement are SoHL's Basic Folk; skills the HM3 actor does not
   state open at Basic Folk's initial mastery.

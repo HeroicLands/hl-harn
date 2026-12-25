@@ -17551,7 +17551,7 @@
           "name": "Abbey Compound",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-erone/scenes/Erone_Abbey.webp",
+            "src": "modules/hl-harn/assets/hm-loc-erone/scenes/Erone_Abbey.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -20586,7 +20586,7 @@
           "name": "Erone Area",
           "background": {
             "color": "#a4bc52",
-            "src": "modules/harn-adventures/assets/hm-loc-erone/scenes/erone-area.webp",
+            "src": "modules/hl-harn/assets/hm-loc-erone/scenes/erone-area.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },

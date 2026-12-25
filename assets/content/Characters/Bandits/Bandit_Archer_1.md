@@ -21,7 +21,7 @@ data:
     complexion: [clear]
     extra_features: []
   packFolder: characters
-  pack: characters
+  pack: actors-sohl
   occupation: Bandit Archer
 sohl:
   items:

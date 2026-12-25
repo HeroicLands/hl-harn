@@ -21,7 +21,7 @@ data:
     complexion: [clear]
     extra_features: [a scar on the right side of the face]
   packFolder: characters
-  pack: characters
+  pack: actors-sohl
   occupation: Bandit Archer
 sohl:
   items:

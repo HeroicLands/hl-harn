@@ -3926,7 +3926,7 @@
           "name": "Loran's House",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/scenes/lorans-house.webp",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/scenes/lorans-house.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -4209,7 +4209,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/a71e1fec_A1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/a71e1fec_A1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4249,7 +4249,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/ec70dddf_B1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/ec70dddf_B1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4289,7 +4289,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/afe34607_C.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/afe34607_C.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4329,7 +4329,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/f2077640_D.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/f2077640_D.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4369,7 +4369,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/796593d_E.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/796593d_E.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4409,7 +4409,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/207d3476_F.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/207d3476_F.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4449,7 +4449,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/29bf5f81_A.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/29bf5f81_A.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6336,7 +6336,7 @@
           "name": "Ominstru Manor Ground",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/scenes/ominstru-manor-ground.webp",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/scenes/ominstru-manor-ground.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -6771,7 +6771,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/836c5cb9_A2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/836c5cb9_A2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6811,7 +6811,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/ad2c10e2_B2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/ad2c10e2_B2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6851,7 +6851,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/75c1b1ad_B3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/75c1b1ad_B3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8413,7 +8413,7 @@
           "name": "Ominstru Manor Second",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/scenes/ominstru-manor-second.webp",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/scenes/ominstru-manor-second.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -8505,7 +8505,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/91f7bef1_1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/91f7bef1_1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8545,7 +8545,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/7aef8d5a_2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/7aef8d5a_2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8585,7 +8585,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/b9a898f7_3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/b9a898f7_3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8625,7 +8625,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/85388270_4.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/85388270_4.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8665,7 +8665,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/f17e18ad_5.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/f17e18ad_5.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8705,7 +8705,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/fc9e30e6_6.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/fc9e30e6_6.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8745,7 +8745,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/405ef74b_6a.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/405ef74b_6a.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8785,7 +8785,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/b30edda3_7.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/b30edda3_7.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8825,7 +8825,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/d1741b8c_8.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/d1741b8c_8.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8865,7 +8865,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/60cd6d9_9.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/60cd6d9_9.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8905,7 +8905,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/62e5ec17_10.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/62e5ec17_10.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8945,7 +8945,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/6d608a3c_11.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/6d608a3c_11.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8985,7 +8985,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/902f0409_12.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/902f0409_12.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -9025,7 +9025,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/a4c0cd76_13.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/a4c0cd76_13.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -9065,7 +9065,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/a29abe1b_14.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/a29abe1b_14.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -9105,7 +9105,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/f7a89e40_15.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/f7a89e40_15.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -9145,7 +9145,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/cc88b9bd_16.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/cc88b9bd_16.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -9185,7 +9185,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/a05d517a_17.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/a05d517a_17.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -9225,7 +9225,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/a26a4aaf_18.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/a26a4aaf_18.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -9265,7 +9265,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/f6b10974_19.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/f6b10974_19.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -9305,7 +9305,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/6f92adc4_20.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/6f92adc4_20.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -9345,7 +9345,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/6476a12f_21.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/6476a12f_21.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -9385,7 +9385,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/1e923eb2_22.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/1e923eb2_22.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -9425,7 +9425,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/8bd9f23d_23.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/8bd9f23d_23.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -9465,7 +9465,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/journal-icon-numbers/c6e408a8_24.svg",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/journal-icon-numbers/c6e408a8_24.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -9677,7 +9677,7 @@
           "name": "Ominstru Village",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-ominstru/scenes/ominstru-village.webp",
+            "src": "modules/hl-harn/assets/hm-loc-ominstru/scenes/ominstru-village.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },

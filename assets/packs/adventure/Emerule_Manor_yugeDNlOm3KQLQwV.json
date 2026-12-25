@@ -1949,7 +1949,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/91f7bef1_1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/91f7bef1_1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -1989,7 +1989,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/7aef8d5a_2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/7aef8d5a_2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -2029,7 +2029,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/b9a898f7_3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/b9a898f7_3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -2069,7 +2069,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/85388270_4.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/85388270_4.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -2109,7 +2109,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/f17e18ad_5.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/f17e18ad_5.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -2149,7 +2149,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/fc9e30e6_6.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/fc9e30e6_6.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -2189,7 +2189,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/b30edda3_7.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/b30edda3_7.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -2229,7 +2229,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/d1741b8c_8.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/d1741b8c_8.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -2269,7 +2269,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/60cd6d9_9.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/60cd6d9_9.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -2309,7 +2309,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/62e5ec17_10.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/62e5ec17_10.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -2349,7 +2349,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/6d608a3c_11.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/6d608a3c_11.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -2389,7 +2389,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/902f0409_12.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/902f0409_12.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -2429,7 +2429,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/a4c0cd76_13.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/a4c0cd76_13.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -2469,7 +2469,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/a29abe1b_14.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/a29abe1b_14.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -2580,7 +2580,7 @@
           "name": "Emerule Village",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/scenes/emerule-village.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/scenes/emerule-village.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -2977,7 +2977,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/29bf5f81_A.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/29bf5f81_A.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -3017,7 +3017,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/add9baaa_B.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/add9baaa_B.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -3057,7 +3057,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/afe34607_C.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/afe34607_C.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -3097,7 +3097,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/e6a5b0d5_D1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/e6a5b0d5_D1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -3137,7 +3137,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/cfbff818_E1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/cfbff818_E1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -3177,7 +3177,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/207d3476_F.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/207d3476_F.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -3217,7 +3217,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/9d60568e_G1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/9d60568e_G1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -3257,7 +3257,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/917072cb_G2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/917072cb_G2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -3299,7 +3299,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Draft_Horse_Large_Beast_02.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Draft_Horse_Large_Beast_02.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3337,7 +3337,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Draft_Horse_Large_Beast_06.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Draft_Horse_Large_Beast_06.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3375,7 +3375,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Draft_Horse_Large_Beast_13.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Draft_Horse_Large_Beast_13.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3413,7 +3413,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Draft_Horse_Large_Beast_10.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Draft_Horse_Large_Beast_10.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3451,7 +3451,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Draft_Horse_Large_Beast_16.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Draft_Horse_Large_Beast_16.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3489,7 +3489,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Cow_Large_Beast_07.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Cow_Large_Beast_07.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3527,7 +3527,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Cow_Large_Beast_08.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Cow_Large_Beast_08.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3565,7 +3565,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Cow_Large_Beast_04.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Cow_Large_Beast_04.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3603,7 +3603,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Cow_Large_Beast_05.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Cow_Large_Beast_05.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3641,7 +3641,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Pig_Medium_Beast_Beast_03.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Pig_Medium_Beast_Beast_03.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3679,7 +3679,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Pig_Medium_Beast_Beast_02.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Pig_Medium_Beast_Beast_02.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3717,7 +3717,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Pig_Medium_Beast_Beast_04.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Pig_Medium_Beast_Beast_04.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3755,7 +3755,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Pig_Medium_Beast_Beast_01.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Pig_Medium_Beast_Beast_01.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3793,7 +3793,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Pig_Medium_Beast_Beast_02.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Pig_Medium_Beast_Beast_02.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3831,7 +3831,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Hawk_Perched_Tiny_Beast_01.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Hawk_Perched_Tiny_Beast_01.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3869,7 +3869,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Hawk_Perched_Tiny_Beast_02.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Hawk_Perched_Tiny_Beast_02.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3907,7 +3907,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Hawk_Perched_Tiny_Beast_03.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Hawk_Perched_Tiny_Beast_03.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3945,7 +3945,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Jackal_Small_Beast_02.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Jackal_Small_Beast_02.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -3983,7 +3983,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Jackal_Small_Beast_03.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Jackal_Small_Beast_03.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -4021,7 +4021,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/animals/Jackal_Small_Beast_05.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/animals/Jackal_Small_Beast_05.webp",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -4059,7 +4059,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -4097,7 +4097,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -4135,7 +4135,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -7544,7 +7544,7 @@
           "name": "Emerule Manor Ground",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/scenes/emerule-manor-ground.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/scenes/emerule-manor-ground.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -7941,7 +7941,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/8f113098_D2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/8f113098_D2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -7981,7 +7981,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/86929224_G3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/86929224_G3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8021,7 +8021,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/4c9ebb9_G4.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/4c9ebb9_G4.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -8063,7 +8063,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/images/arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/images/arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -9797,7 +9797,7 @@
           "name": "Emerule Manor Second",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/scenes/emerule-manor-second.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/scenes/emerule-manor-second.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -9928,7 +9928,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/journal-icon-numbers/3dec31f7_D3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/journal-icon-numbers/3dec31f7_D3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10565,7 +10565,7 @@
           "name": "Emerule Manor Upper Tower and Lookout",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-emerule/scenes/emerule-manor-upper-tower-and-lookout.webp",
+            "src": "modules/hl-harn/assets/hm-loc-emerule/scenes/emerule-manor-upper-tower-and-lookout.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },

@@ -21,7 +21,7 @@ data:
     complexion: [clear]
     extra_features: [a tattoo of a serpent on the back]
   packFolder: characters
-  pack: characters
+  pack: actors-sohl
   occupation: Bandit Leader
 sohl:
   items:

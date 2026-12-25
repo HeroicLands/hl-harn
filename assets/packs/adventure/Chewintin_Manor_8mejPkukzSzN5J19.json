@@ -1146,7 +1146,7 @@
       "pages": [
         {
           "name": "Chewintin Manor Image",
-          "src": "modules/harn-adventures/assets/hm-loc-chewintin/images/sir-krisagon.png",
+          "src": "modules/hl-harn/assets/hm-loc-chewintin/images/sir-krisagon.png",
           "type": "image",
           "image": {
             "caption": "Chewintin Manor"
@@ -1184,14 +1184,14 @@
         },
         {
           "name": "Chewintin Manor",
-          "src": "modules/harn-adventures/assets/hm-loc-chewintin/images/sir-krisagon.png",
+          "src": "modules/hl-harn/assets/hm-loc-chewintin/images/sir-krisagon.png",
           "type": "text",
           "image": {
             "caption": "Chewintin Manor"
           },
           "_id": "Olsoqn6E7pLVZiIZ",
           "text": {
-            "content": "<p>Completed in 676 TR, the manor is often referred to as the Naked Tower since it lacks a wall or any other defenses. Built on a granite outcropping sticking into the Kald River the tower is four stories high, topped with battlements. The tower was constructed by the Earl of Balim’s master mason and the fine craftsmanship is obvious, with large cut stone blocks forming the first six feet of the foundation and tightly fitted random rubble construction above. The corners and openings are also carefully finished with cut stonework. The tower has a spiral staircase in the northwest corner.</p>\n<h2>The Household</h2>\n<p><img style=\"float:left;margin-right:8px\" src=\"modules/harn-adventures/assets/hm-loc-chewintin/images/sir-krisagon.png\" width=\"276\" height=\"304\"></p>\n<p>Sir Krisagon Lartyne has been in Chewintin for just over six months. A former mercenary, most of his initial energy has been spent in repairing the tower, improving its defenses and laying in supplies for the winter. Little effort has been directed towards establishing a proper noble household.</p>\n<h2>The Family</h2>\n<p>The only family member Sir Krisagon has is his brother, Sir Draco. Both of his parents lived in Kiban and died several years ago. The Lord has supported his brother his whole life, providing arms and armour and arranging for his training in the Earl of Balim’s court. Sir Draco does not have an official position in the household, rather he acts as his elder brother’s unofficial advisor.</p>\n<h2>Retainers and Servants</h2>\n<p>The most important of Sir Krisagon’s retainers is Bors, his sergeant. Bors has been with the Lord for almost twenty years. In the absence of a squire, Bors sometimes acts as a body servant and aide to the Lord. He is officially in charge of Sir Krisagon’s troop of men-at-arms and enforces discipline, though he sometimes acts as chamberlain. A rough man, he wears a chain mail byrnie and heavy bear skin cloak and wields a war club and buckler with devastating effect. He is also a respectable field physician.</p>\n<p><img style=\"float:right;margin-left:8px\" src=\"modules/harn-adventures/assets/hm-loc-chewintin/images/rainault-man-at-arms.png\" width=\"214\" height=\"385\"></p>\n<p>Bors is assisted by two corporals, Rainault and Tibald, both mounted men-at-arms. Like Bors, they have been with Sir Krisagon for over 15 years and are unquestioningly loyal. They have taken on the role of huntsmen, helping to feed the household. The Bailiff intends to keep Bors, Rainault and Tibald on to assist with patrolling the manor after the rest of the mercenaries become farmers.</p>\n<p>The remaining five medium foot and five shortbow men are soldiers from Krisagon’s former mercenary troop. These ten men are in their forties and plan to retire. Sir Krisagon has promised them 25 acres each. These men have served between 8-12 years with the Lord and were chosen for their farming experience, loyalty and toughness. They will make loyal subjects.</p>\n<p>The cook and domestics were hired from the villages, but the falconer came with the troop. The falconer is a dwarf (not to be confused with Khuzan) and the object of some contempt among the mercenaries and fascination among the villagers. The Lord also has several large, vicious wolfhounds, which he uses for hunting. They are tended by one of the soldiers and usually sleep in the Lord’s solar. The soldiers are also responsible for tending to the knights’ warhorses, cleaning out the kitchen daily and checking on the palfreys and packhorses in Forst’s barn.</p>\n<p>Also present in the tower is a young Kath boy. Left behind in the confusion of the last Kath raid, he was captured by the falconer who keeps him on a leash. The dwarf suspects he is the son of the Kath chieftain, Cadal, because he found a gold necklace that the boy had tried to hide before being captured.</p>\n<h2>Seeds of Discontent</h2>\n<p>All is not well in Chewintin. The treat of rebellion seethes just below the surface, both in the tower and in the village. At least six people would like to see Sir Krisagon fail as Bailiff.</p>\n<p><img style=\"float:left;margin-right:8px\" src=\"modules/harn-adventures/assets/hm-loc-chewintin/images/skull-in-helm.png\" width=\"347\" height=\"223\"></p>\n<p>Sir Draco resents his older brother. His whole life he has lived in the shadow of Sir Krisagon, depending on him for everything. Growing up in the Earl’s court he was forever being referred to as “the little brother.” If anything, Draco craves his own manor more than his brother does. An amoral opportunist, his loyalty to his brother lasts only so long as it suits his purpose.</p>\n<p>Volc is the falconer and a dwarf. Only four feet tall, with a heavy frame, he has been the butt of jokes his whole life. He and Sir Draco hate each other, but he must suffer Draco’s insults, such as the title “Sir Flea,” in silence. He captured the young Kath boy and hopes to use him to gain power and position. He will betray the Lartyne brothers at the first opportunity.</p>\n<p>Odins is the Village Elder and Reeve. He knows that this Bailiff is not like those before him. Sir Krisagon has come to stay and intends to take over the running of the manor. This threatens the Reeve’s power and position. Odins is also the unofficial priest for the worship of the “Stone and the Tree.” He does not trust anyone who does not share his worship.</p>\n<p>Maruk is Odins son and betrothed of Bronwyn. He and Bronwyn are to be married this summer, but since the new Lord arrived, he has begun to pay a great deal of attention to her. She says there is nothing between her and the Lord, but Maruk is jealous and openly talks rebellion.</p>\n<p><img style=\"float:left;margin-right:8px\" src=\"modules/harn-adventures/assets/hm-loc-chewintin/images/cadal-kath-leader.png\" width=\"314\" height=\"512\"></p>\n<p>Cadal is the chieftain of one of the larger local Kath bands. He is quite influential and convinced three other bands to join him on this latest raid on Chewintin. During the raid, his son was lost. He fears him dead, but if he discovered that he was alive, he would surely attack the manor to get him back.</p>\n<p>Arden is the senior village yeoman. For generations, his Clan has protected the village and become a pale reflection of a warrior elite. The arrival of Sir Krisagon, a real warrior, and his plan to grant land to his mercenaries will severely undermine his position. Arden will likely support Odins plans to get rid of this Bailiff before this can come to pass.</p>",
+            "content": "<p>Completed in 676 TR, the manor is often referred to as the Naked Tower since it lacks a wall or any other defenses. Built on a granite outcropping sticking into the Kald River the tower is four stories high, topped with battlements. The tower was constructed by the Earl of Balim’s master mason and the fine craftsmanship is obvious, with large cut stone blocks forming the first six feet of the foundation and tightly fitted random rubble construction above. The corners and openings are also carefully finished with cut stonework. The tower has a spiral staircase in the northwest corner.</p>\n<h2>The Household</h2>\n<p><img style=\"float:left;margin-right:8px\" src=\"modules/hl-harn/assets/hm-loc-chewintin/images/sir-krisagon.png\" width=\"276\" height=\"304\"></p>\n<p>Sir Krisagon Lartyne has been in Chewintin for just over six months. A former mercenary, most of his initial energy has been spent in repairing the tower, improving its defenses and laying in supplies for the winter. Little effort has been directed towards establishing a proper noble household.</p>\n<h2>The Family</h2>\n<p>The only family member Sir Krisagon has is his brother, Sir Draco. Both of his parents lived in Kiban and died several years ago. The Lord has supported his brother his whole life, providing arms and armour and arranging for his training in the Earl of Balim’s court. Sir Draco does not have an official position in the household, rather he acts as his elder brother’s unofficial advisor.</p>\n<h2>Retainers and Servants</h2>\n<p>The most important of Sir Krisagon’s retainers is Bors, his sergeant. Bors has been with the Lord for almost twenty years. In the absence of a squire, Bors sometimes acts as a body servant and aide to the Lord. He is officially in charge of Sir Krisagon’s troop of men-at-arms and enforces discipline, though he sometimes acts as chamberlain. A rough man, he wears a chain mail byrnie and heavy bear skin cloak and wields a war club and buckler with devastating effect. He is also a respectable field physician.</p>\n<p><img style=\"float:right;margin-left:8px\" src=\"modules/hl-harn/assets/hm-loc-chewintin/images/rainault-man-at-arms.png\" width=\"214\" height=\"385\"></p>\n<p>Bors is assisted by two corporals, Rainault and Tibald, both mounted men-at-arms. Like Bors, they have been with Sir Krisagon for over 15 years and are unquestioningly loyal. They have taken on the role of huntsmen, helping to feed the household. The Bailiff intends to keep Bors, Rainault and Tibald on to assist with patrolling the manor after the rest of the mercenaries become farmers.</p>\n<p>The remaining five medium foot and five shortbow men are soldiers from Krisagon’s former mercenary troop. These ten men are in their forties and plan to retire. Sir Krisagon has promised them 25 acres each. These men have served between 8-12 years with the Lord and were chosen for their farming experience, loyalty and toughness. They will make loyal subjects.</p>\n<p>The cook and domestics were hired from the villages, but the falconer came with the troop. The falconer is a dwarf (not to be confused with Khuzan) and the object of some contempt among the mercenaries and fascination among the villagers. The Lord also has several large, vicious wolfhounds, which he uses for hunting. They are tended by one of the soldiers and usually sleep in the Lord’s solar. The soldiers are also responsible for tending to the knights’ warhorses, cleaning out the kitchen daily and checking on the palfreys and packhorses in Forst’s barn.</p>\n<p>Also present in the tower is a young Kath boy. Left behind in the confusion of the last Kath raid, he was captured by the falconer who keeps him on a leash. The dwarf suspects he is the son of the Kath chieftain, Cadal, because he found a gold necklace that the boy had tried to hide before being captured.</p>\n<h2>Seeds of Discontent</h2>\n<p>All is not well in Chewintin. The treat of rebellion seethes just below the surface, both in the tower and in the village. At least six people would like to see Sir Krisagon fail as Bailiff.</p>\n<p><img style=\"float:left;margin-right:8px\" src=\"modules/hl-harn/assets/hm-loc-chewintin/images/skull-in-helm.png\" width=\"347\" height=\"223\"></p>\n<p>Sir Draco resents his older brother. His whole life he has lived in the shadow of Sir Krisagon, depending on him for everything. Growing up in the Earl’s court he was forever being referred to as “the little brother.” If anything, Draco craves his own manor more than his brother does. An amoral opportunist, his loyalty to his brother lasts only so long as it suits his purpose.</p>\n<p>Volc is the falconer and a dwarf. Only four feet tall, with a heavy frame, he has been the butt of jokes his whole life. He and Sir Draco hate each other, but he must suffer Draco’s insults, such as the title “Sir Flea,” in silence. He captured the young Kath boy and hopes to use him to gain power and position. He will betray the Lartyne brothers at the first opportunity.</p>\n<p>Odins is the Village Elder and Reeve. He knows that this Bailiff is not like those before him. Sir Krisagon has come to stay and intends to take over the running of the manor. This threatens the Reeve’s power and position. Odins is also the unofficial priest for the worship of the “Stone and the Tree.” He does not trust anyone who does not share his worship.</p>\n<p>Maruk is Odins son and betrothed of Bronwyn. He and Bronwyn are to be married this summer, but since the new Lord arrived, he has begun to pay a great deal of attention to her. She says there is nothing between her and the Lord, but Maruk is jealous and openly talks rebellion.</p>\n<p><img style=\"float:left;margin-right:8px\" src=\"modules/hl-harn/assets/hm-loc-chewintin/images/cadal-kath-leader.png\" width=\"314\" height=\"512\"></p>\n<p>Cadal is the chieftain of one of the larger local Kath bands. He is quite influential and convinced three other bands to join him on this latest raid on Chewintin. During the raid, his son was lost. He fears him dead, but if he discovered that he was alive, he would surely attack the manor to get him back.</p>\n<p>Arden is the senior village yeoman. For generations, his Clan has protected the village and become a pale reflection of a warrior elite. The arrival of Sir Krisagon, a real warrior, and his plan to grant land to his mercenaries will severely undermine his position. Arden will likely support Odins plans to get rid of this Bailiff before this can come to pass.</p>",
             "format": 1
           },
           "video": {
@@ -2215,7 +2215,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/44440ddb_M0.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/44440ddb_M0.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -2255,7 +2255,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/f6e63350_M1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/f6e63350_M1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -2297,7 +2297,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -2335,7 +2335,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -2373,7 +2373,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -4377,7 +4377,7 @@
           "name": "Chewintin Manor Lower",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/scenes/chewintin-manor-lower.webp",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/scenes/chewintin-manor-lower.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -4469,7 +4469,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/cfc346d7_M4.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/cfc346d7_M4.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -4511,7 +4511,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -5490,7 +5490,7 @@
           "name": "Chewintin Manor Roof",
           "background": {
             "color": "#eaedfa",
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/scenes/chewintin-manor-roof-and-tower.webp",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/scenes/chewintin-manor-roof-and-tower.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -5918,7 +5918,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/c94e8b8d_M2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/c94e8b8d_M2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -5958,7 +5958,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/53d32c82_M3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/53d32c82_M3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -6000,7 +6000,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -6038,7 +6038,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -6076,7 +6076,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -6114,7 +6114,7 @@
           },
           "flags": {},
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/images/circle-arrow.png",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/images/circle-arrow.png",
             "scaleX": 1,
             "scaleY": 1,
             "tint": "#ffffff",
@@ -9871,7 +9871,7 @@
           "name": "Chewintin Manor Upper",
           "background": {
             "color": "#eaedfa",
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/scenes/chewintin-manor-upper.webp",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/scenes/chewintin-manor-upper.webp",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },
@@ -9963,7 +9963,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/29bf5f81_A.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/29bf5f81_A.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10003,7 +10003,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/796593d_E.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/796593d_E.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10043,7 +10043,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/afe34607_C.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/afe34607_C.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10083,7 +10083,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/f2077640_D.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/f2077640_D.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10123,7 +10123,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/207d3476_F.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/207d3476_F.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10163,7 +10163,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/1d9a7533_G.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/1d9a7533_G.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10203,7 +10203,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/add9baaa_B.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/add9baaa_B.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10243,7 +10243,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/91f7bef1_1.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/91f7bef1_1.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10283,7 +10283,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/b9a898f7_3.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/b9a898f7_3.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10323,7 +10323,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/902f0409_12.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/902f0409_12.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10363,7 +10363,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/85388270_4.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/85388270_4.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10403,7 +10403,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/6d608a3c_11.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/6d608a3c_11.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10443,7 +10443,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/a4c0cd76_13.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/a4c0cd76_13.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10483,7 +10483,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/f7a89e40_15.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/f7a89e40_15.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10523,7 +10523,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/7aef8d5a_2.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/7aef8d5a_2.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10563,7 +10563,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/d1741b8c_8.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/d1741b8c_8.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10603,7 +10603,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/60cd6d9_9.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/60cd6d9_9.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10643,7 +10643,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/b30edda3_7.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/b30edda3_7.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10683,7 +10683,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/fc9e30e6_6.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/fc9e30e6_6.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10723,7 +10723,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/62e5ec17_10.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/62e5ec17_10.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10763,7 +10763,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/a26a4aaf_18.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/a26a4aaf_18.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10803,7 +10803,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/cc88b9bd_16.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/cc88b9bd_16.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10843,7 +10843,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/a05d517a_17.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/a05d517a_17.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10883,7 +10883,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/a29abe1b_14.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/a29abe1b_14.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10923,7 +10923,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/f6b10974_19.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/f6b10974_19.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -10963,7 +10963,7 @@
             }
           },
           "texture": {
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/journal-icon-numbers/f17e18ad_5.svg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/journal-icon-numbers/f17e18ad_5.svg",
             "tint": "#ffffff",
             "scaleX": 1,
             "scaleY": 1,
@@ -11170,7 +11170,7 @@
           "name": "Chewintin Settlement",
           "background": {
             "color": "#999999",
-            "src": "modules/harn-adventures/assets/hm-loc-chewintin/scenes/playermap.jpg",
+            "src": "modules/hl-harn/assets/hm-loc-chewintin/scenes/playermap.jpg",
             "tint": "#ffffff",
             "alphaThreshold": 0.75
           },

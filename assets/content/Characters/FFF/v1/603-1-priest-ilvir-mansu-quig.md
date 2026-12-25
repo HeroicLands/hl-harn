@@ -124,7 +124,7 @@ hm3:
     - {shortcode: ilvirpassageofthesoul, type: invocation}
     - name: Labour of Chuchlaen
       type: invocation
-      data: {icon: harnensemble-none-icon-ilvir}
+      data: {icon: harn-none-icon-ilvir}
       system: {diety: Ilvir, circle: 2}
     - {shortcode: vlastatears, type: invocation}
     - {shortcode: bellowoftheaklash, type: invocation}
@@ -132,7 +132,7 @@ hm3:
     - {shortcode: ilvirdivination, type: invocation}
     - name: Succour of Bakyn
       type: invocation
-      data: {icon: harnensemble-none-icon-ilvir}
+      data: {icon: harn-none-icon-ilvir}
       system: {diety: Ilvir, circle: 4}
     - {shortcode: pence, type: miscgear, system: {quantity: 19}}
   system: {species: human, sunsign: nadai, move: 12}

@@ -21,7 +21,7 @@ data:
     complexion: [clear]
     extra_features: [side braid hair]
   packFolder: characters
-  pack: characters
+  pack: actors-sohl
   occupation: Bandit
 sohl:
   items:
