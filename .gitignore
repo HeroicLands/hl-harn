@@ -59,10 +59,4 @@ __pycache__/
 /cypress/videos/
 
 # Carried over from the merged repositories
-/_source/
-/venv/
-/dist/
-/package/
 /packs
-foundryconfig.json
-.cache
