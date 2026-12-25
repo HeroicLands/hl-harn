@@ -1,0 +1,636 @@
+---
+shortcode: mabresen
+name: {full: Mabresen}
+type: being
+subType: character
+tags: []
+data:
+  icon: image-fff704ahead
+  tokenIcon: image-fff704atok
+  templatePriority: 1
+  archetypes: [mage, scholar]
+  gender: male
+  species: humanflk
+  age: 46
+  born: 673.345
+  height: 5'
+  weight: 171 lbs
+  frame: medium
+  appearance:
+    eye_color: gray
+    hair_color: brown
+    skin_color: dark
+    complexion: [clear]
+    extra_features: [greasy hair, clouded eyes]
+  harnworld: {realm: "", ritual: [saveknor]}
+  packFolder: fffmages
+  occupation: Shek-Pvar
+hm3:
+  type: character
+  attributes:
+    str: 9
+    sta: 13
+    dex: 13
+    agl: 9
+    int: 18
+    aur: 16
+    wil: 11
+    eye: 12
+    hrg: 17
+    sml: 3
+    voi: 9
+    cml: 6
+    mor: 9
+  items:
+    - {shortcode: skull, type: armorlocation}
+    - {shortcode: face, type: armorlocation}
+    - {shortcode: neck, type: armorlocation}
+    - {shortcode: lshoulder, type: armorlocation}
+    - {shortcode: rshoulder, type: armorlocation}
+    - {shortcode: luparm, type: armorlocation}
+    - {shortcode: ruparm, type: armorlocation}
+    - {shortcode: lelb, type: armorlocation}
+    - {shortcode: relb, type: armorlocation}
+    - {shortcode: lhand, type: armorlocation}
+    - {shortcode: rhand, type: armorlocation}
+    - {shortcode: thorax, type: armorlocation}
+    - {shortcode: abdm, type: armorlocation}
+    - {shortcode: groin, type: armorlocation}
+    - {shortcode: lhip, type: armorlocation}
+    - {shortcode: rhip, type: armorlocation}
+    - {shortcode: lthigh, type: armorlocation}
+    - {shortcode: rthigh, type: armorlocation}
+    - {shortcode: lknee, type: armorlocation}
+    - {shortcode: rknee, type: armorlocation}
+    - {shortcode: lcalf, type: armorlocation}
+    - {shortcode: rcalf, type: armorlocation}
+    - {shortcode: lfoot, type: armorlocation}
+    - {shortcode: rfoot, type: armorlocation}
+    - {shortcode: climbing, type: skill, system: {masteryLevel: 48}}
+    - {shortcode: condition, type: skill, system: {masteryLevel: 65}}
+    - {shortcode: jumping, type: skill, system: {masteryLevel: 52}}
+    - {shortcode: skiing, type: skill, system: {masteryLevel: 24}}
+    - {shortcode: stealth, type: skill, system: {masteryLevel: 42}}
+    - {shortcode: swimming, type: skill, system: {masteryLevel: 24}}
+    - {shortcode: throwing, type: skill, system: {masteryLevel: 60}}
+    - {shortcode: awareness, type: skill, system: {masteryLevel: 52}}
+    - {shortcode: intrigue, type: skill, system: {masteryLevel: 45}}
+    - {shortcode: oratory, type: skill, system: {masteryLevel: 22}}
+    - {shortcode: rhetoric, type: skill, name: Intimidation (Rhetoric), system: {masteryLevel: 45}}
+    - {shortcode: singing, type: skill, system: {masteryLevel: 36}}
+    - {shortcode: language, type: skill, name: "Language: Harnic", system: {masteryLevel: 93}}
+    - shortcode: language
+      type: skill
+      name: "Language: Gargu-arak"
+      system: {shortcode: languagegarguarak, masteryLevel: 65}
+    - {shortcode: script, type: skill, name: "Scripts: Lakise", system: {masteryLevel: 98}}
+    - {shortcode: saveknor, type: skill, system: {masteryLevel: 60}}
+    - {shortcode: initiative, type: skill, system: {masteryLevel: 50}}
+    - {shortcode: unarmed, type: skill, system: {masteryLevel: 48}}
+    - {shortcode: dodge, type: skill, system: {masteryLevel: 45}}
+    - {shortcode: dagger, type: skill, system: {masteryLevel: 56}}
+    - {shortcode: agriculture, type: skill, system: {masteryLevel: 82}}
+    - {shortcode: animalcraft, type: skill, system: {masteryLevel: 65}}
+    - {shortcode: alchemy, type: skill, system: {masteryLevel: 89}}
+    - {shortcode: embalming, type: skill, system: {masteryLevel: 74}}
+    - shortcode: folklore
+      type: skill
+      name: "Folklore: Magical Artifacts"
+      system: {masteryLevel: 96}
+    - shortcode: folklore
+      type: skill
+      name: "Folklore: Gargun"
+      system: {shortcode: folkloregargun, masteryLevel: 96}
+    - {shortcode: foraging, type: skill, system: {masteryLevel: 83}}
+    - {shortcode: herblore, type: skill, system: {masteryLevel: 77}}
+    - {shortcode: mathematics, type: skill, system: {masteryLevel: 82}}
+    - {shortcode: physician, type: skill, system: {masteryLevel: 74}}
+    - {shortcode: survival, type: skill, system: {masteryLevel: 78}}
+    - {shortcode: tracking, type: skill, system: {masteryLevel: 67}}
+    - {shortcode: weatherlore, type: skill, system: {masteryLevel: 48}}
+    - {shortcode: Dgr, type: weapongear}
+    - {shortcode: LRobe, type: armorgear}
+    - {shortcode: beltpouchl3, type: containergear}
+    - {shortcode: tndrbx, type: miscgear}
+    - {shortcode: Kni, type: weapongear}
+    - {shortcode: inkwellgla, type: miscgear}
+    - {shortcode: penquill, type: miscgear, system: {quantity: 4}}
+    - name: Parchment scraps
+      type: miscgear
+      data: {icon: sohl-none-icon-miscgear}
+      system: {weight: 1}
+    - {shortcode: fyvria, type: skill, system: {masteryLevel: 86}}
+    - {shortcode: neutral, type: skill, system: {masteryLevel: 45}}
+    - name: Theron's Larder
+      type: spell
+      data: {icon: sohl-none-icon-tree}
+      system: {convocation: Fyvria}
+    - {shortcode: verdanthand, type: spell}
+    - name: Love Perfume
+      type: spell
+      data: {icon: sohl-none-icon-tree}
+      system: {convocation: Fyvria, level: 2}
+    - name: M'Nogai Reaping
+      type: spell
+      data: {icon: sohl-none-icon-tree}
+      system: {convocation: Fyvria, level: 3}
+    - {shortcode: animusofnithri, type: spell}
+    - {shortcode: dispell, type: spell}
+    - {shortcode: focus, type: spell}
+  system: {species: human, sunsign: lado, move: 9}
+sohl:
+  items:
+    - {model: sohl-sohl-attribute-str, system: {scoreBase: 9}}
+    - {model: sohl-sohl-attribute-end, system: {scoreBase: 13}}
+    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 13}}
+    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 9}}
+    - {model: sohl-sohl-attribute-per, system: {scoreBase: 10}}
+    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 3}}
+    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 6}}
+    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 16}}
+    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 11}}
+    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 18}}
+    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 15}}
+    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 8}}
+    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 8}}
+    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 9}}
+    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 9}}
+    - {model: sohl-sohl-skill-archery}
+    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 52}}
+    - {model: sohl-sohl-skill-chrm}
+    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 48}}
+    - {model: sohl-sohl-skill-cmd}
+    - {model: sohl-sohl-skill-cook}
+    - {model: sohl-sohl-skill-dnce}
+    - {model: sohl-sohl-skill-dscr}
+    - {model: sohl-sohl-skill-draw}
+    - {model: sohl-sohl-skill-folklr, name: "Folklore: Gargun", system: {masteryLevelBase: 96}}
+    - {model: sohl-sohl-skill-guil}
+    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 50}}
+    - {model: sohl-sohl-skill-shok}
+    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 45}}
+    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 52}}
+    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 56}}
+    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 45}}
+    - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 74}}
+    - {model: sohl-sohl-skill-ridg}
+    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 36}}
+    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 42}}
+    - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 78}}
+    - {model: sohl-sohl-skill-spirit}
+    - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 24}}
+    - {model: sohl-sohl-skill-thtcs}
+    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 60}}
+    - {model: sohl-sohl-skill-bflkbite}
+    - {model: sohl-sohl-skill-bflkgrab}
+    - {model: sohl-sohl-skill-bflkheadbutt}
+    - {model: sohl-sohl-skill-bflkkick}
+    - {model: sohl-sohl-skill-limbblock}
+    - {model: sohl-sohl-skill-press}
+    - {model: sohl-sohl-skill-bflkpunch}
+    - {model: sohl-sohl-skill-trip}
+    - {model: sohl-sohl-mysticalability-sprt}
+    - {model: sohl-sohl-skill-lang, name: "Language: Gargu-arak", system: {masteryLevelBase: 65}}
+    - model: sohl-sohl-skill-lang
+      name: "Language: Harnic"
+      system: {shortcode: languageharnic, masteryLevelBase: 93}
+    - {model: sohl-sohl-skill-script, name: "Scripts: Lakise", system: {masteryLevelBase: 98}}
+    - {model: sohl-sohl-skill-agri, system: {masteryLevelBase: 82}}
+    - {model: sohl-sohl-skill-anmcft, system: {masteryLevelBase: 65}}
+    - {model: sohl-sohl-mysticalability-alch, system: {masteryLevelBase: 89}}
+    - {model: sohl-sohl-skill-embl, system: {masteryLevelBase: 74}}
+    - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 77}}
+    - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 82}}
+    - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 67}}
+    - {model: sohl-sohl-weapongear-dgr}
+    - {model: sohl-sohl-armorgear-lrobe}
+    - {model: sohl-sohl-containergear-beltpouchl3}
+    - {model: sohl-sohl-miscgear-tndrbx}
+    - {model: sohl-sohl-weapongear-kni}
+    - {model: sohl-sohl-containergear-inkwellgla}
+    - {model: sohl-sohl-miscgear-penquill, system: {quantity: 4}}
+    - {name: Save-K'nor, type: affiliation, system: {shortcode: saveknor, subType: divine}}
+    - {name: Fyvria, type: affiliation, system: {shortcode: fyvria, subType: arcane}}
+    - {name: Neutral, type: affiliation, system: {shortcode: neutral, subType: arcane}}
+    - name: Save K'nor
+      type: skill
+      system:
+        subType: mystical
+        shortcode: saveknor
+        skillBaseFormula: sb(attr.wil, attr.rea)
+        masteryLevelBase: 60
+    - name: Fyvria
+      type: skill
+      system:
+        subType: mystical
+        shortcode: fyvria
+        skillBaseFormula: sb(attr.aur, attr.rea)
+        masteryLevelBase: 86
+    - name: Neutral
+      type: skill
+      system:
+        subType: mystical
+        shortcode: neutral
+        skillBaseFormula: sb(attr.aur, attr.rea)
+        masteryLevelBase: 45
+    - name: Verdant Hand
+      type: mysticalability
+      system:
+        subType: arcaneincantation
+        assocSkillCode: fyvria
+        assocAffiliationCode: fyvria
+        levelBase: 2
+    - name: Animus of Nithri
+      type: mysticalability
+      system:
+        subType: arcaneincantation
+        assocSkillCode: fyvria
+        assocAffiliationCode: fyvria
+        levelBase: 5
+    - name: Dispell
+      type: mysticalability
+      system:
+        subType: arcaneincantation
+        assocSkillCode: neutral
+        assocAffiliationCode: neutral
+        levelBase: 1
+    - name: Focus
+      type: mysticalability
+      system:
+        subType: arcaneincantation
+        assocSkillCode: neutral
+        assocAffiliationCode: neutral
+        levelBase: 3
+  system:
+    body:
+      structure:
+        zones:
+          - {name: Head, shortcode: headzone, probWeight: 1}
+          - {name: Arms, shortcode: armszone, probWeight: 4}
+          - {name: Torso, shortcode: torsozone, probWeight: 4}
+          - {name: Legs, shortcode: legszone, probWeight: 6}
+        parts:
+          - name: Head
+            shortcode: headpart
+            bodyZoneCode: headzone
+            roles: [vital]
+            canHoldItem: false
+            probWeight: 1
+          - name: Right Arm
+            shortcode: rarmpart
+            bodyZoneCode: armszone
+            roles: [manipulator]
+            canHoldItem: true
+            probWeight: 2
+          - name: Left Arm
+            shortcode: larmpart
+            bodyZoneCode: armszone
+            roles: [manipulator]
+            canHoldItem: true
+            probWeight: 2
+          - name: Torso
+            shortcode: torsopart
+            bodyZoneCode: torsozone
+            roles: [core]
+            canHoldItem: false
+            probWeight: 4
+          - name: Right Leg
+            shortcode: rlegpart
+            bodyZoneCode: legszone
+            roles: [locomotor]
+            canHoldItem: false
+            probWeight: 3
+          - name: Left Leg
+            shortcode: llegpart
+            bodyZoneCode: legszone
+            roles: [locomotor]
+            canHoldItem: false
+            probWeight: 3
+        locations:
+          - name: Skull
+            shortcode: skullloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: low
+            amputability: none
+            shockValue: 5
+            probWeight: 500
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Eye
+            shortcode: leyeloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 5
+            probWeight: 15
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Eye
+            shortcode: reyeloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 5
+            probWeight: 15
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Nose
+            shortcode: noseloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 5
+            probWeight: 30
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Cheek
+            shortcode: lcheekloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 4
+            probWeight: 60
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Cheek
+            shortcode: rcheekloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 4
+            probWeight: 60
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Ear
+            shortcode: learloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 4
+            probWeight: 15
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Ear
+            shortcode: rearloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 4
+            probWeight: 15
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Mouth
+            shortcode: mouthloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 4
+            probWeight: 30
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Jaw
+            shortcode: jawloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 4
+            probWeight: 60
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Neck
+            shortcode: neckloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: high
+            amputability: low
+            shockValue: 5
+            probWeight: 200
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Shoulder
+            shortcode: rshldloc
+            bodyPartCode: rarmpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 3
+            probWeight: 30
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Upper Arm
+            shortcode: rupaloc
+            bodyPartCode: rarmpart
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 1
+            probWeight: 30
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Elbow
+            shortcode: relbloc
+            bodyPartCode: rarmpart
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 2
+            probWeight: 10
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Forearm
+            shortcode: rfraloc
+            bodyPartCode: rarmpart
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 1
+            probWeight: 20
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Hand
+            shortcode: rhandloc
+            bodyPartCode: rarmpart
+            bleedingSusceptibility: none
+            amputability: high
+            shockValue: 2
+            probWeight: 10
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Shoulder
+            shortcode: lshldloc
+            bodyPartCode: larmpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 3
+            probWeight: 30
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Upper Arm
+            shortcode: lupaloc
+            bodyPartCode: larmpart
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 1
+            probWeight: 30
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Elbow
+            shortcode: lelbloc
+            bodyPartCode: larmpart
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 2
+            probWeight: 10
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Forearm
+            shortcode: lfraloc
+            bodyPartCode: larmpart
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 1
+            probWeight: 20
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Hand
+            shortcode: lhandloc
+            bodyPartCode: larmpart
+            bleedingSusceptibility: none
+            amputability: high
+            shockValue: 2
+            probWeight: 10
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Thorax
+            shortcode: thrxloc
+            bodyPartCode: torsopart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 4
+            probWeight: 40
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Abdomen
+            shortcode: abdmnloc
+            bodyPartCode: torsopart
+            bleedingSusceptibility: high
+            amputability: none
+            shockValue: 4
+            probWeight: 40
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Pelvis
+            shortcode: plvisloc
+            bodyPartCode: torsopart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 4
+            probWeight: 20
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Thigh
+            shortcode: rthghloc
+            bodyPartCode: rlegpart
+            bleedingSusceptibility: medium
+            amputability: low
+            shockValue: 3
+            probWeight: 40
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Knee
+            shortcode: rkneeloc
+            bodyPartCode: rlegpart
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 2
+            probWeight: 10
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Calf
+            shortcode: rcalfloc
+            bodyPartCode: rlegpart
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 1
+            probWeight: 30
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Foot
+            shortcode: rfootloc
+            bodyPartCode: rlegpart
+            bleedingSusceptibility: none
+            amputability: medium
+            shockValue: 2
+            probWeight: 20
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Thigh
+            shortcode: lthghloc
+            bodyPartCode: llegpart
+            bleedingSusceptibility: medium
+            amputability: low
+            shockValue: 3
+            probWeight: 40
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Knee
+            shortcode: lkneeloc
+            bodyPartCode: llegpart
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 2
+            probWeight: 10
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Calf
+            shortcode: lcalfloc
+            bodyPartCode: llegpart
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 1
+            probWeight: 30
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Foot
+            shortcode: lfootloc
+            bodyPartCode: llegpart
+            bleedingSusceptibility: none
+            amputability: medium
+            shockValue: 2
+            probWeight: 20
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+      weight: {base: null, calc: (9 * str) + 50}
+      reachBase: 0
+      bodyScaleBase: 1
+      personalFatigue: enc + 5
+    currentMoveMedium: terrestrial
+    movementProfiles:
+      - medium: terrestrial
+        feetPerRound: 50
+        leaguesPerWatch: 5
+        encumbrance: floor(wt/4)
+        strMod: -5 * floor((str - 10) / 2)
+        disabled: false
+---
+
+# Appearance {#appearance}
+
+![[fff704a|Mabresen]]{float=top-left}
+
+**Species**: Human
+**Sex**: Male
+**Apparent Age**: Mature
+**Culture**: Feudal
+**Social Class**: Freeman
+**Height**: 5 ft 0 in
+**Frame**: Medium
+**Weight**: 171 lb
+**Appearance**: Plain
+**Hair Color**: Greasy Brown
+**Eye Color**: Filmy Gray-Green
+**Voice**: Raspy
+**Obvious Medical Traits**: Poor hygiene
+**Apparent Occupation**: Shek-Pvar
+**Apparent Wealth**: Poor
+**Weapons**: None
+**Armour**: None
+**Companions**: Fetch and other Araki
+**Other obvious features**: Filthy clothes, stench, unkempt appearance, flies
+
+# Dossier {#dossier}
+
+**Title**: FFF 704a Fyvrian Shek-Pvar
+**Birthday**: 15 Morgat 673
+**Appearance**: Age 46, height 5'0", medium frame (size 4), weight 171 lb, plain appearance, dark complexion, brown hair, grey-green eyes
+**Medical/Psyche**: Parasites (-10 on Rhetoric, -20 on Lovecraft), Body Odor (-10 on Rhetoric, -20 on Lovecraft), Xenophobia (Moderate; test WILx3 to talk to strangers).
+**Size**: 0
+**Armor**: Plain cloth robes
+**Other Equipment**: Belt pouch, tinder box, knife, ink pot and quills, scraps of parchment
+**Valuables**:
+**Notes**: Mabresen's robe is a Fyvrian focus, granting a +10% CML.
+
+## Biography
+
+Mabresen is a recluse and despises the company of his fellow humans. Although he recognizes that individuals may do acts of great good, he considers mankind in general to be deceitful and wicked. His distrust extends to his fellow Shek-Pvar, whom he tolerates only briefly. His fellows do not mind, as Mabresen's hygiene is abysmal. His fellow Shenava joke that his presence is announced well in advance when milk begins to curdle. Many wonder how he managed to obtain apprenticeship given his sour smell and equally sour personality.
+
+The Fyvria master mage has a great fascination with gargun, gained when he first captured his ward, Fetch. Mabresen theorizes that gargun behavior is an aberration of something once nobler. He believes some enchantment by the Foulspawner has left a lasting mark of corruption that carries through the queens. Mabresen devotes considerable energy to discovering how to overturn the curse and free the gargun so they may be a great and goodly species once more. His fascination is turning to obsession, worrying his colleagues who consider anything to do with Lothrim very dangerous.
+
+With the aid of Fetch, Mabresen secretly gathers gargun eggs so he may nurture gargun into the gentle and peaceful beings he believes they truly are. His efforts are encouraged by the success he has had with his adopted "son." The wizard has a number of "tame" Araki led by Fetch who now tend the wizard's herb gardens and hunt game.
+
+The wizard is researching spells that would allow him to change the gargun and create a new species molded to his ideals. Mabresen hopes one day to obtain a princess that can be mated to Fetch and produce a colony. His gargun wards also look forward to that day, but for different reasons....
+
+HOOKS
+
+You Are Hereby Charged. Mabresen's researches have gone too far and he has been declared renegade. The PCs are hired by a Shek-P'var master to handle the Fyvrian's gargun while the mages deal with the wizard.
+
+Precious. Mabresen's research has led him to suspect that the Eye of Lothrim, a powerful artifact, may be found in a gargun hive. He believes that this item will give him a great understanding of the gargun mind and hires the PCs to obtain it for him.
+
+What Is The Law? A band of Araki have escaped Mabresen's hovel and reverted to their baser natures. They now menace several manors in the area. The wizard reluctantly hires PCs to bring the orcs to heel before there is serious harm causing the local lord to raise a militia and stamp out the newly founded colony.
+
+## Credits
+
+This character is taken from "Friends, Foes, and Followers, Part 13" on Lythia.com (<https://www.lythia.com/game_aides/fff-gargu/>), by Shawn Bond, with illustrations by Richard Luscheck, and is "fanon", a derivative work of copyrighted material by Columbia Games Inc. and N. Robin Crossby.

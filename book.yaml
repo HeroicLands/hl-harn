@@ -1,0 +1,19 @@
+# The book entry's `document` names: which notes HârnMaster Kethira Basic carries
+# and in what order, one filter per being subtype. The characters a player
+# takes up come first, then the NPCs a referee throws at them, then the
+# creatures. Each filter keeps to the Kethira notes: the Kethira characters and
+# bandits sit in the `characters` folder, and the Kethira creatures sit in no
+# folder. A book carries only notes with a body, so the module's mechanical
+# entries (the skills, mystical abilities, sunsigns and traditions) have no
+# section here; they are compendium items with no prose of their own, which is
+# deliberate. `folder` carries no section either, being compendium structure.
+contents:
+    - sectionName: Characters
+      contents:
+          - filter: "type = 'being' AND subType = 'character' AND data.packFolder = 'characters'"
+    - sectionName: Bandits
+      contents:
+          - filter: "type = 'being' AND subType = 'npc' AND data.packFolder = 'characters'"
+    - sectionName: Creatures
+      contents:
+          - filter: "type = 'being' AND subType = 'creature' AND data.packFolder IS NULL"

@@ -1,0 +1,25 @@
+---
+shortcode: gills
+name: {full: Gills}
+type: mysticalability
+subType: arcaneincantation
+description: "Gills is an arcane incantation of the Odívshè convocation."
+tags: []
+data:
+  kind: incantation
+  icon: sohl-none-icon-lorcwavecrest
+  templatePriority: 0
+  packFolder: odivshe
+  pack: mysteries
+sohl:
+  system:
+    assocSkillCode: pvarism
+    assocAffiliationCode: odivshe
+    masteryLevelBase: 0
+    levelBase: 3
+    charges: {value: null, max: null}
+---
+
+Gills is an arcane incantation of the Odívshè convocation.
+
+Please see _HârnMaster and the World of Kethira_ documentation for more information.

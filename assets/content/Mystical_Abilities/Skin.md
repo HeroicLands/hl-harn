@@ -1,0 +1,25 @@
+---
+shortcode: skin
+name: {full: Skin}
+type: mysticalability
+subType: arcaneincantation
+description: "Skin is an arcane incantation of the Pèleáhn convocation."
+tags: []
+data:
+  kind: incantation
+  icon: sohl-none-icon-sbedfire
+  templatePriority: 0
+  packFolder: peleahn
+  pack: mysteries
+sohl:
+  system:
+    assocSkillCode: pvarism
+    assocAffiliationCode: peleahn
+    masteryLevelBase: 0
+    levelBase: 2
+    charges: {value: null, max: null}
+---
+
+Skin is an arcane incantation of the Pèleáhn convocation.
+
+Please see _HârnMaster and the World of Kethira_ documentation for more information.

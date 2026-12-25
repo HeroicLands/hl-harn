@@ -1,0 +1,25 @@
+---
+shortcode: succour
+name: {full: Succour}
+type: mysticalability
+subType: arcaneincantation
+description: "Succour is an arcane incantation of the Fývria convocation."
+tags: []
+data:
+  kind: incantation
+  icon: sohl-none-icon-cathelineauholyoak
+  templatePriority: 0
+  packFolder: fyvria
+  pack: mysteries
+sohl:
+  system:
+    assocSkillCode: pvarism
+    assocAffiliationCode: fyvria
+    masteryLevelBase: 0
+    levelBase: 5
+    charges: {value: null, max: null}
+---
+
+Succour is an arcane incantation of the Fývria convocation.
+
+Please see _HârnMaster and the World of Kethira_ documentation for more information.
