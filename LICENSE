@@ -1,94 +1,136 @@
-hl-harn: licence and permissions
-================================
+hl-harn: license and credits
+============================
 
-Open question for the owner: one licence statement for the merged module.
+Hârn, HârnWorld and HârnMaster, and the Hârn setting, belong to their
+respective owners. This module is unofficial Hârn fan material.
 
-This module holds three parts. Each part comes from its own source repository,
-and each keeps that repository's licence text and credits, unchanged, in its own
-folder under licenses/. This file states what each part declares. It does not
-choose one licence for the whole module.
-
-This is unofficial Hârn fan material.
-
-
-1. Ensemble NPCs
-----------------
-
-Path: assets/content/Characters/Extras, assets/content/Characters/FFF and the
-images in assets/images/fffv1 and assets/images/fff-13.
-Source: HeroicLands/harn-ensemble. Licence text and credits:
-licenses/harn-ensemble/.
-
-harn-ensemble declares CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike
-4.0 International): "Ensemble of Hârn NPCs is licensed under CC BY-NC-SA 4.0."
-
-- The characters under Characters/Extras are original content, copyright Tom
-  Rodriguez (c) 2020-2026.
-- The characters marked FFFv1 come from "Friends, Foes, and Followers, Vol. 1"
-  by Kerry Mould, with illustrations by Richard Luschek and Juha Makkonen.
-  Kerry Mould gave written permission on 29 July 2021 to convert that volume
-  to Foundry VTT. A condition of the permission is that every contributor and
-  every art sponsor is credited. The volume's own notice forbids modification
-  without the author's written permission.
-- The characters marked FFF Gargun come from "Friends, Foes, and Followers -
-  Part 13" by Shawn Bond, with artwork by Richard Luschek, edited by Brent
-  Bailey and Kerry Mould.
-
-These permissions come from named people. They are not the same thing as the
-CC BY-NC-SA 4.0 licence.
+The module holds three kinds of material. Section 1 covers the original
+material. Section 2 covers the works adapted from fan material. Section 3
+covers the images. The folders under licenses/ hold the license texts and
+credits that came with each source repository.
 
 
-2. Adventures
--------------
+1. Original material
+--------------------
 
-Path: assets/packs, assets/hm-*, assets/images/hm-adv-sos,
-assets/images/hm-loc-sbi, assets/images/hm-loc-tbb and the adventure folders
-under assets/content/Characters.
-Source: HeroicLands/harn-adventures. Licence text and credits:
-licenses/harn-adventures/.
+The original material is © 2020-2026 Tom Rodriguez. It is licensed under
+CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike 4.0 International). The
+full license text is at https://creativecommons.org/licenses/by-nc-sa/4.0/ and
+in licenses/harn-ensemble/LICENSE.
 
-harn-adventures declares CC BY-NC-SA 4.0, in this notice:
+The original material is the following:
 
-    Hârn Adventures © 2020-2026 by Tom Rodriguez, Keléstia Productions Ltd,
-    Columbia Games Inc, and N. Robin Crossby is licensed under CC BY-NC-SA 4.0.
-
-Each work is fanon under Lythia.com's terms. The credits table in
-licenses/harn-adventures/ATTRIBUTION.md names the writer, the contributors and
-the source of every work, and README.md reproduces it.
-
-
-3. Kethira
-----------
-
-Path: assets/content/Gear, Skills, Mystical_Abilities, Mysteries,
-Affiliations, Creatures, Characters/Pregens, Characters/Bandits and
-Characters/HMK_Basic_Folk.md, with assets/artwork, assets/images/kethira,
-assets/simple-calendar, lang, src, book.yaml and book-front.md.
-Source: HeroicLands/sohl-kethira-basic. Licence text and credits:
-licenses/sohl-kethira-basic/.
-
-sohl-kethira-basic does not declare CC BY-NC-SA 4.0 for itself. Its package
-metadata says "SEE LICENSE IN LICENSE", and its LICENSE is the Keléstia fan
-material notice, reproduced here verbatim:
-
-This is unofficial Hârn fan material. Hârn®, HârnWorld®, and HârnMaster® are registered trademarks of Arien Crossby, licensed by Keléstia Productions Ltd (https://www.kelestia.com/). All related concepts and material are the property of Arien Crossby and Keléstia Productions Ltd (https://www.kelestia.com/). Used with permission.
-
-For details, see the Kelestia.com Fanon Guidelines (https://www.kelestia.com/faq#n86).
-
-Its README adds two statements:
-
-    No part of this module may be used commercially without express
-    permission of Kelestia Productions.
-
-    The items in the Gear compendium and the Alchemy and Fate mystical
-    abilities in the Mysteries compendium are adapted from Song of Heroic
-    Lands content by Tom Rodriguez, and are licensed under CC BY-NC-SA 4.0
-    like the rest of this module.
-
-
-Repository tooling
-------------------
+- The characters under assets/content/Characters/Extras.
+- The text of the Kethira notes: assets/content/Skills, Mystical_Abilities,
+  Mysteries, Creatures and Lore, the affiliation notes under
+  assets/content/Affiliations whose names do not start with "fff-",
+  assets/content/Characters/Pregens, Characters/Bandits and
+  Characters/HMK_Basic_Folk.md. These notes record the names and game values
+  of HârnMaster Kethira. They hold none of the text that explains the game.
+- The Gear notes under assets/content/Gear and the Alchemy and Fate mystical
+  abilities. These notes adapt Song of Heroic Lands content by Tom Rodriguez.
+- The configuration: package.json, package-build.config.yaml, book.yaml,
+  prettier.config.js, .markdownlint-cli2.jsonc, .changeset, .gitea/workflows,
+  lang, assets/simple-calendar and the folder notes under
+  assets/content/Folders.
+- The code under src.
+- The documentation: README.md, CONTRIBUTING.md, SECURITY.md and
+  assets/content/homepage.md.
 
 The hooks under .githooks and the tests under utils carry their own SPDX
-headers. The workflows under .gitea come from the HeroicLands content
-repositories.
+headers. Each one is licensed GPL-3.0-or-later, as its header states.
+
+
+2. Adaptations
+--------------
+
+The following material is adapted from fan works:
+
+- The characters under assets/content/Characters/FFF, from the "Friends, Foes,
+  and Followers" volumes.
+- The affiliation notes under assets/content/Affiliations whose names start
+  with "fff-".
+- The adventure folders under assets/content/Characters: A_Shower_of_Silver,
+  Bastard_Bailiff, Bloody_Raven, Hundholt, Standing_Bear_Inn and
+  Three_Brothers_Barrow.
+- The prebuilt adventure data under assets/packs and the assets/hm-* folders.
+
+The original works are by their authors. The authors published them as fan
+material on Lythia.com. This module uses them under Hârn Fanon. Tom Rodriguez
+converted them to Foundry VTT, split them into journal notes and edited them.
+Those changes are his. They give no right in the original works.
+
+The maps in the adventures are new designs made with Dungeondraft. Some
+assets in the maps come from Forgotten Adventures
+(https://www.forgotten-adventures.net/).
+
+The authors are credited in these places:
+
+- licenses/harn-adventures/ATTRIBUTION.md names the writer, the contributors
+  and the source of every adventure.
+- licenses/harn-ensemble/ATTRIBUTION.md and licenses/harn-ensemble/Credits.md
+  name the source of every FFF character and list the art sponsors.
+
+The characters marked FFFv1 come from "Friends, Foes, and Followers, Vol. 1"
+by Kerry Mould. Richard Luschek and Juha Makkonen made its illustrations.
+Kerry Mould gave written permission on 29 July 2021 to convert that volume to
+Foundry VTT. He confirmed the result the following day. The permission has
+one condition: every contributor and every art sponsor is credited. The
+volume's own notice forbids modification without the author's written
+permission. README.md reproduces that notice.
+
+The characters marked FFF Gargun come from "Friends, Foes, and Followers -
+Part 13" by Shawn Bond. Richard Luschek made its artwork. Brent Bailey and
+Kerry Mould edited it.
+
+
+3. Images
+---------
+
+Each folder below has a provenance.yaml record. Every record below gives the
+license "Harn Fanon". These images are the works of the named artists, used
+under Hârn Fanon. CC BY-NC-SA 4.0 does not cover them.
+
+- assets/icons/westvenarian
+  Attribution: Tom Rodriguez.
+  Source: HarnMaster-3-FoundryVTT deity icon artwork.
+
+- assets/images/fffv1
+  Attribution: Richard Luschek and Juha Makkonen.
+  Source: "Friends, Foes, and Followers, Vol. 1" by Kerry Mould, on
+  Lythia.com: https://www.lythia.com/game_aides/friends-foes-followers-volume-1/
+  The images in token/ are crops of these portraits and share the record.
+
+- assets/images/fff-13
+  Attribution: Richard Luschek.
+  Source: "Friends, Foes, and Followers - Part 13" (the Gargun) by Shawn Bond,
+  edited by Brent Bailey and Kerry Mould, on Lythia.com:
+  https://www.lythia.com/game_aides/fff-gargu/
+
+- assets/images/hm-adv-sos
+  Attribution: Richard Luschek and Juha Makkonen.
+  Source: "A Shower of Silver" by Neil Thompson, on Lythia.com:
+  https://www.lythia.com/adventures/a-shower-of-silver/
+  The head and token images are crops of the full-length portraits and share
+  the record.
+
+- assets/images/hm-loc-sbi
+  Attribution: Richard Luschek.
+  Source: "Friends, Foes, and Followers, Part 16: The Standing Bear Inn" by
+  Kerry Mould and Rob Barnes, on Lythia.com:
+  https://www.lythia.com/game_aides/friends-foes-followers-part-16-the-standing-bear-inn/
+  Rob Barnes and Patrick Nilsson sponsored the illustrations. The head and
+  token images are crops of the full-length portraits and share the record.
+
+- assets/images/hm-loc-tbb
+  Attribution: Richard Luschek.
+  Source: "Three Brothers Barrow" by Rob Barnes, on Lythia.com:
+  https://www.lythia.com/adventures/three-brothers-barrow/
+  The head and token images are crops of the full-length portrait and share
+  the record.
+
+- assets/images/kethira
+  Attribution: Keléstia Productions.
+  Source: Keléstia Productions.
+
+The images under assets/artwork have no provenance.yaml record.
