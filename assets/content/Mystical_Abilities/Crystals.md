@@ -7,7 +7,7 @@ description: "Crystals is an arcane incantation of the Odívshè convocation."
 tags: []
 data:
   kind: incantation
-  icon: sohl-none-icon-lorcwavecrest
+  icon: icon-lorcwavecrest
   templatePriority: 0
   packFolder: odivshe
   pack: mysteries

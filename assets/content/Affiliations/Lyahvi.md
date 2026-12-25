@@ -6,7 +6,7 @@ subType: arcanetradition
 description: "Lyáhvi is an arcane convocation."
 tags: []
 data:
-  icon: sohl-none-icon-lorcwhirlwind
+  icon: icon-lorcwhirlwind
   templatePriority: 0
   packFolder: affiliations
   pack: mysteries

@@ -7,7 +7,7 @@ description: "Mantle is an arcane incantation of the Pèleáhn convocation."
 tags: []
 data:
   kind: incantation
-  icon: sohl-none-icon-sbedfire
+  icon: icon-sbedfire
   templatePriority: 0
   packFolder: peleahn
   pack: mysteries

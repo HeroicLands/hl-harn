@@ -4,10 +4,11 @@ hl-harn: license and credits
 Hârn, HârnWorld and HârnMaster, and the Hârn setting, belong to their
 respective owners. This module is unofficial Hârn fan material.
 
-The module holds three kinds of material. Section 1 covers the original
+The module holds four kinds of material. Section 1 covers the original
 material. Section 2 covers the works adapted from fan material. Section 3
-covers the images. The folders under licenses/ hold the license texts and
-credits that came with each source repository.
+covers the images. Section 4 covers the Game-Icons icons. The folders
+under licenses/ hold the license texts and credits that came with each source
+repository.
 
 
 1. Original material
@@ -132,3 +133,19 @@ under Hârn Fanon. CC BY-NC-SA 4.0 does not cover them.
   Attribution: Keléstia Productions.
   Source: Keléstia Productions.
 
+
+4. Game-Icons
+-------------
+
+The icons that the notes name with `icon: icon-<shortcode>`, where the shortcode is a Game-Icons icon, are from the Game-Icons project (https://game-icons.net). The module's own licence does not cover them. Each icon is under the terms of its contributor: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), or CC0 for each contributor that the collection's `license.txt` marks CC0.
+
+The build converts each icon: it is recoloured and resized into the module's icon files, so each icon file is a changed copy of the original. The credit for each icon goes to the contributor that its folder names. The collection asks for a mention in the form "Icons made by {author}".
+
+The notes of this repository name icons from these contributors. The counts are the number of different icons of that contributor that the notes name.
+
+- Lorc (http://lorcblog.blogspot.com): CC BY 3.0; 11 icons.
+- Delapouite (http://delapouite.com): CC BY 3.0; 2 icons.
+- Cathelineau: CC BY 3.0; 1 icon.
+- Sbed (http://opengameart.org/content/95-game-icons): CC BY 3.0; 1 icon.
+
+No contributor in the list above is marked CC0.

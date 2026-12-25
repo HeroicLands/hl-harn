@@ -6,7 +6,7 @@ subType: arcanetradition
 description: "Jmôrvi is an arcane convocation."
 tags: []
 data:
-  icon: sohl-none-icon-lorcanvil
+  icon: icon-lorcanvil
   templatePriority: 0
   packFolder: affiliations
   pack: mysteries

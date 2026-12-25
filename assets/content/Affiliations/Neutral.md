@@ -6,7 +6,7 @@ subType: arcanetradition
 description: "Neutral is an arcane convocation."
 tags: []
 data:
-  icon: sohl-none-icon-lorcmoebiusstar
+  icon: icon-lorcmoebiusstar
   templatePriority: 0
   packFolder: affiliations
   pack: mysteries

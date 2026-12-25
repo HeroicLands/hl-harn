@@ -4,7 +4,7 @@ name: {full: Vlásta, en: [Swift One, Eater of Eyes]}
 type: being
 subType: creature
 tags: []
-data: {icon: sohl-none-icon-lorcbirdclaw, templatePriority: 0}
+data: {icon: icon-lorcbirdclaw, templatePriority: 0}
 sohl:
   attrRollFormula:
     str: 1d4+2

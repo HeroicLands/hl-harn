@@ -6,7 +6,7 @@ subType: arcanetradition
 description: "Pèleáhn is an arcane convocation."
 tags: []
 data:
-  icon: sohl-none-icon-sbedfire
+  icon: icon-sbedfire
   templatePriority: 0
   packFolder: affiliations
   pack: mysteries

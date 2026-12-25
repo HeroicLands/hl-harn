@@ -6,7 +6,7 @@ subType: mystical
 description: "Pvârism is a mystical skill."
 tags: []
 data:
-  icon: sohl-none-icon-lorcmoebiusstar
+  icon: icon-lorcmoebiusstar
   templatePriority: 0
   packFolder: esoteric
   pack: characteristics

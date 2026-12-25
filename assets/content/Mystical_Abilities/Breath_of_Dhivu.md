@@ -7,7 +7,7 @@ description: "Breath of Dhivu is an arcane incantation of the Odívshè convocat
 tags: []
 data:
   kind: incantation
-  icon: sohl-none-icon-lorcwavecrest
+  icon: icon-lorcwavecrest
   templatePriority: 0
   packFolder: odivshe
   pack: mysteries

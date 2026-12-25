@@ -13,6 +13,14 @@ authors:
       email: toasty@heroiclands.org
       discord: toasty#8538
 
+# The art release whose Game-Icons the notes name by address. The release is a
+# build-time input only: the build ships the icons the notes use. The digest is
+# the one in the release's `.sha256` file.
+art:
+    archives:
+        - url: https://github.com/HeroicLands/art/releases/download/v0.1.7/artthalorna-originals-0.1.7.zip
+          sha256: "d4b74ed20bbd1fa44b489001105282ab19602eeb396359804284e3394fe940c1"
+
 stats:
     lastModifiedBy: hlharnbuild00000
 

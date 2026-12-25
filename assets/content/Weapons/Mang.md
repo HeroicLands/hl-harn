@@ -6,7 +6,7 @@ description: "Gargun weapon."
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-lorcbroadsword
+  icon: icon-lorcbroadsword
   category: Sword
   weight: 3
   value: 110
@@ -24,3 +24,5 @@ hm3:
     piercing: -1
     notes: Gargun weapon
 ---
+
+Gargun weapon.

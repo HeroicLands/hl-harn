@@ -119,10 +119,7 @@ hm3:
     - {shortcode: Dgr, type: weapongear}
     - {shortcode: savorya, type: skill, system: {masteryLevel: 90, skillBase: {value: 15}}}
     - {shortcode: neutral, type: skill, system: {masteryLevel: 80, skillBase: {value: 16}}}
-    - name: Dispel
-      type: spell
-      data: {icon: sohl-none-icon-skollpentacle}
-      system: {convocation: Neutral}
+    - {name: Dispel, type: spell, data: {icon: icon-skollpentacle}, system: {convocation: Neutral}}
     - {shortcode: focus, type: spell}
     - {shortcode: maintain, type: spell}
     - {shortcode: tongueofpvara, type: spell}

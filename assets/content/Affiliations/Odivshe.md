@@ -6,7 +6,7 @@ subType: arcanetradition
 description: "Odívshè is an arcane convocation."
 tags: []
 data:
-  icon: sohl-none-icon-lorcwavecrest
+  icon: icon-lorcwavecrest
   templatePriority: 0
   packFolder: affiliations
   pack: mysteries

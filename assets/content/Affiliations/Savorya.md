@@ -6,7 +6,7 @@ subType: arcanetradition
 description: "Sàvôrya is an arcane convocation."
 tags: []
 data:
-  icon: sohl-none-icon-lorctwoshadows
+  icon: icon-lorctwoshadows
   templatePriority: 0
   packFolder: affiliations
   pack: mysteries

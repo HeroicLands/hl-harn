@@ -5,11 +5,7 @@ type: skill
 subType: mystical
 description: "Lyáhvi is a mystical skill."
 tags: []
-data:
-  icon: sohl-none-icon-lorcwhirlwind
-  templatePriority: 0
-  packFolder: esoteric
-  pack: characteristics
+data: {icon: icon-lorcwhirlwind, templatePriority: 0, packFolder: esoteric, pack: characteristics}
 sohl:
   system:
     skillBaseFormula: sb(attr.aur, attr.rea)

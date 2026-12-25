@@ -133,7 +133,7 @@ This part is made possible by the people at Keléstia Productions and by N. Robi
 
 Hârn, HârnWorld and HârnMaster, and the Hârn setting, belong to their respective owners. This module is unofficial Hârn fan material.
 
-[LICENSE](LICENSE) sets out the terms. Tom Rodriguez's original material is licensed under CC BY-NC-SA 4.0. The adapted works and the images are by their authors and artists, used under Hârn Fanon. The license texts and credits that came with each source repository are under [`licenses/`](licenses/README.md).
+[LICENSE](LICENSE) sets out the terms. Tom Rodriguez's original material is licensed under CC BY-NC-SA 4.0. The adapted works and the images are by their authors and artists, used under Hârn Fanon. The icons that the notes name from the Game-Icons project (<https://game-icons.net>) are not covered by those terms or by CC BY-NC-SA 4.0. Each is under the terms of its contributor, CC BY 3.0 (<https://creativecommons.org/licenses/by/3.0/>) unless marked CC0, and each is a recoloured, resized copy of the original. [LICENSE](LICENSE) has a separate Game-Icons section that names the contributors. The license texts and credits that came with each source repository are under [`licenses/`](licenses/README.md).
 
 ## Contributing
 

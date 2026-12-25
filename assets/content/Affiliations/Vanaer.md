@@ -6,7 +6,7 @@ subType: faithtradition
 description: "Vanáer is a faith tradition."
 tags: []
 data:
-  icon: sohl-none-icon-delapouitecircle
+  icon: icon-delapouitecircle
   templatePriority: 0
   packFolder: affiliations
   pack: mysteries

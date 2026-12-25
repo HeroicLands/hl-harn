@@ -4,7 +4,7 @@ name: {full: Umbáth, en: [Umbathri, Bearer of the Mask, Gargoyle]}
 type: being
 subType: creature
 tags: []
-data: {icon: sohl-none-icon-delapouitegargoyle, templatePriority: 0}
+data: {icon: icon-delapouitegargoyle, templatePriority: 0}
 sohl:
   attrRollFormula: {aur: 1d6+16, wil: 1d6+9, rea: 1d6+10, cre: 1d6+13}
   items:

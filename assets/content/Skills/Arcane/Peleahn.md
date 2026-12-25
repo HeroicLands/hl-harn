@@ -5,11 +5,7 @@ type: skill
 subType: mystical
 description: "Pèleáhn is a mystical skill."
 tags: []
-data:
-  icon: sohl-none-icon-sbedfire
-  templatePriority: 0
-  packFolder: esoteric
-  pack: characteristics
+data: {icon: icon-sbedfire, templatePriority: 0, packFolder: esoteric, pack: characteristics}
 sohl:
   system:
     skillBaseFormula: sb(attr.aur, attr.rea)

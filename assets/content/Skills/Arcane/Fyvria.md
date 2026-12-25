@@ -6,7 +6,7 @@ subType: mystical
 description: "Fývria is a mystical skill."
 tags: []
 data:
-  icon: sohl-none-icon-cathelineauholyoak
+  icon: icon-cathelineauholyoak
   templatePriority: 0
   packFolder: esoteric
   pack: characteristics

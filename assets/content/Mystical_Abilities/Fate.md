@@ -7,7 +7,7 @@ description: "Fate is a divination."
 tags: []
 data:
   kind: divination
-  icon: sohl-none-icon-lorccrystalball
+  icon: icon-lorccrystalball
   templatePriority: 0
   packFolder: divination
   pack: mysteries

@@ -126,14 +126,14 @@ hm3:
     - {shortcode: azurehand, type: spell}
     - name: Power of Vadan
       type: spell
-      data: {icon: sohl-none-icon-skollpentacle}
+      data: {icon: icon-skollpentacle}
       system: {convocation: Odivshe}
     - {shortcode: chalsassponge, type: spell}
     - {shortcode: breathofdhivu, type: spell}
     - {shortcode: mouthoflathal, type: spell}
     - name: Merin's Waves
       type: spell
-      data: {icon: sohl-none-icon-skollpentacle}
+      data: {icon: icon-skollpentacle}
       system: {convocation: Odivshe, level: 3}
     - {shortcode: dispell, type: spell}
     - {shortcode: maintain, type: spell}

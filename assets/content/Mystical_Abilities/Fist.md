@@ -7,7 +7,7 @@ description: "Fist is an arcane incantation of the Jmôrvi convocation."
 tags: []
 data:
   kind: incantation
-  icon: sohl-none-icon-lorcanvil
+  icon: icon-lorcanvil
   templatePriority: 0
   packFolder: jmorvi
   pack: mysteries

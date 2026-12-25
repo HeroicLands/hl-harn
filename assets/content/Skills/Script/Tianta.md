@@ -6,7 +6,7 @@ subType: script
 description: "Tiánta is a script."
 tags: []
 data:
-  icon: sohl-none-icon-lorcscrollunfurled
+  icon: icon-lorcscrollunfurled
   templatePriority: 0
   packFolder: scripts
   pack: characteristics

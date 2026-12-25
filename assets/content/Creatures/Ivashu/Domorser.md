@@ -4,7 +4,7 @@ name: {full: Dómôrsèr, en: [Nightcrawler]}
 type: being
 subType: creature
 tags: []
-data: {icon: sohl-none-icon-lorcwolfhead, templatePriority: 0}
+data: {icon: icon-lorcwolfhead, templatePriority: 0}
 sohl:
   attrRollFormula:
     str: 1d6+13

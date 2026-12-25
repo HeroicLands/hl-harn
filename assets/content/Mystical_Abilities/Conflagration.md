@@ -7,7 +7,7 @@ description: "Conflagration is an arcane incantation of the Pèleáhn convocatio
 tags: []
 data:
   kind: incantation
-  icon: sohl-none-icon-sbedfire
+  icon: icon-sbedfire
   templatePriority: 0
   packFolder: peleahn
   pack: mysteries

@@ -93,7 +93,7 @@ hm3:
       system: {shortcode: languagegargunkyani, masteryLevel: 45, skillBase: {value: 15}}
     - name: Ymodi
       type: skill
-      data: {icon: sohl-none-icon-delapouitecircle}
+      data: {icon: icon-delapouitecircle}
       system: {type: Ritual, masteryLevel: 14, ritual.piety: 18, skillBase: {value: 14}}
     - {shortcode: sarajin, type: skill, system: {masteryLevel: 16, skillBase: {value: 16}}}
     - {shortcode: initiative, type: skill, system: {masteryLevel: 72, skillBase: {value: 12}}}

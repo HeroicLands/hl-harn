@@ -7,7 +7,7 @@ description: "Figure is an arcane incantation of the Lyáhvi convocation."
 tags: []
 data:
   kind: incantation
-  icon: sohl-none-icon-lorcwhirlwind
+  icon: icon-lorcwhirlwind
   templatePriority: 0
   packFolder: lyahvi
   pack: mysteries

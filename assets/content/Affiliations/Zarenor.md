@@ -6,7 +6,7 @@ subType: faithtradition
 description: "Zârenor is a faith tradition."
 tags: []
 data:
-  icon: sohl-none-icon-delapouitecircle
+  icon: icon-delapouitecircle
   templatePriority: 0
   packFolder: affiliations
   pack: mysteries

@@ -6,7 +6,7 @@ subType: character
 description: A character template with standard attributes and common skills.
 tags: []
 data:
-  icon: sohl-none-icon-delapouiteperson
+  icon: icon-delapouiteperson
   templatePriority: 100
   archetypes: [commoner]
   gender: none

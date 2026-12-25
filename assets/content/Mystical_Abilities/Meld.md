@@ -7,7 +7,7 @@ description: "Meld is an arcane incantation of the Fývria convocation."
 tags: []
 data:
   kind: incantation
-  icon: sohl-none-icon-cathelineauholyoak
+  icon: icon-cathelineauholyoak
   templatePriority: 0
   packFolder: fyvria
   pack: mysteries

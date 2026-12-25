@@ -5,11 +5,7 @@ type: skill
 subType: mystical
 description: "Sàvôrya is a mystical skill."
 tags: []
-data:
-  icon: sohl-none-icon-lorctwoshadows
-  templatePriority: 0
-  packFolder: esoteric
-  pack: characteristics
+data: {icon: icon-lorctwoshadows, templatePriority: 0, packFolder: esoteric, pack: characteristics}
 sohl:
   system:
     skillBaseFormula: sb(attr.aur, attr.rea)

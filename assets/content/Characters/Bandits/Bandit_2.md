@@ -5,7 +5,7 @@ type: being
 subType: npc
 tags: []
 data:
-  icon: sohl-none-icon-delapouiteperson
+  icon: icon-delapouiteperson
   templatePriority: 100
   archetypes: [skirmisher]
   gender: male

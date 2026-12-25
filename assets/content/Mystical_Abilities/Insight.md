@@ -7,7 +7,7 @@ description: "Insight is an arcane incantation of the Sàvôrya convocation."
 tags: []
 data:
   kind: incantation
-  icon: sohl-none-icon-lorctwoshadows
+  icon: icon-lorctwoshadows
   templatePriority: 0
   packFolder: savorya
   pack: mysteries

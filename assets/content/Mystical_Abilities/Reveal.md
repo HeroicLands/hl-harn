@@ -7,7 +7,7 @@ description: "Reveal is an arcane incantation of the Neutral convocation."
 tags: []
 data:
   kind: incantation
-  icon: sohl-none-icon-lorcmoebiusstar
+  icon: icon-lorcmoebiusstar
   templatePriority: 0
   packFolder: neutral
   pack: mysteries

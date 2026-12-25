@@ -4,7 +4,7 @@ name: {full: Gârgún Arák, en: [Small Gârgún]}
 type: being
 subType: creature
 tags: [folk, gargun]
-data: {icon: sohl-none-icon-delapouiteorchead, templatePriority: 0}
+data: {icon: icon-delapouiteorchead, templatePriority: 0}
 sohl:
   attrRollFormula:
     str: 1d6+7

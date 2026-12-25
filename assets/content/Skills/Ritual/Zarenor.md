@@ -6,7 +6,7 @@ subType: mystical
 description: "Zârenor is a mystical skill."
 tags: []
 data:
-  icon: sohl-none-icon-delapouitecircle
+  icon: icon-delapouitecircle
   templatePriority: 0
   packFolder: rituals
   pack: characteristics

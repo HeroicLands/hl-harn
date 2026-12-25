@@ -6,7 +6,7 @@ subType: arcanetradition
 description: "Fývria is an arcane convocation."
 tags: []
 data:
-  icon: sohl-none-icon-cathelineauholyoak
+  icon: icon-cathelineauholyoak
   templatePriority: 0
   packFolder: affiliations
   pack: mysteries
