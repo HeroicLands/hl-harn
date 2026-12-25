@@ -4,7 +4,7 @@ hl-harn is a Foundry VTT module for the [HârnWorld](https://columbiagames.com/h
 
 - **Ensemble NPCs.** Over a thousand ready-made NPCs of many occupations, for HârnMaster 3 and for Song of Heroic Lands.
 - **Adventures.** Fourteen ready-to-play adventures, adapted from fan-written works published on [Lythia.com](https://www.lythia.com/).
-- **Kethira.** The mechanical pieces for playing HârnMaster Kethira under Song of Heroic Lands: skills, mystical abilities, sunsigns, gods, gear, characters and creatures.
+- **Kethira.** The mechanical pieces for playing HârnMaster Kethira under Song of Heroic Lands: skills, mystical abilities, sunsigns, gods, characters and creatures.
 
 This is unofficial Hârn fan material.
 
@@ -37,10 +37,10 @@ The content package name uses letters and digits only, because addresses join th
 | `actors-hm3`           | Actor        | HârnMaster 3         | The Ensemble NPCs                                                  |
 | `adventure-actors-hm3` | Actor        | HârnMaster 3         | The adventures' cast                                               |
 | `actors-sohl`          | Actor        | Song of Heroic Lands | The Ensemble NPCs, the adventures' cast and the Kethira characters |
-| `items-sohl`           | Item         | Song of Heroic Lands | Ensemble affiliations                                              |
+| `items-sohl`           | Item         | Song of Heroic Lands | Ensemble affiliations and the Hârn weapons                         |
+| `items-hm3`            | Item         | HârnMaster 3         | The Hârn weapons                                                   |
 | `characteristics`      | Item         | Song of Heroic Lands | Kethira skills                                                     |
 | `mysteries`            | Item         | Song of Heroic Lands | Kethira mystical abilities, sunsigns and affiliations              |
-| `gear`                 | Item         | Song of Heroic Lands | Kethira gear                                                       |
 | `journals`             | JournalEntry | Any                  | Each character's description                                       |
 
 The Adventure documents carry no system data, so they import into a world running any game system. Only the actors and items are system-specific.
@@ -125,9 +125,9 @@ The original maps from these works have been used as inspiration, and new maps h
 
 ## Kethira
 
-The Kethira part carries the basic skills, spells, sunsigns, gods and gear of the HârnWorld setting for HârnMaster Kethira. It carries none of the text that explains them. To play with it, buy the [HârnMaster Kethira](https://www.kelestia.com/harnmaster) hardback or PDF from Keléstia.
+The Kethira part carries the basic skills, spells, sunsigns and gods of the HârnWorld setting for HârnMaster Kethira. It carries none of the text that explains them. The gear comes from HeroicLands Common Items. To play with it, buy the [HârnMaster Kethira](https://www.kelestia.com/harnmaster) hardback or PDF from Keléstia.
 
-This part is made possible by the people at Keléstia Productions and by N. Robin Crossby, the creator of HârnWorld. Walt McAtee was the principal author of HârnMaster Kethira, which was adapted from earlier versions of HârnMaster by N. Robin Crossby. The gear and the Alchemy and Fate mystical abilities are adapted from Song of Heroic Lands content by Tom Rodriguez.
+This part is made possible by the people at Keléstia Productions and by N. Robin Crossby, the creator of HârnWorld. Walt McAtee was the principal author of HârnMaster Kethira, which was adapted from earlier versions of HârnMaster by N. Robin Crossby. The Hârn weapons and the Alchemy and Fate mystical abilities are adapted from Song of Heroic Lands content by Tom Rodriguez.
 
 ## License
 

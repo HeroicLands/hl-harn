@@ -88,7 +88,7 @@ The module holds three bodies of material, and each keeps its own rules.
   of Heroic Lands cast notes in the adventure folders under
   `assets/content/Characters/`. Each adventure's PDF is the authority on its
   titles and Hârnic spellings. Actors stay out of the Adventure documents.
-- **Kethira** pieces are the gear, skills, mystical abilities, mysteries,
+- **Kethira** pieces are the skills, mystical abilities, mysteries,
   affiliations, characters and creatures for HârnMaster Kethira. They carry the
   game-mechanical pieces and none of the prose that explains them. Never fill a
   `description` from the published book, and never add text that lets someone

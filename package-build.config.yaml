@@ -2,7 +2,8 @@
 # `assets/content/Characters/Extras` and `Characters/FFF`, the Lythia
 # adventures as prebuilt Adventure and HârnMaster 3 Actor JSON beside their Song
 # of Heroic Lands cast notes, and the HârnMaster Kethira pieces (skills,
-# mystical abilities, mysteries, gear, characters and creatures).
+# mystical abilities, mysteries, characters and creatures). The shared gear
+# comes from hl-commons.
 contentPackage: harn
 packageKind: modules
 userAgentUrl: https://www.heroiclands.org/
@@ -67,7 +68,9 @@ itemBuilders: [sohl, hm3]
 # - `actors-sohl` is the only Song of Heroic Lands Actor pack, and so its
 #   default. The Kethira characters and creatures compile into it too.
 # - `items-sohl` is the default Item pack. The Kethira notes name their own
-#   Item pack with `pack:`.
+#   Item pack with `pack:`. The Hârn weapons compile into `items-sohl`.
+# - `items-hm3` is the only HârnMaster 3 Item pack, and so its default. It holds
+#   the Hârn weapons' HârnMaster 3 items.
 # - `journals` is undivided by system: a being's `{#appearance}` and
 #   `{#dossier}` prose compiles into a JournalEntry, which is not a
 #   system-specific document.
@@ -100,16 +103,16 @@ packs:
       type: Item
       system: sohl
       default: true
+    - name: items-hm3
+      label: Items (HârnMaster 3)
+      type: Item
+      system: hm3
     - name: characteristics
       label: Characteristics
       type: Item
       system: sohl
     - name: mysteries
       label: Mysteries
-      type: Item
-      system: sohl
-    - name: gear
-      label: Gear
       type: Item
       system: sohl
     - name: journals
@@ -219,9 +222,9 @@ packageBuild:
                   - adventure-actors-hm3
                   - actors-sohl
                   - items-sohl
+                  - items-hm3
                   - characteristics
                   - mysteries
-                  - gear
                   - journals
         flags:
             allowBugReporter: true

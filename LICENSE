@@ -26,8 +26,8 @@ The original material is the following:
   assets/content/Affiliations whose names do not start with "fff-",
   assets/content/Characters/Bandits and Characters/Basic_Folk.md. These notes record the names and game values
   of HârnMaster Kethira. They hold none of the text that explains the game.
-- The Gear notes under assets/content/Gear and the Alchemy and Fate mystical
-  abilities. These notes adapt Song of Heroic Lands content by Tom Rodriguez.
+- The weapon notes under assets/content/Weapons and the Alchemy and Fate
+  mystical abilities. These notes adapt Song of Heroic Lands content by Tom Rodriguez.
 - The configuration: package.json, package-build.config.yaml, book.yaml,
   prettier.config.js, .markdownlint-cli2.jsonc, .changeset, .gitea/workflows,
   lang, assets/simple-calendar and the folder notes under
