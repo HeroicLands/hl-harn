@@ -5,6 +5,9 @@ type: being
 subType: character
 tags: []
 data:
+  seeAlso:
+    - address: being-albinofrihale3104
+      gloss: The same man as the Harper in Friends, Foes, and Followers Part 17
   icon: image-fff6062tok
   templatePriority: 1
   archetypes: [cleric, infiltrator]
@@ -121,7 +124,7 @@ hm3:
       name: "Survival: Urban"
       system: {shortcode: survivalurban, masteryLevel: 58, skillBase: {value: 13}}
     - {shortcode: woodcraft, type: skill, system: {masteryLevel: 45, skillBase: {value: 15}}}
-    - {shortcode: Dgr, type: weapongear}
+    - {shortcode: Dgr, type: weapongear, system: {assocSkill: Taburi (Dagger)}}
     - {shortcode: Blwgn, type: weapongear}
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: tndrbx, type: miscgear}
@@ -137,7 +140,7 @@ hm3:
     - {shortcode: CvCloak, type: armorgear}
     - {shortcode: beltwaist, type: miscgear}
     - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Taburi, type: weapongear}
+    - {shortcode: Taburi, type: weapongear, system: {assocSkill: Taburi (Dagger)}}
     - {shortcode: DrtBlw, type: missilegear, name: Dart (Blowgun), system: {quantity: 12}}
     - {shortcode: navehbaptism, type: invocation}
     - {shortcode: navehblessing, type: invocation}
