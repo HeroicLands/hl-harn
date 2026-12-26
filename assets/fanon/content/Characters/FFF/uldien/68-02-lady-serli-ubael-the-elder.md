@@ -1,0 +1,679 @@
+---
+shortcode: serliubaeltheelder
+name: {full: Serli Ubael the Elder}
+type: being
+subType: character
+tags: []
+data:
+  templatePriority: 1
+  archetypes: [courtier]
+  gender: female
+  species: humanflk
+  height: '5'' 5"'
+  weight: 127 lbs
+  frame: light
+  appearance: {eye_color: blue, hair_color: greying_blonde, complexion: [], extra_features: []}
+  harnworld: {realm: "", ritual: [larani]}
+  packFolder: fffnobles
+  occupation: Baroness of Uldien
+hm3:
+  type: character
+  items:
+    - {shortcode: skull, type: armorlocation}
+    - {shortcode: face, type: armorlocation}
+    - {shortcode: neck, type: armorlocation}
+    - {shortcode: lshoulder, type: armorlocation}
+    - {shortcode: rshoulder, type: armorlocation}
+    - {shortcode: luparm, type: armorlocation}
+    - {shortcode: ruparm, type: armorlocation}
+    - {shortcode: lelb, type: armorlocation}
+    - {shortcode: relb, type: armorlocation}
+    - {shortcode: lhand, type: armorlocation}
+    - {shortcode: rhand, type: armorlocation}
+    - {shortcode: thorax, type: armorlocation}
+    - {shortcode: abdm, type: armorlocation}
+    - {shortcode: groin, type: armorlocation}
+    - {shortcode: lhip, type: armorlocation}
+    - {shortcode: rhip, type: armorlocation}
+    - {shortcode: lthigh, type: armorlocation}
+    - {shortcode: rthigh, type: armorlocation}
+    - {shortcode: lknee, type: armorlocation}
+    - {shortcode: rknee, type: armorlocation}
+    - {shortcode: lcalf, type: armorlocation}
+    - {shortcode: rcalf, type: armorlocation}
+    - {shortcode: lfoot, type: armorlocation}
+    - {shortcode: rfoot, type: armorlocation}
+    - {shortcode: climbing, type: skill, system: {masteryLevel: 48, skillBase: {value: 12}}}
+    - {shortcode: dancing, type: skill, system: {masteryLevel: 70, skillBase: {value: 14}}}
+    - {shortcode: jumping, type: skill, system: {masteryLevel: 52, skillBase: {value: 13}}}
+    - {shortcode: riding, type: skill, system: {masteryLevel: 45, skillBase: {value: 15}}}
+    - {shortcode: stealth, type: skill, system: {masteryLevel: 68, skillBase: {value: 17}}}
+    - {shortcode: throwing, type: skill, system: {masteryLevel: 60, skillBase: {value: 15}}}
+    - {shortcode: acting, type: skill, system: {masteryLevel: 75, skillBase: {value: 15}}}
+    - {shortcode: awareness, type: skill, system: {masteryLevel: 85, skillBase: {value: 17}}}
+    - {shortcode: intrigue, type: skill, system: {masteryLevel: 102, skillBase: {value: 17}}}
+    - {shortcode: lovecraft, type: skill, system: {masteryLevel: 60, skillBase: {value: 15}}}
+    - shortcode: musician
+      type: skill
+      name: Harp (Musician)
+      system: {masteryLevel: 45, skillBase: {value: 15}}
+    - {shortcode: oratory, type: skill, system: {masteryLevel: 64, skillBase: {value: 16}}}
+    - {shortcode: rhetoric, type: skill, system: {masteryLevel: 96, skillBase: {value: 16}}}
+    - {shortcode: singing, type: skill, system: {masteryLevel: 45, skillBase: {value: 15}}}
+    - shortcode: language
+      type: skill
+      name: "Language: Harnic"
+      system: {masteryLevel: 86, skillBase: {value: 16}}
+    - shortcode: script
+      type: skill
+      name: "Script: Lakise"
+      system: {masteryLevel: 85, skillBase: {value: 15}}
+    - shortcode: larani
+      type: skill
+      system: {masteryLevel: 13, skillBase: {value: 13}, ritual: {piety: 18}}
+    - {shortcode: initiative, type: skill, system: {masteryLevel: 80, skillBase: {value: 16}}}
+    - {shortcode: dodge, type: skill, system: {masteryLevel: 65, skillBase: {value: 13}}}
+    - {shortcode: unarmed, type: skill, system: {masteryLevel: 60, skillBase: {value: 12}}}
+    - {shortcode: bow, type: skill, system: {masteryLevel: 60, skillBase: {value: 15}}}
+    - {shortcode: dagger, type: skill, system: {masteryLevel: 60, skillBase: {value: 15}}}
+    - {shortcode: agriculture, type: skill, system: {masteryLevel: 22, skillBase: {value: 11}}}
+    - {shortcode: drawing, type: skill, system: {masteryLevel: 30, skillBase: {value: 15}}}
+    - {shortcode: folklore, type: skill, system: {masteryLevel: 64, skillBase: {value: 16}}}
+    - {shortcode: heraldry, type: skill, system: {masteryLevel: 64, skillBase: {value: 16}}}
+    - {shortcode: hunting, type: skill, system: {masteryLevel: 45, skillBase: {value: 15}}}
+    - {shortcode: law, type: skill, system: {masteryLevel: 80, skillBase: {value: 16}}}
+    - {shortcode: mathematics, type: skill, system: {masteryLevel: 51, skillBase: {value: 17}}}
+    - {shortcode: physician, type: skill, system: {masteryLevel: 30, skillBase: {value: 15}}}
+    - {shortcode: survival, type: skill, system: {masteryLevel: 42, skillBase: {value: 14}}}
+    - shortcode: textilecraft
+      type: skill
+      name: Embroidery (Textilecraft)
+      system: {masteryLevel: 45, skillBase: {value: 15}}
+    - shortcode: medium
+      type: psionic
+      name: Medium (F1)
+      system: {masteryLevel: 51, skillBase: {value: 17}}
+    - shortcode: prescience
+      type: psionic
+      name: Prescience (F2)
+      system: {masteryLevel: 34, skillBase: {value: 17}}
+    - shortcode: sensitivity
+      type: psionic
+      name: Sensitivity (F1)
+      system: {masteryLevel: 34, skillBase: {value: 17}}
+    - {shortcode: SlkDress, type: armorgear}
+    - {name: Silk Cap, type: armorgear, system: {material: Silk, locations: [Skull]}}
+    - {name: Undergarments, type: miscgear, system: {quantity: 1}}
+    - {shortcode: WClk, type: armorgear}
+    - {shortcode: LtGlove, type: armorgear}
+    - {shortcode: LtShoe, type: armorgear}
+    - {shortcode: Dgr, type: weapongear}
+  system:
+    species: human
+    sunsign: hirin
+    move: {base: 11}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 5}
+      dexterity: {base: 15}
+      agility: {base: 13}
+      intelligence: {base: 16}
+      aura: {base: 17}
+      will: {base: 18}
+      eyesight: {base: 15}
+      hearing: {base: 14}
+      smell: {base: 16}
+      voice: {base: 15}
+      comeliness: {base: 16}
+      morality: {base: 10}
+sohl:
+  items:
+    - {model: sohl-sohl-attribute-str, system: {scoreBase: 9}}
+    - {model: sohl-sohl-attribute-end, system: {scoreBase: 5}}
+    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 15}}
+    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 13}}
+    - {model: sohl-sohl-attribute-per, system: {scoreBase: 18}}
+    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 16}}
+    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 16}}
+    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 17}}
+    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 18}}
+    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 16}}
+    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 18}}
+    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 15}}
+    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 16}}
+    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 10}}
+    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 15}}
+    - {model: sohl-sohl-skill-archery, system: {masteryLevelBase: 60}}
+    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 85}}
+    - {model: sohl-sohl-skill-chrm, system: {initSkillMult: 3}}
+    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 48}}
+    - {model: sohl-sohl-skill-cmd, system: {initSkillMult: 2}}
+    - {model: sohl-sohl-skill-cook, system: {initSkillMult: 2}}
+    - {model: sohl-sohl-skill-dnce, system: {masteryLevelBase: 70}}
+    - {model: sohl-sohl-skill-dscr, system: {masteryLevelBase: 96}}
+    - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 30}}
+    - {model: sohl-sohl-skill-folklr, system: {masteryLevelBase: 64}}
+    - {model: sohl-sohl-skill-guil, system: {initSkillMult: 3}}
+    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 80}}
+    - {model: sohl-sohl-skill-shok, system: {initSkillMult: 3}}
+    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 102}}
+    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 52}}
+    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 60}}
+    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 65}}
+    - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 30}}
+    - {model: sohl-sohl-skill-ridg, system: {masteryLevelBase: 45}}
+    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 45}}
+    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 68}}
+    - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 42}}
+    - {model: sohl-sohl-skill-spirit, system: {initSkillMult: 3}}
+    - {model: sohl-sohl-skill-swim, system: {initSkillMult: 1}}
+    - {model: sohl-sohl-skill-thtcs, system: {masteryLevelBase: 75}}
+    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 60}}
+    - {model: sohl-sohl-skill-bflkbite, system: {initSkillMult: 2}}
+    - {model: sohl-sohl-skill-bflkgrab, system: {initSkillMult: 2}}
+    - {model: sohl-sohl-skill-bflkheadbutt, system: {initSkillMult: 2}}
+    - {model: sohl-sohl-skill-bflkkick, system: {initSkillMult: 2}}
+    - {model: sohl-sohl-skill-limbblock, system: {initSkillMult: 2}}
+    - {model: sohl-sohl-skill-press, system: {initSkillMult: 2}}
+    - {model: sohl-sohl-skill-bflkpunch, system: {initSkillMult: 2}}
+    - {model: sohl-sohl-skill-trip, system: {initSkillMult: 2}}
+    - {model: sohl-sohl-mysticalability-sprt}
+    - model: sohl-sohl-skill-spirit
+      name: Medium
+      system: {shortcode: psimedium, masteryLevelBase: 51}
+    - model: sohl-sohl-skill-spirit
+      name: Prescience
+      system: {shortcode: psiprescience, masteryLevelBase: 34}
+    - model: sohl-sohl-skill-spirit
+      name: Sensitivity
+      system: {shortcode: psisensitivity, masteryLevelBase: 34}
+    - model: sohl-sohl-skill-musc
+      name: Harp (Musician)
+      system: {shortcode: muscharpmusician, masteryLevelBase: 45}
+    - model: sohl-sohl-skill-lang
+      name: "Language: Harnic"
+      system: {shortcode: langharnic, masteryLevelBase: 86}
+    - model: sohl-sohl-skill-script
+      name: "Script: Lakise"
+      system: {shortcode: scriptlakise, masteryLevelBase: 85}
+    - {model: sohl-sohl-skill-agri, system: {masteryLevelBase: 22}}
+    - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 64}}
+    - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 80}}
+    - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 51}}
+    - model: sohl-sohl-skill-txtl
+      name: Embroidery (Textilecraft)
+      system: {shortcode: txtlembroiderytextilecraft, masteryLevelBase: 45}
+    - {model: sohl-sohl-armorgear-slkdress}
+    - {model: sohl-sohl-armorgear-wclk}
+    - {model: sohl-sohl-armorgear-ltglove}
+    - {model: sohl-sohl-armorgear-ltshoe}
+    - {model: sohl-sohl-weapongear-dgr}
+    - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
+    - name: Larani
+      type: skill
+      system:
+        subType: mystical
+        shortcode: larani
+        skillBaseFormula: "sb(attr.wil, attr.rea)"
+        masteryLevelBase: 13
+  system:
+    body:
+      structure:
+        zones:
+          - {name: Head, shortcode: headzone, probWeight: 1}
+          - {name: Arms, shortcode: armszone, probWeight: 4}
+          - {name: Torso, shortcode: torsozone, probWeight: 4}
+          - {name: Legs, shortcode: legszone, probWeight: 6}
+        parts:
+          - name: Head
+            shortcode: headpart
+            bodyZoneCode: headzone
+            roles: [vital]
+            canHoldItem: false
+            probWeight: 1
+          - name: Right Arm
+            shortcode: rarmpart
+            bodyZoneCode: armszone
+            roles: [manipulator]
+            canHoldItem: true
+            probWeight: 2
+          - name: Left Arm
+            shortcode: larmpart
+            bodyZoneCode: armszone
+            roles: [manipulator]
+            canHoldItem: true
+            probWeight: 2
+          - name: Torso
+            shortcode: torsopart
+            bodyZoneCode: torsozone
+            roles: [core]
+            canHoldItem: false
+            probWeight: 4
+          - name: Right Leg
+            shortcode: rlegpart
+            bodyZoneCode: legszone
+            roles: [locomotor]
+            canHoldItem: false
+            probWeight: 3
+          - name: Left Leg
+            shortcode: llegpart
+            bodyZoneCode: legszone
+            roles: [locomotor]
+            canHoldItem: false
+            probWeight: 3
+        locations:
+          - name: Skull
+            shortcode: skullloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: low
+            amputability: none
+            shockValue: 5
+            probWeight: 500
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Eye
+            shortcode: leyeloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 5
+            probWeight: 15
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Eye
+            shortcode: reyeloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 5
+            probWeight: 15
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Nose
+            shortcode: noseloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 5
+            probWeight: 30
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Cheek
+            shortcode: lcheekloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 4
+            probWeight: 60
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Cheek
+            shortcode: rcheekloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 4
+            probWeight: 60
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Ear
+            shortcode: learloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 4
+            probWeight: 15
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Ear
+            shortcode: rearloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 4
+            probWeight: 15
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Mouth
+            shortcode: mouthloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 4
+            probWeight: 30
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Jaw
+            shortcode: jawloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 4
+            probWeight: 60
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Neck
+            shortcode: neckloc
+            bodyPartCode: headpart
+            bleedingSusceptibility: high
+            amputability: low
+            shockValue: 5
+            probWeight: 200
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Shoulder
+            shortcode: rshldloc
+            bodyPartCode: rarmpart
+            isFumble: true
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 3
+            probWeight: 30
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Upper Arm
+            shortcode: rupaloc
+            bodyPartCode: rarmpart
+            isFumble: true
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 1
+            probWeight: 30
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Elbow
+            shortcode: relbloc
+            bodyPartCode: rarmpart
+            isFumble: true
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 2
+            probWeight: 10
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Forearm
+            shortcode: rfraloc
+            bodyPartCode: rarmpart
+            isFumble: true
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 1
+            probWeight: 20
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Hand
+            shortcode: rhandloc
+            bodyPartCode: rarmpart
+            isFumble: true
+            bleedingSusceptibility: none
+            amputability: high
+            shockValue: 2
+            probWeight: 10
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Shoulder
+            shortcode: lshldloc
+            bodyPartCode: larmpart
+            isFumble: true
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 3
+            probWeight: 30
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Upper Arm
+            shortcode: lupaloc
+            bodyPartCode: larmpart
+            isFumble: true
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 1
+            probWeight: 30
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Elbow
+            shortcode: lelbloc
+            bodyPartCode: larmpart
+            isFumble: true
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 2
+            probWeight: 10
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Forearm
+            shortcode: lfraloc
+            bodyPartCode: larmpart
+            isFumble: true
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 1
+            probWeight: 20
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Hand
+            shortcode: lhandloc
+            bodyPartCode: larmpart
+            isFumble: true
+            bleedingSusceptibility: none
+            amputability: high
+            shockValue: 2
+            probWeight: 10
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Thorax
+            shortcode: thrxloc
+            bodyPartCode: torsopart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 4
+            probWeight: 40
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Abdomen
+            shortcode: abdmnloc
+            bodyPartCode: torsopart
+            bleedingSusceptibility: high
+            amputability: none
+            shockValue: 4
+            probWeight: 40
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Pelvis
+            shortcode: plvisloc
+            bodyPartCode: torsopart
+            bleedingSusceptibility: medium
+            amputability: none
+            shockValue: 4
+            probWeight: 20
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Thigh
+            shortcode: rthghloc
+            bodyPartCode: rlegpart
+            isStumble: true
+            bleedingSusceptibility: medium
+            amputability: low
+            shockValue: 3
+            probWeight: 40
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Knee
+            shortcode: rkneeloc
+            bodyPartCode: rlegpart
+            isStumble: true
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 2
+            probWeight: 10
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Calf
+            shortcode: rcalfloc
+            bodyPartCode: rlegpart
+            isStumble: true
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 1
+            probWeight: 30
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Right Foot
+            shortcode: rfootloc
+            bodyPartCode: rlegpart
+            isStumble: true
+            bleedingSusceptibility: none
+            amputability: medium
+            shockValue: 2
+            probWeight: 20
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Thigh
+            shortcode: lthghloc
+            bodyPartCode: llegpart
+            isStumble: true
+            bleedingSusceptibility: medium
+            amputability: low
+            shockValue: 3
+            probWeight: 40
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Knee
+            shortcode: lkneeloc
+            bodyPartCode: llegpart
+            isStumble: true
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 2
+            probWeight: 10
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Calf
+            shortcode: lcalfloc
+            bodyPartCode: llegpart
+            isStumble: true
+            bleedingSusceptibility: low
+            amputability: medium
+            shockValue: 1
+            probWeight: 30
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+          - name: Left Foot
+            shortcode: lfootloc
+            bodyPartCode: llegpart
+            isStumble: true
+            bleedingSusceptibility: none
+            amputability: medium
+            shockValue: 2
+            probWeight: 20
+            protectionBase: {blunt: 0, edged: 0, piercing: 0, fire: 0}
+      weight: {base: null, calc: (9 * str) + 50}
+      reachBase: 0
+      bodyScaleBase: 1
+      personalFatigue: enc + 5
+    currentMoveMedium: terrestrial
+    movementProfiles:
+      - medium: terrestrial
+        feetPerRound: 50
+        leaguesPerWatch: 5
+        encumbrance: floor(wt/4)
+        strMod: -5 * floor((str - 10) / 2)
+        disabled: false
+---
+
+# Appearance {#appearance}
+
+**Name**: Serli Ubael the Elder
+**Species**: Human
+**Sex**: Female
+**Apparent Age**: Mid-forties
+**Culture**: Feudal
+**Nationality (or Tribe)**: Kaldoric
+**Social Class**: Noble
+**Height**: 5 ft 5 in
+**Frame**: Light
+**Weight**: 127 lbs
+**Appearance**: Handsome
+**Hair Colour**: Blond (greying)
+**Eye Colour**: Blue
+**Voice**: Pleasant
+**Obvious Medical Traits**: Pale & frail
+**Apparent Occupation**: Baroness
+**Apparent Wealth**: Wealthy
+**Weapons**: Dagger
+**Armour**: None
+**Companions**: Man-at-arms
+**Other obvious features**: None
+
+# Dossier {#dossier}
+
+**Title**: FFF 68-02 Lady
+**Sunsign**: Hirin
+**Languages**: Hârnic 16/86
+**Scripts**: Lakise 15/85
+**Religion**: Ritual: Larani 13/13, Piety: 18
+**Psionics**: Medium 17/51, Prescience 17/34, Sensitivity 17/34
+**Armor**: Best quality silk dress, cap and undergarments, fine woolen cloak with fur trim, good quality leather gloves and shoes; excellent dagger (WQ15)
+
+## Biography
+
+As a child, Serli Firith loved her home in Kobing – running free in the woods,
+competing with her twin sister Lenera for the best practical joke, learning to
+hunt. She grew up strong and resourceful, but mostly lacking in the skills
+expected of a young lady. Her tutors (the few who endured living in a permanent
+military camp on the edge of nowhere) despaired of her ever learning grace and
+poise.
+
+Her father Jerin could not have cared less – he had a March to pacify and a war
+to prepare for. So, when the time came for Serli to leave for Tashal as a
+lady-in-waiting, he had no idea what was in store. The capital was not kind to
+young Serli. All the ladies at court looked down upon the “country bumpkin”, but
+one in particular was vicious beyond belief – Lady Cheselyne Elendsa. The king's
+eldest daughter ridiculed and humiliated her at every turn. Finally, Serli
+fought back the only way she knew – she punched Cheselyne in the face and broke
+her nose – in front of the whole court. Cheselyne never forgot the slight and
+still intrigues against Serli to this day.
+
+After this incident, Serli was packed off to Kobing, shamed and ostracized. No
+match could be found for her, no noble suitor sought her hand. After a period of
+sulking, Serli vowed revenge on the high-and-mighty. She would outwit them at
+their own game, learning how to be the perfect lady and how to plot and scheme.
+Still, no suitors came, until one finally had the courage to pluck the southern
+rose with the sharp thorns – Karsin Ubael heir to the Barony of Uldien. Her
+father consented immediately to finally be rid of his disgrace of a daughter.
+
+At first, Serli hated Uldien. Another small mudhole on the edge of the realm,
+just like Kobing, and she resented her husband as fool and dunce. He treated her
+with kindness and respect, though, and slowly she relented, gifting him with two
+exceptional children. She was touched by his loving way as a husband and father
+and finally fell in love with him and her new home. She turned out to be a very
+efficient Baroness, juggling the finances, taking care of the politics, raising
+the children, and arranging the unpleasant necessities of rulership her
+husband's honour would not permit him.
+
+Everything seems perfect now, but Serli has a dire secret. The birth of her son
+Karsin broke something within her, leaving her weak and frail. She knows she is
+dying, bit by bit, but keeps up a mask of strength. She has vowed to see her
+children safely to adulthood, and her husband needs her dearly. The tigress from
+Kobing still has some fight left within her – but she fears for the worst,
+especially since she started seeing ghosts...
+
+## Adventure Hooks
+
+From Tashal with love: Twentyeight years have done nothing to blunt Lady
+Cheselyne's hatred for Serli. The PCs are hired to carry out her revenge. She
+wants them to take a letter to Baron Karsin in Uldien. The package includes an
+old love letter written by Serli at the time of her disgrace – a letter adressed
+to an enemy of Karsin's (pick someone appropriate to your campaign), but not
+dated. Cheselyne surmises that Karsin will fall for her ploy and accuse his wife
+of adultery. Messenger, beware!
+
+We all fall down: Serli Ubael has collapsed, dying from the damage suffered
+years ago during the birth of her son. The Peonians do all they can, but they
+are fighting a losing battle. Karsin is frantic with worry and fear. He hires
+the PC to find a cure. Time is running out and only strong healing magic or a
+miracle will do. Moreover, the Baroness' enemies are not interested in her
+recovery...
+
+## Credits
+
+This character is taken from "Friends, Foes, and Followers, Uldien" on
+Lythia.com (Author: Bernhard Bihler; Artist: Bernhard Bihler), and is "fanon", a
+derivative work of copyrighted material by Columbia Games Inc. and N. Robin
+Crossby.
+
+## Conversion notes
+
+This SoHL actor is derived from the HM3 actor of the same name.
+
+- Attributes copy the HM3 scores (Endurance from Stamina, Reasoning from
+  Intelligence, Scent from Smell); Perception is derived from Eyesight, Hearing
+  and Smell, and Creativity, Empathy and Eloquence are solved from the HM3 skill
+  bases of the skills SoHL shares.
+- Melee 60 is the mean of the HM3 weapon skills Dagger 60.
+- Archery 60 is the mean of the HM3 bow skills Bow 60.
+- Medium (HM3 psionic, ML 51) is carried as a copy of the Spirit skill at that
+  mastery; SoHL has no psionic talents.
+- Prescience (HM3 psionic, ML 34) is carried as a copy of the Spirit skill at
+  that mastery; SoHL has no psionic talents.
+- Sensitivity (HM3 psionic, ML 34) is carried as a copy of the Spirit skill at
+  that mastery; SoHL has no psionic talents.
+- Ritual Larani 13 as a mystical skill, beside the Larani affiliation. Piety 18
+  has no SoHL counterpart.
+- HM3 skills carried under the SoHL skill nearest to them: Acting 75 as
+  Theatrics; Rhetoric 96 as Discourse; Bow 60 as Archery.
+- HM3 skills with no SoHL counterpart, left off the sheet: Lovecraft 60, Oratory
+  64, Unarmed 60, Hunting 45.
+- HM3 gear with no SoHL counterpart, left off the sheet: Silk Cap,
+  Undergarments.
+- The body and movement are SoHL's Basic Folk; skills the HM3 actor does not
+  state open at Basic Folk's initial mastery.
