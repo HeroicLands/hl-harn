@@ -5,4 +5,4 @@ type: folder
 data: {id: mdeJgc4a75X1slGR}
 ---
 
-Holds the cast of Hundholt, in the Song of Heroic Lands actor compendium.
+Holds Hundholt: its cast in the Song of Heroic Lands actor compendium, and its journals and maps.
