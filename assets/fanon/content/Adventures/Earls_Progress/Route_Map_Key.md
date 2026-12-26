@@ -2,7 +2,7 @@
 shortcode: earlsprogressroute
 name: {full: The Earl's Progress Route}
 type: place
-subType: route
+subType: region
 tags: [gm]
 data: {packFolder: earlsprogress}
 ---

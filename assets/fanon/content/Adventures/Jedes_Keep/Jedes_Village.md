@@ -125,6 +125,8 @@ Neman has been friends with Anle (\[14\] [[#n14|Fisherwoman Anle of Ornelt]]) si
 
 Jedes’s only inn gets its name from the fall of the keep about 120 years ago. The sign above the door shows a tower collapsing into a river. Stone reclaimed from the ruined keep was used to build the inn, which was extended twenty-five years ago. The Fallen Tower sees a huge difference in trade over the year; by far the busiest time is during the horse fair.
 
+![[image-showerofsilverjastrinofdyrl|Jastrin of Dyrl]]{float=top-left}
+
 The innkeeper, Jastrin of Dyrl, is in his mid thirties. He is easy-going and hard-working, with a remarkable memory for names and faces. Jastrin is the guildmaster of Asolade, but as there are only three inns, and no taverns, in the hundred this is not an onerous task.
 
 Jastrin’s wife, Shalya, is ten years his junior. She is friendly and gregarious with long black hair and pale, freckled skin. Shalya and Jastrin have three young children, all of whom work in the kitchen with their mother.

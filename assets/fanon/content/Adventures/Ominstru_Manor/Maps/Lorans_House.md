@@ -1070,3 +1070,5 @@ data:
     initialLevel: defaultLevel0000
     transition: {type: null, duration: 1500, activeOnly: false}
 ---
+
+This map shows the old farmhouse where Scholar Loran the Southron lives. He leases the farmhouse from Sir Falstran. His full entry is in [[place-ominstruvillage#n10|Ominstru Village]].

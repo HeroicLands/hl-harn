@@ -164,9 +164,3 @@ Being a member of a noble household or a guest of a great magnate is an excellen
 # Wyvern the Wolfhound {#wyvern-the-wolfhound}
 
 Accompanying the Earl everywhere he goes is his faithful wolfhound, Wyvern. Tall and solid, he is an experienced hunting dog and has tangled with bears and wolves on several occasions. He has no fear of men. Wyvern runs along beside the Earl when he rides, curls up at his feet when he is sitting and lies across the entrance to the Earl’s tent/room when he is sleeping. Wyvern is very protective of his master and will snarl if anyone comes too close. Wyvern rarely barks, but when he does, the guards know something is wrong. He knows the members of the Wyvern Guard and the Earl’s inner circle (including Sir Andro) by scent, sight and sound and will ignore them.
-
-## Possible PC Roles
-
-The Earl’s retinue is large and offers many different roles for PCs to play. The following positions have been deliberately structured to allow PCs to fill the positions. For the GM’s convenience, each position also has a name (or names) assigned to the NPC role in event positions are not filled by PCs.
-
-Being a member of a noble household or a guest of a great magnate is an excellent opportunity for exciting and challenging roleplaying. However, it does come with considerable restraints. The GM should take the time to talk to his players to ensure they understand their position within the hierarchy of the retinue. PCs that work with the GM should find this campaign interesting and rewarding. PCs who fight the feudal order of things will find themselves frustrated and chaff against the considerable restrictions of the constraints of medieval life.

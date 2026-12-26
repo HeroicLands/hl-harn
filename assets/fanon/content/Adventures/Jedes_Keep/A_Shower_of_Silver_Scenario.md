@@ -235,7 +235,7 @@ There is no doubt that the girl is dead. There are no signs of injury to be seen
 
 If the characters closely examine the body they may make a second Awareness Roll. The player making the best roll receives the most information.
 
-: Skill Roll: Awareness
+: Skill Roll: Awareness (second roll)
 
 | Result | Description                                                                                                                                                                 |
 | ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -271,7 +271,7 @@ Characters investigating the horse tracks discover the following.
 
 Each player with a tracking skill may make a Tracking Roll. The results give the following (cumulative) information.
 
-: Skill Roll: Tracking
+: Skill Roll: Tracking (second roll)
 
 | Result | Description                                                                                                                                                                               |
 | ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -284,7 +284,7 @@ Characters investigating the footprints discover the following.
 
 Each player with a tracking skill may make a Tracking Roll. The results give the following (cumulative) information.
 
-: Skill Roll: Tracking
+: Skill Roll: Tracking (third roll)
 
 | Result | Description                                                                                                                                                     |
 | ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
