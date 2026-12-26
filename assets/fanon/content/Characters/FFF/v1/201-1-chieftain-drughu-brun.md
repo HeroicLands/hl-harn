@@ -24,6 +24,12 @@ data:
   harnworld: {realm: "", ritual: [yavanna]}
   packFolder: fffbarbarians
   occupation: Chieftain
+  items:
+    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
+    - {model: commons-note-weapongear-clb}
+    - {model: commons-note-containergear-beltpouchl3}
+    - {model: commons-note-armorgear-ltloin}
+    - {model: commons-note-miscgear-pence, system: {quantity: 40}}
 hm3:
   type: character
   items:
@@ -92,14 +98,9 @@ hm3:
       system: {shortcode: weaponcraftstonetools, masteryLevel: 72, skillBase: {value: 17}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 77, skillBase: {value: 18}}}
     - {shortcode: SprThr, type: missilegear, name: Spear (thrown)}
-    - {shortcode: Spr, type: weapongear, system: {quantity: 0}}
-    - {shortcode: Clb, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: LtLoin, type: armorgear}
     - {shortcode: transference, type: psionic, name: Transference (F4), system: {masteryLevel: 56}}
     - {shortcode: telekinesis, type: psionic, name: Telekinesis (F3), system: {masteryLevel: 34}}
     - {shortcode: prescience, type: psionic, name: Prescience (F2), system: {masteryLevel: 60}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 40}}
   system:
     species: human (drughu)
     sunsign: tarael
@@ -120,73 +121,68 @@ hm3:
       morality: {base: 14}
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 17}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 6}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 8}}
-    - {model: sohl-sohl-skill-archery}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 119}}
-    - {model: sohl-sohl-skill-chrm}
-    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 78}}
-    - {model: sohl-sohl-skill-cmd}
-    - {model: sohl-sohl-skill-cook, system: {masteryLevelBase: 80}}
-    - {model: sohl-sohl-skill-dnce}
-    - {model: sohl-sohl-skill-dscr}
-    - {model: sohl-sohl-skill-draw}
-    - {model: sohl-sohl-skill-folklr, system: {masteryLevelBase: 87}}
-    - {model: sohl-sohl-skill-guil}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 115}}
-    - {model: sohl-sohl-skill-shok}
-    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 82}}
-    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 72}}
-    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 104}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 82}}
-    - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 41}}
-    - {model: sohl-sohl-skill-ridg}
-    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 32}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 108}}
-    - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 93}}
-    - {model: sohl-sohl-skill-spirit}
-    - {model: sohl-sohl-skill-swim}
-    - {model: sohl-sohl-skill-thtcs}
-    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 102}}
-    - {model: sohl-sohl-skill-bflkbite}
-    - {model: sohl-sohl-skill-bflkgrab}
-    - {model: sohl-sohl-skill-bflkheadbutt}
-    - {model: sohl-sohl-skill-bflkkick}
-    - {model: sohl-sohl-skill-limbblock}
-    - {model: sohl-sohl-skill-press}
-    - {model: sohl-sohl-skill-bflkpunch}
-    - {model: sohl-sohl-skill-trip}
-    - {model: sohl-sohl-mysticalability-sprt}
-    - {model: sohl-sohl-skill-lang, name: "Language: Harnic", system: {masteryLevelBase: 14}}
-    - model: sohl-sohl-skill-lang
+    - {model: commons-sohl-attribute-str, system: {scoreBase: 18}}
+    - {model: commons-sohl-attribute-end, system: {scoreBase: 15}}
+    - {model: commons-sohl-attribute-dex, system: {scoreBase: 17}}
+    - {model: commons-sohl-attribute-agl, system: {scoreBase: 16}}
+    - {model: commons-sohl-attribute-per, system: {scoreBase: 18}}
+    - {model: commons-sohl-attribute-snt, system: {scoreBase: 18}}
+    - {model: commons-sohl-attribute-cml, system: {scoreBase: 6}}
+    - {model: commons-sohl-attribute-aur, system: {scoreBase: 16}}
+    - {model: commons-sohl-attribute-wil, system: {scoreBase: 15}}
+    - {model: commons-sohl-attribute-rea, system: {scoreBase: 15}}
+    - {model: commons-sohl-attribute-cre, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-emp, system: {scoreBase: 15}}
+    - {model: commons-sohl-attribute-elo, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-mor, system: {scoreBase: 14}}
+    - {model: commons-sohl-attribute-voi, system: {scoreBase: 8}}
+    - {model: commons-sohl-skill-archery}
+    - {model: commons-sohl-skill-awar, system: {masteryLevelBase: 119}}
+    - {model: commons-sohl-skill-chrm}
+    - {model: commons-sohl-skill-clmb, system: {masteryLevelBase: 78}}
+    - {model: commons-sohl-skill-cmd}
+    - {model: commons-sohl-skill-cook, system: {masteryLevelBase: 80}}
+    - {model: commons-sohl-skill-dnce}
+    - {model: commons-sohl-skill-dscr}
+    - {model: commons-sohl-skill-draw}
+    - {model: commons-sohl-skill-folklr, system: {masteryLevelBase: 87}}
+    - {model: commons-sohl-skill-guil}
+    - {model: commons-sohl-skill-init, system: {masteryLevelBase: 115}}
+    - {model: commons-sohl-skill-shok}
+    - {model: commons-sohl-skill-intr, system: {masteryLevelBase: 82}}
+    - {model: commons-sohl-skill-jump, system: {masteryLevelBase: 72}}
+    - {model: commons-sohl-skill-melee, system: {masteryLevelBase: 104}}
+    - {model: commons-sohl-skill-dge, system: {masteryLevelBase: 82}}
+    - {model: commons-sohl-skill-pysn, system: {masteryLevelBase: 41}}
+    - {model: commons-sohl-skill-ridg}
+    - {model: commons-sohl-skill-sing, system: {masteryLevelBase: 32}}
+    - {model: commons-sohl-skill-stlth, system: {masteryLevelBase: 108}}
+    - {model: commons-sohl-skill-srvl, system: {masteryLevelBase: 93}}
+    - {model: commons-sohl-skill-spirit}
+    - {model: commons-sohl-skill-swim}
+    - {model: commons-sohl-skill-thtcs}
+    - {model: commons-sohl-skill-thro, system: {masteryLevelBase: 102}}
+    - {model: commons-sohl-skill-bflkbite}
+    - {model: commons-sohl-skill-bflkgrab}
+    - {model: commons-sohl-skill-bflkheadbutt}
+    - {model: commons-sohl-skill-bflkkick}
+    - {model: commons-sohl-skill-limbblock}
+    - {model: commons-sohl-skill-press}
+    - {model: commons-sohl-skill-bflkpunch}
+    - {model: commons-sohl-skill-trip}
+    - {model: commons-sohl-mysticalability-sprt}
+    - {model: commons-sohl-skill-lang, name: "Language: Harnic", system: {masteryLevelBase: 14}}
+    - model: commons-sohl-skill-lang
       name: "Language: Pukael"
       system: {shortcode: languagepukael, masteryLevelBase: 83}
-    - {model: sohl-sohl-skill-fish, system: {masteryLevelBase: 77}}
-    - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 103}}
-    - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 32}}
-    - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 90}}
-    - model: sohl-sohl-skill-wpnc
+    - {model: commons-sohl-skill-fish, system: {masteryLevelBase: 77}}
+    - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 103}}
+    - {model: commons-sohl-skill-hide, system: {masteryLevelBase: 42}}
+    - {model: commons-sohl-skill-law, system: {masteryLevelBase: 32}}
+    - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 90}}
+    - model: commons-sohl-skill-wpnc
       name: "Weaponcraft: Stone tools"
       system: {masteryLevelBase: 72}
-    - {model: sohl-sohl-weapongear-spr, system: {quantity: 0}}
-    - {model: sohl-sohl-weapongear-clb}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-armorgear-ltloin}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 40}}
     - {name: Yavanna, type: affiliation, system: {shortcode: yavanna, subType: divine}}
     - name: Yavanna
       type: skill

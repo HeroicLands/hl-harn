@@ -24,6 +24,18 @@ data:
   harnworld: {realm: "", ritual: [peoni]}
   packFolder: fffguilded
   occupation: Apprentice Ostler
+  items:
+    - {model: commons-note-containergear-pursebuckram}
+    - {model: commons-note-weapongear-dgr}
+    - {model: commons-note-weapongear-stf}
+    - {model: commons-note-weapongear-whp}
+    - {model: commons-note-containergear-beltpouchl3}
+    - {model: commons-note-armorgear-lttunic}
+    - {model: commons-note-armorgear-lshirt}
+    - {model: commons-note-armorgear-lleg}
+    - {model: commons-note-armorgear-ltkboot}
+    - {model: commons-note-armorgear-wcap}
+    - {model: commons-note-miscgear-pence, system: {quantity: 55}}
 hm3:
   type: character
   items:
@@ -88,17 +100,6 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 48, skillBase: {value: 14}}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 62, skillBase: {value: 14}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 43, skillBase: {value: 13}}}
-    - {shortcode: pursebuckram, type: containergear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Stf, type: weapongear}
-    - {shortcode: Whp, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: LtTunic, type: armorgear}
-    - {shortcode: LShirt, type: armorgear}
-    - {shortcode: LLeg, type: armorgear}
-    - {shortcode: LtKBoot, type: armorgear}
-    - {shortcode: WCap, type: armorgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 55}}
   system:
     species: human
     sunsign: feniri-ahnu
@@ -119,73 +120,63 @@ hm3:
       morality: {base: 11}
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 6}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 9}}
-    - {model: sohl-sohl-skill-archery}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 61}}
-    - {model: sohl-sohl-skill-chrm}
-    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 64}}
-    - {model: sohl-sohl-skill-cmd}
-    - {model: sohl-sohl-skill-cook, system: {masteryLevelBase: 54}}
-    - {model: sohl-sohl-skill-dnce}
-    - {model: sohl-sohl-skill-dscr}
-    - {model: sohl-sohl-skill-draw}
-    - {model: sohl-sohl-skill-folklr}
-    - {model: sohl-sohl-skill-guil}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 83}}
-    - {model: sohl-sohl-skill-shok}
-    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 49}}
-    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 63}}
-    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 73}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 75}}
-    - {model: sohl-sohl-skill-pysn}
-    - {model: sohl-sohl-skill-ridg, system: {masteryLevelBase: 84}}
-    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 34}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 64}}
-    - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 48}}
-    - {model: sohl-sohl-skill-spirit}
-    - {model: sohl-sohl-skill-swim}
-    - {model: sohl-sohl-skill-thtcs}
-    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 64}}
-    - {model: sohl-sohl-skill-bflkbite}
-    - {model: sohl-sohl-skill-bflkgrab}
-    - {model: sohl-sohl-skill-bflkheadbutt}
-    - {model: sohl-sohl-skill-bflkkick}
-    - {model: sohl-sohl-skill-limbblock}
-    - {model: sohl-sohl-skill-press}
-    - {model: sohl-sohl-skill-bflkpunch}
-    - {model: sohl-sohl-skill-trip}
-    - {model: sohl-sohl-mysticalability-sprt}
-    - {model: sohl-sohl-skill-lang, name: "Language: Harnic", system: {masteryLevelBase: 62}}
-    - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 46}}
-    - model: sohl-sohl-skill-anmcft
+    - {model: commons-sohl-attribute-str, system: {scoreBase: 15}}
+    - {model: commons-sohl-attribute-end, system: {scoreBase: 13}}
+    - {model: commons-sohl-attribute-dex, system: {scoreBase: 16}}
+    - {model: commons-sohl-attribute-agl, system: {scoreBase: 15}}
+    - {model: commons-sohl-attribute-per, system: {scoreBase: 15}}
+    - {model: commons-sohl-attribute-snt, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-cml, system: {scoreBase: 6}}
+    - {model: commons-sohl-attribute-aur, system: {scoreBase: 8}}
+    - {model: commons-sohl-attribute-wil, system: {scoreBase: 16}}
+    - {model: commons-sohl-attribute-rea, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-cre, system: {scoreBase: 13}}
+    - {model: commons-sohl-attribute-emp, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-elo, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-mor, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-voi, system: {scoreBase: 9}}
+    - {model: commons-sohl-skill-archery}
+    - {model: commons-sohl-skill-awar, system: {masteryLevelBase: 61}}
+    - {model: commons-sohl-skill-chrm}
+    - {model: commons-sohl-skill-clmb, system: {masteryLevelBase: 64}}
+    - {model: commons-sohl-skill-cmd}
+    - {model: commons-sohl-skill-cook, system: {masteryLevelBase: 54}}
+    - {model: commons-sohl-skill-dnce}
+    - {model: commons-sohl-skill-dscr}
+    - {model: commons-sohl-skill-draw}
+    - {model: commons-sohl-skill-folklr}
+    - {model: commons-sohl-skill-guil}
+    - {model: commons-sohl-skill-init, system: {masteryLevelBase: 83}}
+    - {model: commons-sohl-skill-shok}
+    - {model: commons-sohl-skill-intr, system: {masteryLevelBase: 49}}
+    - {model: commons-sohl-skill-jump, system: {masteryLevelBase: 63}}
+    - {model: commons-sohl-skill-melee, system: {masteryLevelBase: 73}}
+    - {model: commons-sohl-skill-dge, system: {masteryLevelBase: 75}}
+    - {model: commons-sohl-skill-pysn}
+    - {model: commons-sohl-skill-ridg, system: {masteryLevelBase: 84}}
+    - {model: commons-sohl-skill-sing, system: {masteryLevelBase: 34}}
+    - {model: commons-sohl-skill-stlth, system: {masteryLevelBase: 64}}
+    - {model: commons-sohl-skill-srvl, system: {masteryLevelBase: 48}}
+    - {model: commons-sohl-skill-spirit}
+    - {model: commons-sohl-skill-swim}
+    - {model: commons-sohl-skill-thtcs}
+    - {model: commons-sohl-skill-thro, system: {masteryLevelBase: 64}}
+    - {model: commons-sohl-skill-bflkbite}
+    - {model: commons-sohl-skill-bflkgrab}
+    - {model: commons-sohl-skill-bflkheadbutt}
+    - {model: commons-sohl-skill-bflkkick}
+    - {model: commons-sohl-skill-limbblock}
+    - {model: commons-sohl-skill-press}
+    - {model: commons-sohl-skill-bflkpunch}
+    - {model: commons-sohl-skill-trip}
+    - {model: commons-sohl-mysticalability-sprt}
+    - {model: commons-sohl-skill-lang, name: "Language: Harnic", system: {masteryLevelBase: 62}}
+    - {model: commons-sohl-skill-hide, system: {masteryLevelBase: 46}}
+    - model: commons-sohl-skill-anmcft
       name: Horsecraft (Animalcraft)
       system: {masteryLevelBase: 67}
-    - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 62}}
+    - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 62}}
     - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-weapongear-whp}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-armorgear-lttunic}
-    - {model: sohl-sohl-armorgear-lshirt}
-    - {model: sohl-sohl-armorgear-lleg}
-    - {model: sohl-sohl-armorgear-ltkboot}
-    - {model: sohl-sohl-armorgear-wcap}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 55}}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

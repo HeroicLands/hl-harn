@@ -21,6 +21,16 @@ data:
   harnworld: {realm: "", ritual: [urklam]}
   packFolder: fffnonhumans
   occupation: Hunter
+  items:
+    - {model: commons-note-weapongear-baxe}
+    - {model: commons-note-weapongear-mgstr}
+    - {model: commons-note-weapongear-lbw100}
+    - {model: commons-note-weapongear-brdswd}
+    - {model: commons-note-armorgear-lttunic}
+    - {model: commons-note-armorgear-ltcap}
+    - {model: commons-note-armorgear-kvamb}
+    - {model: commons-note-armorgear-ltshoe}
+    - {model: commons-note-projectilegear-arwstd, name: "Arrow (Longbow)", system: {quantity: 6}}
 hm3:
   type: character
   items:
@@ -87,15 +97,6 @@ hm3:
     - {shortcode: hidework, type: skill, system: {masteryLevel: 65, skillBase: {value: 15}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 83, skillBase: {value: 15}}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 90, skillBase: {value: 16}}}
-    - {shortcode: BAxe, type: weapongear}
-    - {shortcode: MgStr, type: weapongear}
-    - {shortcode: LBw, type: weapongear}
-    - {shortcode: BrdSwd, type: weapongear}
-    - {shortcode: LtTunic, type: armorgear}
-    - {shortcode: LtCap, type: armorgear}
-    - {shortcode: KVamb, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: ArwLbw, type: missilegear, name: Arrow (Longbow), system: {quantity: 6}}
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: sensitivity, type: psionic, name: Sensitivity (F1), system: {masteryLevel: 36}}
     - {shortcode: telepathy, type: psionic, name: "Telepathy: Ogres", system: {masteryLevel: 90}}

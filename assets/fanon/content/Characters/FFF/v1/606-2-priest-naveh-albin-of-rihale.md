@@ -27,6 +27,20 @@ data:
   harnworld: {realm: "", ritual: [naveh]}
   packFolder: fffclergy
   occupation: Priest of Naveh
+  items:
+    - {model: commons-note-weapongear-bgun}
+    - {model: commons-note-containergear-beltpouchl3}
+    - {model: commons-note-miscgear-tndrbx}
+    - {model: commons-note-miscgear-harpaeolia}
+    - {model: commons-note-miscgear-flutewoode, system: {quantity: 3}}
+    - {model: commons-note-miscgear-drumhand}
+    - {model: commons-note-armorgear-ltunic}
+    - {model: commons-note-armorgear-lleg}
+    - {model: commons-note-armorgear-cvcloak}
+    - {model: commons-note-miscgear-beltwaist}
+    - {model: commons-note-armorgear-ltshoe}
+    - {model: commons-note-projectilegear-bdrt, name: "Dart (Blowgun)", system: {quantity: 12}}
+    - {model: commons-note-miscgear-pence, system: {quantity: 49}}
 hm3:
   type: character
   items:
@@ -125,23 +139,11 @@ hm3:
       system: {shortcode: survivalurban, masteryLevel: 58, skillBase: {value: 13}}
     - {shortcode: woodcraft, type: skill, system: {masteryLevel: 45, skillBase: {value: 15}}}
     - {shortcode: Dgr, type: weapongear, system: {assocSkill: Taburi (Dagger)}}
-    - {shortcode: Blwgn, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: tndrbx, type: miscgear}
-    - {shortcode: harpaeolia, type: miscgear}
-    - {shortcode: flutewoode, type: miscgear, system: {quantity: 3}}
-    - {shortcode: drumhand, type: miscgear}
     - name: Contact Poison
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {notes: disguised as wax for strings, weight: 1}
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: LLeg, type: armorgear}
-    - {shortcode: CvCloak, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtShoe, type: armorgear}
     - {shortcode: Taburi, type: weapongear, system: {assocSkill: Taburi (Dagger)}}
-    - {shortcode: DrtBlw, type: missilegear, name: Dart (Blowgun), system: {quantity: 12}}
     - {shortcode: navehbaptism, type: invocation}
     - {shortcode: navehblessing, type: invocation}
     - {shortcode: navehcommune, type: invocation}
@@ -154,7 +156,6 @@ hm3:
     - {shortcode: eyesofdekejis, type: invocation}
     - {shortcode: flashfromkamil, type: invocation}
     - {shortcode: houseinkamil, type: invocation}
-    - {shortcode: pence, type: miscgear, system: {quantity: 49}}
   system:
     species: human
     sunsign: nadai-hirin
@@ -175,87 +176,74 @@ hm3:
       morality: {base: 3}
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 10}}
-    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 9}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 10}}
-    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 3}}
-    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 14}}
-    - {model: sohl-sohl-skill-archery}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 59}}
-    - {model: sohl-sohl-skill-chrm}
-    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 53}}
-    - {model: sohl-sohl-skill-cmd}
-    - {model: sohl-sohl-skill-cook}
-    - {model: sohl-sohl-skill-dnce}
-    - {model: sohl-sohl-skill-dscr}
-    - {model: sohl-sohl-skill-draw, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-skill-folklr, system: {masteryLevelBase: 66}}
-    - {model: sohl-sohl-skill-guil}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 97}}
-    - {model: sohl-sohl-skill-shok}
-    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 53}}
-    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 80}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 66}}
-    - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 43}}
-    - {model: sohl-sohl-skill-ridg}
-    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 79}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 92}}
-    - {model: sohl-sohl-skill-srvl, name: "Survival: Urban", system: {masteryLevelBase: 58}}
-    - {model: sohl-sohl-skill-spirit}
-    - {model: sohl-sohl-skill-swim}
-    - {model: sohl-sohl-skill-thtcs}
-    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 74}}
-    - {model: sohl-sohl-skill-bflkbite}
-    - {model: sohl-sohl-skill-bflkgrab}
-    - {model: sohl-sohl-skill-bflkheadbutt}
-    - {model: sohl-sohl-skill-bflkkick}
-    - {model: sohl-sohl-skill-limbblock}
-    - {model: sohl-sohl-skill-press}
-    - {model: sohl-sohl-skill-bflkpunch}
-    - {model: sohl-sohl-skill-trip}
-    - {model: sohl-sohl-mysticalability-sprt}
-    - {model: sohl-sohl-skill-acro, system: {masteryLevelBase: 43}}
-    - {model: sohl-sohl-skill-lgdm, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-skill-musc, name: Harp (Musician), system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-skill-lang, name: "Language: Besha", system: {masteryLevelBase: 85}}
-    - model: sohl-sohl-skill-lang
+    - {model: commons-sohl-attribute-str, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-end, system: {scoreBase: 10}}
+    - {model: commons-sohl-attribute-dex, system: {scoreBase: 15}}
+    - {model: commons-sohl-attribute-agl, system: {scoreBase: 13}}
+    - {model: commons-sohl-attribute-per, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-snt, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-cml, system: {scoreBase: 8}}
+    - {model: commons-sohl-attribute-aur, system: {scoreBase: 9}}
+    - {model: commons-sohl-attribute-wil, system: {scoreBase: 16}}
+    - {model: commons-sohl-attribute-rea, system: {scoreBase: 14}}
+    - {model: commons-sohl-attribute-cre, system: {scoreBase: 13}}
+    - {model: commons-sohl-attribute-emp, system: {scoreBase: 10}}
+    - {model: commons-sohl-attribute-elo, system: {scoreBase: 16}}
+    - {model: commons-sohl-attribute-mor, system: {scoreBase: 3}}
+    - {model: commons-sohl-attribute-voi, system: {scoreBase: 14}}
+    - {model: commons-sohl-skill-archery}
+    - {model: commons-sohl-skill-awar, system: {masteryLevelBase: 59}}
+    - {model: commons-sohl-skill-chrm}
+    - {model: commons-sohl-skill-clmb, system: {masteryLevelBase: 53}}
+    - {model: commons-sohl-skill-cmd}
+    - {model: commons-sohl-skill-cook}
+    - {model: commons-sohl-skill-dnce}
+    - {model: commons-sohl-skill-dscr}
+    - {model: commons-sohl-skill-draw, system: {masteryLevelBase: 42}}
+    - {model: commons-sohl-skill-folklr, system: {masteryLevelBase: 66}}
+    - {model: commons-sohl-skill-guil}
+    - {model: commons-sohl-skill-init, system: {masteryLevelBase: 97}}
+    - {model: commons-sohl-skill-shok}
+    - {model: commons-sohl-skill-intr, system: {masteryLevelBase: 53}}
+    - {model: commons-sohl-skill-jump, system: {masteryLevelBase: 60}}
+    - {model: commons-sohl-skill-melee, system: {masteryLevelBase: 80}}
+    - {model: commons-sohl-skill-dge, system: {masteryLevelBase: 66}}
+    - {model: commons-sohl-skill-pysn, system: {masteryLevelBase: 43}}
+    - {model: commons-sohl-skill-ridg}
+    - {model: commons-sohl-skill-sing, system: {masteryLevelBase: 79}}
+    - {model: commons-sohl-skill-stlth, system: {masteryLevelBase: 92}}
+    - {model: commons-sohl-skill-srvl, name: "Survival: Urban", system: {masteryLevelBase: 58}}
+    - {model: commons-sohl-skill-spirit}
+    - {model: commons-sohl-skill-swim}
+    - {model: commons-sohl-skill-thtcs}
+    - {model: commons-sohl-skill-thro, system: {masteryLevelBase: 74}}
+    - {model: commons-sohl-skill-bflkbite}
+    - {model: commons-sohl-skill-bflkgrab}
+    - {model: commons-sohl-skill-bflkheadbutt}
+    - {model: commons-sohl-skill-bflkkick}
+    - {model: commons-sohl-skill-limbblock}
+    - {model: commons-sohl-skill-press}
+    - {model: commons-sohl-skill-bflkpunch}
+    - {model: commons-sohl-skill-trip}
+    - {model: commons-sohl-mysticalability-sprt}
+    - {model: commons-sohl-skill-acro, system: {masteryLevelBase: 43}}
+    - {model: commons-sohl-skill-lgdm, system: {masteryLevelBase: 60}}
+    - {model: commons-sohl-skill-musc, name: Harp (Musician), system: {masteryLevelBase: 60}}
+    - {model: commons-sohl-skill-lang, name: "Language: Besha", system: {masteryLevelBase: 85}}
+    - model: commons-sohl-skill-lang
       name: "Language: Harnic"
       system: {shortcode: languageharnic, masteryLevelBase: 85}
-    - {model: sohl-sohl-skill-script, name: "Script: Neramic", system: {masteryLevelBase: 84}}
-    - model: sohl-sohl-skill-script
+    - {model: commons-sohl-skill-script, name: "Script: Neramic", system: {masteryLevelBase: 84}}
+    - model: commons-sohl-skill-script
       name: "Script: Lakise"
       system: {shortcode: scriptlakise, masteryLevelBase: 84}
-    - {model: sohl-sohl-skill-embl, system: {masteryLevelBase: 26}}
-    - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 30}}
-    - model: sohl-sohl-skill-herb
+    - {model: commons-sohl-skill-embl, system: {masteryLevelBase: 26}}
+    - {model: commons-sohl-skill-hrld, system: {masteryLevelBase: 30}}
+    - model: commons-sohl-skill-herb
       name: "Herblore: Herblore: Poison"
       system: {masteryLevelBase: 80}
-    - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 30}}
-    - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 32}}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-harpaeolia}
-    - {model: sohl-sohl-miscgear-flutewoode, system: {quantity: 3}}
-    - {model: sohl-sohl-miscgear-drumhand}
-    - {model: sohl-sohl-armorgear-ltunic}
-    - {model: sohl-sohl-armorgear-lleg}
-    - {model: sohl-sohl-armorgear-cvcloak}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-taburi}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 49}}
+    - {model: commons-sohl-skill-law, system: {masteryLevelBase: 30}}
+    - {model: commons-sohl-skill-lock, system: {masteryLevelBase: 32}}
     - {name: Naveh, type: affiliation, system: {shortcode: naveh, subType: divine}}
     - name: Naveh
       type: skill

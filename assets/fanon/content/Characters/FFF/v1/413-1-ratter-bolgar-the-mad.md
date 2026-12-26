@@ -24,6 +24,14 @@ data:
   harnworld: {realm: "", ritual: [peoni]}
   packFolder: fffunguilded
   occupation: Ratter
+  items:
+    - {model: commons-note-weapongear-dgr}
+    - {model: commons-note-weapongear-stf}
+    - {model: commons-note-containergear-beltpouchl3}
+    - {model: commons-note-armorgear-ltunic}
+    - {model: commons-note-armorgear-lleg}
+    - {model: commons-note-armorgear-ltshoe}
+    - {model: commons-note-miscgear-pence}
 hm3:
   type: character
   items:
@@ -83,13 +91,6 @@ hm3:
       name: Ratcraft (Animalcraft)
       system: {shortcode: ratcraftanimalcraft, masteryLevel: 63, skillBase: {value: 9}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 36, skillBase: {value: 12}}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Stf, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: LLeg, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: pence, type: miscgear}
   system:
     species: human
     sunsign: nadai
@@ -110,66 +111,61 @@ hm3:
       morality: {base: 11}
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 6}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 7}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 5}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 5}}
-    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 7}}
-    - {model: sohl-sohl-skill-archery}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 50}}
-    - {model: sohl-sohl-skill-chrm}
-    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 25}}
-    - {model: sohl-sohl-skill-cmd}
-    - {model: sohl-sohl-skill-cook}
-    - {model: sohl-sohl-skill-dnce}
-    - {model: sohl-sohl-skill-dscr}
-    - {model: sohl-sohl-skill-draw}
-    - {model: sohl-sohl-skill-folklr}
-    - {model: sohl-sohl-skill-guil}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 54}}
-    - {model: sohl-sohl-skill-shok}
-    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 34}}
-    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 44}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 35}}
-    - {model: sohl-sohl-skill-pysn}
-    - {model: sohl-sohl-skill-ridg}
-    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 33}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 55}}
-    - {model: sohl-sohl-skill-srvl}
-    - {model: sohl-sohl-skill-spirit}
-    - {model: sohl-sohl-skill-swim}
-    - {model: sohl-sohl-skill-thtcs}
-    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 24}}
-    - {model: sohl-sohl-skill-bflkbite}
-    - {model: sohl-sohl-skill-bflkgrab}
-    - {model: sohl-sohl-skill-bflkheadbutt}
-    - {model: sohl-sohl-skill-bflkkick}
-    - {model: sohl-sohl-skill-limbblock}
-    - {model: sohl-sohl-skill-press}
-    - {model: sohl-sohl-skill-bflkpunch}
-    - {model: sohl-sohl-skill-trip}
-    - {model: sohl-sohl-mysticalability-sprt}
-    - {model: sohl-sohl-skill-lang, name: "Language: Harnic", system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-skill-anmcft, name: Ratcraft (Animalcraft), system: {masteryLevelBase: 63}}
-    - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 36}}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-armorgear-ltunic}
-    - {model: sohl-sohl-armorgear-lleg}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-miscgear-pence}
+    - {model: commons-sohl-attribute-str, system: {scoreBase: 6}}
+    - {model: commons-sohl-attribute-end, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-dex, system: {scoreBase: 8}}
+    - {model: commons-sohl-attribute-agl, system: {scoreBase: 7}}
+    - {model: commons-sohl-attribute-per, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-snt, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-cml, system: {scoreBase: 5}}
+    - {model: commons-sohl-attribute-aur, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-wil, system: {scoreBase: 14}}
+    - {model: commons-sohl-attribute-rea, system: {scoreBase: 8}}
+    - {model: commons-sohl-attribute-cre, system: {scoreBase: 8}}
+    - {model: commons-sohl-attribute-emp, system: {scoreBase: 5}}
+    - {model: commons-sohl-attribute-elo, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-mor, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-voi, system: {scoreBase: 7}}
+    - {model: commons-sohl-skill-archery}
+    - {model: commons-sohl-skill-awar, system: {masteryLevelBase: 50}}
+    - {model: commons-sohl-skill-chrm}
+    - {model: commons-sohl-skill-clmb, system: {masteryLevelBase: 25}}
+    - {model: commons-sohl-skill-cmd}
+    - {model: commons-sohl-skill-cook}
+    - {model: commons-sohl-skill-dnce}
+    - {model: commons-sohl-skill-dscr}
+    - {model: commons-sohl-skill-draw}
+    - {model: commons-sohl-skill-folklr}
+    - {model: commons-sohl-skill-guil}
+    - {model: commons-sohl-skill-init, system: {masteryLevelBase: 54}}
+    - {model: commons-sohl-skill-shok}
+    - {model: commons-sohl-skill-intr, system: {masteryLevelBase: 42}}
+    - {model: commons-sohl-skill-jump, system: {masteryLevelBase: 34}}
+    - {model: commons-sohl-skill-melee, system: {masteryLevelBase: 44}}
+    - {model: commons-sohl-skill-dge, system: {masteryLevelBase: 35}}
+    - {model: commons-sohl-skill-pysn}
+    - {model: commons-sohl-skill-ridg}
+    - {model: commons-sohl-skill-sing, system: {masteryLevelBase: 33}}
+    - {model: commons-sohl-skill-stlth, system: {masteryLevelBase: 55}}
+    - {model: commons-sohl-skill-srvl}
+    - {model: commons-sohl-skill-spirit}
+    - {model: commons-sohl-skill-swim}
+    - {model: commons-sohl-skill-thtcs}
+    - {model: commons-sohl-skill-thro, system: {masteryLevelBase: 24}}
+    - {model: commons-sohl-skill-bflkbite}
+    - {model: commons-sohl-skill-bflkgrab}
+    - {model: commons-sohl-skill-bflkheadbutt}
+    - {model: commons-sohl-skill-bflkkick}
+    - {model: commons-sohl-skill-limbblock}
+    - {model: commons-sohl-skill-press}
+    - {model: commons-sohl-skill-bflkpunch}
+    - {model: commons-sohl-skill-trip}
+    - {model: commons-sohl-mysticalability-sprt}
+    - {model: commons-sohl-skill-lang, name: "Language: Harnic", system: {masteryLevelBase: 60}}
+    - model: commons-sohl-skill-anmcft
+      name: Ratcraft (Animalcraft)
+      system: {masteryLevelBase: 63}
+    - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 36}}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

@@ -23,6 +23,28 @@ data:
   harnworld: {realm: "", ritual: [christian]}
   packFolder: fffnobles
   occupation: Tournament knight
+  items:
+    - {model: commons-note-weapongear-knsh}
+    - {model: commons-note-weapongear-dgr}
+    - {model: commons-note-weapongear-bstdswd}
+    - {model: commons-note-weapongear-wdmce}
+    - {model: commons-note-weapongear-lnc}
+    - {model: commons-note-armorgear-vtunic}
+    - {model: commons-note-armorgear-vleg}
+    - {model: commons-note-armorgear-ltvest}
+    - {model: commons-note-armorgear-ltcboot}
+    - {model: commons-note-armorgear-rhgntl}
+    - {model: commons-note-armorgear-qcwl}
+    - {model: commons-note-armorgear-gcoat}
+    - {model: commons-note-armorgear-qtrsr}
+    - {model: commons-note-armorgear-mcwl}
+    - {model: commons-note-armorgear-mhbk}
+    - {model: commons-note-armorgear-mleg}
+    - {model: commons-note-armorgear-mmtn}
+    - {model: commons-note-armorgear-plgthlm}
+    - {model: commons-note-armorgear-cscoat}
+    - {model: commons-note-miscgear-pence, system: {quantity: 108}}
+    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 10}}
 hm3:
   type: character
   items:
@@ -126,27 +148,6 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 36, skillBase: {value: 13}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 60, skillBase: {value: 14}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 38, skillBase: {value: 16}}}
-    - {shortcode: KnSh, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: BstdSwd, type: weapongear}
-    - {shortcode: Mce, type: weapongear}
-    - {shortcode: Lnc, type: weapongear}
-    - {shortcode: VTunic, type: armorgear}
-    - {shortcode: VLeg, type: armorgear}
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: QCwl, type: armorgear}
-    - {shortcode: QGmb, type: armorgear}
-    - {shortcode: QLeg, type: armorgear}
-    - {shortcode: MCwl, type: armorgear}
-    - {shortcode: MHbk, type: armorgear}
-    - {shortcode: MLeg, type: armorgear}
-    - {shortcode: MMtn, type: armorgear}
-    - {shortcode: PlGtHlm, type: armorgear}
-    - {shortcode: CScoat, type: armorgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 108}}
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 10}}
   system:
     species: human
     sunsign: ""
@@ -167,92 +168,74 @@ hm3:
       morality: {base: 11}
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 10}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 10}}
-    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 14}}
-    - {model: sohl-sohl-skill-archery}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 49}}
-    - {model: sohl-sohl-skill-chrm}
-    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 69}}
-    - {model: sohl-sohl-skill-cmd}
-    - {model: sohl-sohl-skill-cook, system: {masteryLevelBase: 59}}
-    - {model: sohl-sohl-skill-dnce, system: {masteryLevelBase: 49}}
-    - {model: sohl-sohl-skill-dscr}
-    - {model: sohl-sohl-skill-draw}
-    - {model: sohl-sohl-skill-folklr}
-    - {model: sohl-sohl-skill-guil}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 92}}
-    - {model: sohl-sohl-skill-shok}
-    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 48}}
-    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 56}}
-    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 84}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 69}}
-    - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 36}}
-    - {model: sohl-sohl-skill-ridg, system: {masteryLevelBase: 94}}
-    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 43}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 44}}
-    - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-skill-spirit}
-    - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 47}}
-    - {model: sohl-sohl-skill-thtcs}
-    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 64}}
-    - {model: sohl-sohl-skill-bflkbite}
-    - {model: sohl-sohl-skill-bflkgrab}
-    - {model: sohl-sohl-skill-bflkheadbutt}
-    - {model: sohl-sohl-skill-bflkkick}
-    - {model: sohl-sohl-skill-limbblock}
-    - {model: sohl-sohl-skill-press}
-    - {model: sohl-sohl-skill-bflkpunch}
-    - {model: sohl-sohl-skill-trip}
-    - {model: sohl-sohl-mysticalability-sprt}
-    - {model: sohl-sohl-skill-lang, name: "Language: Harnic", system: {masteryLevelBase: 28}}
-    - model: sohl-sohl-skill-lang
+    - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}
+    - {model: commons-sohl-attribute-end, system: {scoreBase: 14}}
+    - {model: commons-sohl-attribute-dex, system: {scoreBase: 18}}
+    - {model: commons-sohl-attribute-agl, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-per, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-snt, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-cml, system: {scoreBase: 10}}
+    - {model: commons-sohl-attribute-aur, system: {scoreBase: 13}}
+    - {model: commons-sohl-attribute-wil, system: {scoreBase: 15}}
+    - {model: commons-sohl-attribute-rea, system: {scoreBase: 10}}
+    - {model: commons-sohl-attribute-cre, system: {scoreBase: 16}}
+    - {model: commons-sohl-attribute-emp, system: {scoreBase: 14}}
+    - {model: commons-sohl-attribute-elo, system: {scoreBase: 16}}
+    - {model: commons-sohl-attribute-mor, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-voi, system: {scoreBase: 14}}
+    - {model: commons-sohl-skill-archery}
+    - {model: commons-sohl-skill-awar, system: {masteryLevelBase: 49}}
+    - {model: commons-sohl-skill-chrm}
+    - {model: commons-sohl-skill-clmb, system: {masteryLevelBase: 69}}
+    - {model: commons-sohl-skill-cmd}
+    - {model: commons-sohl-skill-cook, system: {masteryLevelBase: 59}}
+    - {model: commons-sohl-skill-dnce, system: {masteryLevelBase: 49}}
+    - {model: commons-sohl-skill-dscr}
+    - {model: commons-sohl-skill-draw}
+    - {model: commons-sohl-skill-folklr}
+    - {model: commons-sohl-skill-guil}
+    - {model: commons-sohl-skill-init, system: {masteryLevelBase: 92}}
+    - {model: commons-sohl-skill-shok}
+    - {model: commons-sohl-skill-intr, system: {masteryLevelBase: 48}}
+    - {model: commons-sohl-skill-jump, system: {masteryLevelBase: 56}}
+    - {model: commons-sohl-skill-melee, system: {masteryLevelBase: 84}}
+    - {model: commons-sohl-skill-dge, system: {masteryLevelBase: 69}}
+    - {model: commons-sohl-skill-pysn, system: {masteryLevelBase: 36}}
+    - {model: commons-sohl-skill-ridg, system: {masteryLevelBase: 94}}
+    - {model: commons-sohl-skill-sing, system: {masteryLevelBase: 43}}
+    - {model: commons-sohl-skill-stlth, system: {masteryLevelBase: 44}}
+    - {model: commons-sohl-skill-srvl, system: {masteryLevelBase: 60}}
+    - {model: commons-sohl-skill-spirit}
+    - {model: commons-sohl-skill-swim, system: {masteryLevelBase: 47}}
+    - {model: commons-sohl-skill-thtcs}
+    - {model: commons-sohl-skill-thro, system: {masteryLevelBase: 64}}
+    - {model: commons-sohl-skill-bflkbite}
+    - {model: commons-sohl-skill-bflkgrab}
+    - {model: commons-sohl-skill-bflkheadbutt}
+    - {model: commons-sohl-skill-bflkkick}
+    - {model: commons-sohl-skill-limbblock}
+    - {model: commons-sohl-skill-press}
+    - {model: commons-sohl-skill-bflkpunch}
+    - {model: commons-sohl-skill-trip}
+    - {model: commons-sohl-mysticalability-sprt}
+    - {model: commons-sohl-skill-lang, name: "Language: Harnic", system: {masteryLevelBase: 28}}
+    - model: commons-sohl-skill-lang
       name: "Language: French"
       system: {shortcode: languagefrench, masteryLevelBase: 83}
-    - model: sohl-sohl-skill-lang
+    - model: commons-sohl-skill-lang
       name: "Language: Latin"
       system: {shortcode: languagelatin, masteryLevelBase: 83}
-    - model: sohl-sohl-skill-lang
+    - model: commons-sohl-skill-lang
       name: "Language: Anglo-Saxon"
       system: {shortcode: languageanglosaxon, masteryLevelBase: 45}
-    - {model: sohl-sohl-skill-script, name: "Script: Latin", system: {masteryLevelBase: 83}}
-    - {model: sohl-sohl-skill-hrld, name: "Heraldry: Harnic", system: {masteryLevelBase: 29}}
-    - model: sohl-sohl-skill-anmcft
+    - {model: commons-sohl-skill-script, name: "Script: Latin", system: {masteryLevelBase: 83}}
+    - {model: commons-sohl-skill-hrld, name: "Heraldry: Harnic", system: {masteryLevelBase: 29}}
+    - model: commons-sohl-skill-anmcft
       name: Horsecraft (Animalcraft)
       system: {masteryLevelBase: 52}
-    - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 38}}
-    - {model: sohl-sohl-weapongear-knsh}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-bstdswd}
-    - {model: sohl-sohl-weapongear-lnc}
-    - {model: sohl-sohl-armorgear-vtunic}
-    - {model: sohl-sohl-armorgear-vleg}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-armorgear-ltcboot}
+    - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 38}}
     - {model: sohl-sohl-armorgear-ltmntl}
-    - {model: sohl-sohl-armorgear-qcwl}
     - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-qtrsr}
-    - {model: sohl-sohl-armorgear-mcwl}
-    - {model: sohl-sohl-armorgear-mhbk}
-    - {model: sohl-sohl-armorgear-mleg}
-    - {model: sohl-sohl-armorgear-mmtn}
-    - {model: sohl-sohl-armorgear-plgthlm}
-    - {model: sohl-sohl-armorgear-cscoat}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 108}}
-    - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 10}}
     - {name: Christian, type: affiliation, system: {shortcode: christian, subType: divine}}
     - name: Christian
       type: skill

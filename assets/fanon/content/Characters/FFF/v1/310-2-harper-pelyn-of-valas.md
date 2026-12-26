@@ -24,6 +24,13 @@ data:
   harnworld: {realm: "", ritual: [halea]}
   packFolder: fffguilded
   occupation: Harper
+  items:
+    - {model: commons-note-weapongear-dgr}
+    - {model: commons-note-armorgear-vtunic}
+    - {model: commons-note-armorgear-vleg}
+    - {model: commons-note-armorgear-ltshoe}
+    - {model: commons-note-miscgear-harpjarind}
+    - {model: commons-note-miscgear-pence, system: {quantity: 27}}
 hm3:
   type: character
   items:
@@ -131,16 +138,10 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 57, skillBase: {value: 16}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 50, skillBase: {value: 15}}}
     - {shortcode: woodcraft, type: skill, system: {masteryLevel: 52, skillBase: {value: 17}}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: VTunic, type: armorgear}
-    - {shortcode: VLeg, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: harpjarind, type: miscgear}
     - name: Velvet Harp Bag
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
       system: {weight: 1}
-    - {shortcode: pence, type: miscgear, system: {quantity: 27}}
   system:
     species: human
     sunsign: ulandus
@@ -161,78 +162,74 @@ hm3:
       morality: {base: 12}
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 17}}
-    - {model: sohl-sohl-skill-archery}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 68}}
-    - {model: sohl-sohl-skill-chrm}
-    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 61}}
-    - {model: sohl-sohl-skill-cmd}
-    - {model: sohl-sohl-skill-cook, system: {masteryLevelBase: 67}}
-    - {model: sohl-sohl-skill-dnce, system: {masteryLevelBase: 72}}
-    - {model: sohl-sohl-skill-dscr}
-    - {model: sohl-sohl-skill-draw}
-    - {model: sohl-sohl-skill-folklr, name: "Folklore: Trierzon", system: {masteryLevelBase: 56}}
-    - {model: sohl-sohl-skill-guil}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 55}}
-    - {model: sohl-sohl-skill-shok}
-    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 55}}
-    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 58}}
-    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 78}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 65}}
-    - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 36}}
-    - {model: sohl-sohl-skill-ridg}
-    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 94}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 49}}
-    - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 57}}
-    - {model: sohl-sohl-skill-spirit}
-    - {model: sohl-sohl-skill-swim}
-    - {model: sohl-sohl-skill-thtcs}
-    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 55}}
-    - {model: sohl-sohl-skill-bflkbite}
-    - {model: sohl-sohl-skill-bflkgrab}
-    - {model: sohl-sohl-skill-bflkheadbutt}
-    - {model: sohl-sohl-skill-bflkkick}
-    - {model: sohl-sohl-skill-limbblock}
-    - {model: sohl-sohl-skill-press}
-    - {model: sohl-sohl-skill-bflkpunch}
-    - {model: sohl-sohl-skill-trip}
-    - {model: sohl-sohl-mysticalability-sprt}
-    - {model: sohl-sohl-skill-musc, name: Horn (Musician), system: {masteryLevelBase: 61}}
-    - {model: sohl-sohl-skill-lang, name: "Language: Trierzi", system: {masteryLevelBase: 54}}
-    - model: sohl-sohl-skill-lang
+    - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}
+    - {model: commons-sohl-attribute-end, system: {scoreBase: 13}}
+    - {model: commons-sohl-attribute-dex, system: {scoreBase: 16}}
+    - {model: commons-sohl-attribute-agl, system: {scoreBase: 13}}
+    - {model: commons-sohl-attribute-per, system: {scoreBase: 18}}
+    - {model: commons-sohl-attribute-snt, system: {scoreBase: 14}}
+    - {model: commons-sohl-attribute-cml, system: {scoreBase: 15}}
+    - {model: commons-sohl-attribute-aur, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-wil, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-rea, system: {scoreBase: 16}}
+    - {model: commons-sohl-attribute-cre, system: {scoreBase: 18}}
+    - {model: commons-sohl-attribute-emp, system: {scoreBase: 8}}
+    - {model: commons-sohl-attribute-elo, system: {scoreBase: 14}}
+    - {model: commons-sohl-attribute-mor, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-voi, system: {scoreBase: 17}}
+    - {model: commons-sohl-skill-archery}
+    - {model: commons-sohl-skill-awar, system: {masteryLevelBase: 68}}
+    - {model: commons-sohl-skill-chrm}
+    - {model: commons-sohl-skill-clmb, system: {masteryLevelBase: 61}}
+    - {model: commons-sohl-skill-cmd}
+    - {model: commons-sohl-skill-cook, system: {masteryLevelBase: 67}}
+    - {model: commons-sohl-skill-dnce, system: {masteryLevelBase: 72}}
+    - {model: commons-sohl-skill-dscr}
+    - {model: commons-sohl-skill-draw}
+    - model: commons-sohl-skill-folklr
+      name: "Folklore: Trierzon"
+      system: {masteryLevelBase: 56}
+    - {model: commons-sohl-skill-guil}
+    - {model: commons-sohl-skill-init, system: {masteryLevelBase: 55}}
+    - {model: commons-sohl-skill-shok}
+    - {model: commons-sohl-skill-intr, system: {masteryLevelBase: 55}}
+    - {model: commons-sohl-skill-jump, system: {masteryLevelBase: 58}}
+    - {model: commons-sohl-skill-melee, system: {masteryLevelBase: 78}}
+    - {model: commons-sohl-skill-dge, system: {masteryLevelBase: 65}}
+    - {model: commons-sohl-skill-pysn, system: {masteryLevelBase: 36}}
+    - {model: commons-sohl-skill-ridg}
+    - {model: commons-sohl-skill-sing, system: {masteryLevelBase: 94}}
+    - {model: commons-sohl-skill-stlth, system: {masteryLevelBase: 49}}
+    - {model: commons-sohl-skill-srvl, system: {masteryLevelBase: 57}}
+    - {model: commons-sohl-skill-spirit}
+    - {model: commons-sohl-skill-swim}
+    - {model: commons-sohl-skill-thtcs}
+    - {model: commons-sohl-skill-thro, system: {masteryLevelBase: 55}}
+    - {model: commons-sohl-skill-bflkbite}
+    - {model: commons-sohl-skill-bflkgrab}
+    - {model: commons-sohl-skill-bflkheadbutt}
+    - {model: commons-sohl-skill-bflkkick}
+    - {model: commons-sohl-skill-limbblock}
+    - {model: commons-sohl-skill-press}
+    - {model: commons-sohl-skill-bflkpunch}
+    - {model: commons-sohl-skill-trip}
+    - {model: commons-sohl-mysticalability-sprt}
+    - {model: commons-sohl-skill-musc, name: Horn (Musician), system: {masteryLevelBase: 61}}
+    - {model: commons-sohl-skill-lang, name: "Language: Trierzi", system: {masteryLevelBase: 54}}
+    - model: commons-sohl-skill-lang
       name: "Language: Harnic"
       system: {shortcode: languageharnic, masteryLevelBase: 85}
-    - model: sohl-sohl-skill-lang
+    - model: commons-sohl-skill-lang
       name: "Language: Emela"
       system: {shortcode: languageemela, masteryLevelBase: 66}
-    - model: sohl-sohl-skill-lang
+    - model: commons-sohl-skill-lang
       name: "Language: Palithanian"
       system: {shortcode: languagepalithanian, masteryLevelBase: 50}
-    - model: sohl-sohl-skill-lang
+    - model: commons-sohl-skill-lang
       name: "Language: Shorka"
       system: {shortcode: languageshorka, masteryLevelBase: 52}
-    - {model: sohl-sohl-skill-script, name: "Script: Lakise", system: {masteryLevelBase: 85}}
-    - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 35}}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-armorgear-vtunic}
-    - {model: sohl-sohl-armorgear-vleg}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-miscgear-harpjarind}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 27}}
+    - {model: commons-sohl-skill-script, name: "Script: Lakise", system: {masteryLevelBase: 85}}
+    - {model: commons-sohl-skill-hrld, system: {masteryLevelBase: 35}}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill
