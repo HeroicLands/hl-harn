@@ -117,9 +117,9 @@ Eventually, any exploration of Murrie’s Cave will lead to the discovery of the
 
 ## Denizens
 
-| Name    | Journal Entry                                          | HârnMaster 3 Actor         | Song of Heroic Lands Actor           |
-| ------- | ------------------------------------------------------ | -------------------------- | ------------------------------------ |
-| Baethyr | [[#baethyr-the-mind-flayer\|Baethyr: The Mind Flayer]] | [[being-baethyr\|Baethyr]] | [[harn-sohl-being-baethyr\|Baethyr]] |
+| Name    | Journal Entry                                          | HârnMaster 3 Actor                  | Song of Heroic Lands Actor           |
+| ------- | ------------------------------------------------------ | ----------------------------------- | ------------------------------------ |
+| Baethyr | [[#baethyr-the-mind-flayer\|Baethyr: The Mind Flayer]] | [[harn-hm3-being-baethyr\|Baethyr]] | [[harn-sohl-being-baethyr\|Baethyr]] |
 
 # Credits {#credits}
 
