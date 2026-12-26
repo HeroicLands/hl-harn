@@ -25,24 +25,24 @@ data:
   packFolder: fffnobles
   occupation: Knight
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-wdmce}
-    - {model: commons-note-weapongear-lnc}
-    - {model: commons-note-weapongear-kish}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-rcowl}
-    - {model: commons-note-armorgear-rtunic}
-    - {model: commons-note-armorgear-rleg}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-ltglove}
-    - {model: commons-note-armorgear-mcwl}
-    - {model: commons-note-armorgear-mhbk}
-    - {model: commons-note-armorgear-mleg}
-    - {model: commons-note-armorgear-cscoat}
-    - {model: commons-note-armorgear-pl34hlm}
-    - {model: commons-note-miscgear-pence, system: {quantity: 188}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: wdmce, model: commons-note-weapongear-wdmce}
+    - {key: lnc, model: commons-note-weapongear-lnc}
+    - {key: kish, model: commons-note-weapongear-kish}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: rcowl, model: commons-note-armorgear-rcowl}
+    - {key: rtunic, model: commons-note-armorgear-rtunic}
+    - {key: rleg, model: commons-note-armorgear-rleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: ltglove, model: commons-note-armorgear-ltglove}
+    - {key: mcwl, model: commons-note-armorgear-mcwl}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: mleg, model: commons-note-armorgear-mleg}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: pl34hlm, model: commons-note-armorgear-pl34hlm}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 188}}
 hm3:
   type: character
   items:

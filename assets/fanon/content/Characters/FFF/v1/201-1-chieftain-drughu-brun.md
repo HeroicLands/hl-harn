@@ -25,11 +25,11 @@ data:
   packFolder: fffbarbarians
   occupation: Chieftain
   items:
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-weapongear-clb}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-ltloin}
-    - {model: commons-note-miscgear-pence, system: {quantity: 40}}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: clb, model: commons-note-weapongear-clb}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: ltloin, model: commons-note-armorgear-ltloin}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 40}}
 hm3:
   type: character
   items:

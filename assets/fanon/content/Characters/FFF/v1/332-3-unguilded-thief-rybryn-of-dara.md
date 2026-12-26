@@ -25,17 +25,17 @@ data:
   packFolder: fffguilded
   occupation: Unguilded thief
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-shrtswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-ldress}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-lshirt}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lcowl}
-    - {model: commons-note-miscgear-pence}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: ldress, model: commons-note-armorgear-ldress}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: lshirt, model: commons-note-armorgear-lshirt}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lcowl, model: commons-note-armorgear-lcowl}
+    - {key: pence, model: commons-note-miscgear-pence}
 hm3:
   type: character
   items:

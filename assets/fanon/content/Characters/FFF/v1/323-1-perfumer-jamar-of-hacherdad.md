@@ -25,17 +25,17 @@ data:
   packFolder: fffguilded
   occupation: Perfumer
   items:
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-falcn}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-armorgear-vrobe}
-    - {model: commons-note-armorgear-vleg}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-khlfhelm}
-    - {model: commons-note-miscgear-pence, system: {quantity: 370}}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: falcn, model: commons-note-weapongear-falcn}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: vrobe, model: commons-note-armorgear-vrobe}
+    - {key: vleg, model: commons-note-armorgear-vleg}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: khlfhelm, model: commons-note-armorgear-khlfhelm}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 370}}
 hm3:
   type: character
   items:

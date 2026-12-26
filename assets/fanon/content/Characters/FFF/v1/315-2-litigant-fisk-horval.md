@@ -25,19 +25,19 @@ data:
   packFolder: fffguilded
   occupation: Lawspeaker
   items:
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-weapongear-dgr}
-    - {model: weapongear-shorkana, system: {quantity: 0}}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-mbyr}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltkboot}
-    - {model: commons-note-armorgear-ltglove}
-    - {model: commons-note-miscgear-pence, system: {quantity: 92}}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: shorkana, model: weapongear-shorkana, data: {quantity: 0}}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: ltglove, model: commons-note-armorgear-ltglove}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 92}}
 hm3:
   type: character
   items:

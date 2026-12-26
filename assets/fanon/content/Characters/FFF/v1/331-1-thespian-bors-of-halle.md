@@ -25,16 +25,16 @@ data:
   packFolder: fffguilded
   occupation: Thespian
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-armorgear-rtunic}
-    - {model: commons-note-armorgear-rleg}
-    - {model: commons-note-armorgear-rclk}
-    - {model: commons-note-armorgear-rcap}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 32}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: rtunic, model: commons-note-armorgear-rtunic}
+    - {key: rleg, model: commons-note-armorgear-rleg}
+    - {key: rclk, model: commons-note-armorgear-rclk}
+    - {key: rcap, model: commons-note-armorgear-rcap}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 32}}
 hm3:
   type: character
   items:

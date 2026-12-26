@@ -25,16 +25,16 @@ data:
   packFolder: fffunguilded
   occupation: Scribe
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-stf}
-    - {model: commons-note-miscgear-parchment}
-    - {model: commons-note-miscgear-penquill, system: {quantity: 4}}
-    - {model: commons-note-armorgear-chood}
-    - {model: commons-note-armorgear-wtunic}
-    - {model: commons-note-armorgear-wleg}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-miscgear-pence, system: {quantity: 156}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: stf, model: commons-note-weapongear-stf}
+    - {key: parchment, model: commons-note-miscgear-parchment}
+    - {key: penquill, model: commons-note-miscgear-penquill, data: {quantity: 4}}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 156}}
 hm3:
   type: character
   items:

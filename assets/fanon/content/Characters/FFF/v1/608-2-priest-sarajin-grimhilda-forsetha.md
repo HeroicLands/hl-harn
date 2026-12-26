@@ -25,12 +25,12 @@ data:
   packFolder: fffclergy
   occupation: Priestess of Sarajin
   items:
-    - {model: commons-note-weapongear-baxe}
-    - {model: weapongear-shorkana, system: {quantity: 0}}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-miscgear-pence, system: {quantity: 372}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 4}}
+    - {key: baxe, model: commons-note-weapongear-baxe}
+    - {key: shorkana, model: weapongear-shorkana, data: {quantity: 0}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 372}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 4}}
 hm3:
   type: character
   items:

@@ -25,19 +25,19 @@ data:
   packFolder: fffguilded
   occupation: Glassworker
   items:
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-weapongear-shrtswd}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-miscgear-cookkit}
-    - {model: commons-note-miscgear-fishgkit}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-vcap}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-miscgear-pence, system: {quantity: 25}}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: cookkit, model: commons-note-miscgear-cookkit}
+    - {key: fishgkit, model: commons-note-miscgear-fishgkit}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: vcap, model: commons-note-armorgear-vcap}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 25}}
 hm3:
   type: character
   items:

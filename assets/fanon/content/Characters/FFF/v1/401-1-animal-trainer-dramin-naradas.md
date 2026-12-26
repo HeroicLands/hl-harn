@@ -25,16 +25,16 @@ data:
   packFolder: fffunguilded
   occupation: Animal Trainer
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-clb}
-    - {model: commons-note-weapongear-sbw}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltvest}
-    - {model: commons-note-armorgear-ltcap}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 39}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: clb, model: commons-note-weapongear-clb}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: ltcap, model: commons-note-armorgear-ltcap}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 39}}
 hm3:
   type: character
   items:

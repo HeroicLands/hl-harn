@@ -25,24 +25,24 @@ data:
   packFolder: fffnobles
   occupation: Knight Bachelor (MH)
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-bcfl}
-    - {model: commons-note-weapongear-kish}
-    - {model: commons-note-armorgear-rtunic}
-    - {model: commons-note-armorgear-rleg}
-    - {model: commons-note-armorgear-rcowl}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-ltglove}
-    - {model: commons-note-armorgear-mhbk}
-    - {model: commons-note-armorgear-mcwl}
-    - {model: commons-note-armorgear-mleg}
-    - {model: commons-note-armorgear-plkncp}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-armorgear-cscoat}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 103}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: bcfl, model: commons-note-weapongear-bcfl}
+    - {key: kish, model: commons-note-weapongear-kish}
+    - {key: rtunic, model: commons-note-armorgear-rtunic}
+    - {key: rleg, model: commons-note-armorgear-rleg}
+    - {key: rcowl, model: commons-note-armorgear-rcowl}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: ltglove, model: commons-note-armorgear-ltglove}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: mcwl, model: commons-note-armorgear-mcwl}
+    - {key: mleg, model: commons-note-armorgear-mleg}
+    - {key: plkncp, model: commons-note-armorgear-plkncp}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 103}}
 hm3:
   type: character
   items:

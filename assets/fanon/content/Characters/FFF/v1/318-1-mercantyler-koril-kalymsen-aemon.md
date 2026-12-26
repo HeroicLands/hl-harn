@@ -25,14 +25,14 @@ data:
   packFolder: fffguilded
   occupation: Mercantyler
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-armorgear-wtunic}
-    - {model: commons-note-armorgear-wleg}
-    - {model: commons-note-armorgear-wclk}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 46}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 2}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 46}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 2}}
 hm3:
   type: character
   items:

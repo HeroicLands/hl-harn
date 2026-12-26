@@ -25,19 +25,19 @@ data:
   packFolder: fffunguilded
   occupation: Sage/Tutor
   items:
-    - {model: commons-note-weapongear-kni}
-    - {model: commons-note-weapongear-stf}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-miscgear-keys}
-    - {model: commons-note-miscgear-penquill, system: {quantity: 4}}
-    - {model: commons-note-miscgear-bookbase}
-    - {model: commons-note-armorgear-wrobe}
-    - {model: commons-note-armorgear-wleg}
-    - {model: commons-note-armorgear-ecap}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-miscgear-pence, system: {quantity: 172}}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: stf, model: commons-note-weapongear-stf}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: keys, model: commons-note-miscgear-keys}
+    - {key: penquill, model: commons-note-miscgear-penquill, data: {quantity: 4}}
+    - {key: bookbase, model: commons-note-miscgear-bookbase}
+    - {key: wrobe, model: commons-note-armorgear-wrobe}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: ecap, model: commons-note-armorgear-ecap}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 172}}
 hm3:
   type: character
   items:

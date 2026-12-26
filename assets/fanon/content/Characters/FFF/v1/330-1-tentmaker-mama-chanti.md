@@ -25,10 +25,10 @@ data:
   packFolder: fffguilded
   occupation: Tentmaker
   items:
-    - {model: commons-note-armorgear-ldress}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 15}}
+    - {key: ldress, model: commons-note-armorgear-ldress}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 15}}
 hm3:
   type: character
   items:

@@ -25,21 +25,21 @@ data:
   packFolder: fffnobles
   occupation: Knight
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-lnc}
-    - {model: commons-note-weapongear-kish}
-    - {model: commons-note-armorgear-ecowl}
-    - {model: commons-note-armorgear-rrobe}
-    - {model: commons-note-armorgear-rleg}
-    - {model: commons-note-armorgear-ltkboot}
-    - {model: commons-note-armorgear-mcwl}
-    - {model: commons-note-armorgear-mhbk}
-    - {model: commons-note-armorgear-mmtn}
-    - {model: commons-note-armorgear-cscoat}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-miscgear-pence, system: {quantity: 112}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: lnc, model: commons-note-weapongear-lnc}
+    - {key: kish, model: commons-note-weapongear-kish}
+    - {key: ecowl, model: commons-note-armorgear-ecowl}
+    - {key: rrobe, model: commons-note-armorgear-rrobe}
+    - {key: rleg, model: commons-note-armorgear-rleg}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: mcwl, model: commons-note-armorgear-mcwl}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: mmtn, model: commons-note-armorgear-mmtn}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 112}}
 hm3:
   type: character
   items:

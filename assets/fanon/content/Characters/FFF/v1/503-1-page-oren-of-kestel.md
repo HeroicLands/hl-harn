@@ -25,14 +25,14 @@ data:
   packFolder: fffnobles
   occupation: Page
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-armorgear-rtunic}
-    - {model: commons-note-armorgear-rleg}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 5}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: rtunic, model: commons-note-armorgear-rtunic}
+    - {key: rleg, model: commons-note-armorgear-rleg}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 5}}
 hm3:
   type: character
   items:

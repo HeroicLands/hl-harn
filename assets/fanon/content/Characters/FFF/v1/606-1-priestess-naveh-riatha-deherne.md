@@ -25,15 +25,15 @@ data:
   packFolder: fffclergy
   occupation: Navehan Priestess
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-kni}
-    - {model: concoctiongear-leortevald, system: {quantity: 14}}
-    - {model: concoctiongear-gaethipa, system: {quantity: 12}}
-    - {model: concoctiongear-yulpris, system: {quantity: 6}}
-    - {model: commons-note-armorgear-wtunic}
-    - {model: commons-note-armorgear-wleg}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 12}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: leortevald, model: concoctiongear-leortevald, data: {quantity: 14}}
+    - {key: gaethipa, model: concoctiongear-gaethipa, data: {quantity: 12}}
+    - {key: yulpris, model: concoctiongear-yulpris, data: {quantity: 6}}
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 12}}
 hm3:
   type: character
   items:

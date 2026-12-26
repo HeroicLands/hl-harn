@@ -25,20 +25,20 @@ data:
   packFolder: fffmilitary
   occupation: Mercenary (MF)
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-falcn}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-baxe}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-weapongear-sbw}
-    - {model: commons-note-armorgear-lrobe}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-rnvest}
-    - {model: commons-note-armorgear-kvamb}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 16}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: falcn, model: commons-note-weapongear-falcn}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: baxe, model: commons-note-weapongear-baxe}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: lrobe, model: commons-note-armorgear-lrobe}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: rnvest, model: commons-note-armorgear-rnvest}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 16}}
 hm3:
   type: character
   items:

@@ -25,14 +25,14 @@ data:
   packFolder: fffmilitary
   occupation: Manservant
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-weapongear-kni}
-    - {model: commons-note-weapongear-stf}
-    - {model: commons-note-miscgear-pence, system: {quantity: 14}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: stf, model: commons-note-weapongear-stf}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 14}}
 hm3:
   type: character
   items:

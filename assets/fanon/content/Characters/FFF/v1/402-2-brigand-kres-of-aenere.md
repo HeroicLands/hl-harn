@@ -25,19 +25,22 @@ data:
   packFolder: fffunguilded
   occupation: Brigand
   items:
-    - {model: commons-note-weapongear-bklr}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-shrtswd}
-    - {model: commons-note-weapongear-wcxbw80}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-ltkboot}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-lshirt}
-    - {model: commons-note-armorgear-lttunic}
-    - {model: commons-note-armorgear-cvcloak}
-    - {model: commons-note-armorgear-lcowl}
-    - {model: commons-note-projectilegear-bltstd, name: "Bolt (Crossbow)", system: {quantity: 12}}
-    - {model: commons-note-miscgear-pence, system: {quantity: 16}}
+    - {key: bklr, model: commons-note-weapongear-bklr}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: wcxbw80, model: commons-note-weapongear-wcxbw80}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: lshirt, model: commons-note-armorgear-lshirt}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: cvcloak, model: commons-note-armorgear-cvcloak}
+    - {key: lcowl, model: commons-note-armorgear-lcowl}
+    - key: bltstd
+      model: commons-note-projectilegear-bltstd
+      name: "Bolt (Crossbow)"
+      data: {quantity: 12}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 16}}
 hm3:
   type: character
   items:

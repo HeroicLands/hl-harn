@@ -24,7 +24,7 @@ data:
   harnworld: {realm: "", ritual: [peoni]}
   packFolder: fffunguilded
   occupation: Slave
-  items: [{model: commons-note-armorgear-cloin}]
+  items: [{key: cloin, model: commons-note-armorgear-cloin}]
 hm3:
   type: character
   items:

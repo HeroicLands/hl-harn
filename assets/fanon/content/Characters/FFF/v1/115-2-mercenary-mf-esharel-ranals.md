@@ -25,20 +25,20 @@ data:
   packFolder: fffmilitary
   occupation: Sea Captain
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-cvscoat}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-armorgear-ltglove}
-    - {model: commons-note-armorgear-rnvest}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 189}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: cvscoat, model: commons-note-armorgear-cvscoat}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: ltglove, model: commons-note-armorgear-ltglove}
+    - {key: rnvest, model: commons-note-armorgear-rnvest}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 189}}
 hm3:
   type: character
   items:

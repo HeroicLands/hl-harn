@@ -25,19 +25,19 @@ data:
   packFolder: fffmilitary
   occupation: Yeoman (SB)
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-falcn}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-weapongear-sbw}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-qtnc}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-lttunic}
-    - {model: commons-note-armorgear-kvamb}
-    - {model: commons-note-armorgear-khlfhelm}
-    - {model: commons-note-miscgear-pence, system: {quantity: 5}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: falcn, model: commons-note-weapongear-falcn}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: qtnc, model: commons-note-armorgear-qtnc}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: khlfhelm, model: commons-note-armorgear-khlfhelm}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 5}}
 hm3:
   type: character
   items:

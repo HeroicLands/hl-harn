@@ -25,15 +25,15 @@ data:
   packFolder: fffguilded
   occupation: Thief
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-slng}
-    - {model: commons-note-armorgear-cvtunic}
-    - {model: commons-note-armorgear-cvleg}
-    - {model: commons-note-armorgear-chood}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-containergear-backpkcvs}
-    - {model: commons-note-miscgear-pence, system: {quantity: 3}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: slng, model: commons-note-weapongear-slng}
+    - {key: cvtunic, model: commons-note-armorgear-cvtunic}
+    - {key: cvleg, model: commons-note-armorgear-cvleg}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: backpkcvs, model: commons-note-containergear-backpkcvs}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 3}}
 hm3:
   type: character
   items:

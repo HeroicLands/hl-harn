@@ -25,19 +25,19 @@ data:
   packFolder: fffmilitary
   occupation: Fighting Order (MF)
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-ltkboot}
-    - {model: commons-note-armorgear-rhgntl}
-    - {model: commons-note-armorgear-mbyr}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-clb}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-miscgear-pence, system: {quantity: 66}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: clb, model: commons-note-weapongear-clb}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 66}}
 hm3:
   type: character
   items:

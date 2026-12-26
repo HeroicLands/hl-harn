@@ -25,22 +25,25 @@ data:
   packFolder: fffmilitary
   occupation: Shieldmaiden
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-whmr}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-weapongear-wcxbw80}
-    - {model: commons-note-projectilegear-bltstd, name: "Bolt (Crossbow)", system: {quantity: 12}}
-    - {model: commons-note-armorgear-ltkboot}
-    - {model: commons-note-armorgear-rhgntl}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-chood}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-armorgear-plvamb}
-    - {model: commons-note-armorgear-mbyr}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 168}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: whmr, model: commons-note-weapongear-whmr}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: wcxbw80, model: commons-note-weapongear-wcxbw80}
+    - key: bltstd
+      model: commons-note-projectilegear-bltstd
+      name: "Bolt (Crossbow)"
+      data: {quantity: 12}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: plvamb, model: commons-note-armorgear-plvamb}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 168}}
 hm3:
   type: character
   items:

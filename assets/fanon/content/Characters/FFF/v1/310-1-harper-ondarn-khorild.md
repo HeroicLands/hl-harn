@@ -25,12 +25,12 @@ data:
   packFolder: fffguilded
   occupation: Harper
   items:
-    - {model: commons-note-armorgear-sgtunic}
-    - {model: commons-note-armorgear-sgleg}
-    - {model: commons-note-armorgear-ltcap}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 67}}
+    - {key: sgtunic, model: commons-note-armorgear-sgtunic}
+    - {key: sgleg, model: commons-note-armorgear-sgleg}
+    - {key: ltcap, model: commons-note-armorgear-ltcap}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 67}}
 hm3:
   type: character
   items:

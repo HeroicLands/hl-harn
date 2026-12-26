@@ -25,14 +25,14 @@ data:
   packFolder: fffguilded
   occupation: Innkeeper
   items:
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-ltapn}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-clb}
-    - {model: commons-note-miscgear-pence, system: {quantity: 13}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: ltapn, model: commons-note-armorgear-ltapn}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: clb, model: commons-note-weapongear-clb}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 13}}
 hm3:
   type: character
   items:

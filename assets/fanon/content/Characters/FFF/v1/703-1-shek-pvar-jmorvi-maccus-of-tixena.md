@@ -25,20 +25,20 @@ data:
   packFolder: fffmages
   occupation: Silversmith (public), Jmorvi Satia-Mavari (secret)
   items:
-    - {model: commons-note-weapongear-stf}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-armorgear-rtunic}
-    - {model: commons-note-armorgear-rleg}
-    - {model: commons-note-armorgear-wcap}
-    - {model: commons-note-armorgear-ltcowl}
-    - {model: commons-note-armorgear-kvamb}
-    - {model: commons-note-armorgear-rhgntl}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-miscgear-pence, system: {quantity: 106}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 3}}
+    - {key: stf, model: commons-note-weapongear-stf}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: rtunic, model: commons-note-armorgear-rtunic}
+    - {key: rleg, model: commons-note-armorgear-rleg}
+    - {key: wcap, model: commons-note-armorgear-wcap}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 106}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 3}}
 hm3:
   type: character
   items:

@@ -25,15 +25,15 @@ data:
   packFolder: fffclergy
   occupation: Priest of Morgath
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-stf}
-    - {model: commons-note-armorgear-rleg}
-    - {model: commons-note-armorgear-rtunic}
-    - {model: commons-note-armorgear-rrobe}
-    - {model: commons-note-armorgear-rcowl}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 18}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: stf, model: commons-note-weapongear-stf}
+    - {key: rleg, model: commons-note-armorgear-rleg}
+    - {key: rtunic, model: commons-note-armorgear-rtunic}
+    - {key: rrobe, model: commons-note-armorgear-rrobe}
+    - {key: rcowl, model: commons-note-armorgear-rcowl}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 18}}
 hm3:
   type: character
   items:

@@ -25,10 +25,10 @@ data:
   packFolder: fffmages
   occupation: Savoryan Shek-Pvar
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-miscgear-pence, system: {quantity: 408}}
-    - {model: commons-note-miscgear-gldcrwn}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 408}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn}
 hm3:
   type: character
   items:

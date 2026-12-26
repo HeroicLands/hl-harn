@@ -25,16 +25,16 @@ data:
   packFolder: fffguilded
   occupation: Lia-Kavair
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-skl}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-miscgear-rope12hemp}
-    - {model: commons-note-miscgear-carpentryk}
-    - {model: commons-note-armorgear-wtunic}
-    - {model: commons-note-armorgear-wleg}
-    - {model: commons-note-armorgear-ltvest}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 60}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: skl, model: commons-note-weapongear-skl}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: rope12hemp, model: commons-note-miscgear-rope12hemp}
+    - {key: carpentryk, model: commons-note-miscgear-carpentryk}
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 60}}
 hm3:
   type: character
   items:

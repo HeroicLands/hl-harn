@@ -25,23 +25,23 @@ data:
   packFolder: fffnobles
   occupation: Squire
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-weapongear-haxe}
-    - {model: commons-note-weapongear-lnc}
-    - {model: commons-note-weapongear-kish}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-rtunic}
-    - {model: commons-note-armorgear-rleg}
-    - {model: commons-note-armorgear-wscoat}
-    - {model: commons-note-armorgear-ltkboot}
-    - {model: commons-note-armorgear-rhgntl}
-    - {model: commons-note-armorgear-gcoat}
-    - {model: commons-note-armorgear-qcwl}
-    - {model: commons-note-armorgear-mhbk}
-    - {model: commons-note-armorgear-mshcowl}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-miscgear-pence, system: {quantity: 93}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - {key: lnc, model: commons-note-weapongear-lnc}
+    - {key: kish, model: commons-note-weapongear-kish}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: rtunic, model: commons-note-armorgear-rtunic}
+    - {key: rleg, model: commons-note-armorgear-rleg}
+    - {key: wscoat, model: commons-note-armorgear-wscoat}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: mshcowl, model: commons-note-armorgear-mshcowl}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 93}}
 hm3:
   type: character
   items:

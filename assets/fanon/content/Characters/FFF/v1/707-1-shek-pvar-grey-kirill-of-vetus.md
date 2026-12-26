@@ -25,17 +25,17 @@ data:
   packFolder: fffmages
   occupation: Gray Mage
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-stf}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-armorgear-wtunic}
-    - {model: commons-note-armorgear-wleg}
-    - {model: commons-note-armorgear-slktunic}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 68}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 20}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: stf, model: commons-note-weapongear-stf}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: slktunic, model: commons-note-armorgear-slktunic}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 68}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 20}}
 hm3:
   type: character
   items:

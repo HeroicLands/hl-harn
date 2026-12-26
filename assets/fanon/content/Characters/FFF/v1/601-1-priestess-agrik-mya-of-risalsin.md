@@ -25,18 +25,18 @@ data:
   packFolder: fffclergy
   occupation: Agrikan Priestess
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-wdmce}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-armorgear-rtunic}
-    - {model: commons-note-armorgear-rleg}
-    - {model: commons-note-armorgear-wvest}
-    - {model: commons-note-armorgear-kail}
-    - {model: commons-note-armorgear-kbrst}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-miscgear-pence, system: {quantity: 130}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 2}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: wdmce, model: commons-note-weapongear-wdmce}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: rtunic, model: commons-note-armorgear-rtunic}
+    - {key: rleg, model: commons-note-armorgear-rleg}
+    - {key: wvest, model: commons-note-armorgear-wvest}
+    - {key: kail, model: commons-note-armorgear-kail}
+    - {key: kbrst, model: commons-note-armorgear-kbrst}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 130}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 2}}
 hm3:
   type: character
   items:

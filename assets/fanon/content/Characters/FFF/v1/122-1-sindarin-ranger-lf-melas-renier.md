@@ -25,18 +25,18 @@ data:
   packFolder: fffmilitary
   occupation: Ranger
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-lkni}
-    - {model: commons-note-weapongear-dgr}
-    - {model: weapongear-hartbow}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-ltglove}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-mbyr}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 70}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 3}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: lkni, model: commons-note-weapongear-lkni}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: hartbow, model: weapongear-hartbow}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: ltglove, model: commons-note-armorgear-ltglove}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 70}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 3}}
 hm3:
   type: character
   items:

@@ -25,15 +25,15 @@ data:
   packFolder: fffunguilded
   occupation: Cartographer
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-sbw}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-armorgear-vrobe}
-    - {model: commons-note-armorgear-wcap}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 37}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: vrobe, model: commons-note-armorgear-vrobe}
+    - {key: wcap, model: commons-note-armorgear-wcap}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 37}}
 hm3:
   type: character
   items:

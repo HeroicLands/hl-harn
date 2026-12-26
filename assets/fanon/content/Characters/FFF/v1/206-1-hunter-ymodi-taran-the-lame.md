@@ -25,18 +25,18 @@ data:
   packFolder: fffbarbarians
   occupation: Hunter
   items:
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-weapongear-sbw}
-    - {model: commons-note-armorgear-lttunic}
-    - {model: commons-note-armorgear-lttrsr}
-    - {model: commons-note-armorgear-ltcloak}
-    - {model: commons-note-armorgear-ltcowl}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 23}}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltcloak, model: commons-note-armorgear-ltcloak}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 23}}
 hm3:
   type: character
   items:

@@ -25,19 +25,19 @@ data:
   packFolder: fffguilded
   occupation: Shipwright
   items:
-    - {model: commons-note-weapongear-rndsh}
-    - {model: weapongear-keltan}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-weapongear-haxe}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-vtunic}
-    - {model: commons-note-armorgear-wleg}
-    - {model: commons-note-armorgear-wcap}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-armorgear-qsht}
-    - {model: commons-note-miscgear-pence, system: {quantity: 220}}
-    - {model: commons-note-miscgear-gldcrwn}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: keltan, model: weapongear-keltan}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: vtunic, model: commons-note-armorgear-vtunic}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: wcap, model: commons-note-armorgear-wcap}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: qsht, model: commons-note-armorgear-qsht}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 220}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn}
 hm3:
   type: character
   items:

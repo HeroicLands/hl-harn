@@ -25,19 +25,19 @@ data:
   packFolder: fffguilded
   occupation: Miner
   items:
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-weapongear-clb}
-    - {model: commons-note-weapongear-shrtswd}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-armorgear-ctunic}
-    - {model: commons-note-armorgear-bcowl}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-armorgear-ltvest}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-weapongear-stf}
-    - {model: commons-note-miscgear-pence, system: {quantity: 61}}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: clb, model: commons-note-weapongear-clb}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: bcowl, model: commons-note-armorgear-bcowl}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: stf, model: commons-note-weapongear-stf}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 61}}
 hm3:
   type: character
   items:

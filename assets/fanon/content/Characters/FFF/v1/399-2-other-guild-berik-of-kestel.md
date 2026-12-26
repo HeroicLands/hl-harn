@@ -25,13 +25,16 @@ data:
   packFolder: fffguilded
   occupation: Other (Guild) - Child
   items:
-    - {model: commons-note-weapongear-kni}
-    - {model: commons-note-weapongear-slng}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-projectilegear-sston, name: "Stone (Sling)", system: {quantity: 20}}
-    - {model: commons-note-miscgear-pence}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: slng, model: commons-note-weapongear-slng}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - key: sston
+      model: commons-note-projectilegear-sston
+      name: "Stone (Sling)"
+      data: {quantity: 20}
+    - {key: pence, model: commons-note-miscgear-pence}
 hm3:
   type: character
   items:

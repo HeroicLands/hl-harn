@@ -25,15 +25,15 @@ data:
   packFolder: fffguilded
   occupation: Physician
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-kni}
-    - {model: commons-note-armorgear-slktunic}
-    - {model: commons-note-armorgear-slkleg}
-    - {model: commons-note-armorgear-wclk}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-firstaidbagwinstruments}
-    - {model: commons-note-miscgear-pence, system: {quantity: 233}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 3}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: slktunic, model: commons-note-armorgear-slktunic}
+    - {key: slkleg, model: commons-note-armorgear-slkleg}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: firstaidbagwinstruments, model: commons-note-miscgear-firstaidbagwinstruments}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 233}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 3}}
 hm3:
   type: character
   items:

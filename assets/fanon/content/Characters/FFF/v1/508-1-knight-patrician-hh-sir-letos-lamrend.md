@@ -25,24 +25,24 @@ data:
   packFolder: fffnobles
   occupation: Patrician Knight
   items:
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-weapongear-bstdswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-lnc}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-armorgear-qcwl}
-    - {model: commons-note-armorgear-gcoat}
-    - {model: commons-note-armorgear-qtrsr}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-rhgntl}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-armorgear-shaub}
-    - {model: commons-note-armorgear-mcwl}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-armorgear-plail}
-    - {model: commons-note-armorgear-plvamb}
-    - {model: commons-note-miscgear-pence, system: {quantity: 130}}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: bstdswd, model: commons-note-weapongear-bstdswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: lnc, model: commons-note-weapongear-lnc}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: qtrsr, model: commons-note-armorgear-qtrsr}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: shaub, model: commons-note-armorgear-shaub}
+    - {key: mcwl, model: commons-note-armorgear-mcwl}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: plail, model: commons-note-armorgear-plail}
+    - {key: plvamb, model: commons-note-armorgear-plvamb}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 130}}
 hm3:
   type: character
   items:

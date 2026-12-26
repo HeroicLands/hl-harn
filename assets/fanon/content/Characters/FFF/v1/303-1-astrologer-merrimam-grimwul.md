@@ -25,16 +25,16 @@ data:
   packFolder: fffguilded
   occupation: Astrologer
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-armorgear-vtunic}
-    - {model: commons-note-armorgear-vvest}
-    - {model: commons-note-armorgear-vleg}
-    - {model: commons-note-armorgear-vcap}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 144}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 5}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: vtunic, model: commons-note-armorgear-vtunic}
+    - {key: vvest, model: commons-note-armorgear-vvest}
+    - {key: vleg, model: commons-note-armorgear-vleg}
+    - {key: vcap, model: commons-note-armorgear-vcap}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 144}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 5}}
 hm3:
   type: character
   items:

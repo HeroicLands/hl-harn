@@ -25,13 +25,13 @@ data:
   packFolder: fffunguilded
   occupation: Pimp
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-clb}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: weapongear-taburi}
-    - {model: commons-note-miscgear-pence, system: {quantity: 36}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: clb, model: commons-note-weapongear-clb}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: taburi, model: weapongear-taburi}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 36}}
 hm3:
   type: character
   items:

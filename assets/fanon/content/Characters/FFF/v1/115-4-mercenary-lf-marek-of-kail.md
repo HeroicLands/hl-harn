@@ -25,20 +25,20 @@ data:
   packFolder: fffmilitary
   occupation: Mercenary (LF)
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-weapongear-kish}
-    - {model: commons-note-armorgear-ltkboot}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lcowl}
-    - {model: commons-note-armorgear-cscoat}
-    - {model: commons-note-armorgear-gcoat}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 67}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: kish, model: commons-note-weapongear-kish}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lcowl, model: commons-note-armorgear-lcowl}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 67}}
 hm3:
   type: character
   items:

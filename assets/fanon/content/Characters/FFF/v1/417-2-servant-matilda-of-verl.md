@@ -25,14 +25,14 @@ data:
   packFolder: fffunguilded
   occupation: Household Cook
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-clb}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-ldress}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lvest}
-    - {model: commons-note-miscgear-pence, system: {quantity: 9}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: clb, model: commons-note-weapongear-clb}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: ldress, model: commons-note-armorgear-ldress}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lvest, model: commons-note-armorgear-lvest}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 9}}
 hm3:
   type: character
   items:

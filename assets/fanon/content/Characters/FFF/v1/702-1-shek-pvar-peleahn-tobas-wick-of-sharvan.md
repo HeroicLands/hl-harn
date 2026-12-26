@@ -25,17 +25,17 @@ data:
   packFolder: fffmages
   occupation: Peleahn Shek-Pvar
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-armorgear-lrobe}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-cvcloak}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-shrtswd}
-    - {model: commons-note-weapongear-stf}
-    - {model: commons-note-miscgear-pence, system: {quantity: 196}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 5}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: lrobe, model: commons-note-armorgear-lrobe}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: cvcloak, model: commons-note-armorgear-cvcloak}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: stf, model: commons-note-weapongear-stf}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 196}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 5}}
 hm3:
   type: character
   items:

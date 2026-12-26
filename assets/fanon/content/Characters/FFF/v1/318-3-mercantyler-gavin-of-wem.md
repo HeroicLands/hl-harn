@@ -25,18 +25,18 @@ data:
   packFolder: fffguilded
   occupation: Caravan Master
   items:
-    - {model: commons-note-weapongear-shrtswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-stf}
-    - {model: commons-note-armorgear-wtunic}
-    - {model: commons-note-armorgear-wleg}
-    - {model: commons-note-armorgear-wcap}
-    - {model: commons-note-armorgear-wclk}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-armorgear-ltglove}
-    - {model: commons-note-armorgear-rbyr}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 103}}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: stf, model: commons-note-weapongear-stf}
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: wcap, model: commons-note-armorgear-wcap}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: ltglove, model: commons-note-armorgear-ltglove}
+    - {key: rbyr, model: commons-note-armorgear-rbyr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 103}}
 hm3:
   type: character
   items:

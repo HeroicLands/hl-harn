@@ -25,17 +25,17 @@ data:
   packFolder: fffnobles
   occupation: Steward
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-falcn}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-lrobe}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-vclk}
-    - {model: commons-note-armorgear-ltkboot}
-    - {model: commons-note-armorgear-lttunic}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-miscgear-pence, system: {quantity: 96}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: falcn, model: commons-note-weapongear-falcn}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: lrobe, model: commons-note-armorgear-lrobe}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: vclk, model: commons-note-armorgear-vclk}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 96}}
 hm3:
   type: character
   items:

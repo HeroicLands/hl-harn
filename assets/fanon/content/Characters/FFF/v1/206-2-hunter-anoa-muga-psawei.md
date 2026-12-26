@@ -25,21 +25,21 @@ data:
   packFolder: fffbarbarians
   occupation: Hunter
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-shrtswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-weapongear-sbw}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-armorgear-bvcowl}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-rhgntl}
-    - {model: commons-note-armorgear-ltvest}
-    - {model: commons-note-armorgear-lttrsr}
-    - {model: commons-note-armorgear-ltkboot}
-    - {model: commons-note-armorgear-khlfhelm}
-    - {model: commons-note-armorgear-kvamb}
-    - {model: commons-note-miscgear-pence, system: {quantity: 8}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: bvcowl, model: commons-note-armorgear-bvcowl}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: khlfhelm, model: commons-note-armorgear-khlfhelm}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 8}}
 hm3:
   type: character
   items:

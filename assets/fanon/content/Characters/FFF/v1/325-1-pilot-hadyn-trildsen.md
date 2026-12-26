@@ -25,18 +25,18 @@ data:
   packFolder: fffguilded
   occupation: Pilot
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-falcn}
-    - {model: commons-note-weapongear-sbw}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-wtunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-wcap}
-    - {model: commons-note-armorgear-wclk}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-khlfhelm}
-    - {model: commons-note-armorgear-plbreast}
-    - {model: commons-note-miscgear-pence, system: {quantity: 134}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: falcn, model: commons-note-weapongear-falcn}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: wcap, model: commons-note-armorgear-wcap}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: khlfhelm, model: commons-note-armorgear-khlfhelm}
+    - {key: plbreast, model: commons-note-armorgear-plbreast}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 134}}
 hm3:
   type: character
   items:

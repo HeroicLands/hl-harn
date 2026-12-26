@@ -25,13 +25,13 @@ data:
   packFolder: fffguilded
   occupation: Jeweller
   items:
-    - {model: commons-note-containergear-bpchsmslk}
-    - {model: commons-note-armorgear-vrobe}
-    - {model: commons-note-armorgear-ltcap}
-    - {model: commons-note-armorgear-vleg}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 254}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 3}}
+    - {key: bpchsmslk, model: commons-note-containergear-bpchsmslk}
+    - {key: vrobe, model: commons-note-armorgear-vrobe}
+    - {key: ltcap, model: commons-note-armorgear-ltcap}
+    - {key: vleg, model: commons-note-armorgear-vleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 254}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 3}}
 hm3:
   type: character
   items:

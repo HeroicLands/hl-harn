@@ -25,19 +25,19 @@ data:
   packFolder: fffmilitary
   occupation: Siege Engineer
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltkboot}
-    - {model: commons-note-armorgear-rhgntl}
-    - {model: commons-note-armorgear-mhbk}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-weapongear-haxe}
-    - {model: weapongear-keltan}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-miscgear-pence, system: {quantity: 267}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 4}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - {key: keltan, model: weapongear-keltan}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 267}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 4}}
 hm3:
   type: character
   items:

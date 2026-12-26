@@ -25,17 +25,17 @@ data:
   packFolder: fffguilded
   occupation: Journeyman Ostler
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-clb}
-    - {model: commons-note-weapongear-whp}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-lcap}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-ltkboot}
-    - {model: commons-note-armorgear-ltglove}
-    - {model: commons-note-miscgear-pence, system: {quantity: 24}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: clb, model: commons-note-weapongear-clb}
+    - {key: whp, model: commons-note-weapongear-whp}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: lcap, model: commons-note-armorgear-lcap}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: ltglove, model: commons-note-armorgear-ltglove}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 24}}
 hm3:
   type: character
   items:

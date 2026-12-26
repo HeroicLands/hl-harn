@@ -25,15 +25,15 @@ data:
   packFolder: fffguilded
   occupation: Clothier
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-containergear-bpchsmslk}
-    - {model: commons-note-armorgear-vrobe}
-    - {model: commons-note-armorgear-vcap}
-    - {model: commons-note-armorgear-vleg}
-    - {model: commons-note-armorgear-wclk}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 40}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 4}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: bpchsmslk, model: commons-note-containergear-bpchsmslk}
+    - {key: vrobe, model: commons-note-armorgear-vrobe}
+    - {key: vcap, model: commons-note-armorgear-vcap}
+    - {key: vleg, model: commons-note-armorgear-vleg}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 40}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 4}}
 hm3:
   type: character
   items:

@@ -25,12 +25,12 @@ data:
   packFolder: fffguilded
   occupation: Harper
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-armorgear-vtunic}
-    - {model: commons-note-armorgear-vleg}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-harpjarind}
-    - {model: commons-note-miscgear-pence, system: {quantity: 27}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: vtunic, model: commons-note-armorgear-vtunic}
+    - {key: vleg, model: commons-note-armorgear-vleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: harpjarind, model: commons-note-miscgear-harpjarind}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 27}}
 hm3:
   type: character
   items:

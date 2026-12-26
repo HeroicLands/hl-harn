@@ -24,19 +24,19 @@ data:
   packFolder: fffguilded
   occupation: Weaponcrafter
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: weapongear-keltan}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-lcap}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-wtunic}
-    - {model: commons-note-armorgear-wclk}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-armorgear-mbyr}
-    - {model: commons-note-miscgear-pence, system: {quantity: 105}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: keltan, model: weapongear-keltan}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: lcap, model: commons-note-armorgear-lcap}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 105}}
 hm3:
   type: character
   items:

@@ -25,16 +25,16 @@ data:
   packFolder: fffunguilded
   occupation: Thatcher
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-clb}
-    - {model: commons-note-weapongear-skl}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-cvtunic}
-    - {model: commons-note-armorgear-cvleg}
-    - {model: commons-note-armorgear-wcap}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 142}}
-    - {model: commons-note-miscgear-gldcrwn}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: clb, model: commons-note-weapongear-clb}
+    - {key: skl, model: commons-note-weapongear-skl}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: cvtunic, model: commons-note-armorgear-cvtunic}
+    - {key: cvleg, model: commons-note-armorgear-cvleg}
+    - {key: wcap, model: commons-note-armorgear-wcap}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 142}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn}
 hm3:
   type: character
   items:

@@ -25,14 +25,14 @@ data:
   packFolder: fffguilded
   occupation: Charcoaler
   items:
-    - {model: commons-note-weapongear-haxe}
-    - {model: commons-note-weapongear-slng}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-ltshoe}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - {key: slng, model: commons-note-weapongear-slng}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
 hm3:
   type: character
   items:

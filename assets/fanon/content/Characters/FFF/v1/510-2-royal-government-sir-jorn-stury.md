@@ -25,26 +25,26 @@ data:
   packFolder: fffnobles
   occupation: Royal Agent
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-haxe}
-    - {model: commons-note-weapongear-lnc}
-    - {model: commons-note-weapongear-knsh}
-    - {model: commons-note-armorgear-vtunic}
-    - {model: commons-note-armorgear-vleg}
-    - {model: commons-note-armorgear-cvcloak}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-armorgear-qcwl}
-    - {model: commons-note-armorgear-gcoat}
-    - {model: commons-note-armorgear-qtrsr}
-    - {model: commons-note-armorgear-mhbk}
-    - {model: commons-note-armorgear-mleg}
-    - {model: commons-note-armorgear-mmtn}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-armorgear-cscoat}
-    - {model: commons-note-miscgear-pence, system: {quantity: 120}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 4}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - {key: lnc, model: commons-note-weapongear-lnc}
+    - {key: knsh, model: commons-note-weapongear-knsh}
+    - {key: vtunic, model: commons-note-armorgear-vtunic}
+    - {key: vleg, model: commons-note-armorgear-vleg}
+    - {key: cvcloak, model: commons-note-armorgear-cvcloak}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: qtrsr, model: commons-note-armorgear-qtrsr}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: mleg, model: commons-note-armorgear-mleg}
+    - {key: mmtn, model: commons-note-armorgear-mmtn}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 120}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 4}}
 hm3:
   type: character
   items:

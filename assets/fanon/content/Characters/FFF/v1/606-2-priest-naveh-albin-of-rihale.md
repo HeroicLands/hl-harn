@@ -28,19 +28,22 @@ data:
   packFolder: fffclergy
   occupation: Priest of Naveh
   items:
-    - {model: commons-note-weapongear-bgun}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-miscgear-harpaeolia}
-    - {model: commons-note-miscgear-flutewoode, system: {quantity: 3}}
-    - {model: commons-note-miscgear-drumhand}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-cvcloak}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-projectilegear-bdrt, name: "Dart (Blowgun)", system: {quantity: 12}}
-    - {model: commons-note-miscgear-pence, system: {quantity: 49}}
+    - {key: bgun, model: commons-note-weapongear-bgun}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: harpaeolia, model: commons-note-miscgear-harpaeolia}
+    - {key: flutewoode, model: commons-note-miscgear-flutewoode, data: {quantity: 3}}
+    - {key: drumhand, model: commons-note-miscgear-drumhand}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: cvcloak, model: commons-note-armorgear-cvcloak}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: bdrt
+      model: commons-note-projectilegear-bdrt
+      name: "Dart (Blowgun)"
+      data: {quantity: 12}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 49}}
 hm3:
   type: character
   items:

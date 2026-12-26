@@ -25,15 +25,18 @@ data:
   packFolder: fffunguilded
   occupation: Half-Villein
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-lbw100}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-cvtunic}
-    - {model: commons-note-armorgear-cvleg}
-    - {model: commons-note-armorgear-lcap}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-projectilegear-arwstd, name: "Arrow (Longbow)", system: {quantity: 12}}
-    - {model: commons-note-miscgear-pence, system: {quantity: 54}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: lbw100, model: commons-note-weapongear-lbw100}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: cvtunic, model: commons-note-armorgear-cvtunic}
+    - {key: cvleg, model: commons-note-armorgear-cvleg}
+    - {key: lcap, model: commons-note-armorgear-lcap}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: arwstd
+      model: commons-note-projectilegear-arwstd
+      name: "Arrow (Longbow)"
+      data: {quantity: 12}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 54}}
 hm3:
   type: character
   items:

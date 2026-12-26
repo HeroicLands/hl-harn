@@ -25,17 +25,17 @@ data:
   packFolder: fffguilded
   occupation: Apprentice Ostler
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-stf}
-    - {model: commons-note-weapongear-whp}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-lttunic}
-    - {model: commons-note-armorgear-lshirt}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltkboot}
-    - {model: commons-note-armorgear-wcap}
-    - {model: commons-note-miscgear-pence, system: {quantity: 55}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: stf, model: commons-note-weapongear-stf}
+    - {key: whp, model: commons-note-weapongear-whp}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: lshirt, model: commons-note-armorgear-lshirt}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: wcap, model: commons-note-armorgear-wcap}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 55}}
 hm3:
   type: character
   items:

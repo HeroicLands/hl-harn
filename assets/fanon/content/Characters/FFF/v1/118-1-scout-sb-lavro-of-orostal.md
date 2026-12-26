@@ -25,20 +25,20 @@ data:
   packFolder: fffmilitary
   occupation: Scout (SB)
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-weapongear-lkni}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-sbw}
-    - {model: commons-note-armorgear-lttunic}
-    - {model: commons-note-armorgear-lttrsr}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-armorgear-ltcap}
-    - {model: commons-note-armorgear-kcou}
-    - {model: commons-note-armorgear-kvamb}
-    - {model: commons-note-armorgear-wclk}
-    - {model: commons-note-armorgear-chood}
-    - {model: commons-note-miscgear-pence, system: {quantity: 93}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: lkni, model: commons-note-weapongear-lkni}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: ltcap, model: commons-note-armorgear-ltcap}
+    - {key: kcou, model: commons-note-armorgear-kcou}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 93}}
 hm3:
   type: character
   items:

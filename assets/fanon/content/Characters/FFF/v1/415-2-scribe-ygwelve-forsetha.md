@@ -25,19 +25,19 @@ data:
   packFolder: fffunguilded
   occupation: Scribe
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-weapongear-sbw}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-miscgear-parchment}
-    - {model: commons-note-miscgear-penquill, system: {quantity: 4}}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-lshirt}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lskirt}
-    - {model: commons-note-miscgear-pence, system: {quantity: 83}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: parchment, model: commons-note-miscgear-parchment}
+    - {key: penquill, model: commons-note-miscgear-penquill, data: {quantity: 4}}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: lshirt, model: commons-note-armorgear-lshirt}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lskirt, model: commons-note-armorgear-lskirt}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 83}}
 hm3:
   type: character
   items:

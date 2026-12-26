@@ -25,19 +25,19 @@ data:
   packFolder: fffmilitary
   occupation: Man-at-Arms (LF)
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-gcoat}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-weapongear-falcn}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-haxe}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-miscgear-pence, system: {quantity: 87}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: falcn, model: commons-note-weapongear-falcn}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 87}}
 hm3:
   type: character
   items:

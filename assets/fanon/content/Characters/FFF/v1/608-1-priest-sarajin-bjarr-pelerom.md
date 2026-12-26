@@ -25,14 +25,14 @@ data:
   packFolder: fffclergy
   occupation: Runemaster
   items:
-    - {model: weapongear-keltan}
-    - {model: commons-note-weapongear-haxe}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-wtunic}
-    - {model: commons-note-armorgear-wleg}
-    - {model: commons-note-armorgear-wclk}
-    - {model: commons-note-armorgear-ltkboot}
-    - {model: commons-note-miscgear-pence, system: {quantity: 116}}
+    - {key: keltan, model: weapongear-keltan}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 116}}
 hm3:
   type: character
   items:

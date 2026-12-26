@@ -25,17 +25,17 @@ data:
   packFolder: fffguilded
   occupation: Hideworker
   items:
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-armorgear-ltvest}
-    - {model: commons-note-armorgear-bvcloak}
-    - {model: commons-note-armorgear-mbyr}
-    - {model: commons-note-miscgear-pence, system: {quantity: 102}}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: bvcloak, model: commons-note-armorgear-bvcloak}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 102}}
 hm3:
   type: character
   items:

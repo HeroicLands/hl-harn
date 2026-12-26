@@ -25,17 +25,17 @@ data:
   packFolder: fffunguilded
   occupation: Brigand
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-clb}
-    - {model: commons-note-weapongear-sbw}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-cvtunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltcloak}
-    - {model: commons-note-armorgear-ltcowl}
-    - {model: commons-note-armorgear-ltvest}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 13}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: clb, model: commons-note-weapongear-clb}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: cvtunic, model: commons-note-armorgear-cvtunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltcloak, model: commons-note-armorgear-ltcloak}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 13}}
 hm3:
   type: character
   items:

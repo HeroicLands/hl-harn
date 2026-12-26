@@ -25,22 +25,22 @@ data:
   packFolder: fffnobles
   occupation: Fighting order knight
   items:
-    - {model: commons-note-weapongear-knsh}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-bstdswd}
-    - {model: commons-note-weapongear-wdmce}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-qcwl}
-    - {model: commons-note-armorgear-gcoat}
-    - {model: commons-note-armorgear-mcwl}
-    - {model: commons-note-armorgear-mhbk}
-    - {model: commons-note-armorgear-pl34hlm}
-    - {model: commons-note-armorgear-lttrsr}
-    - {model: commons-note-armorgear-ltkboot}
-    - {model: commons-note-armorgear-rmtn}
-    - {model: commons-note-armorgear-cscoat}
-    - {model: commons-note-miscgear-pence, system: {quantity: 76}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 2}}
+    - {key: knsh, model: commons-note-weapongear-knsh}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: bstdswd, model: commons-note-weapongear-bstdswd}
+    - {key: wdmce, model: commons-note-weapongear-wdmce}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: mcwl, model: commons-note-armorgear-mcwl}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: pl34hlm, model: commons-note-armorgear-pl34hlm}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: rmtn, model: commons-note-armorgear-rmtn}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 76}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 2}}
 hm3:
   type: character
   items:

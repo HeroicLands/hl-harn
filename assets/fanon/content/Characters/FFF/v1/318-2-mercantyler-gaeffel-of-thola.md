@@ -25,18 +25,18 @@ data:
   packFolder: fffguilded
   occupation: Mercantyler
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-stk, name: "Stick (2ft)"}
-    - {model: commons-note-weapongear-sbw}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-weapongear-bklr}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-lshirt}
-    - {model: commons-note-armorgear-lrobe}
-    - {model: commons-note-armorgear-cvcloak}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 61}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: stk, model: commons-note-weapongear-stk, name: "Stick (2ft)"}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: bklr, model: commons-note-weapongear-bklr}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: lshirt, model: commons-note-armorgear-lshirt}
+    - {key: lrobe, model: commons-note-armorgear-lrobe}
+    - {key: cvcloak, model: commons-note-armorgear-cvcloak}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 61}}
 hm3:
   type: character
   items:

@@ -24,27 +24,27 @@ data:
   packFolder: fffnobles
   occupation: Tournament knight
   items:
-    - {model: commons-note-weapongear-knsh}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-bstdswd}
-    - {model: commons-note-weapongear-wdmce}
-    - {model: commons-note-weapongear-lnc}
-    - {model: commons-note-armorgear-vtunic}
-    - {model: commons-note-armorgear-vleg}
-    - {model: commons-note-armorgear-ltvest}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-armorgear-rhgntl}
-    - {model: commons-note-armorgear-qcwl}
-    - {model: commons-note-armorgear-gcoat}
-    - {model: commons-note-armorgear-qtrsr}
-    - {model: commons-note-armorgear-mcwl}
-    - {model: commons-note-armorgear-mhbk}
-    - {model: commons-note-armorgear-mleg}
-    - {model: commons-note-armorgear-mmtn}
-    - {model: commons-note-armorgear-plgthlm}
-    - {model: commons-note-armorgear-cscoat}
-    - {model: commons-note-miscgear-pence, system: {quantity: 108}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 10}}
+    - {key: knsh, model: commons-note-weapongear-knsh}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: bstdswd, model: commons-note-weapongear-bstdswd}
+    - {key: wdmce, model: commons-note-weapongear-wdmce}
+    - {key: lnc, model: commons-note-weapongear-lnc}
+    - {key: vtunic, model: commons-note-armorgear-vtunic}
+    - {key: vleg, model: commons-note-armorgear-vleg}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: qtrsr, model: commons-note-armorgear-qtrsr}
+    - {key: mcwl, model: commons-note-armorgear-mcwl}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: mleg, model: commons-note-armorgear-mleg}
+    - {key: mmtn, model: commons-note-armorgear-mmtn}
+    - {key: plgthlm, model: commons-note-armorgear-plgthlm}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 108}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 10}}
 hm3:
   type: character
   items:

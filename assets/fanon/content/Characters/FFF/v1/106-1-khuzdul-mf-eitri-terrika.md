@@ -25,24 +25,24 @@ data:
   packFolder: fffmilitary
   occupation: Clansman (MF)
   items:
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-baxe}
-    - {model: commons-note-weapongear-shrtswd}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-armorgear-rtunic}
-    - {model: commons-note-armorgear-rleg}
-    - {model: commons-note-armorgear-gcoat}
-    - {model: commons-note-armorgear-mbyr}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-qcwl}
-    - {model: commons-note-armorgear-pl34hlm}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-miscgear-pipesmokin, name: "Pipe (elaborate)"}
-    - {model: commons-note-miscgear-pipewd}
-    - {model: commons-note-miscgear-pence, system: {quantity: 360}}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: baxe, model: commons-note-weapongear-baxe}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: rtunic, model: commons-note-armorgear-rtunic}
+    - {key: rleg, model: commons-note-armorgear-rleg}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: pl34hlm, model: commons-note-armorgear-pl34hlm}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: pipesmokin, model: commons-note-miscgear-pipesmokin, name: "Pipe (elaborate)"}
+    - {key: pipewd, model: commons-note-miscgear-pipewd}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 360}}
 hm3:
   type: character
   items:

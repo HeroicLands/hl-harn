@@ -25,12 +25,12 @@ data:
   packFolder: fffguilded
   occupation: Physician
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-armorgear-sgrobe}
-    - {model: commons-note-armorgear-chood}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 59}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: sgrobe, model: commons-note-armorgear-sgrobe}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 59}}
 hm3:
   type: character
   items:

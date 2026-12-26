@@ -22,15 +22,18 @@ data:
   packFolder: fffnonhumans
   occupation: Hunter
   items:
-    - {model: commons-note-weapongear-baxe}
-    - {model: commons-note-weapongear-mgstr}
-    - {model: commons-note-weapongear-lbw100}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-armorgear-lttunic}
-    - {model: commons-note-armorgear-ltcap}
-    - {model: commons-note-armorgear-kvamb}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-projectilegear-arwstd, name: "Arrow (Longbow)", system: {quantity: 6}}
+    - {key: baxe, model: commons-note-weapongear-baxe}
+    - {key: mgstr, model: commons-note-weapongear-mgstr}
+    - {key: lbw100, model: commons-note-weapongear-lbw100}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: ltcap, model: commons-note-armorgear-ltcap}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: arwstd
+      model: commons-note-projectilegear-arwstd
+      name: "Arrow (Longbow)"
+      data: {quantity: 6}
 hm3:
   type: character
   items:

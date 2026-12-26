@@ -25,14 +25,14 @@ data:
   packFolder: fffnobles
   occupation: Squire
   items:
-    - {model: commons-note-weapongear-shrtswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-armorgear-rrobe}
-    - {model: commons-note-armorgear-qtnc}
-    - {model: commons-note-armorgear-qcap}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-armorgear-rhgntl}
-    - {model: commons-note-miscgear-pence, system: {quantity: 20}}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: rrobe, model: commons-note-armorgear-rrobe}
+    - {key: qtnc, model: commons-note-armorgear-qtnc}
+    - {key: qcap, model: commons-note-armorgear-qcap}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 20}}
 hm3:
   type: character
   items:

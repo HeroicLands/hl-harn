@@ -25,13 +25,13 @@ data:
   packFolder: fffguilded
   occupation: Chandler
   items:
-    - {model: commons-note-weapongear-kni}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-cvtunic}
-    - {model: commons-note-armorgear-cvleg}
-    - {model: commons-note-armorgear-wcap}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 38}}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: cvtunic, model: commons-note-armorgear-cvtunic}
+    - {key: cvleg, model: commons-note-armorgear-cvleg}
+    - {key: wcap, model: commons-note-armorgear-wcap}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 38}}
 hm3:
   type: character
   items:

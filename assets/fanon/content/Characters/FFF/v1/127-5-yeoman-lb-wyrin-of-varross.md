@@ -25,20 +25,23 @@ data:
   packFolder: fffmilitary
   occupation: Yeoman (LB)
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-bklr}
-    - {model: commons-note-weapongear-lbw100}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-projectilegear-arwstd, name: "Arrow (Longbow)", system: {quantity: 24}}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-qtnc}
-    - {model: commons-note-armorgear-mbyr}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-cvcloak}
-    - {model: commons-note-miscgear-pence, system: {quantity: 109}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: bklr, model: commons-note-weapongear-bklr}
+    - {key: lbw100, model: commons-note-weapongear-lbw100}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - key: arwstd
+      model: commons-note-projectilegear-arwstd
+      name: "Arrow (Longbow)"
+      data: {quantity: 24}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: qtnc, model: commons-note-armorgear-qtnc}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: cvcloak, model: commons-note-armorgear-cvcloak}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 109}}
 hm3:
   type: character
   items:

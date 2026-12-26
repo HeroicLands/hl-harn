@@ -25,8 +25,8 @@ data:
   packFolder: fffclergy
   occupation: Peonian Acolyte
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-miscgear-pence, system: {quantity: 8}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 8}}
 hm3:
   type: character
   items:

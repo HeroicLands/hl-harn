@@ -25,16 +25,16 @@ data:
   packFolder: fffclergy
   occupation: Peonian Priest
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-kni}
-    - {model: commons-note-containergear-backpkcvs}
-    - {model: commons-note-miscgear-penquill, system: {quantity: 4}}
-    - {model: commons-note-miscgear-parchment}
-    - {model: commons-note-armorgear-lcap}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 15}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: backpkcvs, model: commons-note-containergear-backpkcvs}
+    - {key: penquill, model: commons-note-miscgear-penquill, data: {quantity: 4}}
+    - {key: parchment, model: commons-note-miscgear-parchment}
+    - {key: lcap, model: commons-note-armorgear-lcap}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 15}}
 hm3:
   type: character
   items:

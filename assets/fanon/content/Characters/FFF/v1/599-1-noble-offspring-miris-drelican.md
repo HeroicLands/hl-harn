@@ -25,9 +25,9 @@ data:
   packFolder: fffnobles
   occupation: Noble Offspring
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-miscgear-pence, system: {quantity: 77}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 77}}
 hm3:
   type: character
   items:

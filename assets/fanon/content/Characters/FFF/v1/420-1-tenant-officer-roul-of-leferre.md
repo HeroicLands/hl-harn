@@ -25,19 +25,19 @@ data:
   packFolder: fffunguilded
   occupation: Reeve
   items:
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-weapongear-clb}
-    - {model: commons-note-weapongear-stf}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-lcowl}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-khlfhelm}
-    - {model: commons-note-miscgear-pence, system: {quantity: 36}}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: clb, model: commons-note-weapongear-clb}
+    - {key: stf, model: commons-note-weapongear-stf}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: lcowl, model: commons-note-armorgear-lcowl}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: khlfhelm, model: commons-note-armorgear-khlfhelm}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 36}}
 hm3:
   type: character
   items:

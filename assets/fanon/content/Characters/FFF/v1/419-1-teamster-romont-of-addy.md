@@ -25,15 +25,15 @@ data:
   packFolder: fffunguilded
   occupation: Teamster
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-clb}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-lshirt}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-armorgear-ltcap}
-    - {model: commons-note-miscgear-pence, system: {quantity: 14}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: clb, model: commons-note-weapongear-clb}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: lshirt, model: commons-note-armorgear-lshirt}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: ltcap, model: commons-note-armorgear-ltcap}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 14}}
 hm3:
   type: character
   items:

@@ -25,18 +25,18 @@ data:
   packFolder: fffunguilded
   occupation: Huntsman
   items:
-    - {model: commons-note-weapongear-bklr}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-haxe}
-    - {model: commons-note-weapongear-sbw}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-qtnc}
-    - {model: commons-note-armorgear-cvcloak}
-    - {model: commons-note-armorgear-qcwl}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-miscgear-pence, system: {quantity: 58}}
+    - {key: bklr, model: commons-note-weapongear-bklr}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: qtnc, model: commons-note-armorgear-qtnc}
+    - {key: cvcloak, model: commons-note-armorgear-cvcloak}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 58}}
 hm3:
   type: character
   items:

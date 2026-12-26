@@ -25,26 +25,26 @@ data:
   packFolder: fffnobles
   occupation: Knight/Spy
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-armorgear-ltcowl}
-    - {model: commons-note-armorgear-rhgntl}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-kbrst}
-    - {model: commons-note-armorgear-kvamb}
-    - {model: commons-note-armorgear-kail}
-    - {model: commons-note-armorgear-kcou}
-    - {model: commons-note-armorgear-kknee}
-    - {model: commons-note-armorgear-kgrvs}
-    - {model: commons-note-weapongear-shrtswd}
-    - {model: commons-note-miscgear-pence, system: {quantity: 113}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 3}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: kbrst, model: commons-note-armorgear-kbrst}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: kail, model: commons-note-armorgear-kail}
+    - {key: kcou, model: commons-note-armorgear-kcou}
+    - {key: kknee, model: commons-note-armorgear-kknee}
+    - {key: kgrvs, model: commons-note-armorgear-kgrvs}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 113}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 3}}
 hm3:
   type: character
   items:

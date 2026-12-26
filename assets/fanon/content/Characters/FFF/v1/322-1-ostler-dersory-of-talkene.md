@@ -25,16 +25,16 @@ data:
   packFolder: fffguilded
   occupation: Ostler
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-shrtswd}
-    - {model: commons-note-armorgear-vcap}
-    - {model: commons-note-armorgear-vtunic}
-    - {model: commons-note-armorgear-vleg}
-    - {model: commons-note-armorgear-wclk}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 95}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 2}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: vcap, model: commons-note-armorgear-vcap}
+    - {key: vtunic, model: commons-note-armorgear-vtunic}
+    - {key: vleg, model: commons-note-armorgear-vleg}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 95}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 2}}
 hm3:
   type: character
   items:

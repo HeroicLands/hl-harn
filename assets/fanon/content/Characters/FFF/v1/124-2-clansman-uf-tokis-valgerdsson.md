@@ -25,16 +25,16 @@ data:
   packFolder: fffmilitary
   occupation: Clansman (UF)
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: weapongear-keltan}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-weapongear-sbw}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-ltvest}
-    - {model: commons-note-miscgear-pence, system: {quantity: 7}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: keltan, model: weapongear-keltan}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 7}}
 hm3:
   type: character
   items:

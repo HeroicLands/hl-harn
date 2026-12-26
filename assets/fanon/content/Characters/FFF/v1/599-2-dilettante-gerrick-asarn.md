@@ -25,12 +25,12 @@ data:
   packFolder: fffnobles
   occupation: Patrician
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-armorgear-rrobe}
-    - {model: commons-note-armorgear-rleg}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 100}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 5}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: rrobe, model: commons-note-armorgear-rrobe}
+    - {key: rleg, model: commons-note-armorgear-rleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 100}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 5}}
 hm3:
   type: character
   items:

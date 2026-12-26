@@ -25,26 +25,26 @@ data:
   packFolder: fffguilded
   occupation: Miller
   items:
-    - {model: commons-note-weapongear-knsh}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-armorgear-rtunic}
-    - {model: commons-note-armorgear-rleg}
-    - {model: commons-note-armorgear-rcap}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-armorgear-ltapn}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-armorgear-gcoat}
-    - {model: commons-note-armorgear-qcwl}
-    - {model: commons-note-armorgear-mbyr}
-    - {model: commons-note-armorgear-kknee}
-    - {model: commons-note-armorgear-rhgntl}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-miscgear-pence, system: {quantity: 120}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 12}}
+    - {key: knsh, model: commons-note-weapongear-knsh}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: rtunic, model: commons-note-armorgear-rtunic}
+    - {key: rleg, model: commons-note-armorgear-rleg}
+    - {key: rcap, model: commons-note-armorgear-rcap}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: ltapn, model: commons-note-armorgear-ltapn}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: kknee, model: commons-note-armorgear-kknee}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 120}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 12}}
 hm3:
   type: character
   items:

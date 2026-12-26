@@ -25,18 +25,18 @@ data:
   packFolder: fffmilitary
   occupation: Legionnaire (LF)
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-armorgear-gcoat}
-    - {model: commons-note-armorgear-ltvest}
-    - {model: commons-note-weapongear-shrtswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-miscgear-pence, system: {quantity: 90}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 90}}
 hm3:
   type: character
   items:

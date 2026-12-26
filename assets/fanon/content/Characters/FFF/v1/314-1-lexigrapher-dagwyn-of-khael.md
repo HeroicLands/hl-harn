@@ -25,11 +25,11 @@ data:
   packFolder: fffguilded
   occupation: Lexigrapher
   items:
-    - {model: commons-note-armorgear-ldress}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 11}}
+    - {key: ldress, model: commons-note-armorgear-ldress}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 11}}
 hm3:
   type: character
   items:

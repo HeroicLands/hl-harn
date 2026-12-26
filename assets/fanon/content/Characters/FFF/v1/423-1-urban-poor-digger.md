@@ -24,9 +24,9 @@ data:
   packFolder: fffunguilded
   occupation: Day labourer
   items:
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-lrobe}
-    - {model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: lrobe, model: commons-note-armorgear-lrobe}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
 hm3:
   type: character
   items:

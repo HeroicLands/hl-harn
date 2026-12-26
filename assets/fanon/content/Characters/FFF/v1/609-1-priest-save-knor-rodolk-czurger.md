@@ -25,17 +25,17 @@ data:
   packFolder: fffclergy
   occupation: Priest of Save K'nor
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-stf}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-penquill, system: {quantity: 4}}
-    - {model: commons-note-armorgear-rtunic}
-    - {model: commons-note-armorgear-rleg}
-    - {model: commons-note-armorgear-vcap}
-    - {model: commons-note-armorgear-wclk}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-miscgear-pence, system: {quantity: 96}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: stf, model: commons-note-weapongear-stf}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: penquill, model: commons-note-miscgear-penquill, data: {quantity: 4}}
+    - {key: rtunic, model: commons-note-armorgear-rtunic}
+    - {key: rleg, model: commons-note-armorgear-rleg}
+    - {key: vcap, model: commons-note-armorgear-vcap}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 96}}
 hm3:
   type: character
   items:

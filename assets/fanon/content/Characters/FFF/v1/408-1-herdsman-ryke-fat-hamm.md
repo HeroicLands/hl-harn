@@ -25,15 +25,15 @@ data:
   packFolder: fffunguilded
   occupation: Herdsman/Beggar
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-stf}
-    - {model: commons-note-weapongear-kni}
-    - {model: commons-note-weapongear-slng}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-lcap}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-miscgear-pence, system: {quantity: 12}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: stf, model: commons-note-weapongear-stf}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: slng, model: commons-note-weapongear-slng}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: lcap, model: commons-note-armorgear-lcap}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 12}}
 hm3:
   type: character
   items:

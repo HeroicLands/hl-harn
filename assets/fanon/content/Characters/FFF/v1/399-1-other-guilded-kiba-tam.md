@@ -25,9 +25,9 @@ data:
   packFolder: fffguilded
   occupation: Guildsman's offspring
   items:
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-ldress}
-    - {model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: ldress, model: commons-note-armorgear-ldress}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
 hm3:
   type: character
   items:

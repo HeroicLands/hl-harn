@@ -25,11 +25,11 @@ data:
   packFolder: fffnobles
   occupation: Chatelaine
   items:
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-ldress}
-    - {model: commons-note-armorgear-wclk}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 124}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: ldress, model: commons-note-armorgear-ldress}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 124}}
 hm3:
   type: character
   items:

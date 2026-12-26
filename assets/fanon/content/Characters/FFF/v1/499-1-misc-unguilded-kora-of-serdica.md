@@ -25,13 +25,13 @@ data:
   packFolder: fffunguilded
   occupation: Wise Woman
   items:
-    - {model: commons-note-weapongear-clb}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-lrobe}
-    - {model: commons-note-armorgear-cvcloak}
-    - {model: commons-note-armorgear-chood}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 24}}
+    - {key: clb, model: commons-note-weapongear-clb}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: lrobe, model: commons-note-armorgear-lrobe}
+    - {key: cvcloak, model: commons-note-armorgear-cvcloak}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 24}}
 hm3:
   type: character
   items:

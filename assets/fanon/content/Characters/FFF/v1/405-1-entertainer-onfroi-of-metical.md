@@ -25,18 +25,18 @@ data:
   packFolder: fffunguilded
   occupation: Entertainer
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-miscgear-torch, system: {quantity: 3}}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-wcap}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-weapongear-haxe}
-    - {model: weapongear-taburi}
-    - {model: commons-note-miscgear-pence, system: {quantity: 3}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: torch, model: commons-note-miscgear-torch, data: {quantity: 3}}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: wcap, model: commons-note-armorgear-wcap}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - {key: taburi, model: weapongear-taburi}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 3}}
 hm3:
   type: character
   items:

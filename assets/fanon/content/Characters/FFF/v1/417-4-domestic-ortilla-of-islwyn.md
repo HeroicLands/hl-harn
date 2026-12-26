@@ -25,13 +25,13 @@ data:
   packFolder: fffunguilded
   occupation: Chief domestic
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-kni}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-ldress}
-    - {model: commons-note-armorgear-ltapn}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 117}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: ldress, model: commons-note-armorgear-ldress}
+    - {key: ltapn, model: commons-note-armorgear-ltapn}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 117}}
 hm3:
   type: character
   items:

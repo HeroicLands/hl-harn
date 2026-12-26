@@ -25,15 +25,15 @@ data:
   packFolder: fffguilded
   occupation: Courtesan
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-sbw}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-slkdress}
-    - {model: commons-note-armorgear-vclk}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 52}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 4}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: slkdress, model: commons-note-armorgear-slkdress}
+    - {key: vclk, model: commons-note-armorgear-vclk}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 52}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 4}}
 hm3:
   type: character
   items:

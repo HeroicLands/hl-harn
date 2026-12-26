@@ -25,30 +25,30 @@ data:
   packFolder: fffnobles
   occupation: Knight Bachelor (MH)
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-lnc}
-    - {model: commons-note-weapongear-kish}
-    - {model: commons-note-armorgear-wdress}
-    - {model: commons-note-armorgear-vvest}
-    - {model: commons-note-armorgear-vcap}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-qcwl}
-    - {model: commons-note-armorgear-gcoat}
-    - {model: commons-note-armorgear-qtrsr}
-    - {model: commons-note-armorgear-ltkboot}
-    - {model: commons-note-armorgear-rhgntl}
-    - {model: commons-note-armorgear-mcwl}
-    - {model: commons-note-armorgear-mhbk}
-    - {model: commons-note-armorgear-mleg}
-    - {model: commons-note-armorgear-mmtn}
-    - {model: commons-note-armorgear-pl34hlm}
-    - {model: commons-note-armorgear-plkncp}
-    - {model: commons-note-armorgear-plcou}
-    - {model: commons-note-armorgear-plbreast}
-    - {model: commons-note-miscgear-pence, system: {quantity: 71}}
-    - {model: commons-note-miscgear-gldcrwn}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: lnc, model: commons-note-weapongear-lnc}
+    - {key: kish, model: commons-note-weapongear-kish}
+    - {key: wdress, model: commons-note-armorgear-wdress}
+    - {key: vvest, model: commons-note-armorgear-vvest}
+    - {key: vcap, model: commons-note-armorgear-vcap}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: qtrsr, model: commons-note-armorgear-qtrsr}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: mcwl, model: commons-note-armorgear-mcwl}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: mleg, model: commons-note-armorgear-mleg}
+    - {key: mmtn, model: commons-note-armorgear-mmtn}
+    - {key: pl34hlm, model: commons-note-armorgear-pl34hlm}
+    - {key: plkncp, model: commons-note-armorgear-plkncp}
+    - {key: plcou, model: commons-note-armorgear-plcou}
+    - {key: plbreast, model: commons-note-armorgear-plbreast}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 71}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn}
 hm3:
   type: character
   items:

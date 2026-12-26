@@ -25,14 +25,14 @@ data:
   packFolder: fffclergy
   occupation: Priest of Siem
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-kni}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-containergear-backbagmed}
-    - {model: commons-note-miscgear-pence, system: {quantity: 28}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: backbagmed, model: commons-note-containergear-backbagmed}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 28}}
 hm3:
   type: character
   items:

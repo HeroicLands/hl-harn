@@ -25,18 +25,18 @@ data:
   packFolder: fffmilitary
   occupation: Huscarl (MF)
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-baxe}
-    - {model: weapongear-keltan}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-armorgear-ltglove}
-    - {model: commons-note-armorgear-mhbk}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-miscgear-pence, system: {quantity: 112}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: baxe, model: commons-note-weapongear-baxe}
+    - {key: keltan, model: weapongear-keltan}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: ltglove, model: commons-note-armorgear-ltglove}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 112}}
 hm3:
   type: character
   items:

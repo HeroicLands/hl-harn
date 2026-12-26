@@ -25,22 +25,22 @@ data:
   packFolder: fffmilitary
   occupation: Mercenary (MF)
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-shrtswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: weapongear-taburi, system: {quantity: 0}}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltkboot}
-    - {model: commons-note-armorgear-rhgntl}
-    - {model: commons-note-armorgear-kvamb}
-    - {model: commons-note-armorgear-kcou}
-    - {model: commons-note-armorgear-kknee}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-armorgear-mbyr}
-    - {model: commons-note-miscgear-pence, system: {quantity: 92}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: taburi, model: weapongear-taburi, data: {quantity: 0}}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: kcou, model: commons-note-armorgear-kcou}
+    - {key: kknee, model: commons-note-armorgear-kknee}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 92}}
 hm3:
   type: character
   items:

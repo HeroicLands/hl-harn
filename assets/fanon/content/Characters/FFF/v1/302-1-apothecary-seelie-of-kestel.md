@@ -25,16 +25,16 @@ data:
   packFolder: fffguilded
   occupation: Apothecary
   items:
-    - {model: commons-note-weapongear-skl}
-    - {model: commons-note-armorgear-wdress}
-    - {model: commons-note-armorgear-lcap}
-    - {model: commons-note-armorgear-lapn}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-miscgear-jugsmall}
-    - {model: commons-note-miscgear-pence, system: {quantity: 38}}
+    - {key: skl, model: commons-note-weapongear-skl}
+    - {key: wdress, model: commons-note-armorgear-wdress}
+    - {key: lcap, model: commons-note-armorgear-lcap}
+    - {key: lapn, model: commons-note-armorgear-lapn}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: jugsmall, model: commons-note-miscgear-jugsmall}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 38}}
 hm3:
   type: character
   items:

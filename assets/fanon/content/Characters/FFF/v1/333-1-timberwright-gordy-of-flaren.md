@@ -25,16 +25,16 @@ data:
   packFolder: fffguilded
   occupation: Timberwright
   items:
-    - {model: commons-note-weapongear-haxe}
-    - {model: commons-note-weapongear-glv}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-armorgear-wcap}
-    - {model: commons-note-armorgear-bclk}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-miscgear-pence, system: {quantity: 107}}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - {key: glv, model: commons-note-weapongear-glv}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: wcap, model: commons-note-armorgear-wcap}
+    - {key: bclk, model: commons-note-armorgear-bclk}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 107}}
 hm3:
   type: character
   items:

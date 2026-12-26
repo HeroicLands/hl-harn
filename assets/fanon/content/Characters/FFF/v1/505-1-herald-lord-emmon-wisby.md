@@ -25,15 +25,15 @@ data:
   packFolder: fffnobles
   occupation: Herald
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-rrobe}
-    - {model: commons-note-armorgear-rclk}
-    - {model: commons-note-miscgear-pence, system: {quantity: 342}}
-    - {model: commons-note-miscgear-gldcrwn}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: rrobe, model: commons-note-armorgear-rrobe}
+    - {key: rclk, model: commons-note-armorgear-rclk}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 342}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn}
 hm3:
   type: character
   items:

@@ -25,20 +25,20 @@ data:
   packFolder: fffmilitary
   occupation: Yeoman (SB)
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-shrtswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-baxe}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-weapongear-sbw}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-ltglove}
-    - {model: commons-note-armorgear-ltvest}
-    - {model: commons-note-armorgear-plgrvs}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-miscgear-pence, system: {quantity: 34}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: baxe, model: commons-note-weapongear-baxe}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: ltglove, model: commons-note-armorgear-ltglove}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: plgrvs, model: commons-note-armorgear-plgrvs}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 34}}
 hm3:
   type: character
   items:

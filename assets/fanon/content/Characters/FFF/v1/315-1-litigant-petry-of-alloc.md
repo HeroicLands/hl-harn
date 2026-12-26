@@ -25,15 +25,15 @@ data:
   packFolder: fffguilded
   occupation: Litigant
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-armorgear-vtunic}
-    - {model: commons-note-armorgear-vleg}
-    - {model: commons-note-armorgear-vclk}
-    - {model: commons-note-armorgear-vcowl}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-containergear-bpchsmslk}
-    - {model: commons-note-miscgear-pence, system: {quantity: 211}}
-    - {model: commons-note-miscgear-gldcrwn}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: vtunic, model: commons-note-armorgear-vtunic}
+    - {key: vleg, model: commons-note-armorgear-vleg}
+    - {key: vclk, model: commons-note-armorgear-vclk}
+    - {key: vcowl, model: commons-note-armorgear-vcowl}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: bpchsmslk, model: commons-note-containergear-bpchsmslk}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 211}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn}
 hm3:
   type: character
   items:

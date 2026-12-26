@@ -25,21 +25,21 @@ data:
   packFolder: fffmilitary
   occupation: Jailer
   items:
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-chood}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-beltwaist}
-    - {model: commons-note-armorgear-plhhelm}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-tndrbx}
-    - {model: commons-note-miscgear-dicepackof}
-    - {model: commons-note-miscgear-keys}
-    - {model: commons-note-weapongear-rndsh}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-mgstr}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-miscgear-pence, system: {quantity: 31}}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: dicepackof, model: commons-note-miscgear-dicepackof}
+    - {key: keys, model: commons-note-miscgear-keys}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: mgstr, model: commons-note-weapongear-mgstr}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 31}}
 hm3:
   type: character
   items:

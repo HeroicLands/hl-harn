@@ -25,18 +25,18 @@ data:
   packFolder: fffclergy
   occupation: Laranian Priest
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-brdswd}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-rrobe}
-    - {model: commons-note-armorgear-cscoat}
-    - {model: commons-note-armorgear-rbyr}
-    - {model: commons-note-armorgear-lcowl}
-    - {model: commons-note-armorgear-cvcloak}
-    - {model: commons-note-armorgear-ltcowl}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-miscgear-pence, system: {quantity: 159}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 2}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: rrobe, model: commons-note-armorgear-rrobe}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: rbyr, model: commons-note-armorgear-rbyr}
+    - {key: lcowl, model: commons-note-armorgear-lcowl}
+    - {key: cvcloak, model: commons-note-armorgear-cvcloak}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 159}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 2}}
 hm3:
   type: character
   items:

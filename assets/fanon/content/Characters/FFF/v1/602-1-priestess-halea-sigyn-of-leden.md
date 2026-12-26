@@ -25,9 +25,9 @@ data:
   packFolder: fffclergy
   occupation: Shenasene
   items:
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 79}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 2}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 79}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 2}}
 hm3:
   type: character
   items:

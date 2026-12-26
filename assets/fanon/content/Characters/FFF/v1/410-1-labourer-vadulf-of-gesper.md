@@ -25,13 +25,13 @@ data:
   packFolder: fffunguilded
   occupation: Labourer
   items:
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-cvcloak}
-    - {model: commons-note-armorgear-lcowl}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 2}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: cvcloak, model: commons-note-armorgear-cvcloak}
+    - {key: lcowl, model: commons-note-armorgear-lcowl}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 2}}
 hm3:
   type: character
   items:

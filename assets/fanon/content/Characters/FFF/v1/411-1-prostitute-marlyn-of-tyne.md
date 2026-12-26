@@ -25,11 +25,11 @@ data:
   packFolder: fffunguilded
   occupation: Prostitute
   items:
-    - {model: commons-note-weapongear-kni}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-ldress}
-    - {model: commons-note-armorgear-lvest}
-    - {model: commons-note-miscgear-pence, system: {quantity: 15}}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: ldress, model: commons-note-armorgear-ldress}
+    - {key: lvest, model: commons-note-armorgear-lvest}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 15}}
 hm3:
   type: character
   items:

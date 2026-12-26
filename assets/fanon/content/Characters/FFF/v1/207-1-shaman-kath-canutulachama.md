@@ -25,14 +25,14 @@ data:
   packFolder: fffbarbarians
   occupation: Shaman
   items:
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-stf}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-armorgear-lttunic}
-    - {model: commons-note-armorgear-lttrsr}
-    - {model: commons-note-armorgear-bvcloak}
-    - {model: commons-note-armorgear-ltcboot}
-    - {model: commons-note-miscgear-pence, system: {quantity: 3}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: stf, model: commons-note-weapongear-stf}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: bvcloak, model: commons-note-armorgear-bvcloak}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 3}}
 hm3:
   type: character
   items:

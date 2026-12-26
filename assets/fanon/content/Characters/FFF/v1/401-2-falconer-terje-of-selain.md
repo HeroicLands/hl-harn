@@ -25,21 +25,21 @@ data:
   packFolder: fffunguilded
   occupation: Falconer
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-shrtswd}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-spr, system: {quantity: 0}}
-    - {model: commons-note-weapongear-sbw}
-    - {model: commons-note-armorgear-wclk}
-    - {model: commons-note-armorgear-chood}
-    - {model: commons-note-armorgear-ltunic}
-    - {model: commons-note-armorgear-lleg}
-    - {model: commons-note-armorgear-kvamb}
-    - {model: commons-note-armorgear-ltkboot}
-    - {model: commons-note-armorgear-mhbk}
-    - {model: commons-note-containergear-beltpouchl3}
-    - {model: commons-note-miscgear-pence, system: {quantity: 80}}
-    - {model: commons-note-miscgear-gldcrwn, system: {quantity: 46}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 80}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 46}}
 hm3:
   type: character
   items:

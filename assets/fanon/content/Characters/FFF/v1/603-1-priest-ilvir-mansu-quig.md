@@ -25,12 +25,12 @@ data:
   packFolder: fffclergy
   occupation: Ilviran Priest
   items:
-    - {model: commons-note-containergear-pursebuckram}
-    - {model: commons-note-weapongear-dgr}
-    - {model: commons-note-weapongear-bgun}
-    - {model: commons-note-armorgear-ltshoe}
-    - {model: commons-note-armorgear-lrobe}
-    - {model: commons-note-miscgear-pence, system: {quantity: 19}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: bgun, model: commons-note-weapongear-bgun}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: lrobe, model: commons-note-armorgear-lrobe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 19}}
 hm3:
   type: character
   items:
