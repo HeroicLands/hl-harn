@@ -22,6 +22,113 @@ data:
     complexion: [clear]
     extra_features: []
   packFolder: hundholt
+hm3:
+  type: character
+  items:
+    - {shortcode: skull, type: armorlocation}
+    - {shortcode: face, type: armorlocation}
+    - {shortcode: neck, type: armorlocation}
+    - {shortcode: lshoulder, type: armorlocation}
+    - {shortcode: rshoulder, type: armorlocation}
+    - {shortcode: luparm, type: armorlocation}
+    - {shortcode: ruparm, type: armorlocation}
+    - {shortcode: lelb, type: armorlocation}
+    - {shortcode: relb, type: armorlocation}
+    - {shortcode: lhand, type: armorlocation}
+    - {shortcode: rhand, type: armorlocation}
+    - {shortcode: thorax, type: armorlocation}
+    - {shortcode: abdm, type: armorlocation}
+    - {shortcode: groin, type: armorlocation}
+    - {shortcode: lhip, type: armorlocation}
+    - {shortcode: rhip, type: armorlocation}
+    - {shortcode: lthigh, type: armorlocation}
+    - {shortcode: rthigh, type: armorlocation}
+    - {shortcode: lknee, type: armorlocation}
+    - {shortcode: rknee, type: armorlocation}
+    - {shortcode: lcalf, type: armorlocation}
+    - {shortcode: rcalf, type: armorlocation}
+    - {shortcode: lfoot, type: armorlocation}
+    - {shortcode: rfoot, type: armorlocation}
+    - {shortcode: climbing, type: skill, system: {masteryLevel: 44, skillBase: {value: 11}}}
+    - {shortcode: condition, type: skill, system: {masteryLevel: 70, skillBase: {value: 14}}}
+    - {shortcode: jumping, type: skill, system: {masteryLevel: 52, skillBase: {value: 13}}}
+    - {shortcode: stealth, type: skill, system: {masteryLevel: 42, skillBase: {value: 14}}}
+    - {shortcode: throwing, type: skill, system: {masteryLevel: 48, skillBase: {value: 12}}}
+    - {shortcode: awareness, type: skill, system: {masteryLevel: 44, skillBase: {value: 11}}}
+    - {shortcode: intrigue, type: skill, system: {masteryLevel: 45, skillBase: {value: 15}}}
+    - shortcode: language
+      type: skill
+      name: "Language: Harnic"
+      system: {masteryLevel: 85, skillBase: {value: 15}}
+    - {shortcode: oratory, type: skill, system: {masteryLevel: 30, skillBase: {value: 15}}}
+    - {shortcode: rhetoric, type: skill, system: {masteryLevel: 45, skillBase: {value: 15}}}
+    - {shortcode: singing, type: skill, system: {masteryLevel: 27, skillBase: {value: 9}}}
+    - {shortcode: dagger, type: skill, system: {masteryLevel: 50, skillBase: {value: 10}}}
+    - {shortcode: initiative, type: skill, system: {masteryLevel: 84, skillBase: {value: 14}}}
+    - {shortcode: unarmed, type: skill, system: {masteryLevel: 44, skillBase: {value: 11}}}
+    - {shortcode: foraging, type: skill, system: {masteryLevel: 40, skillBase: {value: 10}}}
+    - {shortcode: heraldry, type: skill, system: {masteryLevel: 26, skillBase: {value: 13}}}
+    - {shortcode: physician, type: skill, system: {masteryLevel: 28, skillBase: {value: 14}}}
+    - {shortcode: survival, type: skill, system: {masteryLevel: 48, skillBase: {value: 12}}}
+    - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 22, skillBase: {value: 11}}}
+    - {shortcode: pence, type: miscgear, system: {quantity: 150}}
+    - {shortcode: pursebuckram, type: containergear, name: "Coin purse, leather"}
+    - {shortcode: SgClk, type: armorgear}
+    - {shortcode: Dgr, type: weapongear}
+    - {shortcode: Kni, type: weapongear}
+    - {shortcode: backbagsmcanvas, type: containergear, name: "Backbag, small, canvas"}
+    - {shortcode: flint, type: miscgear, name: Flint & steel}
+    - {shortcode: tankardwooden, type: miscgear, name: "Tankard, wood"}
+    - {shortcode: QCwl, type: armorgear}
+    - {shortcode: LtTunic, type: armorgear}
+    - {shortcode: KAil, type: armorgear}
+    - {shortcode: KCou, type: armorgear}
+    - {shortcode: KVamb, type: armorgear}
+    - {shortcode: RByr, type: armorgear}
+    - {shortcode: KKnee, type: armorgear}
+    - {shortcode: LtCBoot, type: armorgear}
+    - {shortcode: CLeg, type: armorgear}
+    - {shortcode: CScoat, type: armorgear}
+    - {shortcode: BrdSwd, type: weapongear}
+    - shortcode: sword
+      type: skill
+      name: Broadsword (Sword)
+      system: {masteryLevel: 55, skillBase: {value: 11}}
+    - {shortcode: riding, type: skill, system: {masteryLevel: 78, skillBase: {value: 13}}}
+    - shortcode: polearm
+      type: skill
+      name: Lance
+      system: {masteryLevel: 72, skillBase: {value: 12}}
+    - {shortcode: axe, type: skill, system: {masteryLevel: 60, skillBase: {value: 12}}}
+    - {shortcode: dancing, type: skill}
+    - {shortcode: shield, type: skill, system: {masteryLevel: 72, skillBase: {value: 12}}}
+    - {shortcode: LtGntl, type: armorgear}
+    - {shortcode: KnSh, type: weapongear}
+    - {shortcode: larani, type: skill, system: {masteryLevel: 13, skillBase: {value: 13}}}
+    - {shortcode: Pl34Hlm, type: armorgear}
+    - {shortcode: HAxe, type: weapongear}
+    - shortcode: script
+      type: skill
+      name: "Script: Lakise"
+      system: {masteryLevel: 84, skillBase: {value: 14}}
+  system:
+    species: human
+    sunsign: tarael-tai
+    move: {base: 70}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 17}
+      dexterity: {base: 9}
+      agility: {base: 14}
+      intelligence: {base: 16}
+      aura: {base: 12}
+      will: {base: 14}
+      eyesight: {base: 14}
+      hearing: {base: 9}
+      smell: {base: 10}
+      voice: {base: 10}
+      comeliness: {base: 15}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

@@ -11,6 +11,31 @@ data:
   templatePriority: null
   archetypes: []
   packFolder: threebrothersbarrow
+hm3:
+  type: creature
+  items:
+    - {shortcode: initiative, type: skill}
+    - {shortcode: unarmed, type: skill}
+    - {shortcode: dodge, type: skill}
+    - {shortcode: mentalbolt, type: psionic, name: Mental Bolt, system: {masteryLevel: 90}}
+  system:
+    species: ""
+    sunsign: ""
+    move: {base: 100}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 14}
+      dexterity: {base: 0}
+      agility: {base: 16}
+      intelligence: {base: 6}
+      aura: {base: 15}
+      will: {base: 10}
+      eyesight: {base: 6}
+      hearing: {base: 24}
+      smell: {base: 24}
+      voice: {base: 0}
+      comeliness: {base: 0}
+      morality: {base: 0}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

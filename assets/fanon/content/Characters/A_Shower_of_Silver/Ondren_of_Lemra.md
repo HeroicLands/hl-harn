@@ -23,6 +23,120 @@ data:
     complexion: [clear]
     extra_features: [Scars on both arms]
   packFolder: ashowerofsilver
+hm3:
+  type: character
+  items:
+    - {shortcode: skull, type: armorlocation}
+    - {shortcode: face, type: armorlocation}
+    - {shortcode: neck, type: armorlocation}
+    - {shortcode: lshoulder, type: armorlocation}
+    - {shortcode: rshoulder, type: armorlocation}
+    - {shortcode: luparm, type: armorlocation}
+    - {shortcode: ruparm, type: armorlocation}
+    - {shortcode: lelb, type: armorlocation}
+    - {shortcode: relb, type: armorlocation}
+    - name: Left Forearm
+      type: armorlocation
+      system:
+        isFumble: true
+        isAmputate: true
+        impactType: forearm
+        effectiveImpact.ei5: M1
+        effectiveImpact.ei9: S2
+        effectiveImpact.ei13: S3
+        effectiveImpact.ei17: G4
+        probWeight.high: 40
+        probWeight.mid: 20
+        probWeight.low: 30
+    - name: Right Forearm
+      type: armorlocation
+      system:
+        isFumble: true
+        isAmputate: true
+        impactType: forearm
+        effectiveImpact.ei5: M1
+        effectiveImpact.ei9: S2
+        effectiveImpact.ei13: S3
+        effectiveImpact.ei17: G4
+        probWeight.high: 40
+        probWeight.mid: 20
+        probWeight.low: 30
+    - {shortcode: lhand, type: armorlocation}
+    - {shortcode: rhand, type: armorlocation}
+    - {shortcode: thorax, type: armorlocation}
+    - {shortcode: abdm, type: armorlocation}
+    - {shortcode: groin, type: armorlocation}
+    - {shortcode: lhip, type: armorlocation}
+    - {shortcode: rhip, type: armorlocation}
+    - {shortcode: lthigh, type: armorlocation}
+    - {shortcode: rthigh, type: armorlocation}
+    - {shortcode: lknee, type: armorlocation}
+    - {shortcode: rknee, type: armorlocation}
+    - {shortcode: lcalf, type: armorlocation}
+    - {shortcode: rcalf, type: armorlocation}
+    - {shortcode: lfoot, type: armorlocation}
+    - {shortcode: rfoot, type: armorlocation}
+    - {shortcode: climbing, type: skill, system: {masteryLevel: 56, skillBase: {value: 14}}}
+    - {shortcode: stealth, type: skill, system: {masteryLevel: 33, skillBase: {value: 11}}}
+    - {shortcode: jumping, type: skill, system: {masteryLevel: 60, skillBase: {value: 15}}}
+    - {shortcode: throwing, type: skill, system: {masteryLevel: 56, skillBase: {value: 14}}}
+    - {shortcode: intrigue, type: skill, system: {masteryLevel: 30, skillBase: {value: 10}}}
+    - {shortcode: awareness, type: skill, system: {masteryLevel: 44, skillBase: {value: 11}}}
+    - {shortcode: oratory, type: skill, system: {masteryLevel: 22, skillBase: {value: 11}}}
+    - {shortcode: rhetoric, type: skill, system: {masteryLevel: 30, skillBase: {value: 10}}}
+    - {shortcode: singing, type: skill, system: {masteryLevel: 30, skillBase: {value: 10}}}
+    - {shortcode: initiative, type: skill, system: {masteryLevel: 55, skillBase: {value: 11}}}
+    - {shortcode: unarmed, type: skill, system: {masteryLevel: 70, skillBase: {value: 14}}}
+    - {shortcode: dodge, type: skill, system: {masteryLevel: 70, skillBase: {value: 14}}}
+    - {shortcode: peoni, type: skill, system: {masteryLevel: 12, skillBase: {value: 12}}}
+    - {shortcode: condition, type: skill, system: {masteryLevel: 65, skillBase: {value: 13}}}
+    - shortcode: sword
+      type: skill
+      name: Falchion (Sword)
+      system: {masteryLevel: 68, skillBase: {value: 17}}
+    - shortcode: shield
+      type: skill
+      name: Round Shield (Shield)
+      system: {masteryLevel: 56, skillBase: {value: 14}}
+    - {shortcode: spear, type: skill, system: {masteryLevel: 60, skillBase: {value: 15}}}
+    - {shortcode: language, type: skill, system: {masteryLevel: 70, skillBase: {value: 10}}}
+    - {shortcode: agriculture, type: skill, system: {masteryLevel: 39, skillBase: {value: 13}}}
+    - {shortcode: engineering, type: skill, system: {masteryLevel: 48, skillBase: {value: 12}}}
+    - {shortcode: jewelcraft, type: skill, system: {masteryLevel: 12, skillBase: {value: 12}}}
+    - {shortcode: metalcraft, type: skill, system: {masteryLevel: 28, skillBase: {value: 14}}}
+    - {shortcode: mining, type: skill, system: {masteryLevel: 52, skillBase: {value: 13}}}
+    - {shortcode: weatherlore, type: skill, system: {masteryLevel: 33, skillBase: {value: 11}}}
+    - {shortcode: woodcraft, type: skill, system: {masteryLevel: 24, skillBase: {value: 12}}}
+    - {shortcode: Dgr, type: weapongear}
+    - {shortcode: Falcn, type: weapongear}
+    - {shortcode: RndSh, type: weapongear}
+    - {shortcode: Spr, type: weapongear}
+    - {shortcode: KHlfHelm, type: armorgear}
+    - {shortcode: LtCowl, type: armorgear}
+    - {shortcode: RHbk, type: armorgear}
+    - {shortcode: LShirt, type: armorgear}
+    - {shortcode: LLeg, type: armorgear}
+    - {shortcode: LtCBoot, type: armorgear}
+    - {shortcode: bpchmd, type: containergear}
+    - {shortcode: dagger, type: skill, system: {masteryLevel: 45, skillBase: {value: 15}}}
+  system:
+    species: human
+    sunsign: angberelius
+    move: {base: 70}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 14}
+      dexterity: {base: 13}
+      agility: {base: 14}
+      intelligence: {base: 11}
+      aura: {base: 9}
+      will: {base: 10}
+      eyesight: {base: 13}
+      hearing: {base: 9}
+      smell: {base: 10}
+      voice: {base: 10}
+      comeliness: {base: 12}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}

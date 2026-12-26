@@ -23,6 +23,136 @@ data:
     complexion: [clear]
     extra_features: [Scar across left cheek, Scar on Left Cheek]
   packFolder: ashowerofsilver
+hm3:
+  type: character
+  items:
+    - {shortcode: skull, type: armorlocation}
+    - {shortcode: face, type: armorlocation}
+    - {shortcode: neck, type: armorlocation}
+    - {shortcode: lshoulder, type: armorlocation}
+    - {shortcode: rshoulder, type: armorlocation}
+    - {shortcode: luparm, type: armorlocation}
+    - {shortcode: ruparm, type: armorlocation}
+    - {shortcode: lelb, type: armorlocation}
+    - {shortcode: relb, type: armorlocation}
+    - name: Left Forearm
+      type: armorlocation
+      system:
+        isFumble: true
+        isAmputate: true
+        impactType: forearm
+        effectiveImpact.ei5: M1
+        effectiveImpact.ei9: S2
+        effectiveImpact.ei13: S3
+        effectiveImpact.ei17: G4
+        probWeight.high: 40
+        probWeight.mid: 20
+        probWeight.low: 30
+    - name: Right Forearm
+      type: armorlocation
+      system:
+        isFumble: true
+        isAmputate: true
+        impactType: forearm
+        effectiveImpact.ei5: M1
+        effectiveImpact.ei9: S2
+        effectiveImpact.ei13: S3
+        effectiveImpact.ei17: G4
+        probWeight.high: 40
+        probWeight.mid: 20
+        probWeight.low: 30
+    - {shortcode: lhand, type: armorlocation}
+    - {shortcode: rhand, type: armorlocation}
+    - {shortcode: thorax, type: armorlocation}
+    - {shortcode: abdm, type: armorlocation}
+    - {shortcode: groin, type: armorlocation}
+    - {shortcode: lhip, type: armorlocation}
+    - {shortcode: rhip, type: armorlocation}
+    - {shortcode: lthigh, type: armorlocation}
+    - {shortcode: rthigh, type: armorlocation}
+    - {shortcode: lknee, type: armorlocation}
+    - {shortcode: rknee, type: armorlocation}
+    - {shortcode: lcalf, type: armorlocation}
+    - {shortcode: rcalf, type: armorlocation}
+    - {shortcode: lfoot, type: armorlocation}
+    - {shortcode: rfoot, type: armorlocation}
+    - {shortcode: climbing, type: skill, system: {masteryLevel: 52, skillBase: {value: 15}}}
+    - {shortcode: stealth, type: skill, system: {masteryLevel: 48, skillBase: {value: 12}}}
+    - {shortcode: jumping, type: skill, system: {masteryLevel: 56, skillBase: {value: 12}}}
+    - {shortcode: throwing, type: skill, system: {masteryLevel: 60, skillBase: {value: 14}}}
+    - {shortcode: intrigue, type: skill, system: {masteryLevel: 36, skillBase: {value: 12}}}
+    - {shortcode: awareness, type: skill, system: {masteryLevel: 44, skillBase: {value: 11}}}
+    - {shortcode: oratory, type: skill, system: {masteryLevel: 22, skillBase: {value: 11}}}
+    - {shortcode: rhetoric, type: skill, system: {masteryLevel: 12, skillBase: {value: 12}}}
+    - {shortcode: singing, type: skill, system: {masteryLevel: 33, skillBase: {value: 11}}}
+    - {shortcode: initiative, type: skill, system: {masteryLevel: 78, skillBase: {value: 13}}}
+    - {shortcode: unarmed, type: skill, system: {masteryLevel: 60, skillBase: {value: 15}}}
+    - {shortcode: dodge, type: skill, system: {masteryLevel: 60, skillBase: {value: 12}}}
+    - name: Scar on Left Cheek
+      type: trait
+      data: {icon: sohl-none-icon-sack}
+      system: {type: Physical}
+    - {shortcode: condition, type: skill, system: {masteryLevel: 70, skillBase: {value: 15}}}
+    - {shortcode: larani, type: skill, system: {masteryLevel: 12, skillBase: {value: 12}}}
+    - shortcode: language
+      type: skill
+      name: "Language: Harnic"
+      system: {masteryLevel: 72, skillBase: {value: 12}}
+    - {shortcode: agriculture, type: skill, system: {masteryLevel: 64, skillBase: {value: 16}}}
+    - {shortcode: fletching, type: skill, system: {masteryLevel: 42, skillBase: {value: 14}}}
+    - {shortcode: foraging, type: skill, system: {masteryLevel: 65, skillBase: {value: 13}}}
+    - {shortcode: heraldry, type: skill, system: {masteryLevel: 42, skillBase: {value: 14}}}
+    - {shortcode: physician, type: skill, system: {masteryLevel: 39, skillBase: {value: 13}}}
+    - {shortcode: survival, type: skill, system: {masteryLevel: 70, skillBase: {value: 14}}}
+    - {shortcode: tracking, type: skill, system: {masteryLevel: 48, skillBase: {value: 16}}}
+    - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 39, skillBase: {value: 13}}}
+    - {shortcode: weatherlore, type: skill, system: {masteryLevel: 36, skillBase: {value: 12}}}
+    - shortcode: shield
+      type: skill
+      name: Buckler (Shield)
+      system: {masteryLevel: 84, skillBase: {value: 14}}
+    - {shortcode: dagger, type: skill, system: {masteryLevel: 70, skillBase: {value: 14}}}
+    - shortcode: sword
+      type: skill
+      name: Falchion (Sword)
+      system: {masteryLevel: 65, skillBase: {value: 13}}
+    - shortcode: bow
+      type: skill
+      name: Shortbow (Bow)
+      system: {masteryLevel: 84, skillBase: {value: 14}}
+    - {shortcode: Bklr, type: weapongear}
+    - {shortcode: Dgr, type: weapongear}
+    - {shortcode: Falcn, type: weapongear}
+    - {shortcode: SBw, type: weapongear}
+    - {shortcode: ArwSbw, type: missilegear, name: Arrow (Shortbow), system: {quantity: 12}}
+    - {shortcode: LtCowl, type: armorgear}
+    - {shortcode: CHood, type: armorgear}
+    - {shortcode: LSkirt, type: armorgear}
+    - {shortcode: LtGntl, type: armorgear}
+    - {shortcode: LLeg, type: armorgear}
+    - {shortcode: LtCBoot, type: armorgear}
+    - {shortcode: LtTunic, type: armorgear}
+    - {shortcode: LShirt, type: armorgear}
+    - {shortcode: quiversmsh, type: miscgear}
+    - {shortcode: bpchmd, type: containergear}
+  system:
+    species: human
+    sunsign: nadai
+    move: {base: 60}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 14}
+      dexterity: {base: 13}
+      agility: {base: 12}
+      intelligence: {base: 11}
+      aura: {base: 10}
+      will: {base: 14}
+      eyesight: {base: 15}
+      hearing: {base: 9}
+      smell: {base: 9}
+      voice: {base: 12}
+      comeliness: {base: 10}
+      morality: {base: 13}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 13}}

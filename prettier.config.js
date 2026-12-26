@@ -12,7 +12,7 @@
  * Two pieces of rationale that lived in the removed body, kept because they are
  * about *this* repository:
  *
- * - **Markdown indents at 2, not the global 4.** `assets/content/` is authored
+ * - **Markdown indents at 2, not the global 4.** The notes under `assets/` are authored
  *   content whose YAML frontmatter is nested lists; at tabWidth 4 every note
  *   reindents away from the form it was written in. Two also matches the other
  *   repositories holding this content, so a note moves between them unchanged.

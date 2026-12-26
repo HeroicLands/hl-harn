@@ -27,11 +27,11 @@ authors, editors, artists and art sponsors.
 
 The adventures are fourteen ready-to-play scenarios. They come from seventeen
 fan-written works published on [Lythia.com](https://www.lythia.com/). Most are
-set in the Kingdom of Kaldor, on the island of Hârn. Each adventure imports on
-its own, and its cast ships as actors for both systems.
+set in the Kingdom of Kaldor, on the island of Hârn. The cast of each adventure
+ships as actors for both systems.
 
 The writers and contributors of each work are credited in the
-[attribution table](https://github.com/HeroicLands/hl-harn/blob/main/licenses/harn-adventures/ATTRIBUTION.md).
+[attribution table](https://github.com/HeroicLands/hl-harn/blob/main/ATTRIBUTION.md).
 
 ## Kethira
 
@@ -61,17 +61,19 @@ characters carry. The source lives at
 
 ## Credits and licence
 
-Each part keeps its own licence and credits in the
-[licenses](https://github.com/HeroicLands/hl-harn/tree/main/licenses) folder of
-the repository. The module is available at no cost, and every part restricts
+The repository's
+[LICENSE](https://github.com/HeroicLands/hl-harn/blob/main/LICENSE) sets out the
+licence of each part, and its
+[ATTRIBUTION.md](https://github.com/HeroicLands/hl-harn/blob/main/ATTRIBUTION.md)
+credits each work. The module is available at no cost, and every part restricts
 commercial use.
 
 The adventures carry this notice: Hârn Adventures © 2020-2026 by Tom Rodriguez,
 Keléstia Productions Ltd, Columbia Games Inc, and N. Robin Crossby is licensed
 under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-<!-- The notice below is reproduced verbatim from licenses/sohl-kethira-basic/LICENSE,
-     which is what Keléstia's Fan Material Guidelines require of it. Its URLs are
+<!-- The notice below is Keléstia's trademark notice, reproduced verbatim, as
+     Keléstia's Fan Material Guidelines require. Its URLs are
      part of that text: rewriting them as markdown links would edit the notice, so
      MD034 is disabled here rather than the wording changed. -->
 <!-- markdownlint-disable MD034 -->

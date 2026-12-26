@@ -5,6 +5,169 @@ type: being
 subType: creature
 tags: [draft]
 data: {id: 9EMwIvbllpyY0HuE, templatePriority: null, archetypes: [], packFolder: bloodyraven}
+hm3:
+  type: creature
+  items:
+    - name: Head
+      type: armorlocation
+      system:
+        blunt: 6
+        edged: 4
+        piercing: 3
+        fire: 5
+        effectiveImpact.ei13: K4
+        effectiveImpact.ei17: K5
+        probWeight.high: 15
+        probWeight.mid: 15
+        probWeight.low: 15
+    - name: Neck
+      type: armorlocation
+      system:
+        blunt: 6
+        edged: 4
+        piercing: 3
+        fire: 5
+        isAmputate: true
+        effectiveImpact.ei13: K4
+        effectiveImpact.ei17: K5
+        probWeight.high: 10
+        probWeight.mid: 10
+        probWeight.low: 10
+    - name: Left Fore Log
+      type: armorlocation
+      system:
+        blunt: 6
+        edged: 4
+        piercing: 3
+        fire: 5
+        isFumble: true
+        isAmputate: true
+        effectiveImpact.ei5: M1
+        effectiveImpact.ei9: S2
+        effectiveImpact.ei13: S3
+        effectiveImpact.ei17: G4
+        probWeight.high: 2
+        probWeight.mid: 2
+        probWeight.low: 2
+    - name: Right Fore Leg
+      type: armorlocation
+      system:
+        blunt: 6
+        edged: 4
+        piercing: 3
+        fire: 5
+        isFumble: true
+        isAmputate: true
+        effectiveImpact.ei5: M1
+        effectiveImpact.ei9: S2
+        effectiveImpact.ei13: S3
+        effectiveImpact.ei17: G4
+        probWeight.high: 2
+        probWeight.mid: 2
+        probWeight.low: 2
+    - name: Thorax
+      type: armorlocation
+      system:
+        blunt: 6
+        edged: 4
+        piercing: 3
+        fire: 5
+        effectiveImpact.ei17: K5
+        probWeight.high: 20
+        probWeight.mid: 20
+        probWeight.low: 20
+    - name: Abdomen
+      type: armorlocation
+      system:
+        blunt: 6
+        edged: 4
+        piercing: 3
+        fire: 5
+        effectiveImpact.ei13: K4
+        effectiveImpact.ei17: K5
+        probWeight.high: 35
+        probWeight.mid: 35
+        probWeight.low: 35
+    - name: Left Hind Leg
+      type: armorlocation
+      system:
+        blunt: 6
+        edged: 4
+        piercing: 3
+        fire: 5
+        isStumble: true
+        isAmputate: true
+        effectiveImpact.ei17: K4
+        probWeight.high: 5
+        probWeight.mid: 5
+        probWeight.low: 5
+    - name: Right Hind Leg
+      type: armorlocation
+      system:
+        blunt: 6
+        edged: 4
+        piercing: 3
+        fire: 5
+        isStumble: true
+        isAmputate: true
+        effectiveImpact.ei17: K4
+        probWeight.high: 5
+        probWeight.mid: 5
+        probWeight.low: 5
+    - name: Tail
+      type: armorlocation
+      system:
+        blunt: 6
+        edged: 4
+        piercing: 3
+        fire: 5
+        isStumble: true
+        isAmputate: true
+        effectiveImpact.ei5: M1
+        effectiveImpact.ei9: S2
+        effectiveImpact.ei13: S3
+        effectiveImpact.ei17: G4
+        probWeight.high: 5
+        probWeight.mid: 5
+        probWeight.low: 5
+    - {shortcode: awareness, type: skill, system: {masteryLevel: 80, skillBase: {value: 18}}}
+    - {shortcode: initiative, type: skill, system: {masteryLevel: 80, skillBase: {value: 18}}}
+    - {shortcode: unarmed, type: skill}
+    - {shortcode: dodge, type: skill, system: {masteryLevel: 80, skillBase: {value: 18}}}
+    - {name: Claw, type: skill, system: {type: Combat, masteryLevel: 50}}
+    - {name: Bite, type: skill, system: {type: Combat, masteryLevel: 65}}
+    - {shortcode: tracking, type: skill, system: {masteryLevel: 80, skillBase: {value: 19}}}
+    - {shortcode: stealth, type: skill, system: {masteryLevel: 70, skillBase: {value: 17}}}
+    - name: Intimidate
+      type: skill
+      system:
+        source: HM3 Skills 12
+        type: Communication
+        skillBase.value: 8
+        skillBase.formula: "@voi, @int, @wil, Tai, Tarael, Skorus"
+        masteryLevel: 50
+    - {name: Claw, type: weapongear, system: {assocSkill: Claw, blunt: -1, edged: 4, piercing: -1}}
+    - name: Fangs
+      type: weapongear
+      system: {assocSkill: Bite, blunt: -1, edged: -1, piercing: 6}
+  system:
+    species: wolverine
+    sunsign: ""
+    move: {base: 90}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 12}
+      dexterity: {base: 0}
+      agility: {base: 18}
+      intelligence: {base: 5}
+      aura: {base: 10}
+      will: {base: 18}
+      eyesight: {base: 10}
+      hearing: {base: 16}
+      smell: {base: 28}
+      voice: {base: 0}
+      comeliness: {base: 0}
+      morality: {base: 0}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

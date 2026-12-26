@@ -31,19 +31,17 @@ The content package name uses letters and digits only, because addresses join th
 
 ## Packs
 
-| Pack                   | Type         | System               | Holds                                                               |
-| ---------------------- | ------------ | -------------------- | ------------------------------------------------------------------- |
-| `adventures`           | Adventure    | Any                  | The adventures' scenes, journals, tables                            |
-| `actors-hm3`           | Actor        | HârnMaster 3         | The FFF characters                                                  |
-| `adventure-actors-hm3` | Actor        | HârnMaster 3         | The adventures' cast                                                |
-| `actors-sohl`          | Actor        | Song of Heroic Lands | The FFF characters, the adventures' cast and the Kethira characters |
-| `items-sohl`           | Item         | Song of Heroic Lands | FFF affiliations and the Hârn weapons                               |
-| `items-hm3`            | Item         | HârnMaster 3         | The Hârn weapons                                                    |
-| `characteristics`      | Item         | Song of Heroic Lands | Kethira skills                                                      |
-| `mysteries`            | Item         | Song of Heroic Lands | Kethira mystical abilities, sunsigns and affiliations               |
-| `journals`             | JournalEntry | Any                  | Each character's description                                        |
+| Pack              | Type         | System               | Holds                                                               |
+| ----------------- | ------------ | -------------------- | ------------------------------------------------------------------- |
+| `actors-hm3`      | Actor        | HârnMaster 3         | The FFF characters                                                  |
+| `actors-sohl`     | Actor        | Song of Heroic Lands | The FFF characters, the adventures' cast and the Kethira characters |
+| `items-sohl`      | Item         | Song of Heroic Lands | FFF affiliations and the Hârn weapons                               |
+| `items-hm3`       | Item         | HârnMaster 3         | The Hârn weapons                                                    |
+| `characteristics` | Item         | Song of Heroic Lands | Kethira skills                                                      |
+| `mysteries`       | Item         | Song of Heroic Lands | Kethira mystical abilities, sunsigns and affiliations               |
+| `journals`        | JournalEntry | Any                  | Each character's description                                        |
 
-The Adventure documents carry no system data, so they import into a world running any game system. Only the actors and items are system-specific.
+The journals carry no system data, so they import into a world running any game system. Only the actors and items are system-specific.
 
 ## Friends, Foes, and Followers
 
@@ -64,7 +62,7 @@ Kerry Mould gave written permission on 29 July 2021 to convert "Friends, Foes, a
 
 The "FFF Gargun" are from "Friends, Foes, and Followers - Part 13" (<https://www.lythia.com/game_aides/fff-gargu/>) on Lythia.com, by Shawn Bond with artwork by Richard Luschek, and edited by Brent Bailey and Kerry Mould.
 
-The FFF characters are "[Fanon](https://www.lythia.com/about/publishing-fan-written-material/)". The [Credits](licenses/harn-ensemble/Credits.md) page and [licenses/harn-ensemble/ATTRIBUTION.md](licenses/harn-ensemble/ATTRIBUTION.md) list every included FFF character and its source.
+The FFF characters are "[Fanon](https://www.lythia.com/about/publishing-fan-written-material/)". [ATTRIBUTION.md](ATTRIBUTION.md) lists every included FFF character and its source.
 
 ### Friends, Foes, and Followers v1 Art Sponsors
 
@@ -133,7 +131,7 @@ This part is made possible by the people at Keléstia Productions and by N. Robi
 
 Hârn, HârnWorld and HârnMaster, and the Hârn setting, belong to their respective owners. This module is unofficial Hârn fan material.
 
-[LICENSE](LICENSE) sets out the terms. All the notes, packs, adventures and images are fan material by other people, used under Hârn Fanon. Tom Rodriguez converted them to Foundry VTT, split them into journal notes, arranged them and made light edits. That work gives no right in the original works. Tom Rodriguez's own work is the README, the documentation, the configuration and the code. It is © 2020-2026 Tom Rodriguez and licensed under CC BY-NC-SA 4.0. Each image folder has a provenance record that names its artists. The icons that the notes name from the Game-Icons project (<https://game-icons.net>) are not covered by those terms or by CC BY-NC-SA 4.0. Each is under the terms of its contributor, CC BY 3.0 (<https://creativecommons.org/licenses/by/3.0/>) unless marked CC0, and each is a recoloured, resized copy of the original. [LICENSE](LICENSE) has a separate Game-Icons section that names the contributors. The license texts and credits that came with each source repository are under [`licenses/`](licenses/README.md).
+[LICENSE](LICENSE) sets out the terms. All the notes, packs, adventures and images are fan material by other people, used under Hârn Fanon. Tom Rodriguez converted them to Foundry VTT, split them into journal notes, arranged them and made light edits. That work gives no right in the original works. Tom Rodriguez's own work is the README, the documentation, the configuration and the code. It is © 2020-2026 Tom Rodriguez and licensed under CC BY-NC-SA 4.0. Each image folder has a provenance record that names its artists. The icons that the notes name from the Game-Icons project (<https://game-icons.net>) are not covered by those terms or by CC BY-NC-SA 4.0. Each is under the terms of its contributor, CC BY 3.0 (<https://creativecommons.org/licenses/by/3.0/>) unless marked CC0, and each is a recoloured, resized copy of the original. [LICENSE](LICENSE) has a separate Game-Icons section that names the contributors.
 
 ## Contributing
 

@@ -11,6 +11,116 @@ data:
   gender: male
   occupation: "Bailiff and Master Timberwright"
   packFolder: bastardbailiff
+hm3:
+  type: character
+  items:
+    - {shortcode: skull, type: armorlocation}
+    - {shortcode: face, type: armorlocation}
+    - {shortcode: neck, type: armorlocation}
+    - {shortcode: lshoulder, type: armorlocation}
+    - {shortcode: rshoulder, type: armorlocation}
+    - {shortcode: luparm, type: armorlocation}
+    - {shortcode: ruparm, type: armorlocation}
+    - {shortcode: lelb, type: armorlocation}
+    - {shortcode: relb, type: armorlocation}
+    - name: Left Forearm
+      type: armorlocation
+      system:
+        isFumble: true
+        isAmputate: true
+        impactType: forearm
+        effectiveImpact.ei5: M1
+        effectiveImpact.ei9: S2
+        effectiveImpact.ei13: S3
+        effectiveImpact.ei17: G4
+        probWeight.high: 40
+        probWeight.mid: 20
+        probWeight.low: 30
+    - name: Right Forearm
+      type: armorlocation
+      system:
+        isFumble: true
+        isAmputate: true
+        impactType: forearm
+        effectiveImpact.ei5: M1
+        effectiveImpact.ei9: S2
+        effectiveImpact.ei13: S3
+        effectiveImpact.ei17: G4
+        probWeight.high: 40
+        probWeight.mid: 20
+        probWeight.low: 30
+    - {shortcode: lhand, type: armorlocation}
+    - {shortcode: rhand, type: armorlocation}
+    - {shortcode: thorax, type: armorlocation}
+    - {shortcode: abdm, type: armorlocation}
+    - {shortcode: groin, type: armorlocation}
+    - {shortcode: lhip, type: armorlocation}
+    - {shortcode: rhip, type: armorlocation}
+    - {shortcode: lthigh, type: armorlocation}
+    - {shortcode: rthigh, type: armorlocation}
+    - {shortcode: lknee, type: armorlocation}
+    - {shortcode: rknee, type: armorlocation}
+    - {shortcode: lcalf, type: armorlocation}
+    - {shortcode: rcalf, type: armorlocation}
+    - {shortcode: lfoot, type: armorlocation}
+    - {shortcode: rfoot, type: armorlocation}
+    - {shortcode: climbing, type: skill, system: {masteryLevel: 28, skillBase: {value: 7}}}
+    - {shortcode: stealth, type: skill, system: {masteryLevel: 21, skillBase: {value: 10}}}
+    - {shortcode: jumping, type: skill, system: {masteryLevel: 28, skillBase: {value: 8}}}
+    - {shortcode: throwing, type: skill, system: {masteryLevel: 28, skillBase: {value: 9}}}
+    - {shortcode: intrigue, type: skill, system: {masteryLevel: 40, skillBase: {value: 10}}}
+    - {shortcode: awareness, type: skill, system: {masteryLevel: 48, skillBase: {value: 12}}}
+    - {shortcode: oratory, type: skill, system: {masteryLevel: 20, skillBase: {value: 10}}}
+    - {shortcode: rhetoric, type: skill, system: {masteryLevel: 30, skillBase: {value: 10}}}
+    - {shortcode: singing, type: skill, system: {masteryLevel: 36, skillBase: {value: 12}}}
+    - {shortcode: initiative, type: skill, system: {masteryLevel: 36, skillBase: {value: 9}}}
+    - {shortcode: unarmed, type: skill, system: {masteryLevel: 28, skillBase: {value: 7}}}
+    - {shortcode: dodge, type: skill, system: {masteryLevel: 40, skillBase: {value: 8}}}
+    - {shortcode: timbercraft, type: skill, system: {masteryLevel: 28, skillBase: {value: 7}}}
+    - {shortcode: survival, type: skill, system: {masteryLevel: 22, skillBase: {value: 7}}}
+    - {shortcode: woodcraft, type: skill, system: {masteryLevel: 40, skillBase: {value: 8}}}
+    - {shortcode: riding, type: skill, system: {masteryLevel: 24, skillBase: {value: 8}}}
+    - {shortcode: dancing, type: skill, system: {masteryLevel: 16, skillBase: {value: 8}}}
+    - {shortcode: heraldry, type: skill, system: {masteryLevel: 20, skillBase: {value: 10}}}
+    - {shortcode: law, type: skill, system: {masteryLevel: 10, skillBase: {value: 10}}}
+    - {shortcode: agriculture, type: skill, system: {masteryLevel: 10, skillBase: {value: 10}}}
+    - shortcode: language
+      type: skill
+      name: "Language: Harnic"
+      system: {masteryLevel: 80, skillBase: {value: 10}}
+    - shortcode: script
+      type: skill
+      name: "Script: Lakise"
+      system: {masteryLevel: 79, skillBase: {value: 9}}
+    - {shortcode: larani, type: skill, system: {masteryLevel: 11, skillBase: {value: 11}}}
+    - {shortcode: sword, type: skill, system: {masteryLevel: 31, skillBase: {value: 7}}}
+    - {shortcode: bow, type: skill, system: {masteryLevel: 28, skillBase: {value: 9}}}
+    - {shortcode: CTunic, type: armorgear}
+    - {shortcode: CHood, type: armorgear}
+    - {shortcode: CLeg, type: armorgear}
+    - {shortcode: LtTunic, type: armorgear}
+    - {shortcode: LtCBoot, type: armorgear}
+    - {shortcode: ShrtSwd, type: weapongear}
+    - {shortcode: SBw, type: weapongear}
+    - {shortcode: ArwSbw, type: missilegear, name: Arrow (Shortbow), system: {quantity: 12}}
+  system:
+    species: human
+    sunsign: feniri
+    move: {base: 40}
+    abilities:
+      strength: {base: 7}
+      stamina: {base: 13}
+      dexterity: {base: 7}
+      agility: {base: 8}
+      intelligence: {base: 8}
+      aura: {base: 11}
+      will: {base: 10}
+      eyesight: {base: 12}
+      hearing: {base: 13}
+      smell: {base: 10}
+      voice: {base: 11}
+      comeliness: {base: 12}
+      morality: {base: 5}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 7}}

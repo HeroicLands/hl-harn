@@ -6,8 +6,7 @@ Hârn, HârnWorld and HârnMaster, and the Hârn setting, belong to Keléstia Pr
 The module holds two kinds of content:
 
 1. Original content: This is original content © 2020-2027 Tom Rodriguez. It does not fall under Fanon content, and is licensed instead under CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike 4.0 International). The
-full license text is at https://creativecommons.org/licenses/by-nc-sa/4.0/ and
-in licenses/LICENSE-by-nc-sa-4.0.txt. This includes all content under `assets/original`.
+full license text is at https://creativecommons.org/licenses/by-nc-sa/4.0/. This includes all content under `assets/original`.
 
 2. Fanon content: Content adapted from Fanon materials for use in Foundry VTT.
 The adapted works and the images are by their respective authors and artists, used under Hârn Fanon. This includes all content under `assets/fanon`.
@@ -41,30 +40,30 @@ Each folder below has a provenance.yaml record. Every record below gives the
 license "Harn Fanon". These images are the works of the named artists, used
 under Hârn Fanon. CC BY-NC-SA 4.0 does not cover them.
 
-- assets/icons/westvenarian
+- assets/fanon/icons/westvenarian
   Attribution: Tom Rodriguez.
   Source: HarnMaster-3-FoundryVTT deity icon artwork.
 
-- assets/images/fffv1
+- assets/fanon/images/fffv1
   Attribution: Richard Luschek and Juha Makkonen.
   Source: "Friends, Foes, and Followers, Vol. 1" by Kerry Mould, on
   Lythia.com: https://www.lythia.com/game_aides/friends-foes-followers-volume-1/
   The images in token/ are crops of these portraits and share the record.
 
-- assets/images/fff-13
+- assets/fanon/images/fff-13
   Attribution: Richard Luschek.
   Source: "Friends, Foes, and Followers - Part 13" (the Gargun) by Shawn Bond,
   edited by Brent Bailey and Kerry Mould, on Lythia.com:
   https://www.lythia.com/game_aides/fff-gargu/
 
-- assets/images/hm-adv-sos
+- assets/fanon/images/shower-of-silver
   Attribution: Richard Luschek and Juha Makkonen.
   Source: "A Shower of Silver" by Neil Thompson, on Lythia.com:
   https://www.lythia.com/adventures/a-shower-of-silver/
   The head and token images are crops of the full-length portraits and share
   the record.
 
-- assets/images/hm-loc-sbi
+- assets/fanon/images/standing-bear-inn
   Attribution: Richard Luschek.
   Source: "Friends, Foes, and Followers, Part 16: The Standing Bear Inn" by
   Kerry Mould and Rob Barnes, on Lythia.com:
@@ -72,14 +71,14 @@ under Hârn Fanon. CC BY-NC-SA 4.0 does not cover them.
   Rob Barnes and Patrick Nilsson sponsored the illustrations. The head and
   token images are crops of the full-length portraits and share the record.
 
-- assets/images/hm-loc-tbb
+- assets/fanon/images/three-brothers-barrow
   Attribution: Richard Luschek.
   Source: "Three Brothers Barrow" by Rob Barnes, on Lythia.com:
   https://www.lythia.com/adventures/three-brothers-barrow/
   The head and token images are crops of the full-length portrait and share
   the record.
 
-- assets/images/kethira
+- assets/fanon/images/kethira
   Attribution: Keléstia Productions.
   Source: Keléstia Productions.
 

@@ -2,8 +2,8 @@
 
 This repository ships the `hl-harn` package: the Hârn setting for Foundry VTT,
 distributed as compendium packs. It is **unofficial Hârn fan material**. Each of
-its three parts carries its own credits and permissions, kept under
-`licenses/`.
+its three parts carries its own credits and permissions, set out in `LICENSE`
+and `ATTRIBUTION.md`.
 
 ## Filing an issue
 
@@ -79,22 +79,21 @@ Every script a person runs is listed here. Most are thin wrappers of one `packag
 The module holds three bodies of material, and each keeps its own rules.
 
 - **Friends, Foes, and Followers characters** live under
-  `assets/content/Characters/FFF`. They come from "Friends, Foes, and
+  `assets/fanon/content/Characters/FFF`. They come from "Friends, Foes, and
   Followers" on Lythia.com, used by written permission of
   their authors. That permission requires every contributor and art sponsor to
   stay credited.
-- **Adventures** are the Adventure documents and HârnMaster 3 actors under
-  `assets/packs/`, with their maps and images under `assets/hm-*`, and the Song
-  of Heroic Lands cast notes in the adventure folders under
-  `assets/content/Characters/`. Each adventure's PDF is the authority on its
-  titles and Hârnic spellings. Actors stay out of the Adventure documents.
+- **Adventures** are the cast notes in the adventure folders under
+  `assets/fanon/content/Characters/`, with their maps and images in the
+  adventure directories under `assets/fanon/images/`. Each adventure's PDF is
+  the authority on its titles and Hârnic spellings.
 - **Kethira** pieces are the skills, mystical abilities, mysteries,
   affiliations, characters and creatures for HârnMaster Kethira. They carry the
   game-mechanical pieces and none of the prose that explains them. Never fill a
   `description` from the published book, and never add text that lets someone
   play without it.
 
-Keep every notice under `licenses/` unchanged. Verify the provenance of any
+Keep every notice in `LICENSE` and `ATTRIBUTION.md` unchanged. Verify the provenance of any
 image before adding it.
 
 ## Prohibited content

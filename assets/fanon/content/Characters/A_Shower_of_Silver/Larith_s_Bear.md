@@ -11,6 +11,145 @@ data:
   templatePriority: null
   archetypes: []
   packFolder: ashowerofsilver
+hm3:
+  type: creature
+  items:
+    - name: Head
+      type: armorlocation
+      system:
+        blunt: 5
+        edged: 2
+        piercing: 2
+        fire: 4
+        effectiveImpact.ei13: K4
+        effectiveImpact.ei17: K5
+        probWeight.high: 15
+        probWeight.mid: 15
+        probWeight.low: 15
+    - name: Neck
+      type: armorlocation
+      system:
+        blunt: 5
+        edged: 2
+        piercing: 2
+        fire: 4
+        isAmputate: true
+        effectiveImpact.ei17: K5
+        probWeight.high: 10
+        probWeight.mid: 10
+        probWeight.low: 10
+    - name: Left Fore Leg
+      type: armorlocation
+      system:
+        blunt: 5
+        edged: 2
+        piercing: 2
+        fire: 4
+        isStumble: true
+        isAmputate: true
+        probWeight.high: 2
+        probWeight.mid: 2
+        probWeight.low: 2
+    - name: Right Fore Leg
+      type: armorlocation
+      system:
+        blunt: 5
+        edged: 2
+        piercing: 2
+        fire: 4
+        isStumble: true
+        isAmputate: true
+        probWeight.high: 2
+        probWeight.mid: 2
+        probWeight.low: 2
+    - name: Thorax
+      type: armorlocation
+      system:
+        blunt: 5
+        edged: 2
+        piercing: 2
+        fire: 4
+        effectiveImpact.ei17: K5
+        probWeight.high: 20
+        probWeight.mid: 20
+        probWeight.low: 20
+    - name: Abdomen
+      type: armorlocation
+      system:
+        blunt: 5
+        edged: 2
+        piercing: 2
+        fire: 4
+        probWeight.high: 35
+        probWeight.mid: 35
+        probWeight.low: 35
+    - name: Left Hind Leg
+      type: armorlocation
+      system:
+        blunt: 5
+        edged: 2
+        piercing: 2
+        fire: 4
+        isStumble: true
+        isAmputate: true
+        probWeight.high: 5
+        probWeight.mid: 5
+        probWeight.low: 5
+    - name: Right Hind Leg
+      type: armorlocation
+      system:
+        blunt: 5
+        edged: 2
+        piercing: 2
+        fire: 4
+        isStumble: true
+        isAmputate: true
+        probWeight.high: 5
+        probWeight.mid: 5
+        probWeight.low: 5
+    - name: Tail
+      type: armorlocation
+      system:
+        blunt: 5
+        edged: 2
+        piercing: 2
+        fire: 4
+        isStumble: true
+        isAmputate: true
+        effectiveImpact.ei5: M1
+        effectiveImpact.ei9: S2
+        effectiveImpact.ei13: S3
+        effectiveImpact.ei17: G4
+        probWeight.high: 5
+        probWeight.mid: 5
+        probWeight.low: 5
+    - {shortcode: initiative, type: skill, system: {masteryLevel: 65, skillBase: {value: 13}}}
+    - {shortcode: dodge, type: skill, system: {masteryLevel: 65, skillBase: {value: 13}}}
+    - {name: Bite, type: skill, system: {type: Combat, masteryLevel: 52}}
+    - {shortcode: awareness, type: skill, system: {masteryLevel: 68, skillBase: {value: 17}}}
+    - {shortcode: stealth, type: skill, system: {masteryLevel: 52, skillBase: {value: 13}}}
+    - {shortcode: tracking, type: skill, system: {masteryLevel: 75, skillBase: {value: 17}}}
+    - {name: Bite, type: weapongear, system: {assocSkill: Bite, piercing: 4}}
+    - {name: Claw, type: skill, system: {type: Combat, masteryLevel: 65}}
+    - {name: Claw, type: weapongear, system: {assocSkill: Claw, edged: 4}}
+  system:
+    species: ""
+    sunsign: ""
+    move: {base: 140}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 13}
+      dexterity: {base: 0}
+      agility: {base: 13}
+      intelligence: {base: 5}
+      aura: {base: 9}
+      will: {base: 13}
+      eyesight: {base: 15}
+      hearing: {base: 13}
+      smell: {base: 24}
+      voice: {base: 0}
+      comeliness: {base: 0}
+      morality: {base: 0}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}

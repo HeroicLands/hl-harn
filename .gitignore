@@ -18,8 +18,8 @@ AI.md
 # GitHub
 .github/copilot-instructions.md
 
-# Obsidian (assets/content is opened as a vault; local UI state only)
-assets/content/.obsidian/
+# Obsidian (a content tree is opened as a vault; local UI state only)
+assets/**/.obsidian/
 
 # macOS specific files
 # general
