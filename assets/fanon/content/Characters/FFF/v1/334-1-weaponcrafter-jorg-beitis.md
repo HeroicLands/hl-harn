@@ -25,20 +25,6 @@ data:
   occupation: Weaponcrafter
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 13
-    dex: 13
-    agl: 10
-    int: 14
-    aur: 15
-    wil: 13
-    eye: 10
-    hrg: 14
-    sml: 14
-    voi: 10
-    cml: 11
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -127,7 +113,24 @@ hm3:
     - {shortcode: LtCBoot, type: armorgear}
     - {shortcode: MByr, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 105}}
-  system: {species: human, sunsign: saraju, move: 10}
+  system:
+    species: human
+    sunsign: saraju
+    move: {base: 10}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 13}
+      dexterity: {base: 13}
+      agility: {base: 10}
+      intelligence: {base: 14}
+      aura: {base: 15}
+      will: {base: 13}
+      eyesight: {base: 10}
+      hearing: {base: 14}
+      smell: {base: 14}
+      voice: {base: 10}
+      comeliness: {base: 11}
+      morality: {base: 14}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 15}}

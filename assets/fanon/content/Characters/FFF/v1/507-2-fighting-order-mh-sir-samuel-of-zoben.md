@@ -26,20 +26,6 @@ data:
   occupation: Knight/Spy
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 17
-    dex: 14
-    agl: 18
-    int: 12
-    aur: 8
-    wil: 11
-    eye: 13
-    hrg: 9
-    sml: 15
-    voi: 17
-    cml: 18
-    mor: 16
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -145,7 +131,24 @@ hm3:
     - {shortcode: ShrtSwd, type: weapongear}
     - {shortcode: pence, type: miscgear, system: {quantity: 113}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 3}}
-  system: {species: human, sunsign: ahnu, move: 18}
+  system:
+    species: human
+    sunsign: ahnu
+    move: {base: 18}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 17}
+      dexterity: {base: 14}
+      agility: {base: 18}
+      intelligence: {base: 12}
+      aura: {base: 8}
+      will: {base: 11}
+      eyesight: {base: 13}
+      hearing: {base: 9}
+      smell: {base: 15}
+      voice: {base: 17}
+      comeliness: {base: 18}
+      morality: {base: 16}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

@@ -26,20 +26,6 @@ data:
   occupation: Seaman
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 13
-    dex: 16
-    agl: 16
-    int: 16
-    aur: 11
-    wil: 13
-    eye: 10
-    hrg: 13
-    sml: 13
-    voi: 12
-    cml: 10
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -114,7 +100,24 @@ hm3:
     - {shortcode: WLeg, type: armorgear}
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 51}}
-  system: {species: human, sunsign: ahnu, move: 16}
+  system:
+    species: human
+    sunsign: ahnu
+    move: {base: 16}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 13}
+      dexterity: {base: 16}
+      agility: {base: 16}
+      intelligence: {base: 16}
+      aura: {base: 11}
+      will: {base: 13}
+      eyesight: {base: 10}
+      hearing: {base: 13}
+      smell: {base: 13}
+      voice: {base: 12}
+      comeliness: {base: 10}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 15}}

@@ -26,20 +26,6 @@ data:
   occupation: Scout (SB)
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 12
-    dex: 15
-    agl: 13
-    int: 13
-    aur: 8
-    wil: 15
-    eye: 14
-    hrg: 17
-    sml: 15
-    voi: 9
-    cml: 10
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -136,7 +122,24 @@ hm3:
     - {shortcode: ArwSbw, type: missilegear, name: Arrow (Shortbow), system: {quantity: 20}}
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 93}}
-  system: {species: human, sunsign: aralius, move: 13}
+  system:
+    species: human
+    sunsign: aralius
+    move: {base: 13}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 12}
+      dexterity: {base: 15}
+      agility: {base: 13}
+      intelligence: {base: 13}
+      aura: {base: 8}
+      will: {base: 15}
+      eyesight: {base: 14}
+      hearing: {base: 17}
+      smell: {base: 15}
+      voice: {base: 9}
+      comeliness: {base: 10}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}

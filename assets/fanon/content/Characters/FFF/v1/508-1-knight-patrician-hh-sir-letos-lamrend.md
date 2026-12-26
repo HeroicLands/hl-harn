@@ -26,20 +26,6 @@ data:
   occupation: Patrician Knight
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 14
-    dex: 15
-    agl: 16
-    int: 10
-    aur: 14
-    wil: 17
-    eye: 14
-    hrg: 10
-    sml: 11
-    voi: 13
-    cml: 11
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -138,7 +124,24 @@ hm3:
     - {shortcode: PlAil, type: armorgear}
     - {shortcode: PlVamb, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 130}}
-  system: {species: human, sunsign: masara, move: 16}
+  system:
+    species: human
+    sunsign: masara
+    move: {base: 16}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 14}
+      dexterity: {base: 15}
+      agility: {base: 16}
+      intelligence: {base: 10}
+      aura: {base: 14}
+      will: {base: 17}
+      eyesight: {base: 14}
+      hearing: {base: 10}
+      smell: {base: 11}
+      voice: {base: 13}
+      comeliness: {base: 11}
+      morality: {base: 8}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

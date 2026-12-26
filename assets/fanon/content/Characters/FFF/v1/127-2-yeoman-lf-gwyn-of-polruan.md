@@ -26,20 +26,6 @@ data:
   occupation: Yeoman (LF)
 hm3:
   type: character
-  attributes:
-    str: 18
-    sta: 16
-    dex: 15
-    agl: 12
-    int: 8
-    aur: 8
-    wil: 16
-    eye: 13
-    hrg: 12
-    sml: 14
-    voi: 12
-    cml: 10
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -125,7 +111,24 @@ hm3:
     - {shortcode: LtVest, type: armorgear}
     - {shortcode: PlHHelm, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 13}}
-  system: {species: human, sunsign: aralius, move: 12}
+  system:
+    species: human
+    sunsign: aralius
+    move: {base: 12}
+    abilities:
+      strength: {base: 18}
+      stamina: {base: 16}
+      dexterity: {base: 15}
+      agility: {base: 12}
+      intelligence: {base: 8}
+      aura: {base: 8}
+      will: {base: 16}
+      eyesight: {base: 13}
+      hearing: {base: 12}
+      smell: {base: 14}
+      voice: {base: 12}
+      comeliness: {base: 10}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 18}}

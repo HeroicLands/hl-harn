@@ -26,20 +26,6 @@ data:
   occupation: Shipwright
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 10
-    dex: 15
-    agl: 14
-    int: 14
-    aur: 16
-    wil: 14
-    eye: 11
-    hrg: 8
-    sml: 10
-    voi: 9
-    cml: 15
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -126,7 +112,24 @@ hm3:
         masteryLevel: 20
         fatigue: 1
     - {shortcode: pence, type: miscgear, system: {quantity: 21}}
-  system: {species: human, sunsign: masara/lado, move: 14}
+  system:
+    species: human
+    sunsign: masara/lado
+    move: {base: 14}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 10}
+      dexterity: {base: 15}
+      agility: {base: 14}
+      intelligence: {base: 14}
+      aura: {base: 16}
+      will: {base: 14}
+      eyesight: {base: 11}
+      hearing: {base: 8}
+      smell: {base: 10}
+      voice: {base: 9}
+      comeliness: {base: 15}
+      morality: {base: 13}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 13}}

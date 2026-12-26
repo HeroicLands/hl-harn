@@ -26,20 +26,6 @@ data:
   occupation: Locksmith
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 11
-    dex: 15
-    agl: 12
-    int: 13
-    aur: 12
-    wil: 7
-    eye: 10
-    hrg: 12
-    sml: 11
-    voi: 10
-    cml: 11
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -111,7 +97,24 @@ hm3:
     - {shortcode: LtCBoot, type: armorgear}
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 132}}
-  system: {species: human, sunsign: ulandus, move: 12}
+  system:
+    species: human
+    sunsign: ulandus
+    move: {base: 12}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 11}
+      dexterity: {base: 15}
+      agility: {base: 12}
+      intelligence: {base: 13}
+      aura: {base: 12}
+      will: {base: 7}
+      eyesight: {base: 10}
+      hearing: {base: 12}
+      smell: {base: 11}
+      voice: {base: 10}
+      comeliness: {base: 11}
+      morality: {base: 9}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

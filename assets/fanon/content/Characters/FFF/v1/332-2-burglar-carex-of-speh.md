@@ -26,20 +26,6 @@ data:
   occupation: Lia-Kavair
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 12
-    dex: 17
-    agl: 18
-    int: 12
-    aur: 8
-    wil: 15
-    eye: 12
-    hrg: 10
-    sml: 11
-    voi: 13
-    cml: 17
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -116,7 +102,24 @@ hm3:
     - {shortcode: LtVest, type: armorgear}
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 60}}
-  system: {species: human, sunsign: aralius, move: 18}
+  system:
+    species: human
+    sunsign: aralius
+    move: {base: 18}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 12}
+      dexterity: {base: 17}
+      agility: {base: 18}
+      intelligence: {base: 12}
+      aura: {base: 8}
+      will: {base: 15}
+      eyesight: {base: 12}
+      hearing: {base: 10}
+      smell: {base: 11}
+      voice: {base: 13}
+      comeliness: {base: 17}
+      morality: {base: 9}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}

@@ -26,20 +26,6 @@ data:
   occupation: Squire
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 12
-    dex: 17
-    agl: 15
-    int: 10
-    aur: 10
-    wil: 15
-    eye: 13
-    hrg: 13
-    sml: 12
-    voi: 9
-    cml: 10
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -136,7 +122,24 @@ hm3:
     - {shortcode: MShCowl, type: armorgear}
     - {shortcode: PlHHelm, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 93}}
-  system: {species: human, sunsign: aralius, move: 15}
+  system:
+    species: human
+    sunsign: aralius
+    move: {base: 15}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 12}
+      dexterity: {base: 17}
+      agility: {base: 15}
+      intelligence: {base: 10}
+      aura: {base: 10}
+      will: {base: 15}
+      eyesight: {base: 13}
+      hearing: {base: 13}
+      smell: {base: 12}
+      voice: {base: 9}
+      comeliness: {base: 10}
+      morality: {base: 13}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

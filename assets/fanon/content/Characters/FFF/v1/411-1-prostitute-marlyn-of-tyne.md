@@ -26,20 +26,6 @@ data:
   occupation: Prostitute
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 10
-    dex: 18
-    agl: 12
-    int: 11
-    aur: 11
-    wil: 14
-    eye: 13
-    hrg: 13
-    sml: 16
-    voi: 12
-    cml: 12
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -102,7 +88,24 @@ hm3:
     - {shortcode: LDress, type: armorgear}
     - {shortcode: LVest, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 15}}
-  system: {species: human, sunsign: aralius, move: 12}
+  system:
+    species: human
+    sunsign: aralius
+    move: {base: 12}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 10}
+      dexterity: {base: 18}
+      agility: {base: 12}
+      intelligence: {base: 11}
+      aura: {base: 11}
+      will: {base: 14}
+      eyesight: {base: 13}
+      hearing: {base: 13}
+      smell: {base: 16}
+      voice: {base: 12}
+      comeliness: {base: 12}
+      morality: {base: 8}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

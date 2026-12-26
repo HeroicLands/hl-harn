@@ -26,20 +26,6 @@ data:
   occupation: Shieldmaiden
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 16
-    dex: 14
-    agl: 12
-    int: 12
-    aur: 16
-    wil: 13
-    eye: 17
-    hrg: 15
-    sml: 17
-    voi: 12
-    cml: 9
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -151,7 +137,24 @@ hm3:
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 168}}
-  system: {species: human, sunsign: feniri, move: 12}
+  system:
+    species: human
+    sunsign: feniri
+    move: {base: 12}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 16}
+      dexterity: {base: 14}
+      agility: {base: 12}
+      intelligence: {base: 12}
+      aura: {base: 16}
+      will: {base: 13}
+      eyesight: {base: 17}
+      hearing: {base: 15}
+      smell: {base: 17}
+      voice: {base: 12}
+      comeliness: {base: 9}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

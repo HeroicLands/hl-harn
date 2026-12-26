@@ -26,20 +26,6 @@ data:
   occupation: Other (Guild) - Child
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 10
-    dex: 17
-    agl: 15
-    int: 11
-    aur: 17
-    wil: 15
-    eye: 13
-    hrg: 14
-    sml: 14
-    voi: 13
-    cml: 14
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -104,7 +90,24 @@ hm3:
     - {shortcode: SSton, type: missilegear, name: Stone (Sling), system: {quantity: 20}}
     - {shortcode: prescience, type: psionic, name: Prescience (F2), system: {masteryLevel: 19}}
     - {shortcode: pence, type: miscgear}
-  system: {species: human, sunsign: hirin, move: 15}
+  system:
+    species: human
+    sunsign: hirin
+    move: {base: 15}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 10}
+      dexterity: {base: 17}
+      agility: {base: 15}
+      intelligence: {base: 11}
+      aura: {base: 17}
+      will: {base: 15}
+      eyesight: {base: 13}
+      hearing: {base: 14}
+      smell: {base: 14}
+      voice: {base: 13}
+      comeliness: {base: 14}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 12}}

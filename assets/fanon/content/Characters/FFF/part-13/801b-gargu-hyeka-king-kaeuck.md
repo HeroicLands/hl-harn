@@ -26,20 +26,6 @@ data:
   occupation: King
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 14
-    dex: 14
-    agl: 11
-    int: 12
-    aur: 6
-    wil: 8
-    eye: 6
-    hrg: 9
-    sml: 13
-    voi: 12
-    cml: 4
-    mor: 3
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -110,7 +96,24 @@ hm3:
     - {shortcode: LTunic, type: armorgear}
     - {shortcode: LLeg, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 42}}
-  system: {species: hyeka, sunsign: angberelius, move: 9}
+  system:
+    species: hyeka
+    sunsign: angberelius
+    move: {base: 9}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 14}
+      dexterity: {base: 14}
+      agility: {base: 11}
+      intelligence: {base: 12}
+      aura: {base: 6}
+      will: {base: 8}
+      eyesight: {base: 6}
+      hearing: {base: 9}
+      smell: {base: 13}
+      voice: {base: 12}
+      comeliness: {base: 4}
+      morality: {base: 3}
 ---
 
 # Appearance {#appearance}

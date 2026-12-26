@@ -26,20 +26,6 @@ data:
   occupation: Thief
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 12
-    dex: 18
-    agl: 19
-    int: 12
-    aur: 4
-    wil: 11
-    eye: 18
-    hrg: 18
-    sml: 18
-    voi: 12
-    cml: 5
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -122,7 +108,24 @@ hm3:
     - {shortcode: LtCBoot, type: armorgear}
     - {shortcode: ArwSbw, type: missilegear, name: Arrow (Shortbow), system: {quantity: 20}}
     - {shortcode: quiverlgsh, type: miscgear}
-  system: {species: gargu-araki, sunsign: lado-ulandus, move: 19}
+  system:
+    species: gargu-araki
+    sunsign: lado-ulandus
+    move: {base: 19}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 12}
+      dexterity: {base: 18}
+      agility: {base: 19}
+      intelligence: {base: 12}
+      aura: {base: 4}
+      will: {base: 11}
+      eyesight: {base: 18}
+      hearing: {base: 18}
+      smell: {base: 18}
+      voice: {base: 12}
+      comeliness: {base: 5}
+      morality: {base: 8}
 ---
 
 # Appearance {#appearance}

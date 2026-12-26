@@ -26,20 +26,6 @@ data:
   occupation: Thespian
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 10
-    dex: 13
-    agl: 16
-    int: 16
-    aur: 9
-    wil: 13
-    eye: 14
-    hrg: 15
-    sml: 14
-    voi: 16
-    cml: 13
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -108,7 +94,24 @@ hm3:
     - {shortcode: beltwaist, type: miscgear}
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 32}}
-  system: {species: human, sunsign: skorus, move: 16}
+  system:
+    species: human
+    sunsign: skorus
+    move: {base: 16}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 10}
+      dexterity: {base: 13}
+      agility: {base: 16}
+      intelligence: {base: 16}
+      aura: {base: 9}
+      will: {base: 13}
+      eyesight: {base: 14}
+      hearing: {base: 15}
+      smell: {base: 14}
+      voice: {base: 16}
+      comeliness: {base: 13}
+      morality: {base: 8}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 15}}

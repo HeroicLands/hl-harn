@@ -26,20 +26,6 @@ data:
   occupation: Woodcrafter
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 14
-    dex: 10
-    agl: 8
-    int: 16
-    aur: 13
-    wil: 11
-    eye: 10
-    hrg: 12
-    sml: 17
-    voi: 9
-    cml: 11
-    mor: 15
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -100,7 +86,24 @@ hm3:
     - {shortcode: beltwaist, type: miscgear}
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 17}}
-  system: {species: human, sunsign: feniri, move: 8}
+  system:
+    species: human
+    sunsign: feniri
+    move: {base: 8}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 14}
+      dexterity: {base: 10}
+      agility: {base: 8}
+      intelligence: {base: 16}
+      aura: {base: 13}
+      will: {base: 11}
+      eyesight: {base: 10}
+      hearing: {base: 12}
+      smell: {base: 17}
+      voice: {base: 9}
+      comeliness: {base: 11}
+      morality: {base: 15}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}

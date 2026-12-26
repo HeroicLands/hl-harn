@@ -26,20 +26,6 @@ data:
   occupation: Knight
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 16
-    dex: 13
-    agl: 11
-    int: 12
-    aur: 15
-    wil: 15
-    eye: 15
-    hrg: 9
-    sml: 13
-    voi: 16
-    cml: 13
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -162,7 +148,24 @@ hm3:
     - {shortcode: negation, type: psionic, name: Negation (F3), system: {masteryLevel: 36}}
     - {shortcode: psychometry, type: psionic, name: Psychometry (F3), system: {masteryLevel: 30}}
     - {shortcode: pence, type: miscgear, system: {quantity: 188}}
-  system: {species: human, sunsign: feniri, move: 11}
+  system:
+    species: human
+    sunsign: feniri
+    move: {base: 11}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 16}
+      dexterity: {base: 13}
+      agility: {base: 11}
+      intelligence: {base: 12}
+      aura: {base: 15}
+      will: {base: 15}
+      eyesight: {base: 15}
+      hearing: {base: 9}
+      smell: {base: 13}
+      voice: {base: 16}
+      comeliness: {base: 13}
+      morality: {base: 8}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 13}}

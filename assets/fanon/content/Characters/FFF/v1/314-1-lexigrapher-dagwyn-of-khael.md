@@ -26,20 +26,6 @@ data:
   occupation: Lexigrapher
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 15
-    dex: 11
-    agl: 8
-    int: 13
-    aur: 8
-    wil: 15
-    eye: 3
-    hrg: 16
-    sml: 17
-    voi: 13
-    cml: 17
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -94,7 +80,24 @@ hm3:
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 11}}
-  system: {species: human, sunsign: nadai, move: 8}
+  system:
+    species: human
+    sunsign: nadai
+    move: {base: 8}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 15}
+      dexterity: {base: 11}
+      agility: {base: 8}
+      intelligence: {base: 13}
+      aura: {base: 8}
+      will: {base: 15}
+      eyesight: {base: 3}
+      hearing: {base: 16}
+      smell: {base: 17}
+      voice: {base: 13}
+      comeliness: {base: 17}
+      morality: {base: 14}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

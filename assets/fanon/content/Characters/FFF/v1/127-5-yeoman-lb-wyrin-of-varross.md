@@ -26,20 +26,6 @@ data:
   occupation: Yeoman (LB)
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 10
-    dex: 16
-    agl: 14
-    int: 10
-    aur: 9
-    wil: 14
-    eye: 17
-    hrg: 10
-    sml: 11
-    voi: 8
-    cml: 7
-    mor: 17
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -141,7 +127,24 @@ hm3:
     - {shortcode: LTunic, type: armorgear}
     - {shortcode: CvCloak, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 109}}
-  system: {species: human, sunsign: hirin, move: 14}
+  system:
+    species: human
+    sunsign: hirin
+    move: {base: 14}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 10}
+      dexterity: {base: 16}
+      agility: {base: 14}
+      intelligence: {base: 10}
+      aura: {base: 9}
+      will: {base: 14}
+      eyesight: {base: 17}
+      hearing: {base: 10}
+      smell: {base: 11}
+      voice: {base: 8}
+      comeliness: {base: 7}
+      morality: {base: 17}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

@@ -26,20 +26,6 @@ data:
   occupation: Labourer
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 11
-    dex: 6
-    agl: 8
-    int: 13
-    aur: 16
-    wil: 18
-    eye: 13
-    hrg: 14
-    sml: 8
-    voi: 7
-    cml: 5
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -116,7 +102,24 @@ hm3:
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: prescience, type: psionic, name: Prescience (F2), system: {masteryLevel: 41}}
     - {shortcode: pence, type: miscgear, system: {quantity: 8}}
-  system: {species: human, sunsign: ahnu, move: 8}
+  system:
+    species: human
+    sunsign: ahnu
+    move: {base: 8}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 11}
+      dexterity: {base: 6}
+      agility: {base: 8}
+      intelligence: {base: 13}
+      aura: {base: 16}
+      will: {base: 18}
+      eyesight: {base: 13}
+      hearing: {base: 14}
+      smell: {base: 8}
+      voice: {base: 7}
+      comeliness: {base: 5}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

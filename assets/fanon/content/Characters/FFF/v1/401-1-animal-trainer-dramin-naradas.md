@@ -26,20 +26,6 @@ data:
   occupation: Animal Trainer
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 10
-    dex: 14
-    agl: 13
-    int: 12
-    aur: 12
-    wil: 15
-    eye: 10
-    hrg: 14
-    sml: 12
-    voi: 13
-    cml: 11
-    mor: 16
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -138,7 +124,24 @@ hm3:
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 39}}
-  system: {species: human, sunsign: ulandus/aralius, move: 13}
+  system:
+    species: human
+    sunsign: ulandus/aralius
+    move: {base: 13}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 10}
+      dexterity: {base: 14}
+      agility: {base: 13}
+      intelligence: {base: 12}
+      aura: {base: 12}
+      will: {base: 15}
+      eyesight: {base: 10}
+      hearing: {base: 14}
+      smell: {base: 12}
+      voice: {base: 13}
+      comeliness: {base: 11}
+      morality: {base: 16}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 15}}

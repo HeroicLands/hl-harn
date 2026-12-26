@@ -26,20 +26,6 @@ data:
   occupation: Glassworker
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 11
-    dex: 14
-    agl: 6
-    int: 13
-    aur: 14
-    wil: 18
-    eye: 17
-    hrg: 11
-    sml: 12
-    voi: 13
-    cml: 7
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -111,7 +97,24 @@ hm3:
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: PlHHelm, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 25}}
-  system: {species: human, sunsign: masara, move: 6}
+  system:
+    species: human
+    sunsign: masara
+    move: {base: 6}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 11}
+      dexterity: {base: 14}
+      agility: {base: 6}
+      intelligence: {base: 13}
+      aura: {base: 14}
+      will: {base: 18}
+      eyesight: {base: 17}
+      hearing: {base: 11}
+      smell: {base: 12}
+      voice: {base: 13}
+      comeliness: {base: 7}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 9}}

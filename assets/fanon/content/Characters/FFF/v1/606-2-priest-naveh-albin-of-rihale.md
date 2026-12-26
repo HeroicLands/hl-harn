@@ -26,20 +26,6 @@ data:
   occupation: Priest of Naveh
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 10
-    dex: 15
-    agl: 13
-    int: 14
-    aur: 9
-    wil: 16
-    eye: 13
-    hrg: 10
-    sml: 11
-    voi: 14
-    cml: 8
-    mor: 3
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -166,7 +152,24 @@ hm3:
     - {shortcode: flashfromkamil, type: invocation}
     - {shortcode: houseinkamil, type: invocation}
     - {shortcode: pence, type: miscgear, system: {quantity: 49}}
-  system: {species: human, sunsign: nadai-hirin, move: 13}
+  system:
+    species: human
+    sunsign: nadai-hirin
+    move: {base: 13}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 10}
+      dexterity: {base: 15}
+      agility: {base: 13}
+      intelligence: {base: 14}
+      aura: {base: 9}
+      will: {base: 16}
+      eyesight: {base: 13}
+      hearing: {base: 10}
+      smell: {base: 11}
+      voice: {base: 14}
+      comeliness: {base: 8}
+      morality: {base: 3}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

@@ -26,20 +26,6 @@ data:
   occupation: Hunter
 hm3:
   type: character
-  attributes:
-    str: 18
-    sta: 14
-    dex: 11
-    agl: 14
-    int: 12
-    aur: 6
-    wil: 17
-    eye: 14
-    hrg: 12
-    sml: 17
-    voi: 8
-    cml: 8
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -145,7 +131,24 @@ hm3:
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 117}}
-  system: {species: human, sunsign: feniri, move: 14}
+  system:
+    species: human
+    sunsign: feniri
+    move: {base: 14}
+    abilities:
+      strength: {base: 18}
+      stamina: {base: 14}
+      dexterity: {base: 11}
+      agility: {base: 14}
+      intelligence: {base: 12}
+      aura: {base: 6}
+      will: {base: 17}
+      eyesight: {base: 14}
+      hearing: {base: 12}
+      smell: {base: 17}
+      voice: {base: 8}
+      comeliness: {base: 8}
+      morality: {base: 13}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 18}}

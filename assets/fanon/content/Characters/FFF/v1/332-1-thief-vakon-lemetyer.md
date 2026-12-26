@@ -26,20 +26,6 @@ data:
   occupation: Thief
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 13
-    dex: 14
-    agl: 10
-    int: 11
-    aur: 13
-    wil: 11
-    eye: 18
-    hrg: 11
-    sml: 14
-    voi: 15
-    cml: 11
-    mor: 6
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -111,7 +97,24 @@ hm3:
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: backbagsmcanvas, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 3}}
-  system: {species: human, sunsign: ahnu, move: 10}
+  system:
+    species: human
+    sunsign: ahnu
+    move: {base: 10}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 13}
+      dexterity: {base: 14}
+      agility: {base: 10}
+      intelligence: {base: 11}
+      aura: {base: 13}
+      will: {base: 11}
+      eyesight: {base: 18}
+      hearing: {base: 11}
+      smell: {base: 14}
+      voice: {base: 15}
+      comeliness: {base: 11}
+      morality: {base: 6}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 9}}

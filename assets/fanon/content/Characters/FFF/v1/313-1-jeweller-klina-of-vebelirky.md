@@ -26,20 +26,6 @@ data:
   occupation: Jeweller
 hm3:
   type: character
-  attributes:
-    str: 8
-    sta: 12
-    dex: 15
-    agl: 18
-    int: 16
-    aur: 12
-    wil: 18
-    eye: 14
-    hrg: 12
-    sml: 5
-    voi: 11
-    cml: 7
-    mor: 16
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -120,7 +106,24 @@ hm3:
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 254}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 3}}
-  system: {species: human, sunsign: angberelius, move: 18}
+  system:
+    species: human
+    sunsign: angberelius
+    move: {base: 18}
+    abilities:
+      strength: {base: 8}
+      stamina: {base: 12}
+      dexterity: {base: 15}
+      agility: {base: 18}
+      intelligence: {base: 16}
+      aura: {base: 12}
+      will: {base: 18}
+      eyesight: {base: 14}
+      hearing: {base: 12}
+      smell: {base: 5}
+      voice: {base: 11}
+      comeliness: {base: 7}
+      morality: {base: 16}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 8}}

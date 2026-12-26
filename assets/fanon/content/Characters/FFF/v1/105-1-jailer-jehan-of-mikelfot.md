@@ -26,20 +26,6 @@ data:
   occupation: Jailer
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 12
-    dex: 13
-    agl: 13
-    int: 14
-    aur: 11
-    wil: 16
-    eye: 14
-    hrg: 16
-    sml: 12
-    voi: 12
-    cml: 6
-    mor: 4
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -126,7 +112,24 @@ hm3:
     - {shortcode: SprThr, type: missilegear, name: Spear (thrown)}
     - {shortcode: Spr, type: weapongear, system: {quantity: 0}}
     - {shortcode: pence, type: miscgear, system: {quantity: 31}}
-  system: {species: human, sunsign: lado, move: 13}
+  system:
+    species: human
+    sunsign: lado
+    move: {base: 13}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 12}
+      dexterity: {base: 13}
+      agility: {base: 13}
+      intelligence: {base: 14}
+      aura: {base: 11}
+      will: {base: 16}
+      eyesight: {base: 14}
+      hearing: {base: 16}
+      smell: {base: 12}
+      voice: {base: 12}
+      comeliness: {base: 6}
+      morality: {base: 4}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

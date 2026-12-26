@@ -26,20 +26,6 @@ data:
   occupation: Guildsman's offspring
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 14
-    dex: 15
-    agl: 16
-    int: 19
-    aur: 20
-    wil: 15
-    eye: 14
-    hrg: 12
-    sml: 10
-    voi: 13
-    cml: 16
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -135,7 +121,24 @@ hm3:
     - {shortcode: mentalbolt, type: psionic, name: Mental Bolt (F1), system: {masteryLevel: 39}}
     - {shortcode: prescience, type: psionic, name: Prescience (F2), system: {masteryLevel: 37}}
     - {shortcode: telepathy, type: psionic, name: Telepathy (F3), system: {masteryLevel: 44}}
-  system: {species: human, sunsign: tai, move: 16}
+  system:
+    species: human
+    sunsign: tai
+    move: {base: 16}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 14}
+      dexterity: {base: 15}
+      agility: {base: 16}
+      intelligence: {base: 19}
+      aura: {base: 20}
+      will: {base: 15}
+      eyesight: {base: 14}
+      hearing: {base: 12}
+      smell: {base: 10}
+      voice: {base: 13}
+      comeliness: {base: 16}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 13}}

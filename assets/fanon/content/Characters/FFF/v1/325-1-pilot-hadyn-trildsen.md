@@ -26,20 +26,6 @@ data:
   occupation: Pilot
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 13
-    dex: 15
-    agl: 15
-    int: 17
-    aur: 13
-    wil: 11
-    eye: 13
-    hrg: 10
-    sml: 11
-    voi: 13
-    cml: 12
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -124,7 +110,24 @@ hm3:
     - {shortcode: ArwSbw, type: missilegear, name: Arrow (Shortbow), system: {quantity: 20}}
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 134}}
-  system: {species: human, sunsign: masara, move: 15}
+  system:
+    species: human
+    sunsign: masara
+    move: {base: 15}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 13}
+      dexterity: {base: 15}
+      agility: {base: 15}
+      intelligence: {base: 17}
+      aura: {base: 13}
+      will: {base: 11}
+      eyesight: {base: 13}
+      hearing: {base: 10}
+      smell: {base: 11}
+      voice: {base: 13}
+      comeliness: {base: 12}
+      morality: {base: 10}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

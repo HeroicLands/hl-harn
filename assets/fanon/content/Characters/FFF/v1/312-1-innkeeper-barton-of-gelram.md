@@ -26,20 +26,6 @@ data:
   occupation: Innkeeper
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 12
-    dex: 16
-    agl: 14
-    int: 14
-    aur: 10
-    wil: 10
-    eye: 14
-    hrg: 13
-    sml: 12
-    voi: 11
-    cml: 13
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -108,7 +94,24 @@ hm3:
       data: {icon: sohl-none-icon-axe}
       system: {value: 72, weight: 3, assocSkill: Axe, blunt: 2, edged: 3, piercing: 2}
     - {shortcode: pence, type: miscgear, system: {quantity: 13}}
-  system: {species: human, sunsign: masara, move: 14}
+  system:
+    species: human
+    sunsign: masara
+    move: {base: 14}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 12}
+      dexterity: {base: 16}
+      agility: {base: 14}
+      intelligence: {base: 14}
+      aura: {base: 10}
+      will: {base: 10}
+      eyesight: {base: 14}
+      hearing: {base: 13}
+      smell: {base: 12}
+      voice: {base: 11}
+      comeliness: {base: 13}
+      morality: {base: 8}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 9}}

@@ -26,20 +26,6 @@ data:
   occupation: Peonian Priest
 hm3:
   type: character
-  attributes:
-    str: 8
-    sta: 10
-    dex: 16
-    agl: 12
-    int: 15
-    aur: 14
-    wil: 9
-    eye: 15
-    hrg: 15
-    sml: 12
-    voi: 12
-    cml: 8
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -135,7 +121,24 @@ hm3:
     - {shortcode: peonimarriage, type: invocation}
     - {shortcode: peonipassageofthesoul, type: invocation}
     - {shortcode: pence, type: miscgear, system: {quantity: 15}}
-  system: {species: human, sunsign: masara/lado, move: 12}
+  system:
+    species: human
+    sunsign: masara/lado
+    move: {base: 12}
+    abilities:
+      strength: {base: 8}
+      stamina: {base: 10}
+      dexterity: {base: 16}
+      agility: {base: 12}
+      intelligence: {base: 15}
+      aura: {base: 14}
+      will: {base: 9}
+      eyesight: {base: 15}
+      hearing: {base: 15}
+      smell: {base: 12}
+      voice: {base: 12}
+      comeliness: {base: 8}
+      morality: {base: 14}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 8}}

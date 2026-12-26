@@ -26,20 +26,6 @@ data:
   occupation: Sage/Tutor
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 11
-    dex: 13
-    agl: 7
-    int: 17
-    aur: 11
-    wil: 14
-    eye: 12
-    hrg: 14
-    sml: 11
-    voi: 16
-    cml: 12
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -130,7 +116,24 @@ hm3:
     - {shortcode: beltwaist, type: miscgear}
     - {shortcode: LtCBoot, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 172}}
-  system: {species: human, sunsign: tai, move: 7}
+  system:
+    species: human
+    sunsign: tai
+    move: {base: 7}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 11}
+      dexterity: {base: 13}
+      agility: {base: 7}
+      intelligence: {base: 17}
+      aura: {base: 11}
+      will: {base: 14}
+      eyesight: {base: 12}
+      hearing: {base: 14}
+      smell: {base: 11}
+      voice: {base: 16}
+      comeliness: {base: 12}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 12}}

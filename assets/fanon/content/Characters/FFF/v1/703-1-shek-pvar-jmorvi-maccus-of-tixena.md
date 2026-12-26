@@ -26,20 +26,6 @@ data:
   occupation: Silversmith (public), Jmorvi Satia-Mavari (secret)
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 15
-    dex: 9
-    agl: 10
-    int: 17
-    aur: 17
-    wil: 15
-    eye: 13
-    hrg: 15
-    sml: 14
-    voi: 13
-    cml: 6
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -148,7 +134,24 @@ hm3:
     - {shortcode: barlscloak, type: spell}
     - {shortcode: pence, type: miscgear, system: {quantity: 106}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 3}}
-  system: {species: human, sunsign: ahnu-feniri, move: 10}
+  system:
+    species: human
+    sunsign: ahnu-feniri
+    move: {base: 10}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 15}
+      dexterity: {base: 9}
+      agility: {base: 10}
+      intelligence: {base: 17}
+      aura: {base: 17}
+      will: {base: 15}
+      eyesight: {base: 13}
+      hearing: {base: 15}
+      smell: {base: 14}
+      voice: {base: 13}
+      comeliness: {base: 6}
+      morality: {base: 9}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}

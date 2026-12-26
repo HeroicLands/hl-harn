@@ -26,20 +26,6 @@ data:
   occupation: Scribe
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 12
-    dex: 13
-    agl: 13
-    int: 15
-    aur: 17
-    wil: 17
-    eye: 12
-    hrg: 13
-    sml: 15
-    voi: 16
-    cml: 13
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -140,7 +126,24 @@ hm3:
     - {shortcode: prescience, type: psionic, name: Prescience (F2), system: {masteryLevel: 51}}
     - {shortcode: sensitivity, type: psionic, name: Sensitivity (F1), system: {masteryLevel: 23}}
     - {shortcode: pence, type: miscgear, system: {quantity: 83}}
-  system: {species: human, sunsign: hirin, move: 13}
+  system:
+    species: human
+    sunsign: hirin
+    move: {base: 13}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 12}
+      dexterity: {base: 13}
+      agility: {base: 13}
+      intelligence: {base: 15}
+      aura: {base: 17}
+      will: {base: 17}
+      eyesight: {base: 12}
+      hearing: {base: 13}
+      smell: {base: 15}
+      voice: {base: 16}
+      comeliness: {base: 13}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 9}}

@@ -26,20 +26,6 @@ data:
   occupation: Mercenary (MF)
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 17
-    dex: 15
-    agl: 16
-    int: 12
-    aur: 8
-    wil: 11
-    eye: 12
-    hrg: 12
-    sml: 14
-    voi: 9
-    cml: 10
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -144,7 +130,24 @@ hm3:
     - {shortcode: MByr, type: armorgear}
     - {shortcode: vialglassm, type: miscgear, system: {quantity: 2}}
     - {shortcode: pence, type: miscgear, system: {quantity: 92}}
-  system: {species: human, sunsign: aralius, move: 16}
+  system:
+    species: human
+    sunsign: aralius
+    move: {base: 16}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 17}
+      dexterity: {base: 15}
+      agility: {base: 16}
+      intelligence: {base: 12}
+      aura: {base: 8}
+      will: {base: 11}
+      eyesight: {base: 12}
+      hearing: {base: 12}
+      smell: {base: 14}
+      voice: {base: 9}
+      comeliness: {base: 10}
+      morality: {base: 7}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}

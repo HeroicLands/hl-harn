@@ -26,20 +26,6 @@ data:
   occupation: Hunter
 hm3:
   type: character
-  attributes:
-    str: 18
-    sta: 13
-    dex: 15
-    agl: 7
-    int: 18
-    aur: 12
-    wil: 14
-    eye: 14
-    hrg: 15
-    sml: 17
-    voi: 13
-    cml: 13
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -142,7 +128,24 @@ hm3:
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 23}}
-  system: {species: human, sunsign: nadai-hirin, move: 7}
+  system:
+    species: human
+    sunsign: nadai-hirin
+    move: {base: 7}
+    abilities:
+      strength: {base: 18}
+      stamina: {base: 13}
+      dexterity: {base: 15}
+      agility: {base: 7}
+      intelligence: {base: 18}
+      aura: {base: 12}
+      will: {base: 14}
+      eyesight: {base: 14}
+      hearing: {base: 15}
+      smell: {base: 17}
+      voice: {base: 13}
+      comeliness: {base: 13}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 18}}

@@ -26,20 +26,6 @@ data:
   occupation: Tentmaker
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 3
-    dex: 7
-    agl: 4
-    int: 14
-    aur: 13
-    wil: 17
-    eye: 8
-    hrg: 3
-    sml: 5
-    voi: 14
-    cml: 6
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -100,7 +86,24 @@ hm3:
       data: {icon: sohl-none-icon-miscgear}
       system: {weight: 1}
     - {shortcode: pence, type: miscgear, system: {quantity: 15}}
-  system: {species: human, sunsign: angberelius, move: 4}
+  system:
+    species: human
+    sunsign: angberelius
+    move: {base: 4}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 3}
+      dexterity: {base: 7}
+      agility: {base: 4}
+      intelligence: {base: 14}
+      aura: {base: 13}
+      will: {base: 17}
+      eyesight: {base: 8}
+      hearing: {base: 3}
+      smell: {base: 5}
+      voice: {base: 14}
+      comeliness: {base: 6}
+      morality: {base: 13}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

@@ -25,20 +25,6 @@ data:
   occupation: Tournament knight
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 14
-    dex: 18
-    agl: 12
-    int: 10
-    aur: 13
-    wil: 15
-    eye: 10
-    hrg: 13
-    sml: 11
-    voi: 14
-    cml: 10
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -161,7 +147,24 @@ hm3:
     - {shortcode: CScoat, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 108}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 10}}
-  system: {species: human, sunsign: "", move: 12}
+  system:
+    species: human
+    sunsign: ""
+    move: {base: 12}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 14}
+      dexterity: {base: 18}
+      agility: {base: 12}
+      intelligence: {base: 10}
+      aura: {base: 13}
+      will: {base: 15}
+      eyesight: {base: 10}
+      hearing: {base: 13}
+      smell: {base: 11}
+      voice: {base: 14}
+      comeliness: {base: 10}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

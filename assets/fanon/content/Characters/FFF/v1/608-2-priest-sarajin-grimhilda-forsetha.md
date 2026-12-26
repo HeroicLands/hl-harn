@@ -26,20 +26,6 @@ data:
   occupation: Priestess of Sarajin
 hm3:
   type: character
-  attributes:
-    str: 18
-    sta: 12
-    dex: 12
-    agl: 10
-    int: 12
-    aur: 14
-    wil: 14
-    eye: 13
-    hrg: 10
-    sml: 12
-    voi: 14
-    cml: 13
-    mor: 15
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -155,7 +141,24 @@ hm3:
     - {shortcode: fakangsedge, type: invocation}
     - {shortcode: pence, type: miscgear, system: {quantity: 372}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 4}}
-  system: {species: human, sunsign: feniri, move: 10}
+  system:
+    species: human
+    sunsign: feniri
+    move: {base: 10}
+    abilities:
+      strength: {base: 18}
+      stamina: {base: 12}
+      dexterity: {base: 12}
+      agility: {base: 10}
+      intelligence: {base: 12}
+      aura: {base: 14}
+      will: {base: 14}
+      eyesight: {base: 13}
+      hearing: {base: 10}
+      smell: {base: 12}
+      voice: {base: 14}
+      comeliness: {base: 13}
+      morality: {base: 15}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 18}}

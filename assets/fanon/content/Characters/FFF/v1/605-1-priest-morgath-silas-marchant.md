@@ -26,20 +26,6 @@ data:
   occupation: Priest of Morgath
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 10
-    dex: 9
-    agl: 13
-    int: 14
-    aur: 12
-    wil: 14
-    eye: 8
-    hrg: 10
-    sml: 15
-    voi: 10
-    cml: 7
-    mor: 6
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -137,7 +123,24 @@ hm3:
     - {shortcode: necrosy, type: invocation}
     - {shortcode: heartofdarkness, type: invocation}
     - {shortcode: pence, type: miscgear, system: {quantity: 18}}
-  system: {species: human, sunsign: ulandus, move: 13}
+  system:
+    species: human
+    sunsign: ulandus
+    move: {base: 13}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 10}
+      dexterity: {base: 9}
+      agility: {base: 13}
+      intelligence: {base: 14}
+      aura: {base: 12}
+      will: {base: 14}
+      eyesight: {base: 8}
+      hearing: {base: 10}
+      smell: {base: 15}
+      voice: {base: 10}
+      comeliness: {base: 7}
+      morality: {base: 6}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

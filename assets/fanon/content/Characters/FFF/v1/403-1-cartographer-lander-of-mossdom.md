@@ -26,20 +26,6 @@ data:
   occupation: Cartographer
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 6
-    dex: 13
-    agl: 11
-    int: 14
-    aur: 10
-    wil: 10
-    eye: 13
-    hrg: 14
-    sml: 8
-    voi: 14
-    cml: 9
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -109,7 +95,24 @@ hm3:
     - {shortcode: ArwSbw, type: missilegear, name: Arrow (Shortbow), system: {quantity: 20}}
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 37}}
-  system: {species: human, sunsign: skorus, move: 11}
+  system:
+    species: human
+    sunsign: skorus
+    move: {base: 11}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 6}
+      dexterity: {base: 13}
+      agility: {base: 11}
+      intelligence: {base: 14}
+      aura: {base: 10}
+      will: {base: 10}
+      eyesight: {base: 13}
+      hearing: {base: 14}
+      smell: {base: 8}
+      voice: {base: 14}
+      comeliness: {base: 9}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

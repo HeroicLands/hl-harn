@@ -26,20 +26,6 @@ data:
   occupation: Teamster
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 11
-    dex: 13
-    agl: 14
-    int: 13
-    aur: 10
-    wil: 14
-    eye: 10
-    hrg: 8
-    sml: 12
-    voi: 16
-    cml: 10
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -131,7 +117,24 @@ hm3:
     - {shortcode: LtCBoot, type: armorgear}
     - {shortcode: LtCap, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 14}}
-  system: {species: human, sunsign: lado, move: 14}
+  system:
+    species: human
+    sunsign: lado
+    move: {base: 14}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 11}
+      dexterity: {base: 13}
+      agility: {base: 14}
+      intelligence: {base: 13}
+      aura: {base: 10}
+      will: {base: 14}
+      eyesight: {base: 10}
+      hearing: {base: 8}
+      smell: {base: 12}
+      voice: {base: 16}
+      comeliness: {base: 10}
+      morality: {base: 14}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 15}}

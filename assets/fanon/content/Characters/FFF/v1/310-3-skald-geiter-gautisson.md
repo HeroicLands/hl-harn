@@ -26,20 +26,6 @@ data:
   occupation: Skald
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 11
-    dex: 14
-    agl: 13
-    int: 15
-    aur: 12
-    wil: 9
-    eye: 13
-    hrg: 15
-    sml: 13
-    voi: 15
-    cml: 10
-    mor: 18
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -146,7 +132,24 @@ hm3:
     - {shortcode: ArwSbw, type: missilegear, name: Arrow (Shortbow), system: {quantity: 12}}
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 54}}
-  system: {species: human, sunsign: ulandus, move: 13}
+  system:
+    species: human
+    sunsign: ulandus
+    move: {base: 13}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 11}
+      dexterity: {base: 14}
+      agility: {base: 13}
+      intelligence: {base: 15}
+      aura: {base: 12}
+      will: {base: 9}
+      eyesight: {base: 13}
+      hearing: {base: 15}
+      smell: {base: 13}
+      voice: {base: 15}
+      comeliness: {base: 10}
+      morality: {base: 18}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 9}}

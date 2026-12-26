@@ -26,20 +26,6 @@ data:
   occupation: Harper
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 13
-    dex: 16
-    agl: 13
-    int: 16
-    aur: 12
-    wil: 12
-    eye: 14
-    hrg: 17
-    sml: 14
-    voi: 17
-    cml: 15
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -155,7 +141,24 @@ hm3:
       data: {icon: sohl-none-icon-miscgear}
       system: {weight: 1}
     - {shortcode: pence, type: miscgear, system: {quantity: 27}}
-  system: {species: human, sunsign: ulandus, move: 13}
+  system:
+    species: human
+    sunsign: ulandus
+    move: {base: 13}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 13}
+      dexterity: {base: 16}
+      agility: {base: 13}
+      intelligence: {base: 16}
+      aura: {base: 12}
+      will: {base: 12}
+      eyesight: {base: 14}
+      hearing: {base: 17}
+      smell: {base: 14}
+      voice: {base: 17}
+      comeliness: {base: 15}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

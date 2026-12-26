@@ -26,20 +26,6 @@ data:
   occupation: Ranger
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 14
-    dex: 14
-    agl: 18
-    int: 13
-    aur: 17
-    wil: 15
-    eye: 20
-    hrg: 16
-    sml: 15
-    voi: 15
-    cml: 15
-    mor: 16
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -167,7 +153,24 @@ hm3:
     - {shortcode: transference, type: psionic, name: Transference (F4), system: {masteryLevel: 60}}
     - {shortcode: pence, type: miscgear, system: {quantity: 70}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 3}}
-  system: {species: sindarin, sunsign: hirin, move: 18}
+  system:
+    species: sindarin
+    sunsign: hirin
+    move: {base: 18}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 14}
+      dexterity: {base: 14}
+      agility: {base: 18}
+      intelligence: {base: 13}
+      aura: {base: 17}
+      will: {base: 15}
+      eyesight: {base: 20}
+      hearing: {base: 16}
+      smell: {base: 15}
+      voice: {base: 15}
+      comeliness: {base: 15}
+      morality: {base: 16}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

@@ -26,20 +26,6 @@ data:
   occupation: Ship Captain
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 14
-    dex: 10
-    agl: 10
-    int: 10
-    aur: 16
-    wil: 14
-    eye: 13
-    hrg: 12
-    sml: 14
-    voi: 14
-    cml: 13
-    mor: 15
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -149,7 +135,24 @@ hm3:
       system: {convocation: Lyahvi}
     - {shortcode: pence, type: miscgear, system: {quantity: 237}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 4}}
-  system: {species: human, sunsign: tarael, move: 10}
+  system:
+    species: human
+    sunsign: tarael
+    move: {base: 10}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 14}
+      dexterity: {base: 10}
+      agility: {base: 10}
+      intelligence: {base: 10}
+      aura: {base: 16}
+      will: {base: 14}
+      eyesight: {base: 13}
+      hearing: {base: 12}
+      smell: {base: 14}
+      voice: {base: 14}
+      comeliness: {base: 13}
+      morality: {base: 15}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 13}}

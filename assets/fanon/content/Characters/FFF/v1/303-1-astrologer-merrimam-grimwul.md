@@ -26,20 +26,6 @@ data:
   occupation: Astrologer
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 12
-    dex: 11
-    agl: 10
-    int: 16
-    aur: 17
-    wil: 12
-    eye: 18
-    hrg: 12
-    sml: 11
-    voi: 13
-    cml: 13
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -162,7 +148,24 @@ hm3:
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 144}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 5}}
-  system: {species: human, sunsign: tarael, move: 10}
+  system:
+    species: human
+    sunsign: tarael
+    move: {base: 10}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 12}
+      dexterity: {base: 11}
+      agility: {base: 10}
+      intelligence: {base: 16}
+      aura: {base: 17}
+      will: {base: 12}
+      eyesight: {base: 18}
+      hearing: {base: 12}
+      smell: {base: 11}
+      voice: {base: 13}
+      comeliness: {base: 13}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

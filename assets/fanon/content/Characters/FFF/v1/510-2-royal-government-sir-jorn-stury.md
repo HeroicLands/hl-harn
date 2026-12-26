@@ -26,20 +26,6 @@ data:
   occupation: Royal Agent
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 14
-    dex: 14
-    agl: 10
-    int: 15
-    aur: 13
-    wil: 18
-    eye: 13
-    hrg: 14
-    sml: 12
-    voi: 9
-    cml: 10
-    mor: 17
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -149,7 +135,24 @@ hm3:
     - {shortcode: CScoat, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 120}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 4}}
-  system: {species: human, sunsign: feniri, move: 10}
+  system:
+    species: human
+    sunsign: feniri
+    move: {base: 10}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 14}
+      dexterity: {base: 14}
+      agility: {base: 10}
+      intelligence: {base: 15}
+      aura: {base: 13}
+      will: {base: 18}
+      eyesight: {base: 13}
+      hearing: {base: 14}
+      smell: {base: 12}
+      voice: {base: 9}
+      comeliness: {base: 10}
+      morality: {base: 17}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 15}}

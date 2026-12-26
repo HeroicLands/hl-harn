@@ -26,20 +26,6 @@ data:
   occupation: Fighting order knight
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 12
-    dex: 15
-    agl: 15
-    int: 14
-    aur: 9
-    wil: 14
-    eye: 15
-    hrg: 6
-    sml: 10
-    voi: 8
-    cml: 9
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -159,7 +145,24 @@ hm3:
     - {shortcode: mamakascry, type: invocation}
     - {shortcode: pence, type: miscgear, system: {quantity: 76}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 2}}
-  system: {species: human, sunsign: lado, move: 15}
+  system:
+    species: human
+    sunsign: lado
+    move: {base: 15}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 12}
+      dexterity: {base: 15}
+      agility: {base: 15}
+      intelligence: {base: 14}
+      aura: {base: 9}
+      will: {base: 14}
+      eyesight: {base: 15}
+      hearing: {base: 6}
+      smell: {base: 10}
+      voice: {base: 8}
+      comeliness: {base: 9}
+      morality: {base: 8}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 15}}

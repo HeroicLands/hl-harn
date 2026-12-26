@@ -26,20 +26,6 @@ data:
   occupation: Savoryan Shek-Pvar
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 16
-    dex: 12
-    agl: 12
-    int: 16
-    aur: 17
-    wil: 15
-    eye: 16
-    hrg: 10
-    sml: 12
-    voi: 9
-    cml: 11
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -139,7 +125,24 @@ hm3:
     - {shortcode: telepathy, type: psionic, name: Telepathy (F3), system: {masteryLevel: 87}}
     - {shortcode: pence, type: miscgear, system: {quantity: 408}}
     - {shortcode: gldcrwn, type: miscgear}
-  system: {species: human, sunsign: aralius, move: 12}
+  system:
+    species: human
+    sunsign: aralius
+    move: {base: 12}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 16}
+      dexterity: {base: 12}
+      agility: {base: 12}
+      intelligence: {base: 16}
+      aura: {base: 17}
+      will: {base: 15}
+      eyesight: {base: 16}
+      hearing: {base: 10}
+      smell: {base: 12}
+      voice: {base: 9}
+      comeliness: {base: 11}
+      morality: {base: 9}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

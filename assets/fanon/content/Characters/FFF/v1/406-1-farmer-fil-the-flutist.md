@@ -26,20 +26,6 @@ data:
   occupation: Farmer
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 14
-    dex: 11
-    agl: 16
-    int: 13
-    aur: 12
-    wil: 14
-    eye: 14
-    hrg: 13
-    sml: 12
-    voi: 16
-    cml: 8
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -116,7 +102,24 @@ hm3:
     - {shortcode: LtCBoot, type: armorgear}
     - {shortcode: ArwSbw, type: missilegear, name: Arrow (Shortbow), system: {quantity: 12}}
     - {shortcode: pence, type: miscgear, system: {quantity: 56}}
-  system: {species: human, sunsign: aralius, move: 16}
+  system:
+    species: human
+    sunsign: aralius
+    move: {base: 16}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 14}
+      dexterity: {base: 11}
+      agility: {base: 16}
+      intelligence: {base: 13}
+      aura: {base: 12}
+      will: {base: 14}
+      eyesight: {base: 14}
+      hearing: {base: 13}
+      smell: {base: 12}
+      voice: {base: 16}
+      comeliness: {base: 8}
+      morality: {base: 13}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 9}}

@@ -23,20 +23,6 @@ data:
   occupation: Hunter
 hm3:
   type: character
-  attributes:
-    str: 26
-    sta: 30
-    dex: 12
-    agl: 11
-    int: 8
-    aur: 20
-    wil: 15
-    eye: 15
-    hrg: 15
-    sml: 18
-    voi: 4
-    cml: 5
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -117,7 +103,24 @@ hm3:
       type: psionic
       name: "Telepathy: Other Species"
       system: {shortcode: telepathyotherspecies, masteryLevel: 36}
-  system: {species: ogre, sunsign: "", move: 11}
+  system:
+    species: ogre
+    sunsign: ""
+    move: {base: 11}
+    abilities:
+      strength: {base: 26}
+      stamina: {base: 30}
+      dexterity: {base: 12}
+      agility: {base: 11}
+      intelligence: {base: 8}
+      aura: {base: 20}
+      will: {base: 15}
+      eyesight: {base: 15}
+      hearing: {base: 15}
+      smell: {base: 18}
+      voice: {base: 4}
+      comeliness: {base: 5}
+      morality: {base: 10}
 ---
 
 # Appearance {#appearance}

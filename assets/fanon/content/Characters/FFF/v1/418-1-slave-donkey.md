@@ -26,20 +26,6 @@ data:
   occupation: Slave
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 15
-    dex: 7
-    agl: 15
-    int: 10
-    aur: 10
-    wil: 14
-    eye: 11
-    hrg: 16
-    sml: 16
-    voi: 12
-    cml: 11
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -85,7 +71,24 @@ hm3:
     - {shortcode: dodge, type: skill, system: {masteryLevel: 81, skillBase: {value: 15}}}
     - {name: Shackles, type: miscgear, data: {icon: sohl-none-icon-miscgear}, system: {weight: 1}}
     - {shortcode: CLoin, type: armorgear}
-  system: {species: human, sunsign: tai, move: 15}
+  system:
+    species: human
+    sunsign: tai
+    move: {base: 15}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 15}
+      dexterity: {base: 7}
+      agility: {base: 15}
+      intelligence: {base: 10}
+      aura: {base: 10}
+      will: {base: 14}
+      eyesight: {base: 11}
+      hearing: {base: 16}
+      smell: {base: 16}
+      voice: {base: 12}
+      comeliness: {base: 11}
+      morality: {base: 7}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}

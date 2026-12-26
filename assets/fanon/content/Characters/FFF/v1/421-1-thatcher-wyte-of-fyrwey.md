@@ -26,20 +26,6 @@ data:
   occupation: Thatcher
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 13
-    dex: 17
-    agl: 13
-    int: 13
-    aur: 14
-    wil: 17
-    eye: 11
-    hrg: 16
-    sml: 14
-    voi: 14
-    cml: 10
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -122,7 +108,24 @@ hm3:
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 142}}
     - {shortcode: gldcrwn, type: miscgear}
-  system: {species: human, sunsign: skorus, move: 13}
+  system:
+    species: human
+    sunsign: skorus
+    move: {base: 13}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 13}
+      dexterity: {base: 17}
+      agility: {base: 13}
+      intelligence: {base: 13}
+      aura: {base: 14}
+      will: {base: 17}
+      eyesight: {base: 11}
+      hearing: {base: 16}
+      smell: {base: 14}
+      voice: {base: 14}
+      comeliness: {base: 10}
+      morality: {base: 14}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

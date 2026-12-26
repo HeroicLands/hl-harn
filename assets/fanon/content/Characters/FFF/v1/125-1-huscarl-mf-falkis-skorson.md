@@ -26,20 +26,6 @@ data:
   occupation: Huscarl (MF)
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 17
-    dex: 15
-    agl: 11
-    int: 14
-    aur: 14
-    wil: 16
-    eye: 15
-    hrg: 8
-    sml: 16
-    voi: 12
-    cml: 10
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -125,7 +111,24 @@ hm3:
     - {shortcode: MHbk, type: armorgear}
     - {shortcode: PlHHelm, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 112}}
-  system: {species: human, sunsign: ahnu, move: 11}
+  system:
+    species: human
+    sunsign: ahnu
+    move: {base: 11}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 17}
+      dexterity: {base: 15}
+      agility: {base: 11}
+      intelligence: {base: 14}
+      aura: {base: 14}
+      will: {base: 16}
+      eyesight: {base: 15}
+      hearing: {base: 8}
+      smell: {base: 16}
+      voice: {base: 12}
+      comeliness: {base: 10}
+      morality: {base: 13}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 12}}

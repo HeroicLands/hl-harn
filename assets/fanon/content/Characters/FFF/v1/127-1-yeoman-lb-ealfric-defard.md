@@ -26,20 +26,6 @@ data:
   occupation: Yeoman Archer
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 14
-    dex: 17
-    agl: 13
-    int: 14
-    aur: 14
-    wil: 13
-    eye: 14
-    hrg: 11
-    sml: 14
-    voi: 10
-    cml: 15
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -136,7 +122,24 @@ hm3:
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 19}}
-  system: {species: human, sunsign: tarael, move: 13}
+  system:
+    species: human
+    sunsign: tarael
+    move: {base: 13}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 14}
+      dexterity: {base: 17}
+      agility: {base: 13}
+      intelligence: {base: 14}
+      aura: {base: 14}
+      will: {base: 13}
+      eyesight: {base: 14}
+      hearing: {base: 11}
+      smell: {base: 14}
+      voice: {base: 10}
+      comeliness: {base: 15}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}

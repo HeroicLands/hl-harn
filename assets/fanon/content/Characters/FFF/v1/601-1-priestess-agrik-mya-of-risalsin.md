@@ -26,20 +26,6 @@ data:
   occupation: Agrikan Priestess
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 13
-    dex: 12
-    agl: 17
-    int: 13
-    aur: 20
-    wil: 14
-    eye: 14
-    hrg: 14
-    sml: 10
-    voi: 18
-    cml: 11
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -161,7 +147,24 @@ hm3:
     - {shortcode: telepathy, type: psionic, name: Telepathy (F3), system: {masteryLevel: 54}}
     - {shortcode: pence, type: miscgear, system: {quantity: 130}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 2}}
-  system: {species: human, sunsign: masara, move: 17}
+  system:
+    species: human
+    sunsign: masara
+    move: {base: 17}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 13}
+      dexterity: {base: 12}
+      agility: {base: 17}
+      intelligence: {base: 13}
+      aura: {base: 20}
+      will: {base: 14}
+      eyesight: {base: 14}
+      hearing: {base: 14}
+      smell: {base: 10}
+      voice: {base: 18}
+      comeliness: {base: 11}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

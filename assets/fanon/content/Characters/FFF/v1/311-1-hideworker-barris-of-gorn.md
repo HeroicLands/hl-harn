@@ -26,20 +26,6 @@ data:
   occupation: Hideworker
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 16
-    dex: 14
-    agl: 9
-    int: 13
-    aur: 9
-    wil: 14
-    eye: 11
-    hrg: 14
-    sml: 8
-    voi: 9
-    cml: 7
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -103,7 +89,24 @@ hm3:
     - {shortcode: LShirt, type: armorgear}
     - {shortcode: LtGlove, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 2}}
-  system: {species: human, sunsign: ulandus, move: 9}
+  system:
+    species: human
+    sunsign: ulandus
+    move: {base: 9}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 16}
+      dexterity: {base: 14}
+      agility: {base: 9}
+      intelligence: {base: 13}
+      aura: {base: 9}
+      will: {base: 14}
+      eyesight: {base: 11}
+      hearing: {base: 14}
+      smell: {base: 8}
+      voice: {base: 9}
+      comeliness: {base: 7}
+      morality: {base: 9}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}

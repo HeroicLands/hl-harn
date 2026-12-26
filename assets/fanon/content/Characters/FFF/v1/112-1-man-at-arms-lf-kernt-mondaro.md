@@ -26,20 +26,6 @@ data:
   occupation: Man-at-Arms (LF)
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 16
-    dex: 14
-    agl: 13
-    int: 15
-    aur: 16
-    wil: 11
-    eye: 8
-    hrg: 14
-    sml: 17
-    voi: 12
-    cml: 11
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -134,7 +120,24 @@ hm3:
     - {shortcode: Spr, type: weapongear, system: {quantity: 0}}
     - {shortcode: RndSh, type: weapongear}
     - {shortcode: pence, type: miscgear, system: {quantity: 87}}
-  system: {species: human, sunsign: lado, move: 13}
+  system:
+    species: human
+    sunsign: lado
+    move: {base: 13}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 16}
+      dexterity: {base: 14}
+      agility: {base: 13}
+      intelligence: {base: 15}
+      aura: {base: 16}
+      will: {base: 11}
+      eyesight: {base: 8}
+      hearing: {base: 14}
+      smell: {base: 17}
+      voice: {base: 12}
+      comeliness: {base: 11}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 12}}

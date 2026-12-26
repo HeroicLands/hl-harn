@@ -26,20 +26,6 @@ data:
   occupation: Ilviran Priest
 hm3:
   type: character
-  attributes:
-    str: 7
-    sta: 11
-    dex: 13
-    agl: 17
-    int: 9
-    aur: 12
-    wil: 14
-    eye: 16
-    hrg: 10
-    sml: 15
-    voi: 9
-    cml: 12
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -135,7 +121,24 @@ hm3:
       data: {icon: harn-none-icon-ilvir}
       system: {diety: Ilvir, circle: 4}
     - {shortcode: pence, type: miscgear, system: {quantity: 19}}
-  system: {species: human, sunsign: nadai, move: 12}
+  system:
+    species: human
+    sunsign: nadai
+    move: {base: 12}
+    abilities:
+      strength: {base: 7}
+      stamina: {base: 11}
+      dexterity: {base: 13}
+      agility: {base: 17}
+      intelligence: {base: 9}
+      aura: {base: 12}
+      will: {base: 14}
+      eyesight: {base: 16}
+      hearing: {base: 10}
+      smell: {base: 15}
+      voice: {base: 9}
+      comeliness: {base: 12}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 7}}

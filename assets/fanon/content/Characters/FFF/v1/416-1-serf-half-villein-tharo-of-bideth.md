@@ -26,20 +26,6 @@ data:
   occupation: Half-Villein
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 8
-    dex: 12
-    agl: 16
-    int: 18
-    aur: 15
-    wil: 10
-    eye: 11
-    hrg: 14
-    sml: 10
-    voi: 10
-    cml: 9
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -110,7 +96,24 @@ hm3:
     - {shortcode: ArwLbw, type: missilegear, name: Arrow (Longbow), system: {quantity: 12}}
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 54}}
-  system: {species: human, sunsign: skorus-tai, move: 16}
+  system:
+    species: human
+    sunsign: skorus-tai
+    move: {base: 16}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 8}
+      dexterity: {base: 12}
+      agility: {base: 16}
+      intelligence: {base: 18}
+      aura: {base: 15}
+      will: {base: 10}
+      eyesight: {base: 11}
+      hearing: {base: 14}
+      smell: {base: 10}
+      voice: {base: 10}
+      comeliness: {base: 9}
+      morality: {base: 7}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

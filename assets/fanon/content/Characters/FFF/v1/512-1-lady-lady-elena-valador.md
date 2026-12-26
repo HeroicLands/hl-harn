@@ -26,20 +26,6 @@ data:
   occupation: Chatelaine
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 16
-    dex: 13
-    agl: 9
-    int: 15
-    aur: 17
-    wil: 12
-    eye: 14
-    hrg: 10
-    sml: 15
-    voi: 14
-    cml: 13
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -123,7 +109,24 @@ hm3:
       data: {icon: sohl-none-icon-miscgear}
       system: {weight: 1}
     - {shortcode: pence, type: miscgear, system: {quantity: 124}}
-  system: {species: human, sunsign: ahnu, move: 9}
+  system:
+    species: human
+    sunsign: ahnu
+    move: {base: 9}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 16}
+      dexterity: {base: 13}
+      agility: {base: 9}
+      intelligence: {base: 15}
+      aura: {base: 17}
+      will: {base: 12}
+      eyesight: {base: 14}
+      hearing: {base: 10}
+      smell: {base: 15}
+      voice: {base: 14}
+      comeliness: {base: 13}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

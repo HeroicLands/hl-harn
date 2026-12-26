@@ -26,20 +26,6 @@ data:
   occupation: Miller
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 17
-    dex: 18
-    agl: 15
-    int: 15
-    aur: 10
-    wil: 14
-    eye: 15
-    hrg: 12
-    sml: 11
-    voi: 14
-    cml: 12
-    mor: 16
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -162,7 +148,24 @@ hm3:
     - {shortcode: tndrbx, type: miscgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 120}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 12}}
-  system: {species: human, sunsign: nadai, move: 15}
+  system:
+    species: human
+    sunsign: nadai
+    move: {base: 15}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 17}
+      dexterity: {base: 18}
+      agility: {base: 15}
+      intelligence: {base: 15}
+      aura: {base: 10}
+      will: {base: 14}
+      eyesight: {base: 15}
+      hearing: {base: 12}
+      smell: {base: 11}
+      voice: {base: 14}
+      comeliness: {base: 12}
+      morality: {base: 16}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

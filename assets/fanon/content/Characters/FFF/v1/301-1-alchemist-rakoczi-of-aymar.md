@@ -26,20 +26,6 @@ data:
   occupation: Alchemist
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 12
-    dex: 9
-    agl: 12
-    int: 16
-    aur: 11
-    wil: 11
-    eye: 16
-    hrg: 15
-    sml: 16
-    voi: 11
-    cml: 9
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -112,7 +98,24 @@ hm3:
     - {shortcode: beltwaist, type: miscgear}
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 23}}
-  system: {species: human, sunsign: ulandus, move: 12}
+  system:
+    species: human
+    sunsign: ulandus
+    move: {base: 12}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 12}
+      dexterity: {base: 9}
+      agility: {base: 12}
+      intelligence: {base: 16}
+      aura: {base: 11}
+      will: {base: 11}
+      eyesight: {base: 16}
+      hearing: {base: 15}
+      smell: {base: 16}
+      voice: {base: 11}
+      comeliness: {base: 9}
+      morality: {base: 8}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 13}}

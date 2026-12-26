@@ -26,20 +26,6 @@ data:
   occupation: Princess
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 16
-    dex: 18
-    agl: 14
-    int: 15
-    aur: 18
-    wil: 18
-    eye: 13
-    hrg: 6
-    sml: 18
-    voi: 11
-    cml: 8
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -127,7 +113,24 @@ hm3:
       system: {value: 8, weight: 1}
     - {shortcode: PlAil, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 180}}
-  system: {species: kyani, sunsign: ahnu, move: 13}
+  system:
+    species: kyani
+    sunsign: ahnu
+    move: {base: 13}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 16}
+      dexterity: {base: 18}
+      agility: {base: 14}
+      intelligence: {base: 15}
+      aura: {base: 18}
+      will: {base: 18}
+      eyesight: {base: 13}
+      hearing: {base: 6}
+      smell: {base: 18}
+      voice: {base: 11}
+      comeliness: {base: 8}
+      morality: {base: 13}
 ---
 
 # Appearance {#appearance}

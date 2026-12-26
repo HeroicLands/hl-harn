@@ -26,20 +26,6 @@ data:
   occupation: Warrior
 hm3:
   type: character
-  attributes:
-    str: 19
-    sta: 18
-    dex: 9
-    agl: 12
-    int: 3
-    aur: 9
-    wil: 5
-    eye: 15
-    hrg: 16
-    sml: 12
-    voi: 0
-    cml: 5
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -104,7 +90,24 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-sack}
       system: {notes: Gargun Teeth Necklace, value: 5, weight: 0.25}
-  system: {species: khanu, sunsign: ulandus, move: 13}
+  system:
+    species: khanu
+    sunsign: ulandus
+    move: {base: 13}
+    abilities:
+      strength: {base: 19}
+      stamina: {base: 18}
+      dexterity: {base: 9}
+      agility: {base: 12}
+      intelligence: {base: 3}
+      aura: {base: 9}
+      will: {base: 5}
+      eyesight: {base: 15}
+      hearing: {base: 16}
+      smell: {base: 12}
+      voice: {base: 0}
+      comeliness: {base: 5}
+      morality: {base: 10}
 ---
 
 # Appearance {#appearance}

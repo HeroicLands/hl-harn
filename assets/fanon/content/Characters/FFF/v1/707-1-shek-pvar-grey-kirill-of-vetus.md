@@ -26,20 +26,6 @@ data:
   occupation: Gray Mage
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 13
-    dex: 15
-    agl: 10
-    int: 17
-    aur: 18
-    wil: 16
-    eye: 16
-    hrg: 14
-    sml: 15
-    voi: 15
-    cml: 8
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -245,7 +231,24 @@ hm3:
     - {shortcode: caraksward, type: spell}
     - {shortcode: pence, type: miscgear, system: {quantity: 68}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 20}}
-  system: {species: human, sunsign: tai, move: 15}
+  system:
+    species: human
+    sunsign: tai
+    move: {base: 15}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 13}
+      dexterity: {base: 15}
+      agility: {base: 10}
+      intelligence: {base: 17}
+      aura: {base: 18}
+      will: {base: 16}
+      eyesight: {base: 16}
+      hearing: {base: 14}
+      smell: {base: 15}
+      voice: {base: 15}
+      comeliness: {base: 8}
+      morality: {base: 13}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

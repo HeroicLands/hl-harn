@@ -26,20 +26,6 @@ data:
   occupation: Mercenary (MF)
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 16
-    dex: 12
-    agl: 12
-    int: 8
-    aur: 7
-    wil: 14
-    eye: 16
-    hrg: 12
-    sml: 12
-    voi: 11
-    cml: 12
-    mor: 6
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -148,7 +134,24 @@ hm3:
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 16}}
-  system: {species: human, sunsign: ahnu, move: 12}
+  system:
+    species: human
+    sunsign: ahnu
+    move: {base: 12}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 16}
+      dexterity: {base: 12}
+      agility: {base: 12}
+      intelligence: {base: 8}
+      aura: {base: 7}
+      will: {base: 14}
+      eyesight: {base: 16}
+      hearing: {base: 12}
+      smell: {base: 12}
+      voice: {base: 11}
+      comeliness: {base: 12}
+      morality: {base: 6}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}

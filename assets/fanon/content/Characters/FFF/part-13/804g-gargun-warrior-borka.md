@@ -19,20 +19,6 @@ data:
   occupation: Warrior
 hm3:
   type: character
-  attributes:
-    str: 38
-    sta: 32
-    dex: 10
-    agl: 8
-    int: 7
-    aur: 8
-    wil: 10
-    eye: 10
-    hrg: 14
-    sml: 18
-    voi: 3
-    cml: 3
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -109,7 +95,24 @@ hm3:
         protection.edged: 1
         protection.piercing: 1
         protection.fire: 1
-  system: {species: gargu (aberrant), sunsign: "", move: 11}
+  system:
+    species: gargu (aberrant)
+    sunsign: ""
+    move: {base: 11}
+    abilities:
+      strength: {base: 38}
+      stamina: {base: 32}
+      dexterity: {base: 10}
+      agility: {base: 8}
+      intelligence: {base: 7}
+      aura: {base: 8}
+      will: {base: 10}
+      eyesight: {base: 10}
+      hearing: {base: 14}
+      smell: {base: 18}
+      voice: {base: 3}
+      comeliness: {base: 3}
+      morality: {base: 7}
 ---
 
 # Appearance {#appearance}

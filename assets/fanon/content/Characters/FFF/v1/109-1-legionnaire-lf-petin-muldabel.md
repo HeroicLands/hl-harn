@@ -26,20 +26,6 @@ data:
   occupation: Legionnaire (LF)
 hm3:
   type: character
-  attributes:
-    str: 18
-    sta: 11
-    dex: 14
-    agl: 11
-    int: 10
-    aur: 13
-    wil: 8
-    eye: 14
-    hrg: 14
-    sml: 10
-    voi: 8
-    cml: 12
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -118,7 +104,24 @@ hm3:
     - {shortcode: Spr, type: weapongear, system: {quantity: 0}}
     - {shortcode: RndSh, type: weapongear}
     - {shortcode: pence, type: miscgear, system: {quantity: 90}}
-  system: {species: human, sunsign: hirin, move: 11}
+  system:
+    species: human
+    sunsign: hirin
+    move: {base: 11}
+    abilities:
+      strength: {base: 18}
+      stamina: {base: 11}
+      dexterity: {base: 14}
+      agility: {base: 11}
+      intelligence: {base: 10}
+      aura: {base: 13}
+      will: {base: 8}
+      eyesight: {base: 14}
+      hearing: {base: 14}
+      smell: {base: 10}
+      voice: {base: 8}
+      comeliness: {base: 12}
+      morality: {base: 13}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 18}}

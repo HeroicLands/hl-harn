@@ -26,20 +26,6 @@ data:
   occupation: Pimp
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 14
-    dex: 16
-    agl: 7
-    int: 8
-    aur: 12
-    wil: 8
-    eye: 12
-    hrg: 13
-    sml: 16
-    voi: 12
-    cml: 9
-    mor: 5
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -105,7 +91,24 @@ hm3:
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: Taburi, type: weapongear}
     - {shortcode: pence, type: miscgear, system: {quantity: 36}}
-  system: {species: human, sunsign: masara, move: 7}
+  system:
+    species: human
+    sunsign: masara
+    move: {base: 7}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 14}
+      dexterity: {base: 16}
+      agility: {base: 7}
+      intelligence: {base: 8}
+      aura: {base: 12}
+      will: {base: 8}
+      eyesight: {base: 12}
+      hearing: {base: 13}
+      smell: {base: 16}
+      voice: {base: 12}
+      comeliness: {base: 9}
+      morality: {base: 5}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 15}}

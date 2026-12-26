@@ -26,20 +26,6 @@ data:
   occupation: Charcoaler
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 14
-    dex: 16
-    agl: 16
-    int: 15
-    aur: 14
-    wil: 7
-    eye: 9
-    hrg: 12
-    sml: 17
-    voi: 12
-    cml: 6
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -104,7 +90,24 @@ hm3:
     - {shortcode: LLeg, type: armorgear}
     - {shortcode: beltwaist, type: miscgear}
     - {shortcode: LtShoe, type: armorgear}
-  system: {species: human, sunsign: angberelius, move: 16}
+  system:
+    species: human
+    sunsign: angberelius
+    move: {base: 16}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 14}
+      dexterity: {base: 16}
+      agility: {base: 16}
+      intelligence: {base: 15}
+      aura: {base: 14}
+      will: {base: 7}
+      eyesight: {base: 9}
+      hearing: {base: 12}
+      smell: {base: 17}
+      voice: {base: 12}
+      comeliness: {base: 6}
+      morality: {base: 13}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

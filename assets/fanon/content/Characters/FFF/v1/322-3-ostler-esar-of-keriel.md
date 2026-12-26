@@ -26,20 +26,6 @@ data:
   occupation: Apprentice Ostler
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 13
-    dex: 16
-    agl: 15
-    int: 12
-    aur: 8
-    wil: 16
-    eye: 15
-    hrg: 14
-    sml: 12
-    voi: 9
-    cml: 6
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -113,7 +99,24 @@ hm3:
     - {shortcode: LtKBoot, type: armorgear}
     - {shortcode: WCap, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 55}}
-  system: {species: human, sunsign: feniri-ahnu, move: 15}
+  system:
+    species: human
+    sunsign: feniri-ahnu
+    move: {base: 15}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 13}
+      dexterity: {base: 16}
+      agility: {base: 15}
+      intelligence: {base: 12}
+      aura: {base: 8}
+      will: {base: 16}
+      eyesight: {base: 15}
+      hearing: {base: 14}
+      smell: {base: 12}
+      voice: {base: 9}
+      comeliness: {base: 6}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 15}}

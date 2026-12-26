@@ -26,20 +26,6 @@ data:
   occupation: Sea Captain
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 16
-    dex: 15
-    agl: 12
-    int: 15
-    aur: 15
-    wil: 16
-    eye: 11
-    hrg: 9
-    sml: 11
-    voi: 9
-    cml: 14
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -145,7 +131,24 @@ hm3:
     - {shortcode: PlHHelm, type: armorgear}
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 189}}
-  system: {species: human, sunsign: tarael, move: 12}
+  system:
+    species: human
+    sunsign: tarael
+    move: {base: 12}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 16}
+      dexterity: {base: 15}
+      agility: {base: 12}
+      intelligence: {base: 15}
+      aura: {base: 15}
+      will: {base: 16}
+      eyesight: {base: 11}
+      hearing: {base: 9}
+      smell: {base: 11}
+      voice: {base: 9}
+      comeliness: {base: 14}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

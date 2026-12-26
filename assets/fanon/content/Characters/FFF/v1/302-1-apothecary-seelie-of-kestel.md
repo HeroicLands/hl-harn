@@ -26,20 +26,6 @@ data:
   occupation: Apothecary
 hm3:
   type: character
-  attributes:
-    str: 8
-    sta: 11
-    dex: 11
-    agl: 13
-    int: 12
-    aur: 13
-    wil: 16
-    eye: 15
-    hrg: 14
-    sml: 15
-    voi: 14
-    cml: 12
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -118,7 +104,24 @@ hm3:
       system: {value: 8, weight: 2, capacity.max: 30}
     - {shortcode: jugsmall, type: miscgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 38}}
-  system: {species: human, sunsign: feniri, move: 13}
+  system:
+    species: human
+    sunsign: feniri
+    move: {base: 13}
+    abilities:
+      strength: {base: 8}
+      stamina: {base: 11}
+      dexterity: {base: 11}
+      agility: {base: 13}
+      intelligence: {base: 12}
+      aura: {base: 13}
+      will: {base: 16}
+      eyesight: {base: 15}
+      hearing: {base: 14}
+      smell: {base: 15}
+      voice: {base: 14}
+      comeliness: {base: 12}
+      morality: {base: 14}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 8}}

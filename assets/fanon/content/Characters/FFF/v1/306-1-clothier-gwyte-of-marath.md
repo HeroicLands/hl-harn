@@ -26,20 +26,6 @@ data:
   occupation: Clothier
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 12
-    dex: 12
-    agl: 14
-    int: 15
-    aur: 8
-    wil: 11
-    eye: 17
-    hrg: 8
-    sml: 15
-    voi: 11
-    cml: 11
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -124,7 +110,24 @@ hm3:
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 40}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 4}}
-  system: {species: human, sunsign: tarael, move: 14}
+  system:
+    species: human
+    sunsign: tarael
+    move: {base: 14}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 12}
+      dexterity: {base: 12}
+      agility: {base: 14}
+      intelligence: {base: 15}
+      aura: {base: 8}
+      will: {base: 11}
+      eyesight: {base: 17}
+      hearing: {base: 8}
+      smell: {base: 15}
+      voice: {base: 11}
+      comeliness: {base: 11}
+      morality: {base: 13}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

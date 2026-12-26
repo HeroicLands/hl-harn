@@ -26,20 +26,6 @@ data:
   occupation: Hunter
 hm3:
   type: character
-  attributes:
-    str: 19
-    sta: 14
-    dex: 18
-    agl: 11
-    int: 15
-    aur: 10
-    wil: 15
-    eye: 14
-    hrg: 17
-    sml: 16
-    voi: 12
-    cml: 14
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -138,7 +124,24 @@ hm3:
     - {shortcode: ArwSbw, type: missilegear, name: Arrow (Shortbow), system: {quantity: 24}}
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 8}}
-  system: {species: human, sunsign: angberelius/nadai, move: 11}
+  system:
+    species: human
+    sunsign: angberelius/nadai
+    move: {base: 11}
+    abilities:
+      strength: {base: 19}
+      stamina: {base: 14}
+      dexterity: {base: 18}
+      agility: {base: 11}
+      intelligence: {base: 15}
+      aura: {base: 10}
+      will: {base: 15}
+      eyesight: {base: 14}
+      hearing: {base: 17}
+      smell: {base: 16}
+      voice: {base: 12}
+      comeliness: {base: 14}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 18}}

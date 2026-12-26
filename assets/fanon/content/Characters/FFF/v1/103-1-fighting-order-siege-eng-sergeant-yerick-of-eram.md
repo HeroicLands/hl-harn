@@ -26,20 +26,6 @@ data:
   occupation: Fighting Order (MF)
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 17
-    dex: 14
-    agl: 11
-    int: 14
-    aur: 7
-    wil: 14
-    eye: 13
-    hrg: 9
-    sml: 9
-    voi: 8
-    cml: 12
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -129,7 +115,24 @@ hm3:
     - {shortcode: Clb, type: weapongear}
     - {shortcode: RndSh, type: weapongear}
     - {shortcode: pence, type: miscgear, system: {quantity: 66}}
-  system: {species: human, sunsign: nadai, move: 11}
+  system:
+    species: human
+    sunsign: nadai
+    move: {base: 11}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 17}
+      dexterity: {base: 14}
+      agility: {base: 11}
+      intelligence: {base: 14}
+      aura: {base: 7}
+      will: {base: 14}
+      eyesight: {base: 13}
+      hearing: {base: 9}
+      smell: {base: 9}
+      voice: {base: 8}
+      comeliness: {base: 12}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

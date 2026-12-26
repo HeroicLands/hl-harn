@@ -26,20 +26,6 @@ data:
   occupation: Navehan Priestess
 hm3:
   type: character
-  attributes:
-    str: 8
-    sta: 9
-    dex: 11
-    agl: 12
-    int: 16
-    aur: 13
-    wil: 14
-    eye: 13
-    hrg: 7
-    sml: 14
-    voi: 13
-    cml: 10
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -150,7 +136,24 @@ hm3:
     - {shortcode: krasulaswhisper, type: invocation}
     - {shortcode: veshassense, type: invocation}
     - {shortcode: pence, type: miscgear, system: {quantity: 12}}
-  system: {species: human, sunsign: tarael, move: 12}
+  system:
+    species: human
+    sunsign: tarael
+    move: {base: 12}
+    abilities:
+      strength: {base: 8}
+      stamina: {base: 9}
+      dexterity: {base: 11}
+      agility: {base: 12}
+      intelligence: {base: 16}
+      aura: {base: 13}
+      will: {base: 14}
+      eyesight: {base: 13}
+      hearing: {base: 7}
+      smell: {base: 14}
+      voice: {base: 13}
+      comeliness: {base: 10}
+      morality: {base: 8}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 8}}

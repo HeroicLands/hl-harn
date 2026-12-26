@@ -26,20 +26,6 @@ data:
   occupation: Journeyman Ostler
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 12
-    dex: 16
-    agl: 10
-    int: 13
-    aur: 11
-    wil: 13
-    eye: 12
-    hrg: 13
-    sml: 17
-    voi: 14
-    cml: 10
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -117,7 +103,24 @@ hm3:
     - {shortcode: LtKBoot, type: armorgear}
     - {shortcode: LtGlove, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 24}}
-  system: {species: human, sunsign: tarael, move: 10}
+  system:
+    species: human
+    sunsign: tarael
+    move: {base: 10}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 12}
+      dexterity: {base: 16}
+      agility: {base: 10}
+      intelligence: {base: 13}
+      aura: {base: 11}
+      will: {base: 13}
+      eyesight: {base: 12}
+      hearing: {base: 13}
+      smell: {base: 17}
+      voice: {base: 14}
+      comeliness: {base: 10}
+      morality: {base: 14}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

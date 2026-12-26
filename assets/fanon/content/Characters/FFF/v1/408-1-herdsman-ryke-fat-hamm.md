@@ -26,20 +26,6 @@ data:
   occupation: Herdsman/Beggar
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 10
-    dex: 26
-    agl: 14
-    int: 10
-    aur: 14
-    wil: 10
-    eye: 18
-    hrg: 17
-    sml: 16
-    voi: 5
-    cml: 6
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -131,7 +117,24 @@ hm3:
     - {shortcode: LLeg, type: armorgear}
     - {shortcode: ArwSbw, type: missilegear, name: Arrow (Shortbow), system: {quantity: 12}}
     - {shortcode: pence, type: miscgear, system: {quantity: 12}}
-  system: {species: human, sunsign: nadai, move: 14}
+  system:
+    species: human
+    sunsign: nadai
+    move: {base: 14}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 10}
+      dexterity: {base: 26}
+      agility: {base: 14}
+      intelligence: {base: 10}
+      aura: {base: 14}
+      will: {base: 10}
+      eyesight: {base: 18}
+      hearing: {base: 17}
+      smell: {base: 16}
+      voice: {base: 5}
+      comeliness: {base: 6}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 13}}

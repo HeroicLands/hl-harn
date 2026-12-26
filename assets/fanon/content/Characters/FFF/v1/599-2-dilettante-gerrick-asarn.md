@@ -26,20 +26,6 @@ data:
   occupation: Patrician
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 10
-    dex: 12
-    agl: 10
-    int: 16
-    aur: 14
-    wil: 14
-    eye: 11
-    hrg: 14
-    sml: 12
-    voi: 13
-    cml: 13
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -101,7 +87,24 @@ hm3:
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 100}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 5}}
-  system: {species: human, sunsign: hirin-tarael, move: 10}
+  system:
+    species: human
+    sunsign: hirin-tarael
+    move: {base: 10}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 10}
+      dexterity: {base: 12}
+      agility: {base: 10}
+      intelligence: {base: 16}
+      aura: {base: 14}
+      will: {base: 14}
+      eyesight: {base: 11}
+      hearing: {base: 14}
+      smell: {base: 12}
+      voice: {base: 13}
+      comeliness: {base: 13}
+      morality: {base: 8}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 12}}

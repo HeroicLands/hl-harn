@@ -26,20 +26,6 @@ data:
   occupation: Queen
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 13
-    dex: 13
-    agl: 10
-    int: 17
-    aur: 10
-    wil: 12
-    eye: 8
-    hrg: 14
-    sml: 3
-    voi: 8
-    cml: 4
-    mor: 3
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -113,7 +99,24 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-sack}
       system: {notes: Bone and Stone Chip Necklace, value: 5, weight: 0.25}
-  system: {species: hyeka, sunsign: lado, move: 10}
+  system:
+    species: hyeka
+    sunsign: lado
+    move: {base: 10}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 13}
+      dexterity: {base: 13}
+      agility: {base: 10}
+      intelligence: {base: 17}
+      aura: {base: 10}
+      will: {base: 12}
+      eyesight: {base: 8}
+      hearing: {base: 14}
+      smell: {base: 3}
+      voice: {base: 8}
+      comeliness: {base: 4}
+      morality: {base: 3}
 ---
 
 # Appearance {#appearance}

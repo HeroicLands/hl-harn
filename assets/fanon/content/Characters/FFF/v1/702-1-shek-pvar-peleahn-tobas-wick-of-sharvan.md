@@ -26,20 +26,6 @@ data:
   occupation: Peleahn Shek-Pvar
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 16
-    dex: 11
-    agl: 13
-    int: 17
-    aur: 16
-    wil: 12
-    eye: 13
-    hrg: 14
-    sml: 15
-    voi: 10
-    cml: 5
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -175,7 +161,24 @@ hm3:
     - {shortcode: charge, type: spell}
     - {shortcode: pence, type: miscgear, system: {quantity: 196}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 5}}
-  system: {species: human, sunsign: hirin, move: 13}
+  system:
+    species: human
+    sunsign: hirin
+    move: {base: 13}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 16}
+      dexterity: {base: 11}
+      agility: {base: 13}
+      intelligence: {base: 17}
+      aura: {base: 16}
+      will: {base: 12}
+      eyesight: {base: 13}
+      hearing: {base: 14}
+      smell: {base: 15}
+      voice: {base: 10}
+      comeliness: {base: 5}
+      morality: {base: 9}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 12}}

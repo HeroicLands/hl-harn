@@ -26,20 +26,6 @@ data:
   occupation: Yeoman (SB)
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 13
-    dex: 12
-    agl: 14
-    int: 13
-    aur: 11
-    wil: 14
-    eye: 15
-    hrg: 9
-    sml: 10
-    voi: 10
-    cml: 15
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -145,7 +131,24 @@ hm3:
     - {shortcode: PlGrvs, type: armorgear}
     - {shortcode: PlHHelm, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 34}}
-  system: {species: human, sunsign: feniri, move: 14}
+  system:
+    species: human
+    sunsign: feniri
+    move: {base: 14}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 13}
+      dexterity: {base: 12}
+      agility: {base: 14}
+      intelligence: {base: 13}
+      aura: {base: 11}
+      will: {base: 14}
+      eyesight: {base: 15}
+      hearing: {base: 9}
+      smell: {base: 10}
+      voice: {base: 10}
+      comeliness: {base: 15}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

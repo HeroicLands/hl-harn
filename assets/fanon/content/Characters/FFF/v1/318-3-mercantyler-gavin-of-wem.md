@@ -26,20 +26,6 @@ data:
   occupation: Caravan Master
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 16
-    dex: 10
-    agl: 10
-    int: 14
-    aur: 10
-    wil: 14
-    eye: 16
-    hrg: 13
-    sml: 12
-    voi: 9
-    cml: 15
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -132,7 +118,24 @@ hm3:
     - {shortcode: RByr, type: armorgear}
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 103}}
-  system: {species: human, sunsign: lado, move: 12}
+  system:
+    species: human
+    sunsign: lado
+    move: {base: 12}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 16}
+      dexterity: {base: 10}
+      agility: {base: 10}
+      intelligence: {base: 14}
+      aura: {base: 10}
+      will: {base: 14}
+      eyesight: {base: 16}
+      hearing: {base: 13}
+      smell: {base: 12}
+      voice: {base: 9}
+      comeliness: {base: 15}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 13}}

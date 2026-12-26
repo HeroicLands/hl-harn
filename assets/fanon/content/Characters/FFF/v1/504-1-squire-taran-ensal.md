@@ -26,20 +26,6 @@ data:
   occupation: Squire
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 13
-    dex: 13
-    agl: 17
-    int: 12
-    aur: 16
-    wil: 12
-    eye: 9
-    hrg: 14
-    sml: 16
-    voi: 9
-    cml: 11
-    mor: 15
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -111,7 +97,24 @@ hm3:
     - {shortcode: LtCBoot, type: armorgear}
     - {shortcode: LtGntl, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 20}}
-  system: {species: human, sunsign: feniri, move: 17}
+  system:
+    species: human
+    sunsign: feniri
+    move: {base: 17}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 13}
+      dexterity: {base: 13}
+      agility: {base: 17}
+      intelligence: {base: 12}
+      aura: {base: 16}
+      will: {base: 12}
+      eyesight: {base: 9}
+      hearing: {base: 14}
+      smell: {base: 16}
+      voice: {base: 9}
+      comeliness: {base: 11}
+      morality: {base: 15}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

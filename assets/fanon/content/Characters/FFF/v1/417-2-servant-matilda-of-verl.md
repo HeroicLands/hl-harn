@@ -26,20 +26,6 @@ data:
   occupation: Household Cook
 hm3:
   type: character
-  attributes:
-    str: 8
-    sta: 12
-    dex: 12
-    agl: 14
-    int: 12
-    aur: 20
-    wil: 15
-    eye: 13
-    hrg: 14
-    sml: 13
-    voi: 14
-    cml: 14
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -109,7 +95,24 @@ hm3:
     - {shortcode: telekinesis, type: psionic, name: Telekinesis (F3), system: {masteryLevel: 57}}
     - {shortcode: telepathy, type: psionic, name: Telepathy (F3), system: {masteryLevel: 36}}
     - {shortcode: pence, type: miscgear, system: {quantity: 9}}
-  system: {species: human, sunsign: ulandus, move: 14}
+  system:
+    species: human
+    sunsign: ulandus
+    move: {base: 14}
+    abilities:
+      strength: {base: 8}
+      stamina: {base: 12}
+      dexterity: {base: 12}
+      agility: {base: 14}
+      intelligence: {base: 12}
+      aura: {base: 20}
+      will: {base: 15}
+      eyesight: {base: 13}
+      hearing: {base: 14}
+      smell: {base: 13}
+      voice: {base: 14}
+      comeliness: {base: 14}
+      morality: {base: 13}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 8}}

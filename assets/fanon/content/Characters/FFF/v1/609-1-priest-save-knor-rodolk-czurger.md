@@ -26,20 +26,6 @@ data:
   occupation: Priest of Save K'nor
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 10
-    dex: 11
-    agl: 14
-    int: 17
-    aur: 11
-    wil: 18
-    eye: 14
-    hrg: 12
-    sml: 14
-    voi: 10
-    cml: 9
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -171,7 +157,24 @@ hm3:
     - {shortcode: voiceoftherydequelyn, type: invocation}
     - {shortcode: yeritandilyashasgame, type: invocation}
     - {shortcode: pence, type: miscgear, system: {quantity: 96}}
-  system: {species: human, sunsign: tai, move: 14}
+  system:
+    species: human
+    sunsign: tai
+    move: {base: 14}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 10}
+      dexterity: {base: 11}
+      agility: {base: 14}
+      intelligence: {base: 17}
+      aura: {base: 11}
+      will: {base: 18}
+      eyesight: {base: 14}
+      hearing: {base: 12}
+      smell: {base: 14}
+      voice: {base: 10}
+      comeliness: {base: 9}
+      morality: {base: 8}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 13}}

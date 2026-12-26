@@ -21,20 +21,6 @@ data:
   occupation: Warrior
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 11
-    dex: 11
-    agl: 8
-    int: 12
-    aur: 10
-    wil: 12
-    eye: 10
-    hrg: 15
-    sml: 14
-    voi: 11
-    cml: 5
-    mor: 5
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -111,7 +97,24 @@ hm3:
     - {shortcode: beltwaist, type: miscgear}
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 39}}
-  system: {species: gargu-araki, sunsign: angberelius, move: 8}
+  system:
+    species: gargu-araki
+    sunsign: angberelius
+    move: {base: 8}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 11}
+      dexterity: {base: 11}
+      agility: {base: 8}
+      intelligence: {base: 12}
+      aura: {base: 10}
+      will: {base: 12}
+      eyesight: {base: 10}
+      hearing: {base: 15}
+      smell: {base: 14}
+      voice: {base: 11}
+      comeliness: {base: 5}
+      morality: {base: 5}
 ---
 
 # Appearance {#appearance}

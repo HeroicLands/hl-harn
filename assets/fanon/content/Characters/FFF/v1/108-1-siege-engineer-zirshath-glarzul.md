@@ -26,20 +26,6 @@ data:
   occupation: Siege Engineer
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 15
-    dex: 14
-    agl: 8
-    int: 13
-    aur: 11
-    wil: 16
-    eye: 12
-    hrg: 15
-    sml: 12
-    voi: 15
-    cml: 10
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -167,7 +153,24 @@ hm3:
     - {shortcode: RndSh, type: weapongear}
     - {shortcode: pence, type: miscgear, system: {quantity: 267}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 4}}
-  system: {species: khuzdul, sunsign: nadai, move: 8}
+  system:
+    species: khuzdul
+    sunsign: nadai
+    move: {base: 8}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 15}
+      dexterity: {base: 14}
+      agility: {base: 8}
+      intelligence: {base: 13}
+      aura: {base: 11}
+      will: {base: 16}
+      eyesight: {base: 12}
+      hearing: {base: 15}
+      smell: {base: 12}
+      voice: {base: 15}
+      comeliness: {base: 10}
+      morality: {base: 10}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 15}}

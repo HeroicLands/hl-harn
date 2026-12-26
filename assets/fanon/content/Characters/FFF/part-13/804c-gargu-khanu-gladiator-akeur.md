@@ -26,20 +26,6 @@ data:
   occupation: Gladiator
 hm3:
   type: character
-  attributes:
-    str: 17
-    sta: 12
-    dex: 15
-    agl: 16
-    int: 15
-    aur: 7
-    wil: 13
-    eye: 12
-    hrg: 16
-    sml: 15
-    voi: 7
-    cml: 3
-    mor: 6
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -120,7 +106,24 @@ hm3:
     - {shortcode: LtApn, type: armorgear}
     - {shortcode: LtLeg, type: armorgear}
     - {shortcode: KAil, type: armorgear}
-  system: {species: gargu-khanu, sunsign: lado-ulandus, move: 14}
+  system:
+    species: gargu-khanu
+    sunsign: lado-ulandus
+    move: {base: 14}
+    abilities:
+      strength: {base: 17}
+      stamina: {base: 12}
+      dexterity: {base: 15}
+      agility: {base: 16}
+      intelligence: {base: 15}
+      aura: {base: 7}
+      will: {base: 13}
+      eyesight: {base: 12}
+      hearing: {base: 16}
+      smell: {base: 15}
+      voice: {base: 7}
+      comeliness: {base: 3}
+      morality: {base: 6}
 ---
 
 # Appearance {#appearance}

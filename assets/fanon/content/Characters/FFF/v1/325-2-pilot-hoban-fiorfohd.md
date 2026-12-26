@@ -26,20 +26,6 @@ data:
   occupation: Pilot
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 14
-    dex: 15
-    agl: 14
-    int: 15
-    aur: 13
-    wil: 12
-    eye: 17
-    hrg: 12
-    sml: 11
-    voi: 10
-    cml: 10
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -119,7 +105,24 @@ hm3:
     - {shortcode: VTunic, type: armorgear}
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 88}}
-  system: {species: human, sunsign: lado, move: 12}
+  system:
+    species: human
+    sunsign: lado
+    move: {base: 12}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 14}
+      dexterity: {base: 15}
+      agility: {base: 14}
+      intelligence: {base: 15}
+      aura: {base: 13}
+      will: {base: 12}
+      eyesight: {base: 17}
+      hearing: {base: 12}
+      smell: {base: 11}
+      voice: {base: 10}
+      comeliness: {base: 10}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

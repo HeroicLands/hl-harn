@@ -26,20 +26,6 @@ data:
   occupation: Manservant
 hm3:
   type: character
-  attributes:
-    str: 17
-    sta: 15
-    dex: 18
-    agl: 16
-    int: 11
-    aur: 11
-    wil: 16
-    eye: 15
-    hrg: 14
-    sml: 11
-    voi: 7
-    cml: 9
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -131,7 +117,24 @@ hm3:
     - {shortcode: Kni, type: weapongear}
     - {shortcode: Stf, type: weapongear}
     - {shortcode: pence, type: miscgear, system: {quantity: 14}}
-  system: {species: human, sunsign: hirin, move: 16}
+  system:
+    species: human
+    sunsign: hirin
+    move: {base: 16}
+    abilities:
+      strength: {base: 17}
+      stamina: {base: 15}
+      dexterity: {base: 18}
+      agility: {base: 16}
+      intelligence: {base: 11}
+      aura: {base: 11}
+      will: {base: 16}
+      eyesight: {base: 15}
+      hearing: {base: 14}
+      smell: {base: 11}
+      voice: {base: 7}
+      comeliness: {base: 9}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 17}}

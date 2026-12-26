@@ -26,20 +26,6 @@ data:
   occupation: Perfumer
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 11
-    dex: 13
-    agl: 12
-    int: 15
-    aur: 15
-    wil: 13
-    eye: 7
-    hrg: 14
-    sml: 17
-    voi: 8
-    cml: 11
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -138,7 +124,24 @@ hm3:
     - {shortcode: prescience, type: psionic, name: Prescience (F2), system: {masteryLevel: 41}}
     - {shortcode: psychometry, type: psionic, name: Psychometry (F3), system: {masteryLevel: 34}}
     - {shortcode: pence, type: miscgear, system: {quantity: 370}}
-  system: {species: human, sunsign: lado, move: 12}
+  system:
+    species: human
+    sunsign: lado
+    move: {base: 12}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 11}
+      dexterity: {base: 13}
+      agility: {base: 12}
+      intelligence: {base: 15}
+      aura: {base: 15}
+      will: {base: 13}
+      eyesight: {base: 7}
+      hearing: {base: 14}
+      smell: {base: 17}
+      voice: {base: 8}
+      comeliness: {base: 11}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

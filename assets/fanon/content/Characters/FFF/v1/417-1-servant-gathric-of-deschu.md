@@ -26,20 +26,6 @@ data:
   occupation: Servant
 hm3:
   type: character
-  attributes:
-    str: 17
-    sta: 9
-    dex: 12
-    agl: 14
-    int: 8
-    aur: 8
-    wil: 11
-    eye: 13
-    hrg: 17
-    sml: 8
-    voi: 15
-    cml: 12
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -106,7 +92,24 @@ hm3:
     - {shortcode: LLeg, type: armorgear}
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 19}}
-  system: {species: human, sunsign: masara, move: 14}
+  system:
+    species: human
+    sunsign: masara
+    move: {base: 14}
+    abilities:
+      strength: {base: 17}
+      stamina: {base: 9}
+      dexterity: {base: 12}
+      agility: {base: 14}
+      intelligence: {base: 8}
+      aura: {base: 8}
+      will: {base: 11}
+      eyesight: {base: 13}
+      hearing: {base: 17}
+      smell: {base: 8}
+      voice: {base: 15}
+      comeliness: {base: 12}
+      morality: {base: 9}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 17}}

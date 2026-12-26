@@ -26,20 +26,6 @@ data:
   occupation: Priest of Siem
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 11
-    dex: 15
-    agl: 12
-    int: 16
-    aur: 14
-    wil: 12
-    eye: 9
-    hrg: 10
-    sml: 9
-    voi: 15
-    cml: 11
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -160,7 +146,24 @@ hm3:
     - {shortcode: siemmarriage, type: invocation}
     - {shortcode: siempassageofthesoul, type: invocation}
     - {shortcode: pence, type: miscgear, system: {quantity: 28}}
-  system: {species: human, sunsign: angberelius, move: 12}
+  system:
+    species: human
+    sunsign: angberelius
+    move: {base: 12}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 11}
+      dexterity: {base: 15}
+      agility: {base: 12}
+      intelligence: {base: 16}
+      aura: {base: 14}
+      will: {base: 12}
+      eyesight: {base: 9}
+      hearing: {base: 10}
+      smell: {base: 9}
+      voice: {base: 15}
+      comeliness: {base: 11}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

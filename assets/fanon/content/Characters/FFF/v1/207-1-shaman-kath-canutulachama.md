@@ -26,20 +26,6 @@ data:
   occupation: Shaman
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 9
-    dex: 15
-    agl: 13
-    int: 10
-    aur: 10
-    wil: 11
-    eye: 9
-    hrg: 16
-    sml: 16
-    voi: 11
-    cml: 14
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -114,7 +100,24 @@ hm3:
     - {shortcode: BvCloak, type: armorgear}
     - {shortcode: LtCBoot, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 3}}
-  system: {species: human, sunsign: feniri, move: 13}
+  system:
+    species: human
+    sunsign: feniri
+    move: {base: 13}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 9}
+      dexterity: {base: 15}
+      agility: {base: 13}
+      intelligence: {base: 10}
+      aura: {base: 10}
+      will: {base: 11}
+      eyesight: {base: 9}
+      hearing: {base: 16}
+      smell: {base: 16}
+      voice: {base: 11}
+      comeliness: {base: 14}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 12}}

@@ -26,20 +26,6 @@ data:
   occupation: Timberwright
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 16
-    dex: 12
-    agl: 15
-    int: 10
-    aur: 10
-    wil: 13
-    eye: 13
-    hrg: 14
-    sml: 12
-    voi: 11
-    cml: 5
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -118,7 +104,24 @@ hm3:
     - {shortcode: LLeg, type: armorgear}
     - {shortcode: LtCBoot, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 107}}
-  system: {species: human, sunsign: ulandus, move: 15}
+  system:
+    species: human
+    sunsign: ulandus
+    move: {base: 15}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 16}
+      dexterity: {base: 12}
+      agility: {base: 15}
+      intelligence: {base: 10}
+      aura: {base: 10}
+      will: {base: 13}
+      eyesight: {base: 13}
+      hearing: {base: 14}
+      smell: {base: 12}
+      voice: {base: 11}
+      comeliness: {base: 5}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 13}}

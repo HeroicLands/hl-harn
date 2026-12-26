@@ -26,20 +26,6 @@ data:
   occupation: Labourer
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 12
-    dex: 10
-    agl: 9
-    int: 8
-    aur: 9
-    wil: 11
-    eye: 13
-    hrg: 7
-    sml: 10
-    voi: 6
-    cml: 6
-    mor: 5
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -96,7 +82,24 @@ hm3:
     - {shortcode: LCowl, type: armorgear}
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 2}}
-  system: {species: human, sunsign: angberelius, move: 9}
+  system:
+    species: human
+    sunsign: angberelius
+    move: {base: 9}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 12}
+      dexterity: {base: 10}
+      agility: {base: 9}
+      intelligence: {base: 8}
+      aura: {base: 9}
+      will: {base: 11}
+      eyesight: {base: 13}
+      hearing: {base: 7}
+      smell: {base: 10}
+      voice: {base: 6}
+      comeliness: {base: 6}
+      morality: {base: 5}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

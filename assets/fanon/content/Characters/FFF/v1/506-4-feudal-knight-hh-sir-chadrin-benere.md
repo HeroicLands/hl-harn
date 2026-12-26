@@ -26,20 +26,6 @@ data:
   occupation: Knight Bachelor (HH)
 hm3:
   type: character
-  attributes:
-    str: 20
-    sta: 16
-    dex: 12
-    agl: 12
-    int: 12
-    aur: 11
-    wil: 16
-    eye: 7
-    hrg: 13
-    sml: 12
-    voi: 14
-    cml: 10
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -140,7 +126,24 @@ hm3:
     - {shortcode: PlGtHlm, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 778}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 3}}
-  system: {species: human, sunsign: ahnu, move: 12}
+  system:
+    species: human
+    sunsign: ahnu
+    move: {base: 12}
+    abilities:
+      strength: {base: 20}
+      stamina: {base: 16}
+      dexterity: {base: 12}
+      agility: {base: 12}
+      intelligence: {base: 12}
+      aura: {base: 11}
+      will: {base: 16}
+      eyesight: {base: 7}
+      hearing: {base: 13}
+      smell: {base: 12}
+      voice: {base: 14}
+      comeliness: {base: 10}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 18}}

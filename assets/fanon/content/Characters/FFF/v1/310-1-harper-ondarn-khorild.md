@@ -26,20 +26,6 @@ data:
   occupation: Harper
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 13
-    dex: 17
-    agl: 13
-    int: 17
-    aur: 11
-    wil: 9
-    eye: 14
-    hrg: 16
-    sml: 12
-    voi: 17
-    cml: 14
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -107,7 +93,24 @@ hm3:
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 67}}
-  system: {species: human, sunsign: feniri, move: 13}
+  system:
+    species: human
+    sunsign: feniri
+    move: {base: 13}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 13}
+      dexterity: {base: 17}
+      agility: {base: 13}
+      intelligence: {base: 17}
+      aura: {base: 11}
+      will: {base: 9}
+      eyesight: {base: 14}
+      hearing: {base: 16}
+      smell: {base: 12}
+      voice: {base: 17}
+      comeliness: {base: 14}
+      morality: {base: 9}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

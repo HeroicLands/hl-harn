@@ -26,20 +26,6 @@ data:
   occupation: Queen
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 12
-    dex: 12
-    agl: 11
-    int: 12
-    aur: 10
-    wil: 11
-    eye: 13
-    hrg: 8
-    sml: 11
-    voi: 8
-    cml: 3
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -100,7 +86,24 @@ hm3:
         protection.edged: 3
         protection.piercing: 1
         protection.fire: 3
-  system: {species: araki, sunsign: aralius, move: 10}
+  system:
+    species: araki
+    sunsign: aralius
+    move: {base: 10}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 12}
+      dexterity: {base: 12}
+      agility: {base: 11}
+      intelligence: {base: 12}
+      aura: {base: 10}
+      will: {base: 11}
+      eyesight: {base: 13}
+      hearing: {base: 8}
+      smell: {base: 11}
+      voice: {base: 8}
+      comeliness: {base: 3}
+      morality: {base: 7}
 ---
 
 # Appearance {#appearance}

@@ -26,20 +26,6 @@ data:
   occupation: Noble Offspring
 hm3:
   type: character
-  attributes:
-    str: 7
-    sta: 15
-    dex: 17
-    agl: 18
-    int: 12
-    aur: 8
-    wil: 16
-    eye: 12
-    hrg: 13
-    sml: 10
-    voi: 15
-    cml: 17
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -106,7 +92,24 @@ hm3:
     - {shortcode: pursebuckram, type: containergear}
     - {shortcode: Dgr, type: weapongear}
     - {shortcode: pence, type: miscgear, system: {quantity: 77}}
-  system: {species: human, sunsign: nadai, move: 18}
+  system:
+    species: human
+    sunsign: nadai
+    move: {base: 18}
+    abilities:
+      strength: {base: 7}
+      stamina: {base: 15}
+      dexterity: {base: 17}
+      agility: {base: 18}
+      intelligence: {base: 12}
+      aura: {base: 8}
+      will: {base: 16}
+      eyesight: {base: 12}
+      hearing: {base: 13}
+      smell: {base: 10}
+      voice: {base: 15}
+      comeliness: {base: 17}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 7}}

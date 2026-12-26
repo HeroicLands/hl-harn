@@ -26,20 +26,6 @@ data:
   occupation: Ratter
 hm3:
   type: character
-  attributes:
-    str: 6
-    sta: 11
-    dex: 8
-    agl: 7
-    int: 8
-    aur: 11
-    wil: 14
-    eye: 10
-    hrg: 11
-    sml: 12
-    voi: 7
-    cml: 5
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -104,7 +90,24 @@ hm3:
     - {shortcode: LLeg, type: armorgear}
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear}
-  system: {species: human, sunsign: nadai, move: 7}
+  system:
+    species: human
+    sunsign: nadai
+    move: {base: 7}
+    abilities:
+      strength: {base: 6}
+      stamina: {base: 11}
+      dexterity: {base: 8}
+      agility: {base: 7}
+      intelligence: {base: 8}
+      aura: {base: 11}
+      will: {base: 14}
+      eyesight: {base: 10}
+      hearing: {base: 11}
+      smell: {base: 12}
+      voice: {base: 7}
+      comeliness: {base: 5}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 6}}

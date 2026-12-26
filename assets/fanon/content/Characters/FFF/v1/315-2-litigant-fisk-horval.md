@@ -26,20 +26,6 @@ data:
   occupation: Lawspeaker
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 14
-    dex: 12
-    agl: 12
-    int: 18
-    aur: 8
-    wil: 15
-    eye: 11
-    hrg: 13
-    sml: 12
-    voi: 14
-    cml: 15
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -143,7 +129,24 @@ hm3:
     - {shortcode: LtKBoot, type: armorgear}
     - {shortcode: LtGlove, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 92}}
-  system: {species: human, sunsign: feniri, move: 12}
+  system:
+    species: human
+    sunsign: feniri
+    move: {base: 12}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 14}
+      dexterity: {base: 12}
+      agility: {base: 12}
+      intelligence: {base: 18}
+      aura: {base: 8}
+      will: {base: 15}
+      eyesight: {base: 11}
+      hearing: {base: 13}
+      smell: {base: 12}
+      voice: {base: 14}
+      comeliness: {base: 15}
+      morality: {base: 14}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 12}}

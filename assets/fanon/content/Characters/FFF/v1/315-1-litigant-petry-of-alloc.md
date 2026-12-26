@@ -26,20 +26,6 @@ data:
   occupation: Litigant
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 10
-    dex: 5
-    agl: 7
-    int: 14
-    aur: 11
-    wil: 14
-    eye: 14
-    hrg: 15
-    sml: 11
-    voi: 11
-    cml: 17
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -135,7 +121,24 @@ hm3:
     - {shortcode: beltpouchsilk, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 211}}
     - {shortcode: gldcrwn, type: miscgear}
-  system: {species: human, sunsign: skorus, move: 7}
+  system:
+    species: human
+    sunsign: skorus
+    move: {base: 7}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 10}
+      dexterity: {base: 5}
+      agility: {base: 7}
+      intelligence: {base: 14}
+      aura: {base: 11}
+      will: {base: 14}
+      eyesight: {base: 14}
+      hearing: {base: 15}
+      smell: {base: 11}
+      voice: {base: 11}
+      comeliness: {base: 17}
+      morality: {base: 13}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

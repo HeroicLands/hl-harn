@@ -26,20 +26,6 @@ data:
   occupation: Clansman (MF)
 hm3:
   type: character
-  attributes:
-    str: 17
-    sta: 16
-    dex: 13
-    agl: 15
-    int: 13
-    aur: 15
-    wil: 12
-    eye: 11
-    hrg: 18
-    sml: 17
-    voi: 15
-    cml: 12
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -176,7 +162,24 @@ hm3:
     - {shortcode: pipesmokin, type: miscgear, name: Pipe (elaborate)}
     - {shortcode: pipewd, type: miscgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 360}}
-  system: {species: khuzdul, sunsign: feniri, move: 15}
+  system:
+    species: khuzdul
+    sunsign: feniri
+    move: {base: 15}
+    abilities:
+      strength: {base: 17}
+      stamina: {base: 16}
+      dexterity: {base: 13}
+      agility: {base: 15}
+      intelligence: {base: 13}
+      aura: {base: 15}
+      will: {base: 12}
+      eyesight: {base: 11}
+      hearing: {base: 18}
+      smell: {base: 17}
+      voice: {base: 15}
+      comeliness: {base: 12}
+      morality: {base: 13}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 17}}

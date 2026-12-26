@@ -26,20 +26,6 @@ data:
   occupation: Peonian Acolyte
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 12
-    dex: 10
-    agl: 13
-    int: 9
-    aur: 9
-    wil: 16
-    eye: 9
-    hrg: 14
-    sml: 13
-    voi: 13
-    cml: 6
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -103,7 +89,24 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 26, skillBase: {value: 9}}}
     - {shortcode: pursebuckram, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 8}}
-  system: {species: human, sunsign: feniri, move: 13}
+  system:
+    species: human
+    sunsign: feniri
+    move: {base: 13}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 12}
+      dexterity: {base: 10}
+      agility: {base: 13}
+      intelligence: {base: 9}
+      aura: {base: 9}
+      will: {base: 16}
+      eyesight: {base: 9}
+      hearing: {base: 14}
+      smell: {base: 13}
+      voice: {base: 13}
+      comeliness: {base: 6}
+      morality: {base: 7}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}

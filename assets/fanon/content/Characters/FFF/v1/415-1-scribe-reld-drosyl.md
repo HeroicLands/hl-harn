@@ -26,20 +26,6 @@ data:
   occupation: Scribe
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 14
-    dex: 17
-    agl: 13
-    int: 14
-    aur: 7
-    wil: 15
-    eye: 14
-    hrg: 12
-    sml: 10
-    voi: 11
-    cml: 10
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -140,7 +126,24 @@ hm3:
     - {shortcode: WLeg, type: armorgear}
     - {shortcode: LtCBoot, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 156}}
-  system: {species: human, sunsign: tai, move: 13}
+  system:
+    species: human
+    sunsign: tai
+    move: {base: 13}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 14}
+      dexterity: {base: 17}
+      agility: {base: 13}
+      intelligence: {base: 14}
+      aura: {base: 7}
+      will: {base: 15}
+      eyesight: {base: 14}
+      hearing: {base: 12}
+      smell: {base: 10}
+      voice: {base: 11}
+      comeliness: {base: 10}
+      morality: {base: 14}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

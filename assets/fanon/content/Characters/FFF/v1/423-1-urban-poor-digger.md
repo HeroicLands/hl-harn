@@ -25,20 +25,6 @@ data:
   occupation: Day labourer
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 12
-    dex: 14
-    agl: 10
-    int: 12
-    aur: 8
-    wil: 16
-    eye: 9
-    hrg: 7
-    sml: 13
-    voi: 10
-    cml: 8
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -107,7 +93,24 @@ hm3:
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: LRobe, type: armorgear}
     - {shortcode: LtShoe, type: armorgear}
-  system: {species: human, sunsign: lado, move: 8}
+  system:
+    species: human
+    sunsign: lado
+    move: {base: 8}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 12}
+      dexterity: {base: 14}
+      agility: {base: 10}
+      intelligence: {base: 12}
+      aura: {base: 8}
+      will: {base: 16}
+      eyesight: {base: 9}
+      hearing: {base: 7}
+      smell: {base: 13}
+      voice: {base: 10}
+      comeliness: {base: 8}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 13}}

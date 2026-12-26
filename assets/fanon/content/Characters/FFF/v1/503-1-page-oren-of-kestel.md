@@ -26,20 +26,6 @@ data:
   occupation: Page
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 15
-    dex: 14
-    agl: 15
-    int: 15
-    aur: 10
-    wil: 18
-    eye: 11
-    hrg: 13
-    sml: 13
-    voi: 10
-    cml: 11
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -114,7 +100,24 @@ hm3:
     - {shortcode: beltwaist, type: miscgear}
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 5}}
-  system: {species: human, sunsign: angberelius, move: 15}
+  system:
+    species: human
+    sunsign: angberelius
+    move: {base: 15}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 15}
+      dexterity: {base: 14}
+      agility: {base: 15}
+      intelligence: {base: 15}
+      aura: {base: 10}
+      will: {base: 18}
+      eyesight: {base: 11}
+      hearing: {base: 13}
+      smell: {base: 13}
+      voice: {base: 10}
+      comeliness: {base: 11}
+      morality: {base: 13}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}

@@ -26,20 +26,6 @@ data:
   occupation: Wise Woman
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 13
-    dex: 11
-    agl: 9
-    int: 15
-    aur: 12
-    wil: 14
-    eye: 12
-    hrg: 13
-    sml: 12
-    voi: 15
-    cml: 15
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -109,7 +95,24 @@ hm3:
     - {shortcode: CHood, type: armorgear}
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 24}}
-  system: {species: human, sunsign: masara, move: 9}
+  system:
+    species: human
+    sunsign: masara
+    move: {base: 9}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 13}
+      dexterity: {base: 11}
+      agility: {base: 9}
+      intelligence: {base: 15}
+      aura: {base: 12}
+      will: {base: 14}
+      eyesight: {base: 12}
+      hearing: {base: 13}
+      smell: {base: 12}
+      voice: {base: 15}
+      comeliness: {base: 15}
+      morality: {base: 14}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

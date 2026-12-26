@@ -26,20 +26,6 @@ data:
   occupation: Huntsman
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 14
-    dex: 11
-    agl: 12
-    int: 11
-    aur: 8
-    wil: 10
-    eye: 15
-    hrg: 14
-    sml: 12
-    voi: 17
-    cml: 15
-    mor: 15
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -126,7 +112,24 @@ hm3:
     - {shortcode: QCwl, type: armorgear}
     - {shortcode: LtCBoot, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 58}}
-  system: {species: human, sunsign: aralius, move: 12}
+  system:
+    species: human
+    sunsign: aralius
+    move: {base: 12}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 14}
+      dexterity: {base: 11}
+      agility: {base: 12}
+      intelligence: {base: 11}
+      aura: {base: 8}
+      will: {base: 10}
+      eyesight: {base: 15}
+      hearing: {base: 14}
+      smell: {base: 12}
+      voice: {base: 17}
+      comeliness: {base: 15}
+      morality: {base: 15}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}

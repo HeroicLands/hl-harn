@@ -26,20 +26,6 @@ data:
   occupation: Brigand
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 11
-    dex: 16
-    agl: 11
-    int: 11
-    aur: 16
-    wil: 8
-    eye: 13
-    hrg: 16
-    sml: 13
-    voi: 13
-    cml: 6
-    mor: 4
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -118,7 +104,24 @@ hm3:
     - {shortcode: ArwSbw, type: missilegear, name: Arrow (Shortbow), system: {quantity: 12}}
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 13}}
-  system: {species: human, sunsign: skorus, move: 11}
+  system:
+    species: human
+    sunsign: skorus
+    move: {base: 11}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 11}
+      dexterity: {base: 16}
+      agility: {base: 11}
+      intelligence: {base: 11}
+      aura: {base: 16}
+      will: {base: 8}
+      eyesight: {base: 13}
+      hearing: {base: 16}
+      smell: {base: 13}
+      voice: {base: 13}
+      comeliness: {base: 6}
+      morality: {base: 4}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

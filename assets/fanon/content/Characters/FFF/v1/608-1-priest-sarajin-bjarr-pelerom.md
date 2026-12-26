@@ -26,20 +26,6 @@ data:
   occupation: Runemaster
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 15
-    dex: 9
-    agl: 12
-    int: 14
-    aur: 18
-    wil: 15
-    eye: 16
-    hrg: 11
-    sml: 10
-    voi: 15
-    cml: 14
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -155,7 +141,24 @@ hm3:
     - {shortcode: eynwifsapple, type: invocation}
     - {shortcode: fakangsedge, type: invocation}
     - {shortcode: pence, type: miscgear, system: {quantity: 116}}
-  system: {species: human, sunsign: tai-tarael, move: 12}
+  system:
+    species: human
+    sunsign: tai-tarael
+    move: {base: 12}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 15}
+      dexterity: {base: 9}
+      agility: {base: 12}
+      intelligence: {base: 14}
+      aura: {base: 18}
+      will: {base: 15}
+      eyesight: {base: 16}
+      hearing: {base: 11}
+      smell: {base: 10}
+      voice: {base: 15}
+      comeliness: {base: 14}
+      morality: {base: 13}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 13}}

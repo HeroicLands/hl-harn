@@ -26,20 +26,6 @@ data:
   occupation: Miner
 hm3:
   type: character
-  attributes:
-    str: 17
-    sta: 14
-    dex: 10
-    agl: 11
-    int: 13
-    aur: 5
-    wil: 12
-    eye: 14
-    hrg: 6
-    sml: 9
-    voi: 10
-    cml: 7
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -136,7 +122,24 @@ hm3:
     - {shortcode: lanternmet, type: miscgear}
     - {shortcode: flaskofoilmetal, type: miscgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 61}}
-  system: {species: human, sunsign: masara, move: 11}
+  system:
+    species: human
+    sunsign: masara
+    move: {base: 11}
+    abilities:
+      strength: {base: 17}
+      stamina: {base: 14}
+      dexterity: {base: 10}
+      agility: {base: 11}
+      intelligence: {base: 13}
+      aura: {base: 5}
+      will: {base: 12}
+      eyesight: {base: 14}
+      hearing: {base: 6}
+      smell: {base: 9}
+      voice: {base: 10}
+      comeliness: {base: 7}
+      morality: {base: 7}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 17}}

@@ -26,20 +26,6 @@ data:
   occupation: Hideworker
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 14
-    dex: 10
-    agl: 12
-    int: 10
-    aur: 12
-    wil: 16
-    eye: 11
-    hrg: 16
-    sml: 11
-    voi: 12
-    cml: 12
-    mor: 13
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -134,7 +120,24 @@ hm3:
     - {shortcode: BvCloak, type: armorgear}
     - {shortcode: MByr, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 102}}
-  system: {species: human, sunsign: angberelius-nadai, move: 12}
+  system:
+    species: human
+    sunsign: angberelius-nadai
+    move: {base: 12}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 14}
+      dexterity: {base: 10}
+      agility: {base: 12}
+      intelligence: {base: 10}
+      aura: {base: 12}
+      will: {base: 16}
+      eyesight: {base: 11}
+      hearing: {base: 16}
+      smell: {base: 11}
+      voice: {base: 12}
+      comeliness: {base: 12}
+      morality: {base: 13}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 13}}

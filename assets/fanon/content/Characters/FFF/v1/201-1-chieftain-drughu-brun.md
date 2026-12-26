@@ -26,20 +26,6 @@ data:
   occupation: Chieftain
 hm3:
   type: character
-  attributes:
-    str: 19
-    sta: 15
-    dex: 17
-    agl: 16
-    int: 15
-    aur: 16
-    wil: 15
-    eye: 18
-    hrg: 14
-    sml: 18
-    voi: 8
-    cml: 6
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -114,7 +100,24 @@ hm3:
     - {shortcode: telekinesis, type: psionic, name: Telekinesis (F3), system: {masteryLevel: 34}}
     - {shortcode: prescience, type: psionic, name: Prescience (F2), system: {masteryLevel: 60}}
     - {shortcode: pence, type: miscgear, system: {quantity: 40}}
-  system: {species: human (drughu), sunsign: tarael, move: 16}
+  system:
+    species: human (drughu)
+    sunsign: tarael
+    move: {base: 16}
+    abilities:
+      strength: {base: 19}
+      stamina: {base: 15}
+      dexterity: {base: 17}
+      agility: {base: 16}
+      intelligence: {base: 15}
+      aura: {base: 16}
+      will: {base: 15}
+      eyesight: {base: 18}
+      hearing: {base: 14}
+      smell: {base: 18}
+      voice: {base: 8}
+      comeliness: {base: 6}
+      morality: {base: 14}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 18}}

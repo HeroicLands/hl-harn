@@ -26,20 +26,6 @@ data:
   occupation: Brigand
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 15
-    dex: 15
-    agl: 12
-    int: 14
-    aur: 9
-    wil: 16
-    eye: 15
-    hrg: 9
-    sml: 10
-    voi: 11
-    cml: 10
-    mor: 6
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -129,7 +115,24 @@ hm3:
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: BltCxb, type: missilegear, name: Bolt (Crossbow), system: {quantity: 12}}
     - {shortcode: pence, type: miscgear, system: {quantity: 16}}
-  system: {species: human, sunsign: nadai, move: 12}
+  system:
+    species: human
+    sunsign: nadai
+    move: {base: 12}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 15}
+      dexterity: {base: 15}
+      agility: {base: 12}
+      intelligence: {base: 14}
+      aura: {base: 9}
+      will: {base: 16}
+      eyesight: {base: 15}
+      hearing: {base: 9}
+      smell: {base: 10}
+      voice: {base: 11}
+      comeliness: {base: 10}
+      morality: {base: 6}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

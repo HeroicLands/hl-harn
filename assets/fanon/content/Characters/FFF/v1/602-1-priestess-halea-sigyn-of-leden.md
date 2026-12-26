@@ -26,20 +26,6 @@ data:
   occupation: Shenasene
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 13
-    dex: 13
-    agl: 14
-    int: 14
-    aur: 12
-    wil: 14
-    eye: 9
-    hrg: 11
-    sml: 12
-    voi: 15
-    cml: 17
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -140,7 +126,24 @@ hm3:
     - {shortcode: haleasapple, type: invocation}
     - {shortcode: pence, type: miscgear, system: {quantity: 79}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 2}}
-  system: {species: human, sunsign: tarael-tai, move: 14}
+  system:
+    species: human
+    sunsign: tarael-tai
+    move: {base: 14}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 13}
+      dexterity: {base: 13}
+      agility: {base: 14}
+      intelligence: {base: 14}
+      aura: {base: 12}
+      will: {base: 14}
+      eyesight: {base: 9}
+      hearing: {base: 11}
+      smell: {base: 12}
+      voice: {base: 15}
+      comeliness: {base: 17}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 9}}

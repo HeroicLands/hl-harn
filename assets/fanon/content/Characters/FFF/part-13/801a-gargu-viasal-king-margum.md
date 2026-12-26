@@ -26,20 +26,6 @@ data:
   occupation: King
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 12
-    dex: 13
-    agl: 12
-    int: 17
-    aur: 10
-    wil: 12
-    eye: 15
-    hrg: 15
-    sml: 13
-    voi: 9
-    cml: 5
-    mor: 5
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -122,7 +108,24 @@ hm3:
     - {shortcode: CvCloak, type: armorgear}
     - {shortcode: SShHaub, type: armorgear}
     - {shortcode: KRebr, type: armorgear}
-  system: {species: gargu-viasal, sunsign: tai, move: 12}
+  system:
+    species: gargu-viasal
+    sunsign: tai
+    move: {base: 12}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 12}
+      dexterity: {base: 13}
+      agility: {base: 12}
+      intelligence: {base: 17}
+      aura: {base: 10}
+      will: {base: 12}
+      eyesight: {base: 15}
+      hearing: {base: 15}
+      smell: {base: 13}
+      voice: {base: 9}
+      comeliness: {base: 5}
+      morality: {base: 5}
 ---
 
 # Appearance {#appearance}

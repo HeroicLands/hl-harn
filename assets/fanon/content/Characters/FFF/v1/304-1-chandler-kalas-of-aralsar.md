@@ -26,20 +26,6 @@ data:
   occupation: Chandler
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 7
-    dex: 14
-    agl: 8
-    int: 12
-    aur: 12
-    wil: 10
-    eye: 9
-    hrg: 8
-    sml: 13
-    voi: 14
-    cml: 10
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -107,7 +93,24 @@ hm3:
     - {shortcode: WCap, type: armorgear}
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 38}}
-  system: {species: human, sunsign: nadai, move: 8}
+  system:
+    species: human
+    sunsign: nadai
+    move: {base: 8}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 7}
+      dexterity: {base: 14}
+      agility: {base: 8}
+      intelligence: {base: 12}
+      aura: {base: 12}
+      will: {base: 10}
+      eyesight: {base: 9}
+      hearing: {base: 8}
+      smell: {base: 13}
+      voice: {base: 14}
+      comeliness: {base: 10}
+      morality: {base: 7}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 9}}

@@ -27,20 +27,6 @@ data:
   occupation: Shek-Pvar
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 13
-    dex: 13
-    agl: 9
-    int: 18
-    aur: 16
-    wil: 11
-    eye: 12
-    hrg: 17
-    sml: 3
-    voi: 9
-    cml: 6
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -137,7 +123,24 @@ hm3:
     - {shortcode: animusofnithri, type: spell}
     - {shortcode: dispell, type: spell}
     - {shortcode: focus, type: spell}
-  system: {species: human, sunsign: lado, move: 9}
+  system:
+    species: human
+    sunsign: lado
+    move: {base: 9}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 13}
+      dexterity: {base: 13}
+      agility: {base: 9}
+      intelligence: {base: 18}
+      aura: {base: 16}
+      will: {base: 11}
+      eyesight: {base: 12}
+      hearing: {base: 17}
+      smell: {base: 3}
+      voice: {base: 9}
+      comeliness: {base: 6}
+      morality: {base: 9}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 9}}

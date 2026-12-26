@@ -26,20 +26,6 @@ data:
   occupation: Mercantyler
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 10
-    dex: 16
-    agl: 17
-    int: 14
-    aur: 11
-    wil: 14
-    eye: 13
-    hrg: 14
-    sml: 10
-    voi: 11
-    cml: 11
-    mor: 8
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -148,7 +134,24 @@ hm3:
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 61}}
-  system: {species: human, sunsign: tai, move: 17}
+  system:
+    species: human
+    sunsign: tai
+    move: {base: 17}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 10}
+      dexterity: {base: 16}
+      agility: {base: 17}
+      intelligence: {base: 14}
+      aura: {base: 11}
+      will: {base: 14}
+      eyesight: {base: 13}
+      hearing: {base: 14}
+      smell: {base: 10}
+      voice: {base: 11}
+      comeliness: {base: 11}
+      morality: {base: 8}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

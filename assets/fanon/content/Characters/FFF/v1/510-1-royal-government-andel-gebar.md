@@ -26,20 +26,6 @@ data:
   occupation: Exchequer Clerk
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 12
-    dex: 11
-    agl: 13
-    int: 15
-    aur: 8
-    wil: 14
-    eye: 15
-    hrg: 12
-    sml: 10
-    voi: 13
-    cml: 12
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -143,7 +129,24 @@ hm3:
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 322}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 2}}
-  system: {species: human, sunsign: tai, move: 13}
+  system:
+    species: human
+    sunsign: tai
+    move: {base: 13}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 12}
+      dexterity: {base: 11}
+      agility: {base: 13}
+      intelligence: {base: 15}
+      aura: {base: 8}
+      will: {base: 14}
+      eyesight: {base: 15}
+      hearing: {base: 12}
+      smell: {base: 10}
+      voice: {base: 13}
+      comeliness: {base: 12}
+      morality: {base: 7}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

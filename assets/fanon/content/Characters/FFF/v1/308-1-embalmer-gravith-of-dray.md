@@ -26,20 +26,6 @@ data:
   occupation: Embalmer
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 7
-    dex: 16
-    agl: 6
-    int: 15
-    aur: 8
-    wil: 16
-    eye: 17
-    hrg: 10
-    sml: 18
-    voi: 11
-    cml: 12
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -126,7 +112,24 @@ hm3:
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 237}}
-  system: {species: human, sunsign: masara, move: 6}
+  system:
+    species: human
+    sunsign: masara
+    move: {base: 6}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 7}
+      dexterity: {base: 16}
+      agility: {base: 6}
+      intelligence: {base: 15}
+      aura: {base: 8}
+      will: {base: 16}
+      eyesight: {base: 17}
+      hearing: {base: 10}
+      smell: {base: 18}
+      voice: {base: 11}
+      comeliness: {base: 12}
+      morality: {base: 10}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 12}}

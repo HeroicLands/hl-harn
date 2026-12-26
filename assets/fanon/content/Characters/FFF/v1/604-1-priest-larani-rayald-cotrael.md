@@ -26,20 +26,6 @@ data:
   occupation: Laranian Priest
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 14
-    dex: 12
-    agl: 10
-    int: 14
-    aur: 13
-    wil: 15
-    eye: 15
-    hrg: 8
-    sml: 15
-    voi: 15
-    cml: 10
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -146,7 +132,24 @@ hm3:
     - {shortcode: laraniconsecration, type: invocation}
     - {shortcode: pence, type: miscgear, system: {quantity: 159}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 2}}
-  system: {species: human, sunsign: angberelius, move: 10}
+  system:
+    species: human
+    sunsign: angberelius
+    move: {base: 10}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 14}
+      dexterity: {base: 12}
+      agility: {base: 10}
+      intelligence: {base: 14}
+      aura: {base: 13}
+      will: {base: 15}
+      eyesight: {base: 15}
+      hearing: {base: 8}
+      smell: {base: 15}
+      voice: {base: 15}
+      comeliness: {base: 10}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

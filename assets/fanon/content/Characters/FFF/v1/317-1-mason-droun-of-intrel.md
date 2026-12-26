@@ -26,20 +26,6 @@ data:
   occupation: Mason
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 14
-    dex: 12
-    agl: 13
-    int: 16
-    aur: 12
-    wil: 15
-    eye: 13
-    hrg: 12
-    sml: 9
-    voi: 10
-    cml: 17
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -112,7 +98,24 @@ hm3:
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 229}}
-  system: {species: human, sunsign: ulandus, move: 13}
+  system:
+    species: human
+    sunsign: ulandus
+    move: {base: 13}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 14}
+      dexterity: {base: 12}
+      agility: {base: 13}
+      intelligence: {base: 16}
+      aura: {base: 12}
+      will: {base: 15}
+      eyesight: {base: 13}
+      hearing: {base: 12}
+      smell: {base: 9}
+      voice: {base: 10}
+      comeliness: {base: 17}
+      morality: {base: 14}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}

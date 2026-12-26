@@ -26,20 +26,6 @@ data:
   occupation: King
 hm3:
   type: character
-  attributes:
-    str: 18
-    sta: 15
-    dex: 15
-    agl: 11
-    int: 15
-    aur: 4
-    wil: 13
-    eye: 7
-    hrg: 8
-    sml: 4
-    voi: 11
-    cml: 5
-    mor: 6
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -130,7 +116,24 @@ hm3:
     - {shortcode: KAil, type: armorgear}
     - {shortcode: KVamb, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 36}}
-  system: {species: gargu-hyeka, sunsign: nadal, move: 11}
+  system:
+    species: gargu-hyeka
+    sunsign: nadal
+    move: {base: 11}
+    abilities:
+      strength: {base: 18}
+      stamina: {base: 15}
+      dexterity: {base: 15}
+      agility: {base: 11}
+      intelligence: {base: 15}
+      aura: {base: 4}
+      will: {base: 13}
+      eyesight: {base: 7}
+      hearing: {base: 8}
+      smell: {base: 4}
+      voice: {base: 11}
+      comeliness: {base: 5}
+      morality: {base: 6}
 ---
 
 # Appearance {#appearance}

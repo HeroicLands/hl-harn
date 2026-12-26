@@ -21,20 +21,6 @@ data:
   occupation: Warrior
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 18
-    dex: 17
-    agl: 14
-    int: 14
-    aur: 10
-    wil: 17
-    eye: 9
-    hrg: 16
-    sml: 14
-    voi: 8
-    cml: 4
-    mor: 3
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -133,7 +119,24 @@ hm3:
       data: {icon: sohl-none-icon-sack}
       system: {value: 1, weight: 0.01}
     - {shortcode: pence, type: miscgear, system: {quantity: 150}}
-  system: {species: gargu-khanu, sunsign: ahnu, move: 13}
+  system:
+    species: gargu-khanu
+    sunsign: ahnu
+    move: {base: 13}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 18}
+      dexterity: {base: 17}
+      agility: {base: 14}
+      intelligence: {base: 14}
+      aura: {base: 10}
+      will: {base: 17}
+      eyesight: {base: 9}
+      hearing: {base: 16}
+      smell: {base: 14}
+      voice: {base: 8}
+      comeliness: {base: 4}
+      morality: {base: 3}
 ---
 
 # Appearance {#appearance}

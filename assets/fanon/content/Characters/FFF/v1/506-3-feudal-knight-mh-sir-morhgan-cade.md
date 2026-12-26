@@ -26,20 +26,6 @@ data:
   occupation: Knight Bachelor (MH)
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 16
-    dex: 13
-    agl: 11
-    int: 12
-    aur: 11
-    wil: 15
-    eye: 15
-    hrg: 9
-    sml: 13
-    voi: 5
-    cml: 15
-    mor: 6
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -132,7 +118,24 @@ hm3:
     - {shortcode: CScoat, type: armorgear}
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 103}}
-  system: {species: human, sunsign: feniri, move: 11}
+  system:
+    species: human
+    sunsign: feniri
+    move: {base: 11}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 16}
+      dexterity: {base: 13}
+      agility: {base: 11}
+      intelligence: {base: 12}
+      aura: {base: 11}
+      will: {base: 15}
+      eyesight: {base: 15}
+      hearing: {base: 9}
+      smell: {base: 13}
+      voice: {base: 5}
+      comeliness: {base: 15}
+      morality: {base: 6}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 15}}

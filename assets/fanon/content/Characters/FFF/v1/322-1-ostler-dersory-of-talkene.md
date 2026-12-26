@@ -26,20 +26,6 @@ data:
   occupation: Ostler
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 14
-    dex: 13
-    agl: 15
-    int: 13
-    aur: 12
-    wil: 10
-    eye: 11
-    hrg: 12
-    sml: 12
-    voi: 15
-    cml: 15
-    mor: 9
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -123,7 +109,24 @@ hm3:
     - {shortcode: telepathy, type: psionic, name: Telepathy (F3), system: {masteryLevel: 24}}
     - {shortcode: pence, type: miscgear, system: {quantity: 95}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 2}}
-  system: {species: human, sunsign: ulandus, move: 15}
+  system:
+    species: human
+    sunsign: ulandus
+    move: {base: 15}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 14}
+      dexterity: {base: 13}
+      agility: {base: 15}
+      intelligence: {base: 13}
+      aura: {base: 12}
+      will: {base: 10}
+      eyesight: {base: 11}
+      hearing: {base: 12}
+      smell: {base: 12}
+      voice: {base: 15}
+      comeliness: {base: 15}
+      morality: {base: 9}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

@@ -26,20 +26,6 @@ data:
   occupation: Herald
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 13
-    dex: 14
-    agl: 9
-    int: 16
-    aur: 10
-    wil: 16
-    eye: 13
-    hrg: 16
-    sml: 11
-    voi: 11
-    cml: 11
-    mor: 11
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -146,7 +132,24 @@ hm3:
     - {shortcode: RClk, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 342}}
     - {shortcode: gldcrwn, type: miscgear}
-  system: {species: human, sunsign: masara, move: 9}
+  system:
+    species: human
+    sunsign: masara
+    move: {base: 9}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 13}
+      dexterity: {base: 14}
+      agility: {base: 9}
+      intelligence: {base: 16}
+      aura: {base: 10}
+      will: {base: 16}
+      eyesight: {base: 13}
+      hearing: {base: 16}
+      smell: {base: 11}
+      voice: {base: 11}
+      comeliness: {base: 11}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

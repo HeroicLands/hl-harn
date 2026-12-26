@@ -26,20 +26,6 @@ data:
   occupation: Mercenary (MH)
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 14
-    dex: 14
-    agl: 9
-    int: 11
-    aur: 12
-    wil: 15
-    eye: 9
-    hrg: 13
-    sml: 10
-    voi: 10
-    cml: 13
-    mor: 7
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -132,7 +118,24 @@ hm3:
     - {shortcode: PlHHelm, type: armorgear}
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 89}}
-  system: {species: human, sunsign: skorus-tai, move: 9}
+  system:
+    species: human
+    sunsign: skorus-tai
+    move: {base: 9}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 14}
+      dexterity: {base: 14}
+      agility: {base: 9}
+      intelligence: {base: 11}
+      aura: {base: 12}
+      will: {base: 15}
+      eyesight: {base: 9}
+      hearing: {base: 13}
+      smell: {base: 10}
+      voice: {base: 10}
+      comeliness: {base: 13}
+      morality: {base: 7}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

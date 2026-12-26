@@ -26,20 +26,6 @@ data:
   occupation: Falconer
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 13
-    dex: 13
-    agl: 16
-    int: 11
-    aur: 11
-    wil: 16
-    eye: 13
-    hrg: 11
-    sml: 15
-    voi: 17
-    cml: 14
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -135,7 +121,24 @@ hm3:
     - {shortcode: beltpouchl3, type: containergear}
     - {shortcode: pence, type: miscgear, system: {quantity: 80}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 46}}
-  system: {species: human, sunsign: skorus, move: 16}
+  system:
+    species: human
+    sunsign: skorus
+    move: {base: 16}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 13}
+      dexterity: {base: 13}
+      agility: {base: 16}
+      intelligence: {base: 11}
+      aura: {base: 11}
+      will: {base: 16}
+      eyesight: {base: 13}
+      hearing: {base: 11}
+      smell: {base: 15}
+      voice: {base: 17}
+      comeliness: {base: 14}
+      morality: {base: 10}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

@@ -26,20 +26,6 @@ data:
   occupation: Laranian Priest
 hm3:
   type: character
-  attributes:
-    str: 15
-    sta: 13
-    dex: 15
-    agl: 17
-    int: 16
-    aur: 9
-    wil: 14
-    eye: 13
-    hrg: 13
-    sml: 10
-    voi: 12
-    cml: 17
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -142,7 +128,24 @@ hm3:
     - {shortcode: bandageofstperelyne, type: invocation}
     - {shortcode: heraldoftheendoflife, type: invocation}
     - {shortcode: pence, type: miscgear, system: {quantity: 99}}
-  system: {species: human, sunsign: tarael, move: 17}
+  system:
+    species: human
+    sunsign: tarael
+    move: {base: 17}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 13}
+      dexterity: {base: 15}
+      agility: {base: 17}
+      intelligence: {base: 16}
+      aura: {base: 9}
+      will: {base: 14}
+      eyesight: {base: 13}
+      hearing: {base: 13}
+      smell: {base: 10}
+      voice: {base: 12}
+      comeliness: {base: 17}
+      morality: {base: 14}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 15}}

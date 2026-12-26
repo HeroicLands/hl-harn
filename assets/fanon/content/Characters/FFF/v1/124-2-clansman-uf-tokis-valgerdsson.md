@@ -26,20 +26,6 @@ data:
   occupation: Clansman (UF)
 hm3:
   type: character
-  attributes:
-    str: 14
-    sta: 12
-    dex: 15
-    agl: 14
-    int: 11
-    aur: 13
-    wil: 13
-    eye: 16
-    hrg: 10
-    sml: 8
-    voi: 10
-    cml: 14
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -127,7 +113,24 @@ hm3:
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: LtVest, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 7}}
-  system: {species: human, sunsign: hirin, move: 14}
+  system:
+    species: human
+    sunsign: hirin
+    move: {base: 14}
+    abilities:
+      strength: {base: 14}
+      stamina: {base: 12}
+      dexterity: {base: 15}
+      agility: {base: 14}
+      intelligence: {base: 11}
+      aura: {base: 13}
+      will: {base: 13}
+      eyesight: {base: 16}
+      hearing: {base: 10}
+      smell: {base: 8}
+      voice: {base: 10}
+      comeliness: {base: 14}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}

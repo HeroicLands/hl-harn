@@ -26,20 +26,6 @@ data:
   occupation: Forester
 hm3:
   type: character
-  attributes:
-    str: 11
-    sta: 13
-    dex: 15
-    agl: 12
-    int: 12
-    aur: 13
-    wil: 8
-    eye: 14
-    hrg: 10
-    sml: 12
-    voi: 16
-    cml: 17
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -127,7 +113,24 @@ hm3:
     - {shortcode: sensitivity, type: psionic, name: Sensitivity (F1), system: {masteryLevel: 33}}
     - {shortcode: prescience, type: psionic, name: Prescience (F2), system: {masteryLevel: 22}}
     - {shortcode: pence, type: miscgear, system: {quantity: 58}}
-  system: {species: human, sunsign: masara, move: 12}
+  system:
+    species: human
+    sunsign: masara
+    move: {base: 12}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 13}
+      dexterity: {base: 15}
+      agility: {base: 12}
+      intelligence: {base: 12}
+      aura: {base: 13}
+      will: {base: 8}
+      eyesight: {base: 14}
+      hearing: {base: 10}
+      smell: {base: 12}
+      voice: {base: 16}
+      comeliness: {base: 17}
+      morality: {base: 10}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}

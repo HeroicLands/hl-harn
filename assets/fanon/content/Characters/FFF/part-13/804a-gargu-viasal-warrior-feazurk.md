@@ -26,20 +26,6 @@ data:
   occupation: Warrior
 hm3:
   type: character
-  attributes:
-    str: 16
-    sta: 10
-    dex: 10
-    agl: 7
-    int: 6
-    aur: 7
-    wil: 12
-    eye: 3
-    hrg: 18
-    sml: 15
-    voi: 5
-    cml: 2
-    mor: 4
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -115,7 +101,24 @@ hm3:
       data: {icon: sohl-none-icon-sack}
       system: {notes: "Enchanted, Amulet of Feazurk", value: 1, weight: 0.3125}
     - {shortcode: pence, type: miscgear, system: {quantity: 50}}
-  system: {species: viasal, sunsign: tarael-hirin, move: 7}
+  system:
+    species: viasal
+    sunsign: tarael-hirin
+    move: {base: 7}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 10}
+      dexterity: {base: 10}
+      agility: {base: 7}
+      intelligence: {base: 6}
+      aura: {base: 7}
+      will: {base: 12}
+      eyesight: {base: 3}
+      hearing: {base: 18}
+      smell: {base: 15}
+      voice: {base: 5}
+      comeliness: {base: 2}
+      morality: {base: 4}
 ---
 
 # Appearance {#appearance}

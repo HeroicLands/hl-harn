@@ -26,20 +26,6 @@ data:
   occupation: Bailiff
 hm3:
   type: character
-  attributes:
-    str: 6
-    sta: 8
-    dex: 5
-    agl: 12
-    int: 14
-    aur: 15
-    wil: 17
-    eye: 11
-    hrg: 9
-    sml: 9
-    voi: 13
-    cml: 12
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -117,7 +103,24 @@ hm3:
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 232}}
     - {shortcode: gldcrwn, type: miscgear}
-  system: {species: human, sunsign: ulandus, move: 12}
+  system:
+    species: human
+    sunsign: ulandus
+    move: {base: 12}
+    abilities:
+      strength: {base: 6}
+      stamina: {base: 8}
+      dexterity: {base: 5}
+      agility: {base: 12}
+      intelligence: {base: 14}
+      aura: {base: 15}
+      will: {base: 17}
+      eyesight: {base: 11}
+      hearing: {base: 9}
+      smell: {base: 9}
+      voice: {base: 13}
+      comeliness: {base: 12}
+      morality: {base: 10}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 6}}

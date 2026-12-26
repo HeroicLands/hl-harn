@@ -26,20 +26,6 @@ data:
   occupation: Unguilded thief
 hm3:
   type: character
-  attributes:
-    str: 9
-    sta: 14
-    dex: 18
-    agl: 16
-    int: 12
-    aur: 17
-    wil: 15
-    eye: 15
-    hrg: 12
-    sml: 16
-    voi: 10
-    cml: 15
-    mor: 10
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -111,7 +97,24 @@ hm3:
     - {shortcode: LTunic, type: armorgear}
     - {shortcode: LCowl, type: armorgear}
     - {shortcode: pence, type: miscgear}
-  system: {species: human, sunsign: nadai-angberelius, move: 16}
+  system:
+    species: human
+    sunsign: nadai-angberelius
+    move: {base: 16}
+    abilities:
+      strength: {base: 9}
+      stamina: {base: 14}
+      dexterity: {base: 18}
+      agility: {base: 16}
+      intelligence: {base: 12}
+      aura: {base: 17}
+      will: {base: 15}
+      eyesight: {base: 15}
+      hearing: {base: 12}
+      smell: {base: 16}
+      voice: {base: 10}
+      comeliness: {base: 15}
+      morality: {base: 10}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 9}}

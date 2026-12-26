@@ -26,20 +26,6 @@ data:
   occupation: Courtesan
 hm3:
   type: character
-  attributes:
-    str: 8
-    sta: 12
-    dex: 15
-    agl: 16
-    int: 14
-    aur: 12
-    wil: 14
-    eye: 12
-    hrg: 11
-    sml: 12
-    voi: 18
-    cml: 17
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -134,7 +120,24 @@ hm3:
     - {shortcode: quiverlgsh, type: miscgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 52}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 4}}
-  system: {species: human, sunsign: masara, move: 12}
+  system:
+    species: human
+    sunsign: masara
+    move: {base: 12}
+    abilities:
+      strength: {base: 8}
+      stamina: {base: 12}
+      dexterity: {base: 15}
+      agility: {base: 16}
+      intelligence: {base: 14}
+      aura: {base: 12}
+      will: {base: 14}
+      eyesight: {base: 12}
+      hearing: {base: 11}
+      smell: {base: 12}
+      voice: {base: 18}
+      comeliness: {base: 17}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 8}}

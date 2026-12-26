@@ -26,20 +26,6 @@ data:
   occupation: Chief domestic
 hm3:
   type: character
-  attributes:
-    str: 13
-    sta: 12
-    dex: 14
-    agl: 12
-    int: 12
-    aur: 16
-    wil: 12
-    eye: 15
-    hrg: 11
-    sml: 17
-    voi: 15
-    cml: 12
-    mor: 14
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -141,7 +127,24 @@ hm3:
     - {shortcode: LtApn, type: armorgear}
     - {shortcode: LtShoe, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 117}}
-  system: {species: human, sunsign: skorus, move: 12}
+  system:
+    species: human
+    sunsign: skorus
+    move: {base: 12}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 12}
+      dexterity: {base: 14}
+      agility: {base: 12}
+      intelligence: {base: 12}
+      aura: {base: 16}
+      will: {base: 12}
+      eyesight: {base: 15}
+      hearing: {base: 11}
+      smell: {base: 17}
+      voice: {base: 15}
+      comeliness: {base: 12}
+      morality: {base: 14}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 13}}

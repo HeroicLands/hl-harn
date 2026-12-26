@@ -26,20 +26,6 @@ data:
   occupation: Knight
 hm3:
   type: character
-  attributes:
-    str: 17
-    sta: 14
-    dex: 12
-    agl: 13
-    int: 11
-    aur: 7
-    wil: 12
-    eye: 9
-    hrg: 12
-    sml: 6
-    voi: 11
-    cml: 15
-    mor: 15
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -142,7 +128,24 @@ hm3:
     - {shortcode: CScoat, type: armorgear}
     - {shortcode: PlHHelm, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 112}}
-  system: {species: human, sunsign: feniri, move: 13}
+  system:
+    species: human
+    sunsign: feniri
+    move: {base: 13}
+    abilities:
+      strength: {base: 17}
+      stamina: {base: 14}
+      dexterity: {base: 12}
+      agility: {base: 13}
+      intelligence: {base: 11}
+      aura: {base: 7}
+      will: {base: 12}
+      eyesight: {base: 9}
+      hearing: {base: 12}
+      smell: {base: 6}
+      voice: {base: 11}
+      comeliness: {base: 15}
+      morality: {base: 15}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 17}}

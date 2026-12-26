@@ -26,20 +26,6 @@ data:
   occupation: Knight Bachelor (MH)
 hm3:
   type: character
-  attributes:
-    str: 10
-    sta: 15
-    dex: 16
-    agl: 13
-    int: 10
-    aur: 14
-    wil: 12
-    eye: 11
-    hrg: 10
-    sml: 12
-    voi: 12
-    cml: 13
-    mor: 16
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -143,7 +129,24 @@ hm3:
     - {shortcode: PlBreast, type: armorgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 71}}
     - {shortcode: gldcrwn, type: miscgear}
-  system: {species: human, sunsign: tarael, move: 13}
+  system:
+    species: human
+    sunsign: tarael
+    move: {base: 13}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 15}
+      dexterity: {base: 16}
+      agility: {base: 13}
+      intelligence: {base: 10}
+      aura: {base: 14}
+      will: {base: 12}
+      eyesight: {base: 11}
+      hearing: {base: 10}
+      smell: {base: 12}
+      voice: {base: 12}
+      comeliness: {base: 13}
+      morality: {base: 16}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}

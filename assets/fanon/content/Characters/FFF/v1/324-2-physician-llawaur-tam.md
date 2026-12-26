@@ -26,20 +26,6 @@ data:
   occupation: Physician
 hm3:
   type: character
-  attributes:
-    str: 12
-    sta: 11
-    dex: 17
-    agl: 12
-    int: 18
-    aur: 11
-    wil: 13
-    eye: 16
-    hrg: 12
-    sml: 12
-    voi: 14
-    cml: 13
-    mor: 12
   items:
     - {shortcode: skull, type: armorlocation}
     - {shortcode: face, type: armorlocation}
@@ -136,7 +122,24 @@ hm3:
     - {shortcode: firstaidbagwinstruments, type: miscgear}
     - {shortcode: pence, type: miscgear, system: {quantity: 233}}
     - {shortcode: gldcrwn, type: miscgear, system: {quantity: 3}}
-  system: {species: human, sunsign: masara, move: 12}
+  system:
+    species: human
+    sunsign: masara
+    move: {base: 12}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 11}
+      dexterity: {base: 17}
+      agility: {base: 12}
+      intelligence: {base: 18}
+      aura: {base: 11}
+      will: {base: 13}
+      eyesight: {base: 16}
+      hearing: {base: 12}
+      smell: {base: 12}
+      voice: {base: 14}
+      comeliness: {base: 13}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 12}}
