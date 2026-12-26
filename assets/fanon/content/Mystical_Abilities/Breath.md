@@ -1,22 +1,22 @@
 ---
-shortcode: metal
-name: {full: Metal}
+shortcode: breath
+name: {full: Breath}
 type: mysticalability
 subType: arcaneincantation
-description: "Metal is an arcane incantation of the Jmôrvi convocation."
+description: "Breath of Dhivu is an arcane incantation of the Odívshè convocation."
 tags: []
 data:
   kind: incantation
-  icon: icon-lorcanvil
+  icon: icon-lorcwavecrest
   templatePriority: 0
-  packFolder: jmorvi
+  packFolder: odivshe
   pack: mysteries
 sohl:
   system:
     assocSkillCode: pvarism
-    assocAffiliationCode: jmorvi
+    assocAffiliationCode: odivshe
     masteryLevelBase: 0
-    levelBase: 2
+    levelBase: 3
     charges: {value: null, max: null}
 ---
 

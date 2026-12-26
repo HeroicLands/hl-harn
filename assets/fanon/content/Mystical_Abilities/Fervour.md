@@ -1,22 +1,22 @@
 ---
-shortcode: tone
-name: {full: Tone}
+shortcode: fervour
+name: {full: Fervour}
 type: mysticalability
 subType: arcaneincantation
-description: "Tone is an arcane incantation of the Lyáhvi convocation."
+description: "Fervour is an arcane incantation of the Sàvôrya convocation."
 tags: []
 data:
   kind: incantation
-  icon: icon-lorcwhirlwind
+  icon: icon-lorctwoshadows
   templatePriority: 0
-  packFolder: lyahvi
+  packFolder: savorya
   pack: mysteries
 sohl:
   system:
     assocSkillCode: pvarism
-    assocAffiliationCode: lyahvi
+    assocAffiliationCode: savorya
     masteryLevelBase: 0
-    levelBase: 1
+    levelBase: 2
     charges: {value: null, max: null}
 ---
 

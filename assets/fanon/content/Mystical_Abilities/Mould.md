@@ -1,22 +1,22 @@
 ---
-shortcode: inquiry
-name: {full: Inquiry}
+shortcode: mould
+name: {full: Mould}
 type: mysticalability
 subType: arcaneincantation
-description: "Inquiry is an arcane incantation of the Sàvôrya convocation."
+description: "Mould is an arcane incantation of the Jmôrvi convocation."
 tags: []
 data:
   kind: incantation
-  icon: icon-lorctwoshadows
+  icon: icon-lorcanvil
   templatePriority: 0
-  packFolder: savorya
+  packFolder: jmorvi
   pack: mysteries
 sohl:
   system:
     assocSkillCode: pvarism
-    assocAffiliationCode: savorya
+    assocAffiliationCode: jmorvi
     masteryLevelBase: 0
-    levelBase: 1
+    levelBase: 5
     charges: {value: null, max: null}
 ---
 

@@ -1,22 +1,22 @@
 ---
-shortcode: regenisis
-name: {full: Regenisis}
+shortcode: flotation
+name: {full: Flotation}
 type: mysticalability
 subType: arcaneincantation
-description: "Regenisis is an arcane incantation of the Fývria convocation."
+description: "Flotation is an arcane incantation of the Odívshè convocation."
 tags: []
 data:
   kind: incantation
-  icon: icon-cathelineauholyoak
+  icon: icon-lorcwavecrest
   templatePriority: 0
-  packFolder: fyvria
+  packFolder: odivshe
   pack: mysteries
 sohl:
   system:
     assocSkillCode: pvarism
-    assocAffiliationCode: fyvria
+    assocAffiliationCode: odivshe
     masteryLevelBase: 0
-    levelBase: 6
+    levelBase: 1
     charges: {value: null, max: null}
 ---
 

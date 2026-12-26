@@ -1,20 +1,20 @@
 ---
-shortcode: fervor
-name: {full: Fervor}
+shortcode: monitor
+name: {full: Monitor}
 type: mysticalability
 subType: arcaneincantation
-description: "Fervor is an arcane incantation of the Sàvôrya convocation."
+description: "Monitor is an arcane incantation of the Neutral convocation."
 tags: []
 data:
   kind: incantation
-  icon: icon-lorctwoshadows
+  icon: icon-lorcmoebiusstar
   templatePriority: 0
-  packFolder: savorya
+  packFolder: neutral
   pack: mysteries
 sohl:
   system:
     assocSkillCode: pvarism
-    assocAffiliationCode: savorya
+    assocAffiliationCode: neutral
     masteryLevelBase: 0
     levelBase: 2
     charges: {value: null, max: null}

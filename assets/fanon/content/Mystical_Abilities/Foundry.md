@@ -1,9 +1,9 @@
 ---
-shortcode: armor
-name: {full: Armor}
+shortcode: foundry
+name: {full: Foundry}
 type: mysticalability
 subType: arcaneincantation
-description: "Armor is an arcane incantation of the Jmôrvi convocation."
+description: "Foundry is an arcane incantation of the Jmôrvi convocation."
 tags: []
 data:
   kind: incantation
@@ -16,7 +16,7 @@ sohl:
     assocSkillCode: pvarism
     assocAffiliationCode: jmorvi
     masteryLevelBase: 0
-    levelBase: 5
+    levelBase: 2
     charges: {value: null, max: null}
 ---
 

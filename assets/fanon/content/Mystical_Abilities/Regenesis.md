@@ -1,22 +1,22 @@
 ---
-shortcode: persuasion
-name: {full: Persuasion}
+shortcode: regenesis
+name: {full: Regenesis}
 type: mysticalability
 subType: arcaneincantation
-description: "Persuasion is an arcane incantation of the Sàvôrya convocation."
+description: "Regenesis is an arcane incantation of the Fývria convocation."
 tags: []
 data:
   kind: incantation
-  icon: icon-lorctwoshadows
+  icon: icon-cathelineauholyoak
   templatePriority: 0
-  packFolder: savorya
+  packFolder: fyvria
   pack: mysteries
 sohl:
   system:
     assocSkillCode: pvarism
-    assocAffiliationCode: savorya
+    assocAffiliationCode: fyvria
     masteryLevelBase: 0
-    levelBase: 4
+    levelBase: 6
     charges: {value: null, max: null}
 ---
 

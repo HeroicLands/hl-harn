@@ -1,22 +1,22 @@
 ---
-shortcode: breathofdhivu
-name: {full: Breath of Dhivu}
+shortcode: enquiry
+name: {full: Enquiry}
 type: mysticalability
 subType: arcaneincantation
-description: "Breath of Dhivu is an arcane incantation of the Odívshè convocation."
+description: "Enquiry is an arcane incantation of the Sàvôrya convocation."
 tags: []
 data:
   kind: incantation
-  icon: icon-lorcwavecrest
+  icon: icon-lorctwoshadows
   templatePriority: 0
-  packFolder: odivshe
+  packFolder: savorya
   pack: mysteries
 sohl:
   system:
     assocSkillCode: pvarism
-    assocAffiliationCode: odivshe
+    assocAffiliationCode: savorya
     masteryLevelBase: 0
-    levelBase: 3
+    levelBase: 1
     charges: {value: null, max: null}
 ---
 

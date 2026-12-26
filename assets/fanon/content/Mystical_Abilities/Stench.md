@@ -1,22 +1,22 @@
 ---
-shortcode: mold
-name: {full: Mold}
+shortcode: stench
+name: {full: Stench}
 type: mysticalability
 subType: arcaneincantation
-description: "Mold is an arcane incantation of the Jmôrvi convocation."
+description: "Stench is an arcane incantation of the Lyáhvi convocation."
 tags: []
 data:
   kind: incantation
-  icon: icon-lorcanvil
+  icon: icon-lorcwhirlwind
   templatePriority: 0
-  packFolder: jmorvi
+  packFolder: lyahvi
   pack: mysteries
 sohl:
   system:
     assocSkillCode: pvarism
-    assocAffiliationCode: jmorvi
+    assocAffiliationCode: lyahvi
     masteryLevelBase: 0
-    levelBase: 5
+    levelBase: 1
     charges: {value: null, max: null}
 ---
 

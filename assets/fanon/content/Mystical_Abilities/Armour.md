@@ -1,9 +1,9 @@
 ---
-shortcode: redoubt
-name: {full: Redoubt}
+shortcode: armour
+name: {full: Armour}
 type: mysticalability
 subType: arcaneincantation
-description: "Redoubt is an arcane incantation of the Jmôrvi convocation."
+description: "Armour is an arcane incantation of the Jmôrvi convocation."
 tags: []
 data:
   kind: incantation
@@ -16,7 +16,7 @@ sohl:
     assocSkillCode: pvarism
     assocAffiliationCode: jmorvi
     masteryLevelBase: 0
-    levelBase: 2
+    levelBase: 5
     charges: {value: null, max: null}
 ---
 

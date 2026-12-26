@@ -1,22 +1,22 @@
 ---
-shortcode: candor
-name: {full: Candor}
+shortcode: magnet
+name: {full: Magnet}
 type: mysticalability
 subType: arcaneincantation
-description: "Candor is an arcane incantation of the Sàvôrya convocation."
+description: "Magnet is an arcane incantation of the Jmôrvi convocation."
 tags: []
 data:
   kind: incantation
-  icon: icon-lorctwoshadows
+  icon: icon-lorcanvil
   templatePriority: 0
-  packFolder: savorya
+  packFolder: jmorvi
   pack: mysteries
 sohl:
   system:
     assocSkillCode: pvarism
-    assocAffiliationCode: savorya
+    assocAffiliationCode: jmorvi
     masteryLevelBase: 0
-    levelBase: 1
+    levelBase: 2
     charges: {value: null, max: null}
 ---
 

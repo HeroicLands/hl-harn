@@ -1,9 +1,9 @@
 ---
-shortcode: rampart
-name: {full: Rampart}
+shortcode: repel
+name: {full: Repel}
 type: mysticalability
 subType: arcaneincantation
-description: "Rampart is an arcane incantation of the Jmôrvi convocation."
+description: "Repel is an arcane incantation of the Jmôrvi convocation."
 tags: []
 data:
   kind: incantation

@@ -1,22 +1,22 @@
 ---
-shortcode: floatation
-name: {full: Floatation}
+shortcode: caecity
+name: {full: Caecity}
 type: mysticalability
 subType: arcaneincantation
-description: "Floatation is an arcane incantation of the Odívshè convocation."
+description: "Caecity is an arcane incantation of the Lyáhvi convocation."
 tags: []
 data:
   kind: incantation
-  icon: icon-lorcwavecrest
+  icon: icon-lorcwhirlwind
   templatePriority: 0
-  packFolder: odivshe
+  packFolder: lyahvi
   pack: mysteries
 sohl:
   system:
     assocSkillCode: pvarism
-    assocAffiliationCode: odivshe
+    assocAffiliationCode: lyahvi
     masteryLevelBase: 0
-    levelBase: 1
+    levelBase: 3
     charges: {value: null, max: null}
 ---
 

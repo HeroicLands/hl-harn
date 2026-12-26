@@ -1,22 +1,22 @@
 ---
-shortcode: moniter
-name: {full: Moniter}
+shortcode: balsam
+name: {full: Balsam}
 type: mysticalability
 subType: arcaneincantation
-description: "Moniter is an arcane incantation of the Neutral convocation."
+description: "Balsam is an arcane incantation of the Fývria convocation."
 tags: []
 data:
   kind: incantation
-  icon: icon-lorcmoebiusstar
+  icon: icon-cathelineauholyoak
   templatePriority: 0
-  packFolder: neutral
+  packFolder: fyvria
   pack: mysteries
 sohl:
   system:
     assocSkillCode: pvarism
-    assocAffiliationCode: neutral
+    assocAffiliationCode: fyvria
     masteryLevelBase: 0
-    levelBase: 2
+    levelBase: 5
     charges: {value: null, max: null}
 ---
 

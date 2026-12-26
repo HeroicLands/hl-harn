@@ -1,22 +1,22 @@
 ---
-shortcode: basalm
-name: {full: Basalm}
+shortcode: candour
+name: {full: Candour}
 type: mysticalability
 subType: arcaneincantation
-description: "Basalm is an arcane incantation of the Fývria convocation."
+description: "Candour is an arcane incantation of the Sàvôrya convocation."
 tags: []
 data:
   kind: incantation
-  icon: icon-cathelineauholyoak
+  icon: icon-lorctwoshadows
   templatePriority: 0
-  packFolder: fyvria
+  packFolder: savorya
   pack: mysteries
 sohl:
   system:
     assocSkillCode: pvarism
-    assocAffiliationCode: fyvria
+    assocAffiliationCode: savorya
     masteryLevelBase: 0
-    levelBase: 5
+    levelBase: 1
     charges: {value: null, max: null}
 ---
 

@@ -16,7 +16,7 @@ sohl:
     assocSkillCode: pvarism
     assocAffiliationCode: savorya
     masteryLevelBase: 0
-    levelBase: 3
+    levelBase: 4
     charges: {value: null, max: null}
 ---
 

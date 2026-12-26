@@ -1,22 +1,22 @@
 ---
-shortcode: cecity
-name: {full: Cecity}
+shortcode: probity
+name: {full: Probity}
 type: mysticalability
 subType: arcaneincantation
-description: "Cecity is an arcane incantation of the Lyáhvi convocation."
+description: "Probity is an arcane incantation of the Sàvôrya convocation."
 tags: []
 data:
   kind: incantation
-  icon: icon-lorcwhirlwind
+  icon: icon-lorctwoshadows
   templatePriority: 0
-  packFolder: lyahvi
+  packFolder: savorya
   pack: mysteries
 sohl:
   system:
     assocSkillCode: pvarism
-    assocAffiliationCode: lyahvi
+    assocAffiliationCode: savorya
     masteryLevelBase: 0
-    levelBase: 3
+    levelBase: 4
     charges: {value: null, max: null}
 ---
 
