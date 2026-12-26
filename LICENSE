@@ -1,81 +1,38 @@
 hl-harn: license and credits
 ============================
 
-Hârn, HârnWorld and HârnMaster, and the Hârn setting, belong to their
-respective owners. This module is unofficial Hârn fan material.
+Hârn, HârnWorld and HârnMaster, and the Hârn setting, belong to Keléstia Productions Ltd, Columbia Games Inc, and N. Robin Crossby.
 
-The module holds four kinds of material. Section 1 covers the content, which
-is fan material by other people. Section 2 covers Tom Rodriguez's own work.
-Section 3 covers the images. Section 4 covers the Game-Icons icons. The
-folders under licenses/ hold the license texts and credits that came with each
-source repository.
+The module holds two kinds of content:
 
-
-1. The content
---------------
-
-All the notes, packs, adventures and images in this module are fan material
-by other people. This module uses them under Hârn Fanon. The content is the
-following:
-
-- The notes under assets/content, other than the home page and the folder
-  notes.
-- The prebuilt adventure and actor data under assets/packs.
-- The maps and images of the adventures, under the assets/hm-* folders.
-- The images under assets/images and assets/icons.
-
-Tom Rodriguez converted these works to Foundry VTT. He split them into
-journal notes, arranged them and made light edits. That work gives no right
-in the original works.
-
-The creators are credited as follows:
-
-- The characters marked FFFv1 come from "Friends, Foes, and Followers,
-  Vol. 1" by Kerry Mould. Richard Luschek and Juha Makkonen made its
-  illustrations. Kerry Mould gave written permission on 29 July 2021 to
-  convert that volume to Foundry VTT. He confirmed the result the following
-  day. The permission has one condition: every contributor and every art
-  sponsor is credited. The volume's own notice forbids modification without
-  the author's written permission. README.md reproduces that notice.
-- The characters marked FFF Gargun come from "Friends, Foes, and Followers -
-  Part 13" by Shawn Bond. Richard Luschek made its artwork. Brent Bailey and
-  Kerry Mould edited it.
-- licenses/harn-ensemble/ATTRIBUTION.md and licenses/harn-ensemble/Credits.md
-  name the source of every FFF character and list the art sponsors.
-- licenses/harn-adventures/ATTRIBUTION.md names the writer, the contributors
-  and the source of every adventure. The writers published these works as fan
-  material on Lythia.com.
-- The maps in the adventures are new designs made with Dungeondraft. Some
-  assets in the maps come from Forgotten Adventures
-  (https://www.forgotten-adventures.net/).
-- Each image folder has a provenance.yaml record that names its artists.
-  Section 3 lists them.
-- The Kethira notes record the names and game values of HârnMaster Kethira.
-  They hold none of the text that explains the game.
-
-
-2. Tom Rodriguez's own work
----------------------------
-
-Tom Rodriguez's own work is © 2020-2026 Tom Rodriguez. It is licensed under
-CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike 4.0 International). The
+1. Original content: This is original content © 2020-2027 Tom Rodriguez. It does not fall under Fanon content, and is licensed instead under CC BY-NC-SA 4.0 (Attribution-NonCommercial-ShareAlike 4.0 International). The
 full license text is at https://creativecommons.org/licenses/by-nc-sa/4.0/ and
-in licenses/harn-ensemble/LICENSE.
+in licenses/LICENSE-by-nc-sa-4.0.txt. This includes all content under `assets/original`.
 
-His own work is the following:
+2. Fanon content: Content adapted from Fanon materials for use in Foundry VTT.
+The adapted works and the images are by their respective authors and artists, used under Hârn Fanon. This includes all content under `assets/fanon`.
 
-- The README: README.md.
-- The documentation: CONTRIBUTING.md, SECURITY.md, book-front.md and the home
-  page, assets/content/homepage.md.
-- The configuration: package.json, package-build.config.yaml, book.yaml,
-  prettier.config.js, .markdownlint-cli2.jsonc, .changeset, .gitea/workflows,
-  lang, assets/simple-calendar and the folder notes under
-  assets/content/Folders.
-- The code under src.
+The original works are by their authors. The authors published them as fan
+material on Lythia.com. This module uses them under Hârn Fanon. Tom Rodriguez
+converted them to Foundry VTT, split them into journal notes and edited them.
+Those changes are his. They give no right in the original works.
 
-The hooks under .githooks and the tests under utils carry their own SPDX
-headers. Each one is licensed GPL-3.0-or-later, as its header states.
+Some assets in the maps come from Forgotten Adventures
+(https://www.forgotten-adventures.net/).
 
+The authors are credited in `ATTRIBUTION.md`
+
+The characters marked FFFv1 come from "Friends, Foes, and Followers, Vol. 1"
+by Kerry Mould. Richard Luschek and Juha Makkonen made its illustrations.
+Kerry Mould gave written permission on 29 July 2021 to convert that volume to
+Foundry VTT. He confirmed the result the following day. The permission has
+one condition: every contributor and every art sponsor is credited. The
+volume's own notice forbids modification without the author's written
+permission.
+
+The characters marked FFF Gargun come from "Friends, Foes, and Followers -
+Part 13" by Shawn Bond. Richard Luschek made its artwork. Brent Bailey and
+Kerry Mould edited it.
 
 3. Images
 ---------
