@@ -5,4 +5,4 @@ type: folder
 data: {id: 1mou4DayWJJgwpRn}
 ---
 
-Holds the cast of A Shower of Silver, in the Song of Heroic Lands actor compendium.
+Holds A Shower of Silver: its cast in the Song of Heroic Lands actor compendium, and its journals and maps.

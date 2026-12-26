@@ -36,9 +36,10 @@ Kerry Mould edited it.
 3. Images
 ---------
 
-Each folder below has a provenance.yaml record. Every record below gives the
-license "Harn Fanon". These images are the works of the named artists, used
-under Hârn Fanon. CC BY-NC-SA 4.0 does not cover them.
+Each folder below has a provenance.yaml record, and a file with its own
+record (a .yaml beside it) is credited by that record instead. Every record
+below gives the license "Harn Fanon". These images are the works of the named
+artists, used under Hârn Fanon. CC BY-NC-SA 4.0 does not cover them.
 
 - assets/fanon/icons/westvenarian
   Attribution: Tom Rodriguez.
@@ -56,12 +57,19 @@ under Hârn Fanon. CC BY-NC-SA 4.0 does not cover them.
   edited by Brent Bailey and Kerry Mould, on Lythia.com:
   https://www.lythia.com/game_aides/fff-gargu/
 
-- assets/fanon/images/shower-of-silver
+- assets/fanon/images/shower-of-silver, the portraits
   Attribution: Richard Luschek and Juha Makkonen.
   Source: "A Shower of Silver" by Neil Thompson, on Lythia.com:
   https://www.lythia.com/adventures/a-shower-of-silver/
   The head and token images are crops of the full-length portraits and share
-  the record.
+  the record. The GM map, the letter to Sir Kodar and the prophecy are not
+  portraits: each has its own record beside the file, which gives its credits.
+
+- assets/fanon/images/jedes-keep/images/jedeskeepsirshernathmirdarne.webp and
+  assets/fanon/images/shower-of-silver/images/showerofsilversirshernathmirdarne.webp
+  The official illustration of Sir Shernath Mirdarne from the "Kaldor Kingdom
+  Module", © Columbia Games Inc. It is used by permission of Grant Dalgleish.
+  Its record gives the license "Harn Fanon".
 
 - assets/fanon/images/standing-bear-inn
   Attribution: Richard Luschek.

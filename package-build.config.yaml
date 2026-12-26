@@ -1,6 +1,6 @@
 # The Hârn setting in one module: the Friends, Foes, and Followers characters
-# under `assets/fanon/content/Characters/FFF`, the cast notes of the Lythia
-# adventures, and the HârnMaster Kethira pieces (skills, mystical abilities,
+# under `assets/fanon/content/Characters/FFF`, the cast notes, journals and
+# maps of the Lythia adventures, and the HârnMaster Kethira pieces (skills, mystical abilities,
 # mysteries, characters and creatures). The shared gear comes from hl-commons.
 contentPackage: harn
 packageKind: modules
@@ -88,6 +88,9 @@ itemBuilders: [sohl, hm3]
 # - `journals` is undivided by system: a being's `{#appearance}` and
 #   `{#dossier}` prose compiles into a JournalEntry, which is not a
 #   system-specific document.
+# - `scenes` holds the adventure maps. Its `adventures` companion bundles the
+#   maps of one place with the journals their pins open, because only an
+#   Adventure import keeps the ids those pins address.
 packs:
     - name: actors-hm3
       label: Actors (HârnMaster 3)
@@ -119,6 +122,13 @@ packs:
       label: Journals
       type: JournalEntry
       default: true
+    - name: scenes
+      label: Scenes
+      type: Scene
+      companions:
+          - name: adventures
+            label: Adventures
+            type: Adventure
 
 # The HârnMaster Kethira book, built by `package-build release` and attached to
 # the Release. The selection and its order live in `book.yaml`, and `front`
@@ -208,5 +218,7 @@ packageBuild:
                   - characteristics
                   - mysteries
                   - journals
+                  - scenes
+                  - adventures
         flags:
             allowBugReporter: true
