@@ -5,4 +5,4 @@ type: folder
 data: {id: qaxpbWcsu85xk29f}
 ---
 
-Holds the cast of Three Brothers Barrow, in the Song of Heroic Lands actor compendium.
+Holds Three Brothers Barrow: its cast in the Song of Heroic Lands actor compendium, and its journals and maps.
