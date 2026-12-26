@@ -19,9 +19,140 @@ data:
   appearance:
     eye_color: blue
     hair_color: blonde
+    skin_color: fair
     complexion: []
     extra_features: [Missing left eye, scars on left side of his face, Beard, moustache]
   packFolder: standingbearinn
+hm3:
+  type: character
+  items:
+    - {shortcode: skull, type: armorlocation}
+    - {shortcode: face, type: armorlocation}
+    - {shortcode: neck, type: armorlocation}
+    - {shortcode: lshoulder, type: armorlocation}
+    - {shortcode: rshoulder, type: armorlocation}
+    - {shortcode: luparm, type: armorlocation}
+    - {shortcode: ruparm, type: armorlocation}
+    - {shortcode: lelb, type: armorlocation}
+    - {shortcode: relb, type: armorlocation}
+    - {shortcode: lhand, type: armorlocation}
+    - {shortcode: rhand, type: armorlocation}
+    - {shortcode: thorax, type: armorlocation}
+    - {shortcode: abdm, type: armorlocation}
+    - {shortcode: groin, type: armorlocation}
+    - {shortcode: lhip, type: armorlocation}
+    - {shortcode: rhip, type: armorlocation}
+    - {shortcode: lthigh, type: armorlocation}
+    - {shortcode: rthigh, type: armorlocation}
+    - {shortcode: lknee, type: armorlocation}
+    - {shortcode: rknee, type: armorlocation}
+    - {shortcode: lcalf, type: armorlocation}
+    - {shortcode: rcalf, type: armorlocation}
+    - {shortcode: lfoot, type: armorlocation}
+    - {shortcode: rfoot, type: armorlocation}
+    - {shortcode: climbing, type: skill, system: {masteryLevel: 54, skillBase: {value: 13}}}
+    - {shortcode: condition, type: skill, system: {masteryLevel: 68, skillBase: {value: 13}}}
+    - {shortcode: jumping, type: skill, system: {masteryLevel: 51, skillBase: {value: 12}}}
+    - {shortcode: stealth, type: skill, system: {masteryLevel: 35, skillBase: {value: 11}}}
+    - {shortcode: throwing, type: skill, system: {masteryLevel: 52, skillBase: {value: 12}}}
+    - {shortcode: awareness, type: skill, system: {masteryLevel: 67, skillBase: {value: 11}}}
+    - {shortcode: intrigue, type: skill, system: {masteryLevel: 87, skillBase: {value: 12}}}
+    - {shortcode: oratory, type: skill, system: {masteryLevel: 26, skillBase: {value: 11}}}
+    - {shortcode: rhetoric, type: skill, system: {masteryLevel: 62, skillBase: {value: 13}}}
+    - shortcode: rhetoric
+      type: skill
+      name: Intimidation (Rhetoric)
+      system: {shortcode: intimidationrhetoric, masteryLevel: 84, skillBase: {value: 13}}
+    - {shortcode: singing, type: skill, system: {masteryLevel: 43, skillBase: {value: 14}}}
+    - shortcode: language
+      type: skill
+      name: "Language: Ivinian"
+      system: {masteryLevel: 73, skillBase: {value: 13}}
+    - shortcode: language
+      type: skill
+      name: "Language: Jarinese"
+      system: {shortcode: languagejarinese, masteryLevel: 71, skillBase: {value: 13}}
+    - shortcode: language
+      type: skill
+      name: "Language: Harnic"
+      system: {shortcode: languageharnic, masteryLevel: 57, skillBase: {value: 13}}
+    - shortcode: sarajin
+      type: skill
+      system: {masteryLevel: 14, skillBase: {value: 14}, ritual: {piety: 14}}
+    - {shortcode: initiative, type: skill, system: {masteryLevel: 74, skillBase: {value: 12}}}
+    - {shortcode: unarmed, type: skill, system: {masteryLevel: 66, skillBase: {value: 15}}}
+    - {shortcode: dodge, type: skill, system: {masteryLevel: 57, skillBase: {value: 11}}}
+    - {shortcode: riding, type: skill, system: {masteryLevel: 27, skillBase: {value: 12}}}
+    - {shortcode: axe, type: skill, system: {masteryLevel: 65, skillBase: {value: 15}}}
+    - shortcode: axe
+      type: skill
+      name: Battleaxe (Axe)
+      system: {shortcode: battleaxeaxe, masteryLevel: 90, skillBase: {value: 15}}
+    - shortcode: axe
+      type: skill
+      name: Shorkana (Axe)
+      system: {shortcode: shorkanaaxe, masteryLevel: 90, skillBase: {value: 15}}
+    - {shortcode: dagger, type: skill, system: {masteryLevel: 54, skillBase: {value: 12}}}
+    - shortcode: dagger
+      type: skill
+      name: Dagger (Dagger)
+      system: {shortcode: daggerdagger, masteryLevel: 68, skillBase: {value: 12}}
+    - {shortcode: shield, type: skill, system: {masteryLevel: 61, skillBase: {value: 15}}}
+    - shortcode: shield
+      type: skill
+      name: Round (Shield)
+      system: {shortcode: roundshield, masteryLevel: 82, skillBase: {value: 15}}
+    - {shortcode: sword, type: skill, system: {masteryLevel: 59, skillBase: {value: 14}}}
+    - shortcode: sword
+      type: skill
+      name: Broadsword (Sword)
+      system: {shortcode: broadswordsword, masteryLevel: 78, skillBase: {value: 14}}
+    - {shortcode: fishing, type: skill, system: {masteryLevel: 55, skillBase: {value: 13}}}
+    - {shortcode: foraging, type: skill, system: {masteryLevel: 59, skillBase: {value: 14}}}
+    - {shortcode: heraldry, type: skill, system: {masteryLevel: 27, skillBase: {value: 11}}}
+    - {shortcode: physician, type: skill, system: {masteryLevel: 31, skillBase: {value: 14}}}
+    - {shortcode: piloting, type: skill, system: {masteryLevel: 33, skillBase: {value: 13}}}
+    - {shortcode: seamanship, type: skill, system: {masteryLevel: 80, skillBase: {value: 14}}}
+    - {shortcode: survival, type: skill, system: {masteryLevel: 60, skillBase: {value: 14}}}
+    - shortcode: physician
+      type: skill
+      name: Torture
+      system: {shortcode: torture, masteryLevel: 82, skillBase: {value: 14}}
+    - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 30, skillBase: {value: 14}}}
+    - {shortcode: weatherlore, type: skill, system: {masteryLevel: 45, skillBase: {value: 13}}}
+    - {shortcode: pursebuckram, type: containergear, name: "Coin purse, leather"}
+    - {shortcode: BrdSwd, type: weapongear}
+    - {shortcode: Dgr, type: weapongear}
+    - {shortcode: BAxe, type: weapongear}
+    - {shortcode: RndSh, type: weapongear}
+    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
+    - {shortcode: WClk, type: armorgear}
+    - {shortcode: LTunic, type: armorgear}
+    - {shortcode: LLeg, type: armorgear}
+    - {shortcode: LtCBoot, type: armorgear}
+    - {shortcode: MByr, type: armorgear}
+    - {shortcode: LtGntl, type: armorgear}
+    - {shortcode: PlHHelm, type: armorgear}
+    - {shortcode: Shrkna, type: weapongear, system: {quantity: 2}}
+    - {shortcode: pence, type: miscgear, system: {quantity: 223}}
+  system:
+    species: human
+    sunsign: masara
+    move: {base: 11}
+    abilities:
+      strength: {base: 15}
+      stamina: {base: 12}
+      dexterity: {base: 14}
+      agility: {base: 11}
+      intelligence: {base: 13}
+      aura: {base: 11}
+      will: {base: 12}
+      eyesight: {base: 8}
+      hearing: {base: 11}
+      smell: {base: 14}
+      voice: {base: 14}
+      comeliness: {base: 7}
+      morality: {base: 6}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 15}}
@@ -54,7 +185,7 @@ sohl:
     - {model: sohl-sohl-skill-shok, system: {initSkillMult: 3}}
     - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 87}}
     - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 51}}
-    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 74}}
+    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 72}}
     - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 57}}
     - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 31}}
     - {model: sohl-sohl-skill-ridg, system: {masteryLevelBase: 27}}
@@ -105,6 +236,14 @@ sohl:
     - {model: sohl-sohl-armorgear-plhhelm}
     - {model: sohl-sohl-weapongear-haxe, name: "Shorkana", system: {quantity: 2}}
     - {model: sohl-sohl-miscgear-pence, system: {quantity: 223}}
+    - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
+    - name: Sarajin
+      type: skill
+      system:
+        subType: mystical
+        shortcode: sarajin
+        skillBaseFormula: sb(attr.wil, attr.rea)
+        masteryLevelBase: 14
   system:
     body:
       structure:
@@ -535,9 +674,9 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   Intelligence, Scent from Smell); Perception is derived from Eyesight, Hearing
   and Smell, and Creativity, Empathy and Eloquence are solved from the HM3 skill
   bases of the skills SoHL shares.
-- Melee 74 is the mean of the HM3 weapon skills Axe 65, Battleaxe (Axe) 90,
-  Shorkana (Axe) 90, Dagger 68, Shield 61, Round (Shield) 82, Sword 59,
-  Broadsword (Sword) 78.
+- Melee 72 is the mean of the HM3 weapon skills Axe 65, Battleaxe (Axe) 90,
+  Shorkana (Axe) 90, Dagger 54, Dagger (Dagger) 68, Shield 61, Round (Shield)
+  82, Sword 59, Broadsword (Sword) 78.
 - HM3 skills carried under the SoHL skill nearest to them: Rhetoric 62 as
   Discourse; Intimidation (Rhetoric) 84 as Command.
 - HM3 skills with no SoHL counterpart, left off the sheet: Condition 68, Oratory
@@ -546,5 +685,7 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   leather as the catalogue's Belt pouch, leather, sm; Beltpouch, leather as the
   catalogue's Belt pouch, leather, sm; Leather Gauntlets as the catalogue's
   Leather Mantle; Shorkana as the catalogue's Handaxe.
+- Ritual Sarajin 14 as a mystical skill, beside the Sarajin affiliation. Piety
+  14 has no SoHL counterpart.
 - The body and movement are SoHL's Basic Folk; skills the HM3 actor does not
   state open at Basic Folk's initial mastery.

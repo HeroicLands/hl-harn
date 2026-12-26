@@ -16,8 +16,118 @@ data:
   height: '5'' 9"'
   weight: "282 lbs"
   frame: heavy
-  appearance: {eye_color: gray, hair_color: brown, complexion: [], extra_features: [Obese]}
+  appearance:
+    eye_color: gray
+    hair_color: brown
+    skin_color: medium
+    complexion: []
+    extra_features: [Obese]
   packFolder: standingbearinn
+hm3:
+  type: character
+  items:
+    - {shortcode: skull, type: armorlocation}
+    - {shortcode: face, type: armorlocation}
+    - {shortcode: neck, type: armorlocation}
+    - {shortcode: lshoulder, type: armorlocation}
+    - {shortcode: rshoulder, type: armorlocation}
+    - {shortcode: luparm, type: armorlocation}
+    - {shortcode: ruparm, type: armorlocation}
+    - {shortcode: lelb, type: armorlocation}
+    - {shortcode: relb, type: armorlocation}
+    - {shortcode: lhand, type: armorlocation}
+    - {shortcode: rhand, type: armorlocation}
+    - {shortcode: thorax, type: armorlocation}
+    - {shortcode: abdm, type: armorlocation}
+    - {shortcode: groin, type: armorlocation}
+    - {shortcode: lhip, type: armorlocation}
+    - {shortcode: rhip, type: armorlocation}
+    - {shortcode: lthigh, type: armorlocation}
+    - {shortcode: rthigh, type: armorlocation}
+    - {shortcode: lknee, type: armorlocation}
+    - {shortcode: rknee, type: armorlocation}
+    - {shortcode: lcalf, type: armorlocation}
+    - {shortcode: rcalf, type: armorlocation}
+    - {shortcode: lfoot, type: armorlocation}
+    - {shortcode: rfoot, type: armorlocation}
+    - {shortcode: climbing, type: skill, system: {masteryLevel: 32, skillBase: {value: 8}}}
+    - {shortcode: condition, type: skill, system: {masteryLevel: 45, skillBase: {value: 9}}}
+    - {shortcode: jumping, type: skill, system: {masteryLevel: 36, skillBase: {value: 9}}}
+    - {shortcode: stealth, type: skill, system: {masteryLevel: 29, skillBase: {value: 9}}}
+    - {shortcode: throwing, type: skill, system: {masteryLevel: 52, skillBase: {value: 12}}}
+    - {shortcode: awareness, type: skill, system: {masteryLevel: 65, skillBase: {value: 14}}}
+    - {shortcode: intrigue, type: skill, system: {masteryLevel: 68, skillBase: {value: 10}}}
+    - {shortcode: oratory, type: skill, system: {masteryLevel: 26, skillBase: {value: 12}}}
+    - {shortcode: rhetoric, type: skill, system: {masteryLevel: 67, skillBase: {value: 12}}}
+    - {shortcode: singing, type: skill, system: {masteryLevel: 92, skillBase: {value: 15}}}
+    - shortcode: language
+      type: skill
+      name: "Language: Harnic"
+      system: {masteryLevel: 62, skillBase: {value: 12}}
+    - shortcode: language
+      type: skill
+      name: "Language: Emela"
+      system: {shortcode: languageemela, masteryLevel: 62, skillBase: {value: 12}}
+    - shortcode: script
+      type: skill
+      name: "Script: Lakise"
+      system: {masteryLevel: 52, skillBase: {value: 12}}
+    - shortcode: peoni
+      type: skill
+      system: {masteryLevel: 24, skillBase: {value: 12}, ritual: {piety: 45}}
+    - {shortcode: initiative, type: skill, system: {masteryLevel: 32, skillBase: {value: 8}}}
+    - {shortcode: unarmed, type: skill, system: {masteryLevel: 32, skillBase: {value: 8}}}
+    - {shortcode: dodge, type: skill, system: {masteryLevel: 35, skillBase: {value: 7}}}
+    - {shortcode: dagger, type: skill, system: {masteryLevel: 52, skillBase: {value: 13}}}
+    - shortcode: dagger
+      type: skill
+      name: Cleaver (Dagger)
+      system: {shortcode: cleaverdagger, masteryLevel: 64, skillBase: {value: 13}}
+    - {shortcode: brewing, type: skill, system: {masteryLevel: 75, skillBase: {value: 14}}}
+    - {shortcode: cookery, type: skill, system: {masteryLevel: 92, skillBase: {value: 14}}}
+    - {shortcode: herblore, type: skill, system: {masteryLevel: 32, skillBase: {value: 14}}}
+    - {shortcode: textilecraft, type: skill, system: {masteryLevel: 64, skillBase: {value: 11}}}
+    - shortcode: textilecraft
+      type: skill
+      name: Tailoring (Textilecraft)
+      system: {shortcode: tailoringtextilecraft, masteryLevel: 88, skillBase: {value: 11}}
+    - name: Cleaver
+      type: weapongear
+      system:
+        notes: Meat Cleaver
+        value: 72
+        weight: 2
+        assocSkill: Cleaver (Dagger)
+        weaponQuality: 9
+        blunt: 2
+        edged: 3
+        piercing: -1
+    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
+    - {shortcode: WDress, type: armorgear}
+    - {shortcode: LTunic, type: armorgear}
+    - {shortcode: LtApn, type: armorgear}
+    - {shortcode: beltwaist, type: miscgear, name: "Belt, leather"}
+    - {shortcode: LtShoe, type: armorgear}
+    - {shortcode: pursebuckram, type: containergear}
+    - {shortcode: pence, type: miscgear, system: {quantity: 46}}
+  system:
+    species: human
+    sunsign: nadai
+    move: {base: 7}
+    abilities:
+      strength: {base: 8}
+      stamina: {base: 11}
+      dexterity: {base: 10}
+      agility: {base: 7}
+      intelligence: {base: 11}
+      aura: {base: 10}
+      will: {base: 9}
+      eyesight: {base: 14}
+      hearing: {base: 12}
+      smell: {base: 16}
+      voice: {base: 16}
+      comeliness: {base: 8}
+      morality: {base: 16}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 8}}
@@ -92,7 +202,16 @@ sohl:
     - {model: sohl-sohl-armorgear-ltapn}
     - {model: sohl-sohl-miscgear-beltwaist, name: "Belt, leather"}
     - {model: sohl-sohl-armorgear-ltshoe}
+    - {model: sohl-sohl-containergear-pouchbuckram}
     - {model: sohl-sohl-miscgear-pence, system: {quantity: 46}}
+    - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
+    - name: Peoni
+      type: skill
+      system:
+        subType: mystical
+        shortcode: peoni
+        skillBaseFormula: sb(attr.wil, attr.rea)
+        masteryLevelBase: 24
   system:
     body:
       structure:
@@ -498,7 +617,7 @@ front door with a cleaver!
 Children Underfoot. The PCs are visiting the inn. There are numerous children
 coming in and out of the kitchen. One of the young boys, Rohn, comes up to them
 and says, "My mom says you are here to [insert secret mission]." It appears
-their mission is not so secret after a
+their mission is not so secret after all.
 
 Wine And Dine. The PCs want to impress a potential contact. They arrange for an
 extravagant meal in one of the Standing Bear Inn's private dining rooms. Esyra
@@ -522,7 +641,7 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   Intelligence, Scent from Smell); Perception is derived from Eyesight, Hearing
   and Smell, and Creativity, Empathy and Eloquence are solved from the HM3 skill
   bases of the skills SoHL shares.
-- Melee 58 is the mean of the HM3 weapon skills Dagger 52, Cleaver (Axe) 64.
+- Melee 58 is the mean of the HM3 weapon skills Dagger 52, Cleaver (Dagger) 64.
 - HM3 skills carried under the SoHL skill nearest to them: Rhetoric 67 as
   Discourse.
 - HM3 skills with no SoHL counterpart, left off the sheet: Condition 45, Oratory
@@ -530,5 +649,7 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
 - Gear carried under its HM3 name on the nearest catalogue item: Cleaver as the
   catalogue's Handaxe; Beltpouch, leather as the catalogue's Belt pouch,
   leather, sm; Belt, leather as the catalogue's Belt, Waist.
+- Ritual Peoni 24 as a mystical skill, beside the Peoni affiliation. Piety 45
+  has no SoHL counterpart.
 - The body and movement are SoHL's Basic Folk; skills the HM3 actor does not
   state open at Basic Folk's initial mastery.

@@ -18,10 +18,137 @@ data:
   frame: heavy
   appearance:
     eye_color: green
-    hair_style: bald
+    hair_color: greying_brown
+    skin_color: medium
     complexion: []
     extra_features: [Obese, a bad right knee]
   packFolder: standingbearinn
+hm3:
+  type: character
+  items:
+    - {shortcode: skull, type: armorlocation}
+    - {shortcode: face, type: armorlocation}
+    - {shortcode: neck, type: armorlocation}
+    - {shortcode: lshoulder, type: armorlocation}
+    - {shortcode: rshoulder, type: armorlocation}
+    - {shortcode: luparm, type: armorlocation}
+    - {shortcode: ruparm, type: armorlocation}
+    - {shortcode: lelb, type: armorlocation}
+    - {shortcode: relb, type: armorlocation}
+    - {shortcode: lhand, type: armorlocation}
+    - {shortcode: rhand, type: armorlocation}
+    - {shortcode: thorax, type: armorlocation}
+    - {shortcode: abdm, type: armorlocation}
+    - {shortcode: groin, type: armorlocation}
+    - {shortcode: lhip, type: armorlocation}
+    - {shortcode: rhip, type: armorlocation}
+    - {shortcode: lthigh, type: armorlocation}
+    - {shortcode: rthigh, type: armorlocation}
+    - {shortcode: lknee, type: armorlocation}
+    - {shortcode: rknee, type: armorlocation}
+    - {shortcode: lcalf, type: armorlocation}
+    - {shortcode: rcalf, type: armorlocation}
+    - {shortcode: lfoot, type: armorlocation}
+    - {shortcode: rfoot, type: armorlocation}
+    - {shortcode: climbing, type: skill, system: {masteryLevel: 51, skillBase: {value: 11}}}
+    - {shortcode: condition, type: skill, system: {masteryLevel: 78, skillBase: {value: 14}}}
+    - {shortcode: jumping, type: skill, system: {masteryLevel: 56, skillBase: {value: 13}}}
+    - {shortcode: stealth, type: skill, system: {masteryLevel: 41, skillBase: {value: 11}}}
+    - {shortcode: throwing, type: skill, system: {masteryLevel: 60, skillBase: {value: 13}}}
+    - {shortcode: awareness, type: skill, system: {masteryLevel: 56, skillBase: {value: 12}}}
+    - {shortcode: intrigue, type: skill, system: {masteryLevel: 83, skillBase: {value: 15}}}
+    - {shortcode: oratory, type: skill, system: {masteryLevel: 29, skillBase: {value: 11}}}
+    - {shortcode: rhetoric, type: skill, system: {masteryLevel: 74, skillBase: {value: 14}}}
+    - {shortcode: singing, type: skill, system: {masteryLevel: 46, skillBase: {value: 12}}}
+    - shortcode: language
+      type: skill
+      name: "Language: Harnic"
+      system: {masteryLevel: 74, skillBase: {value: 14}}
+    - shortcode: language
+      type: skill
+      name: "Language: Shorka"
+      system: {shortcode: languageshorka, masteryLevel: 74, skillBase: {value: 14}}
+    - shortcode: language
+      type: skill
+      name: "Language: Trierzi"
+      system: {shortcode: languagetrierzi, masteryLevel: 74, skillBase: {value: 14}}
+    - shortcode: language
+      type: skill
+      name: "Language: Palithanian"
+      system: {shortcode: languagepalithanian, masteryLevel: 74, skillBase: {value: 14}}
+    - shortcode: language
+      type: skill
+      name: "Language: Orbaalese"
+      system: {shortcode: languageorbaalese, masteryLevel: 64, skillBase: {value: 14}}
+    - shortcode: language
+      type: skill
+      name: "Language: Jarinese"
+      system: {shortcode: languagejarinese, masteryLevel: 54, skillBase: {value: 14}}
+    - shortcode: script
+      type: skill
+      name: "Script: Lakise"
+      system: {masteryLevel: 82, skillBase: {value: 12}}
+    - shortcode: halea
+      type: skill
+      system: {masteryLevel: 12, skillBase: {value: 12}, ritual: {piety: 24}}
+    - {shortcode: initiative, type: skill, system: {masteryLevel: 62, skillBase: {value: 14}}}
+    - {shortcode: unarmed, type: skill, system: {masteryLevel: 54, skillBase: {value: 13}}}
+    - {shortcode: dodge, type: skill, system: {masteryLevel: 35, skillBase: {value: 6}}}
+    - {shortcode: club, type: skill, system: {masteryLevel: 58, skillBase: {value: 14}}}
+    - shortcode: club
+      type: skill
+      name: Stick (Club)
+      system: {shortcode: stickclub, masteryLevel: 76, skillBase: {value: 14}}
+    - {shortcode: dagger, type: skill, system: {masteryLevel: 33, skillBase: {value: 11}}}
+    - {shortcode: brewing, type: skill, system: {masteryLevel: 98, skillBase: {value: 15}}}
+    - {shortcode: cookery, type: skill, system: {masteryLevel: 73, skillBase: {value: 13}}}
+    - shortcode: animalcraft
+      type: skill
+      name: Dogcraft (Animalcraft)
+      system: {masteryLevel: 37, skillBase: {value: 12}}
+    - {shortcode: herblore, type: skill, system: {masteryLevel: 53, skillBase: {value: 13}}}
+    - {shortcode: woodcraft, type: skill, system: {masteryLevel: 57, skillBase: {value: 13}}}
+    - shortcode: woodcraft
+      type: skill
+      name: Cooper (Woodcraft)
+      system: {shortcode: cooperwoodcraft, masteryLevel: 74, skillBase: {value: 13}}
+    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
+    - {shortcode: WTunic, type: armorgear}
+    - {shortcode: WLeg, type: armorgear}
+    - {shortcode: LtApn, type: armorgear}
+    - {shortcode: beltwaist, type: miscgear, name: "Belt, leather"}
+    - {shortcode: LtShoe, type: armorgear}
+    - {shortcode: Kni, type: weapongear}
+    - name: Heavy stick
+      type: weapongear
+      system:
+        notes: Heavy walking stick
+        weight: 2.5
+        assocSkill: Stick (Club)
+        weaponQuality: 9
+        blunt: 6
+        edged: -1
+        piercing: -1
+    - {shortcode: pursebuckram, type: containergear}
+    - {shortcode: pence, type: miscgear, system: {quantity: 160}}
+  system:
+    species: human
+    sunsign: skorus
+    move: {base: 6}
+    abilities:
+      strength: {base: 16}
+      stamina: {base: 9}
+      dexterity: {base: 10}
+      agility: {base: 6}
+      intelligence: {base: 12}
+      aura: {base: 12}
+      will: {base: 18}
+      eyesight: {base: 14}
+      hearing: {base: 9}
+      smell: {base: 13}
+      voice: {base: 11}
+      comeliness: {base: 11}
+      morality: {base: 14}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}
@@ -111,8 +238,17 @@ sohl:
     - {model: sohl-sohl-miscgear-beltwaist, name: "Belt, leather"}
     - {model: sohl-sohl-armorgear-ltshoe}
     - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-weapongear-stk, name: "Stick (2ft)"}
+    - {model: sohl-sohl-weapongear-stk, name: "Heavy stick"}
+    - {model: sohl-sohl-containergear-pouchbuckram}
     - {model: sohl-sohl-miscgear-pence, system: {quantity: 160}}
+    - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
+    - name: Halea
+      type: skill
+      system:
+        subType: mystical
+        shortcode: halea
+        skillBaseFormula: sb(attr.wil, attr.rea)
+        masteryLevelBase: 12
   system:
     body:
       structure:
@@ -458,7 +594,7 @@ sohl:
 **Frame**: Heavy
 **Weight**: 260 lb
 **Appearance**: Average
-**Hair**: Bald
+**Hair Colour**: Brown / grey
 **Eye Colour**: Green
 **Voice**: Average
 **Obvious Medical Traits**: Obese
@@ -482,7 +618,7 @@ sohl:
 
 Hugo the brewmaster is originally from Aleath in Kanday and is the uncle of Urso
 of Bardenas [Aleath B15]. A master innkeeper himself, Hugo's true passion is
-brewing ale. It is a skill he learned from his father, who travelled extensively
+brewing ale. It is a skill he learned from his father, who traveled extensively
 and brought back several new techniques.
 
 Inheriting his wanderlust from his father, Hugo travelled extensively in his
@@ -506,7 +642,7 @@ technically bonded to Haselun's [FFF 312-2] franchise, Hugo runs the brewery
 almost as a separate establishment. He knows exactly what is needed to prepare
 for the tournament. He orders his own materials and starts brewing when he is
 ready to and not a moment before. The brewery is known far and wide for "Hugo's
-Special Ale." It has a mighty kick, distinctive and effervescence. Only Hugo and
+Special Ale." It has a mighty kick, distinctive taste and effervescence. Only Hugo and
 Jonil know the secret: double fermenting with honey and sweet herbs.
 
 Hugo is well liked in the community. His pleasant demeanor, quiet and polite
@@ -551,6 +687,8 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   29, Unarmed 54.
 - Gear carried under its HM3 name on the nearest catalogue item: Beltpouch,
   leather as the catalogue's Belt pouch, leather, sm; Belt, leather as the
-  catalogue's Belt, Waist; Stick (2ft) as the catalogue's Stick.
+  catalogue's Belt, Waist; Heavy stick as the catalogue's Stick.
+- Ritual Halea 12 as a mystical skill, beside the Halea affiliation. Piety 24
+  has no SoHL counterpart.
 - The body and movement are SoHL's Basic Folk; skills the HM3 actor does not
   state open at Basic Folk's initial mastery.

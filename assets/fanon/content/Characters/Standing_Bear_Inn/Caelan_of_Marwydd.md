@@ -16,8 +16,127 @@ data:
   height: '5'' 5"'
   weight: "141 lbs"
   frame: medium
-  appearance: {eye_color: hazel, hair_color: black, complexion: [], extra_features: []}
+  appearance:
+    eye_color: hazel
+    hair_color: black
+    skin_color: dark
+    complexion: []
+    extra_features: []
   packFolder: standingbearinn
+hm3:
+  type: character
+  items:
+    - {shortcode: skull, type: armorlocation}
+    - {shortcode: face, type: armorlocation}
+    - {shortcode: neck, type: armorlocation}
+    - {shortcode: lshoulder, type: armorlocation}
+    - {shortcode: rshoulder, type: armorlocation}
+    - {shortcode: luparm, type: armorlocation}
+    - {shortcode: ruparm, type: armorlocation}
+    - {shortcode: lelb, type: armorlocation}
+    - {shortcode: relb, type: armorlocation}
+    - {shortcode: lhand, type: armorlocation}
+    - {shortcode: rhand, type: armorlocation}
+    - {shortcode: thorax, type: armorlocation}
+    - {shortcode: abdm, type: armorlocation}
+    - {shortcode: groin, type: armorlocation}
+    - {shortcode: lhip, type: armorlocation}
+    - {shortcode: rhip, type: armorlocation}
+    - {shortcode: lthigh, type: armorlocation}
+    - {shortcode: rthigh, type: armorlocation}
+    - {shortcode: lknee, type: armorlocation}
+    - {shortcode: rknee, type: armorlocation}
+    - {shortcode: lcalf, type: armorlocation}
+    - {shortcode: rcalf, type: armorlocation}
+    - {shortcode: lfoot, type: armorlocation}
+    - {shortcode: rfoot, type: armorlocation}
+    - {shortcode: acrobatics, type: skill, system: {masteryLevel: 56, skillBase: {value: 12}}}
+    - {shortcode: climbing, type: skill, system: {masteryLevel: 70, skillBase: {value: 15}}}
+    - {shortcode: condition, type: skill, system: {masteryLevel: 60, skillBase: {value: 10}}}
+    - {shortcode: jumping, type: skill, system: {masteryLevel: 57, skillBase: {value: 12}}}
+    - {shortcode: stealth, type: skill, system: {masteryLevel: 36, skillBase: {value: 11}}}
+    - {shortcode: throwing, type: skill, system: {masteryLevel: 41, skillBase: {value: 10}}}
+    - {shortcode: acting, type: skill, system: {masteryLevel: 77, skillBase: {value: 14}}}
+    - {shortcode: awareness, type: skill, system: {masteryLevel: 47, skillBase: {value: 10}}}
+    - {shortcode: intrigue, type: skill, system: {masteryLevel: 70, skillBase: {value: 12}}}
+    - {shortcode: oratory, type: skill, system: {masteryLevel: 29, skillBase: {value: 13}}}
+    - {shortcode: rhetoric, type: skill, system: {masteryLevel: 57, skillBase: {value: 13}}}
+    - {shortcode: singing, type: skill, system: {masteryLevel: 38, skillBase: {value: 12}}}
+    - shortcode: language
+      type: skill
+      name: "Language: Jarinese"
+      system: {masteryLevel: 73, skillBase: {value: 13}}
+    - shortcode: language
+      type: skill
+      name: "Language: Orbaalese"
+      system: {shortcode: languageorbaalese, masteryLevel: 73, skillBase: {value: 13}}
+    - shortcode: language
+      type: skill
+      name: "Language: Harnic"
+      system: {shortcode: languageharnic, masteryLevel: 73, skillBase: {value: 13}}
+    - shortcode: script
+      type: skill
+      name: "Script: Khruni"
+      system: {masteryLevel: 81, skillBase: {value: 11}}
+    - shortcode: ilvir
+      type: skill
+      system: {masteryLevel: 13, skillBase: {value: 13}, ritual: {piety: 13}}
+    - {shortcode: initiative, type: skill, system: {masteryLevel: 52, skillBase: {value: 11}}}
+    - {shortcode: unarmed, type: skill, system: {masteryLevel: 52, skillBase: {value: 11}}}
+    - {shortcode: dodge, type: skill, system: {masteryLevel: 66, skillBase: {value: 13}}}
+    - {shortcode: club, type: skill, system: {masteryLevel: 57, skillBase: {value: 12}}}
+    - shortcode: club
+      type: skill
+      name: Club (Club)
+      system: {shortcode: clubclub, masteryLevel: 74, skillBase: {value: 12}}
+    - {shortcode: dagger, type: skill, system: {masteryLevel: 48, skillBase: {value: 10}}}
+    - shortcode: dagger
+      type: skill
+      name: Knife (Dagger)
+      system: {shortcode: knifedagger, masteryLevel: 56, skillBase: {value: 10}}
+    - {shortcode: brewing, type: skill, system: {masteryLevel: 29, skillBase: {value: 11}}}
+    - {shortcode: cookery, type: skill, system: {masteryLevel: 48, skillBase: {value: 11}}}
+    - {shortcode: fishing, type: skill, system: {masteryLevel: 44, skillBase: {value: 10}}}
+    - {shortcode: foraging, type: skill, system: {masteryLevel: 43, skillBase: {value: 14}}}
+    - {shortcode: herblore, type: skill, system: {masteryLevel: 16, skillBase: {value: 14}}}
+    - {shortcode: mining, type: skill, system: {masteryLevel: 51, skillBase: {value: 14}}}
+    - {shortcode: survival, type: skill, system: {masteryLevel: 56, skillBase: {value: 13}}}
+    - {shortcode: pursebuckram, type: containergear, name: "Coin purse, leather"}
+    - {shortcode: Kni, type: weapongear}
+    - name: Frying Pan (Club)
+      type: weapongear
+      system:
+        value: 10
+        weight: 2
+        weaponQuality: 8
+        assocSkill: Club
+        blunt: 2
+        edged: -1
+        piercing: -1
+    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
+    - {shortcode: WTunic, type: armorgear}
+    - {shortcode: WLeg, type: armorgear}
+    - {shortcode: LtShoe, type: armorgear}
+    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 12}}
+    - {shortcode: pence, type: miscgear, system: {quantity: 59}}
+  system:
+    species: human
+    sunsign: aralius
+    move: {base: 13}
+    abilities:
+      strength: {base: 11}
+      stamina: {base: 9}
+      dexterity: {base: 10}
+      agility: {base: 13}
+      intelligence: {base: 15}
+      aura: {base: 10}
+      will: {base: 10}
+      eyesight: {base: 9}
+      hearing: {base: 10}
+      smell: {base: 11}
+      voice: {base: 13}
+      comeliness: {base: 10}
+      morality: {base: 9}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}
@@ -95,7 +214,16 @@ sohl:
     - {model: sohl-sohl-armorgear-wtunic}
     - {model: sohl-sohl-armorgear-wleg}
     - {model: sohl-sohl-armorgear-ltshoe}
+    - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 12}}
     - {model: sohl-sohl-miscgear-pence, system: {quantity: 59}}
+    - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
+    - name: Ilvir
+      type: skill
+      system:
+        subType: mystical
+        shortcode: ilvir
+        skillBaseFormula: sb(attr.wil, attr.rea)
+        masteryLevelBase: 13
   system:
     body:
       structure:
@@ -458,7 +586,7 @@ sohl:
 **Armor**: Average quality wool tunic and leggings, leather shoes, knife.
 **Other Equipment**: Belt pouch
 **Valuables**: 59d in silver in a money pouch; concealed in his quarters is a belt with twelve gold Khuzan Crowns (2880d) sewn inside it. This is to buy weapons for Aenghysa.
-**Notes**: Never reveals he speaks Orbaalese; pretends he speaks Hârnic poorly. While Caelan often appears clumsy, he never seems to be hurt by the falls; this is because of his acting and acrobatic skills. To excuse Caelan's comic ineptitude, Haselun will often say, "He's from Lorkin," as if that explains everything.
+**Notes**: Never reveals he speaks Orbaalese; pretends to speak Hârnic at only about 33. While Caelan often appears clumsy, he never seems to be hurt by the falls; this is because of his acting and acrobatic skills. To excuse Caelan's comic ineptitude, Haselun will often say, "He's from Lorkin," as if that explains everything.
 
 ## Biography
 
@@ -525,8 +653,8 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   Intelligence, Scent from Smell); Perception is derived from Eyesight, Hearing
   and Smell, and Creativity, Empathy and Eloquence are solved from the HM3 skill
   bases of the skills SoHL shares.
-- Melee 59 is the mean of the HM3 weapon skills Club 74, Dagger 48, Knife
-  (Dagger) 56.
+- Melee 59 is the mean of the HM3 weapon skills Club 57, Club (Club) 74, Dagger
+  48, Knife (Dagger) 56.
 - HM3 skills carried under the SoHL skill nearest to them: Acting 77 as
   Theatrics; Rhetoric 57 as Discourse.
 - HM3 skills with no SoHL counterpart, left off the sheet: Condition 60, Oratory
@@ -535,5 +663,7 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   leather as the catalogue's Belt pouch, leather, sm; Frying Pan (Club) as the
   catalogue's Club; Beltpouch, leather as the catalogue's Belt pouch, leather,
   sm.
+- Ritual Ilvir 13 as a mystical skill, beside the Ilvir affiliation. Piety 13
+  has no SoHL counterpart.
 - The body and movement are SoHL's Basic Folk; skills the HM3 actor does not
   state open at Basic Folk's initial mastery.

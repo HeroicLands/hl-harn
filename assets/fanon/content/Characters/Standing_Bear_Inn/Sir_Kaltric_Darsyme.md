@@ -12,11 +12,142 @@ data:
   archetypes: [warrior]
   gender: male
   occupation: "Knight Bachelor (MH)"
+  born: "697.138"
   height: '6'' 3"'
   weight: "167 lbs"
   frame: light
-  appearance: {eye_color: green, hair_color: black, complexion: [], extra_features: [Scar on face]}
+  appearance:
+    eye_color: green
+    hair_color: black
+    skin_color: medium
+    complexion: []
+    extra_features: [Scar on face]
   packFolder: standingbearinn
+hm3:
+  type: character
+  items:
+    - {shortcode: skull, type: armorlocation}
+    - {shortcode: face, type: armorlocation}
+    - {shortcode: neck, type: armorlocation}
+    - {shortcode: lshoulder, type: armorlocation}
+    - {shortcode: rshoulder, type: armorlocation}
+    - {shortcode: luparm, type: armorlocation}
+    - {shortcode: ruparm, type: armorlocation}
+    - {shortcode: lelb, type: armorlocation}
+    - {shortcode: relb, type: armorlocation}
+    - {shortcode: lhand, type: armorlocation}
+    - {shortcode: rhand, type: armorlocation}
+    - {shortcode: thorax, type: armorlocation}
+    - {shortcode: abdm, type: armorlocation}
+    - {shortcode: groin, type: armorlocation}
+    - {shortcode: lhip, type: armorlocation}
+    - {shortcode: rhip, type: armorlocation}
+    - {shortcode: lthigh, type: armorlocation}
+    - {shortcode: rthigh, type: armorlocation}
+    - {shortcode: lknee, type: armorlocation}
+    - {shortcode: rknee, type: armorlocation}
+    - {shortcode: lcalf, type: armorlocation}
+    - {shortcode: rcalf, type: armorlocation}
+    - {shortcode: lfoot, type: armorlocation}
+    - {shortcode: rfoot, type: armorlocation}
+    - {shortcode: climbing, type: skill, system: {masteryLevel: 53, skillBase: {value: 12}}}
+    - {shortcode: condition, type: skill, system: {masteryLevel: 66, skillBase: {value: 13}}}
+    - {shortcode: dancing, type: skill, system: {masteryLevel: 40, skillBase: {value: 12}}}
+    - {shortcode: jumping, type: skill, system: {masteryLevel: 49, skillBase: {value: 12}}}
+    - {shortcode: stealth, type: skill, system: {masteryLevel: 51, skillBase: {value: 15}}}
+    - {shortcode: throwing, type: skill, system: {masteryLevel: 53, skillBase: {value: 12}}}
+    - {shortcode: awareness, type: skill, system: {masteryLevel: 58, skillBase: {value: 13}}}
+    - {shortcode: intrigue, type: skill, system: {masteryLevel: 47, skillBase: {value: 14}}}
+    - {shortcode: oratory, type: skill, system: {masteryLevel: 30, skillBase: {value: 14}}}
+    - {shortcode: rhetoric, type: skill, system: {masteryLevel: 48, skillBase: {value: 15}}}
+    - {shortcode: singing, type: skill, system: {masteryLevel: 43, skillBase: {value: 13}}}
+    - shortcode: language
+      type: skill
+      name: "Language: Harnic"
+      system: {masteryLevel: 85, skillBase: {value: 15}}
+    - shortcode: script
+      type: skill
+      name: "Script: Lakise"
+      system: {masteryLevel: 83, skillBase: {value: 13}}
+    - shortcode: larani
+      type: skill
+      system: {masteryLevel: 17, skillBase: {value: 17}, ritual: {piety: 29}}
+    - {shortcode: initiative, type: skill, system: {masteryLevel: 96, skillBase: {value: 16}}}
+    - {shortcode: unarmed, type: skill, system: {masteryLevel: 50, skillBase: {value: 12}}}
+    - {shortcode: dodge, type: skill, system: {masteryLevel: 63, skillBase: {value: 12}}}
+    - {shortcode: riding, type: skill, system: {masteryLevel: 86, skillBase: {value: 14}}}
+    - {shortcode: axe, type: skill, system: {masteryLevel: 56, skillBase: {value: 13}}}
+    - shortcode: axe
+      type: skill
+      name: Handaxe (Axe)
+      system: {shortcode: handaxeaxe, masteryLevel: 72, skillBase: {value: 13}}
+    - {shortcode: dagger, type: skill, system: {masteryLevel: 57, skillBase: {value: 14}}}
+    - shortcode: dagger
+      type: skill
+      name: Dagger (Dagger)
+      system: {shortcode: daggerdagger, masteryLevel: 74, skillBase: {value: 14}}
+    - {shortcode: polearm, type: skill, system: {masteryLevel: 64, skillBase: {value: 13}}}
+    - shortcode: polearm
+      type: skill
+      name: Lance (Polearm)
+      system: {shortcode: lancepolearm, masteryLevel: 88, skillBase: {value: 13}}
+    - {shortcode: shield, type: skill, system: {masteryLevel: 64, skillBase: {value: 13}}}
+    - shortcode: shield
+      type: skill
+      name: Knight (Shield)
+      system: {shortcode: knightshield, masteryLevel: 88, skillBase: {value: 13}}
+    - {shortcode: sword, type: skill, system: {masteryLevel: 62, skillBase: {value: 16}}}
+    - shortcode: sword
+      type: skill
+      name: Broadsword (Sword)
+      system: {shortcode: broadswordsword, masteryLevel: 84, skillBase: {value: 16}}
+    - shortcode: animalcraft
+      type: skill
+      name: Dogcraft (Animalcraft)
+      system: {masteryLevel: 36, skillBase: {value: 14}}
+    - {shortcode: foraging, type: skill, system: {masteryLevel: 58, skillBase: {value: 14}}}
+    - {shortcode: heraldry, type: skill, system: {masteryLevel: 33, skillBase: {value: 14}}}
+    - shortcode: animalcraft
+      type: skill
+      name: Horsecraft (Animalcraft)
+      system: {shortcode: horsecraftanimalcraft, masteryLevel: 43, skillBase: {value: 14}}
+    - {shortcode: physician, type: skill, system: {masteryLevel: 28, skillBase: {value: 13}}}
+    - {shortcode: survival, type: skill, system: {masteryLevel: 56, skillBase: {value: 13}}}
+    - {shortcode: tracking, type: skill, system: {masteryLevel: 47, skillBase: {value: 14}}}
+    - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 32, skillBase: {value: 15}}}
+    - {shortcode: BrdSwd, type: weapongear}
+    - {shortcode: Dgr, type: weapongear}
+    - {shortcode: HAxe, type: weapongear}
+    - {shortcode: Lnc, type: weapongear}
+    - {shortcode: KnSh, type: weapongear}
+    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
+    - {shortcode: LTunic, type: armorgear}
+    - {shortcode: CScoat, type: armorgear}
+    - {shortcode: MHbk, type: armorgear, name: Long Mail Hauberk}
+    - {shortcode: QTnc, type: armorgear}
+    - {shortcode: LtLeg, type: armorgear}
+    - {shortcode: LtGntl, type: armorgear}
+    - {shortcode: PlGtHlm, type: armorgear}
+    - {shortcode: QCwl, type: armorgear}
+    - {shortcode: pence, type: miscgear, system: {quantity: 182}}
+  system:
+    species: human
+    sunsign: angberelius
+    move: {base: 12}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 10}
+      dexterity: {base: 13}
+      agility: {base: 12}
+      intelligence: {base: 14}
+      aura: {base: 11}
+      will: {base: 18}
+      eyesight: {base: 11}
+      hearing: {base: 14}
+      smell: {base: 14}
+      voice: {base: 13}
+      comeliness: {base: 14}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 12}}
@@ -49,7 +180,7 @@ sohl:
     - {model: sohl-sohl-skill-shok, system: {initSkillMult: 3}}
     - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 47}}
     - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 49}}
-    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 72}}
+    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 71}}
     - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 63}}
     - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-ridg, system: {masteryLevelBase: 86}}
@@ -99,6 +230,14 @@ sohl:
     - {model: sohl-sohl-armorgear-plgthlm}
     - {model: sohl-sohl-armorgear-qcwl, name: "Quilt Cowl"}
     - {model: sohl-sohl-miscgear-pence, system: {quantity: 182}}
+    - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
+    - name: Larani
+      type: skill
+      system:
+        subType: mystical
+        shortcode: larani
+        skillBaseFormula: sb(attr.wil, attr.rea)
+        masteryLevelBase: 17
   system:
     body:
       structure:
@@ -457,6 +596,7 @@ sohl:
 # Dossier {#dossier}
 
 **Title**: FFF 506-5 Feudal Knight MH
+**Birthday**: 18 Larane 697
 **Appearance**: Age 22, height 6' 3", light frame, weight 167 lb, attractive appearance, medium complexion, black hair, green eyes
 **Size**: 7
 **Armor**: Long sleeve cloth tunic and surcoat, mail hauberk, quilt tunic, leather leggings and gauntlets; broadsword and dagger. When Jousting: Add plate great helm, quilt cowl, knight shield, lance and handaxe
@@ -527,9 +667,9 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   Intelligence, Scent from Smell); Perception is derived from Eyesight, Hearing
   and Smell, and Creativity, Empathy and Eloquence are solved from the HM3 skill
   bases of the skills SoHL shares.
-- Melee 72 is the mean of the HM3 weapon skills Axe 56, Handaxe (Axe) 72, Dagger
-  74, Polearm 64, Lance (Polearm) 88, Shield 64, Knight (Shield) 88, Sword 62,
-  Broadsword (Sword) 84.
+- Melee 71 is the mean of the HM3 weapon skills Axe 56, Handaxe (Axe) 72, Dagger
+  57, Dagger (Dagger) 74, Polearm 64, Lance (Polearm) 88, Shield 64, Knight
+  (Shield) 88, Sword 62, Broadsword (Sword) 84.
 - HM3 skills carried under the SoHL skill nearest to them: Rhetoric 48 as
   Discourse.
 - HM3 skills with no SoHL counterpart, left off the sheet: Condition 66, Oratory
@@ -540,5 +680,7 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   Quilt Tunic as the catalogue's Quilted Tunic; Leather Leggings as the
   catalogue's Leather Trousers; Leather Gauntlets as the catalogue's Leather
   Mantle; Quilt Cowl as the catalogue's Quilted Cowl.
+- Ritual Larani 17 as a mystical skill, beside the Larani affiliation. Piety 29
+  has no SoHL counterpart.
 - The body and movement are SoHL's Basic Folk; skills the HM3 actor does not
   state open at Basic Folk's initial mastery.

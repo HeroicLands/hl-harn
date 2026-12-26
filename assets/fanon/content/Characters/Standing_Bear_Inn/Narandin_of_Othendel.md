@@ -16,8 +16,110 @@ data:
   height: '6'' 1"'
   weight: "149 lbs"
   frame: light
-  appearance: {eye_color: green, hair_color: gray, complexion: [], extra_features: []}
+  appearance:
+    eye_color: green
+    hair_color: gray
+    skin_color: medium
+    complexion: []
+    extra_features: []
   packFolder: standingbearinn
+hm3:
+  type: character
+  items:
+    - {shortcode: skull, type: armorlocation}
+    - {shortcode: face, type: armorlocation}
+    - {shortcode: neck, type: armorlocation}
+    - {shortcode: lshoulder, type: armorlocation}
+    - {shortcode: rshoulder, type: armorlocation}
+    - {shortcode: luparm, type: armorlocation}
+    - {shortcode: ruparm, type: armorlocation}
+    - {shortcode: lelb, type: armorlocation}
+    - {shortcode: relb, type: armorlocation}
+    - {shortcode: lhand, type: armorlocation}
+    - {shortcode: rhand, type: armorlocation}
+    - {shortcode: thorax, type: armorlocation}
+    - {shortcode: abdm, type: armorlocation}
+    - {shortcode: groin, type: armorlocation}
+    - {shortcode: lhip, type: armorlocation}
+    - {shortcode: rhip, type: armorlocation}
+    - {shortcode: lthigh, type: armorlocation}
+    - {shortcode: rthigh, type: armorlocation}
+    - {shortcode: lknee, type: armorlocation}
+    - {shortcode: rknee, type: armorlocation}
+    - {shortcode: lcalf, type: armorlocation}
+    - {shortcode: rcalf, type: armorlocation}
+    - {shortcode: lfoot, type: armorlocation}
+    - {shortcode: rfoot, type: armorlocation}
+    - {shortcode: climbing, type: skill, system: {masteryLevel: 70, skillBase: {value: 16}}}
+    - {shortcode: condition, type: skill, system: {masteryLevel: 72, skillBase: {value: 13}}}
+    - {shortcode: jumping, type: skill, system: {masteryLevel: 60, skillBase: {value: 14}}}
+    - {shortcode: stealth, type: skill, system: {masteryLevel: 61, skillBase: {value: 14}}}
+    - {shortcode: throwing, type: skill, system: {masteryLevel: 58, skillBase: {value: 13}}}
+    - {shortcode: awareness, type: skill, system: {masteryLevel: 47, skillBase: {value: 11}}}
+    - {shortcode: intrigue, type: skill, system: {masteryLevel: 43, skillBase: {value: 13}}}
+    - {shortcode: oratory, type: skill, system: {masteryLevel: 31, skillBase: {value: 13}}}
+    - {shortcode: rhetoric, type: skill, system: {masteryLevel: 51, skillBase: {value: 15}}}
+    - {shortcode: singing, type: skill, system: {masteryLevel: 47, skillBase: {value: 14}}}
+    - shortcode: language
+      type: skill
+      name: "Language: Harnic"
+      system: {masteryLevel: 75, skillBase: {value: 15}}
+    - shortcode: peoni
+      type: skill
+      system: {masteryLevel: 14, skillBase: {value: 14}, ritual: {piety: 15}}
+    - {shortcode: initiative, type: skill, system: {masteryLevel: 72, skillBase: {value: 16}}}
+    - {shortcode: unarmed, type: skill, system: {masteryLevel: 68, skillBase: {value: 16}}}
+    - {shortcode: dodge, type: skill, system: {masteryLevel: 76, skillBase: {value: 15}}}
+    - {shortcode: riding, type: skill, system: {masteryLevel: 83, skillBase: {value: 16}}}
+    - {shortcode: club, type: skill, system: {masteryLevel: 57, skillBase: {value: 14}}}
+    - shortcode: club
+      type: skill
+      name: Stick (Club)
+      system: {shortcode: stickclub, masteryLevel: 74, skillBase: {value: 14}}
+    - {shortcode: dagger, type: skill, system: {masteryLevel: 58, skillBase: {value: 13}}}
+    - shortcode: dagger
+      type: skill
+      name: Dagger (Dagger)
+      system: {shortcode: daggerdagger, masteryLevel: 76, skillBase: {value: 13}}
+    - {shortcode: herblore, type: skill, system: {masteryLevel: 70, skillBase: {value: 15}}}
+    - shortcode: herblore
+      type: skill
+      name: Horse Remedies (Herblore)
+      system: {shortcode: horseremediesherblore, masteryLevel: 100, skillBase: {value: 15}}
+    - {shortcode: hidework, type: skill, system: {masteryLevel: 76, skillBase: {value: 14}}}
+    - shortcode: animalcraft
+      type: skill
+      name: Horsecraft (Animalcraft)
+      system: {masteryLevel: 102, skillBase: {value: 17}}
+    - {shortcode: pursebuckram, type: containergear, name: "Coin purse, leather"}
+    - {shortcode: Dgr, type: weapongear}
+    - {shortcode: Stk, type: weapongear}
+    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
+    - {shortcode: LTunic, type: armorgear}
+    - {shortcode: LLeg, type: armorgear}
+    - {shortcode: beltwaist, type: miscgear, name: "Belt, leather"}
+    - {shortcode: LtCBoot, type: armorgear}
+    - {shortcode: LtCap, type: armorgear}
+    - {name: "Scarf, linen", type: miscgear, system: {notes: Bright red, weight: 1}}
+    - {shortcode: pence, type: miscgear, system: {quantity: 139}}
+  system:
+    species: human
+    sunsign: ulandus
+    move: {base: 15}
+    abilities:
+      strength: {base: 12}
+      stamina: {base: 7}
+      dexterity: {base: 14}
+      agility: {base: 15}
+      intelligence: {base: 13}
+      aura: {base: 9}
+      will: {base: 16}
+      eyesight: {base: 12}
+      hearing: {base: 10}
+      smell: {base: 10}
+      voice: {base: 16}
+      comeliness: {base: 10}
+      morality: {base: 12}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 12}}
@@ -50,7 +152,7 @@ sohl:
     - {model: sohl-sohl-skill-shok, system: {initSkillMult: 3}}
     - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 43}}
     - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 69}}
+    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 66}}
     - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 76}}
     - {model: sohl-sohl-skill-pysn, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-ridg, system: {masteryLevelBase: 83}}
@@ -90,8 +192,17 @@ sohl:
     - {model: sohl-sohl-armorgear-ltunic}
     - {model: sohl-sohl-armorgear-lleg}
     - {model: sohl-sohl-miscgear-beltwaist, name: "Belt, leather"}
+    - {model: sohl-sohl-armorgear-ltcboot}
     - {model: sohl-sohl-armorgear-ltcap}
     - {model: sohl-sohl-miscgear-pence, system: {quantity: 139}}
+    - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
+    - name: Peoni
+      type: skill
+      system:
+        subType: mystical
+        shortcode: peoni
+        skillBaseFormula: sb(attr.wil, attr.rea)
+        masteryLevelBase: 14
   system:
     body:
       structure:
@@ -520,7 +631,8 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   Intelligence, Scent from Smell); Perception is derived from Eyesight, Hearing
   and Smell, and Creativity, Empathy and Eloquence are solved from the HM3 skill
   bases of the skills SoHL shares.
-- Melee 69 is the mean of the HM3 weapon skills Club 57, Stick (Club) 74, Dagger 76.
+- Melee 66 is the mean of the HM3 weapon skills Club 57, Stick (Club) 74, Dagger
+  58, Dagger (Dagger) 76.
 - HM3 skills carried under the SoHL skill nearest to them: Rhetoric 51 as
   Discourse; Hidework 76 as Hideworking.
 - HM3 skills with no SoHL counterpart, left off the sheet: Condition 72, Oratory
@@ -530,5 +642,7 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   catalogue's Stick; Beltpouch, leather as the catalogue's Belt pouch, leather,
   sm; Belt, leather as the catalogue's Belt, Waist.
 - HM3 gear with no SoHL counterpart, left off the sheet: Scarf, linen.
+- Ritual Peoni 14 as a mystical skill, beside the Peoni affiliation. Piety 15
+  has no SoHL counterpart.
 - The body and movement are SoHL's Basic Folk; skills the HM3 actor does not
   state open at Basic Folk's initial mastery.

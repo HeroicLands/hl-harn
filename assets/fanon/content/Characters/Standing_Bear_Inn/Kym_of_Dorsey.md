@@ -16,8 +16,119 @@ data:
   height: '5'' 10"'
   weight: "176 lbs"
   frame: heavy
-  appearance: {eye_color: hazel, complexion: [pockmarked], extra_features: [shaved head]}
+  appearance:
+    eye_color: hazel
+    skin_color: medium
+    hair_style: shaved
+    complexion: [pockmarked]
+    extra_features: []
   packFolder: standingbearinn
+hm3:
+  type: character
+  items:
+    - {shortcode: skull, type: armorlocation}
+    - {shortcode: face, type: armorlocation}
+    - {shortcode: neck, type: armorlocation}
+    - {shortcode: lshoulder, type: armorlocation}
+    - {shortcode: rshoulder, type: armorlocation}
+    - {shortcode: luparm, type: armorlocation}
+    - {shortcode: ruparm, type: armorlocation}
+    - {shortcode: lelb, type: armorlocation}
+    - {shortcode: relb, type: armorlocation}
+    - {shortcode: lhand, type: armorlocation}
+    - {shortcode: rhand, type: armorlocation}
+    - {shortcode: thorax, type: armorlocation}
+    - {shortcode: abdm, type: armorlocation}
+    - {shortcode: groin, type: armorlocation}
+    - {shortcode: lhip, type: armorlocation}
+    - {shortcode: rhip, type: armorlocation}
+    - {shortcode: lthigh, type: armorlocation}
+    - {shortcode: rthigh, type: armorlocation}
+    - {shortcode: lknee, type: armorlocation}
+    - {shortcode: rknee, type: armorlocation}
+    - {shortcode: lcalf, type: armorlocation}
+    - {shortcode: rcalf, type: armorlocation}
+    - {shortcode: lfoot, type: armorlocation}
+    - {shortcode: rfoot, type: armorlocation}
+    - {shortcode: climbing, type: skill, system: {masteryLevel: 59, skillBase: {value: 13}}}
+    - {shortcode: condition, type: skill, system: {masteryLevel: 76, skillBase: {value: 14}}}
+    - {shortcode: jumping, type: skill, system: {masteryLevel: 45, skillBase: {value: 11}}}
+    - {shortcode: stealth, type: skill, system: {masteryLevel: 34, skillBase: {value: 11}}}
+    - {shortcode: throwing, type: skill, system: {masteryLevel: 58, skillBase: {value: 12}}}
+    - {shortcode: awareness, type: skill, system: {masteryLevel: 45, skillBase: {value: 10}}}
+    - {shortcode: intrigue, type: skill, system: {masteryLevel: 51, skillBase: {value: 12}}}
+    - {shortcode: oratory, type: skill, system: {masteryLevel: 88, skillBase: {value: 10}}}
+    - {shortcode: rhetoric, type: skill, system: {masteryLevel: 63, skillBase: {value: 11}}}
+    - shortcode: rhetoric
+      type: skill
+      name: Sales (Rhetoric)
+      system: {shortcode: salesrhetoric, masteryLevel: 86, skillBase: {value: 11}}
+    - {shortcode: singing, type: skill, system: {masteryLevel: 37, skillBase: {value: 10}}}
+    - shortcode: language
+      type: skill
+      name: "Language: Harnic"
+      system: {masteryLevel: 71, skillBase: {value: 11}}
+    - shortcode: language
+      type: skill
+      name: "Language: Orbaalese"
+      system: {shortcode: languageorbaalese, masteryLevel: 61, skillBase: {value: 11}}
+    - shortcode: script
+      type: skill
+      name: "Script: Lakise"
+      system: {masteryLevel: 81, skillBase: {value: 11}}
+    - shortcode: peoni
+      type: skill
+      system: {masteryLevel: 11, skillBase: {value: 11}, ritual: {piety: 37}}
+    - {shortcode: initiative, type: skill, system: {masteryLevel: 74, skillBase: {value: 12}}}
+    - {shortcode: unarmed, type: skill, system: {masteryLevel: 66, skillBase: {value: 13}}}
+    - shortcode: unarmed
+      type: skill
+      name: The Gently Winding Path (Unarmed)
+      system: {shortcode: thegentlywindingpathunarmed, masteryLevel: 92, skillBase: {value: 13}}
+    - {shortcode: dodge, type: skill, system: {masteryLevel: 77, skillBase: {value: 10}}}
+    - {shortcode: club, type: skill, system: {masteryLevel: 68, skillBase: {value: 13}}}
+    - shortcode: club
+      type: skill
+      name: Club (Club)
+      system: {shortcode: clubclub, masteryLevel: 76, skillBase: {value: 13}}
+    - {shortcode: dagger, type: skill, system: {masteryLevel: 41, skillBase: {value: 11}}}
+    - {shortcode: brewing, type: skill, system: {masteryLevel: 49, skillBase: {value: 8}}}
+    - {shortcode: cookery, type: skill, system: {masteryLevel: 38, skillBase: {value: 8}}}
+    - {shortcode: fishing, type: skill, system: {masteryLevel: 56, skillBase: {value: 12}}}
+    - {shortcode: folklore, type: skill, system: {masteryLevel: 57, skillBase: {value: 10}}}
+    - shortcode: folklore
+      type: skill
+      name: Meselyneshire (Folklore)
+      system: {shortcode: meselyneshirefolklore, masteryLevel: 74, skillBase: {value: 10}}
+    - {shortcode: weatherlore, type: skill, system: {masteryLevel: 37, skillBase: {value: 9}}}
+    - {shortcode: Dgr, type: weapongear}
+    - {shortcode: Clb, type: weapongear}
+    - {shortcode: WTunic, type: armorgear}
+    - {shortcode: WLeg, type: armorgear}
+    - {shortcode: LtApn, type: armorgear}
+    - {shortcode: beltwaist, type: miscgear, name: "Belt, leather"}
+    - {shortcode: LtShoe, type: armorgear}
+    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
+    - {shortcode: pursebuckram, type: containergear}
+    - {shortcode: pence, type: miscgear, system: {quantity: 46}}
+  system:
+    species: human
+    sunsign: aralius
+    move: {base: 10}
+    abilities:
+      strength: {base: 13}
+      stamina: {base: 14}
+      dexterity: {base: 11}
+      agility: {base: 10}
+      intelligence: {base: 10}
+      aura: {base: 14}
+      will: {base: 13}
+      eyesight: {base: 11}
+      hearing: {base: 11}
+      smell: {base: 7}
+      voice: {base: 9}
+      comeliness: {base: 10}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 13}}
@@ -50,7 +161,7 @@ sohl:
     - {model: sohl-sohl-skill-shok, system: {initSkillMult: 3}}
     - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 51}}
     - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 45}}
-    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 58}}
+    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 62}}
     - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 77}}
     - {model: sohl-sohl-skill-pysn, system: {initSkillMult: 1}}
     - {model: sohl-sohl-skill-ridg, system: {initSkillMult: 1}}
@@ -75,7 +186,7 @@ sohl:
       name: "Language: Hârnic"
       system: {shortcode: langharnic, masteryLevelBase: 71}
     - model: sohl-sohl-skill-lang
-      name: "Language:Orbaalese"
+      name: "Language: Orbaalese"
       system: {shortcode: langorbaalese, masteryLevelBase: 61}
     - model: sohl-sohl-skill-script
       name: "Script: Lakise"
@@ -93,7 +204,16 @@ sohl:
     - {model: sohl-sohl-miscgear-beltwaist, name: "Belt, leather"}
     - {model: sohl-sohl-armorgear-ltshoe}
     - {model: sohl-sohl-containergear-beltpouchl3, name: "Beltpouch, leather"}
+    - {model: sohl-sohl-containergear-pouchbuckram}
     - {model: sohl-sohl-miscgear-pence, system: {quantity: 46}}
+    - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
+    - name: Peoni
+      type: skill
+      system:
+        subType: mystical
+        shortcode: peoni
+        skillBaseFormula: sb(attr.wil, attr.rea)
+        masteryLevelBase: 11
   system:
     body:
       structure:
@@ -458,7 +578,7 @@ sohl:
 **Armor**: Average quality wool tunic and leggings, leather apron, belt and shoes, dagger, club (under the bar)
 **Other Equipment**: Belt pouch
 **Valuables**: 46d silver in a coin purse
-**Notes**: The Gently Winding Path is an obscure unarmed combat style. See Balm of Joy 4 [COL
+**Notes**: The Gently Winding Path is an obscure unarmed combat style. See Balm of Joy 4 [COL #4452]
 
 ## Biography
 
@@ -524,7 +644,7 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   Intelligence, Scent from Smell); Perception is derived from Eyesight, Hearing
   and Smell, and Creativity, Empathy and Eloquence are solved from the HM3 skill
   bases of the skills SoHL shares.
-- Melee 58 is the mean of the HM3 weapon skills Club 76, Dagger 41.
+- Melee 62 is the mean of the HM3 weapon skills Club 68, Club (Club) 76, Dagger 41.
 - HM3 skills carried under the SoHL skill nearest to them: Rhetoric 63 as
   Discourse; Sales (Rhetoric) 86 as Mercantilism.
 - HM3 skills with no SoHL counterpart, left off the sheet: Condition 76, Oratory
@@ -532,5 +652,7 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
 - Gear carried under its HM3 name on the nearest catalogue item: Belt, leather
   as the catalogue's Belt, Waist; Beltpouch, leather as the catalogue's Belt
   pouch, leather, sm.
+- Ritual Peoni 11 as a mystical skill, beside the Peoni affiliation. Piety 37
+  has no SoHL counterpart.
 - The body and movement are SoHL's Basic Folk; skills the HM3 actor does not
   state open at Basic Folk's initial mastery.

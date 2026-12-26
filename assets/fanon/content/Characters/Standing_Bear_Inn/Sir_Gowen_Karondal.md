@@ -16,8 +16,132 @@ data:
   height: '5'' 11"'
   weight: "149 lbs"
   frame: light
-  appearance: {eye_color: hazel, hair_color: white, complexion: [], extra_features: [Scars]}
+  appearance:
+    eye_color: hazel
+    hair_color: white
+    skin_color: medium
+    complexion: []
+    extra_features: [Scars]
   packFolder: standingbearinn
+hm3:
+  type: character
+  items:
+    - {shortcode: skull, type: armorlocation}
+    - {shortcode: face, type: armorlocation}
+    - {shortcode: neck, type: armorlocation}
+    - {shortcode: lshoulder, type: armorlocation}
+    - {shortcode: rshoulder, type: armorlocation}
+    - {shortcode: luparm, type: armorlocation}
+    - {shortcode: ruparm, type: armorlocation}
+    - {shortcode: lelb, type: armorlocation}
+    - {shortcode: relb, type: armorlocation}
+    - {shortcode: lhand, type: armorlocation}
+    - {shortcode: rhand, type: armorlocation}
+    - {shortcode: thorax, type: armorlocation}
+    - {shortcode: abdm, type: armorlocation}
+    - {shortcode: groin, type: armorlocation}
+    - {shortcode: lhip, type: armorlocation}
+    - {shortcode: rhip, type: armorlocation}
+    - {shortcode: lthigh, type: armorlocation}
+    - {shortcode: rthigh, type: armorlocation}
+    - {shortcode: lknee, type: armorlocation}
+    - {shortcode: rknee, type: armorlocation}
+    - {shortcode: lcalf, type: armorlocation}
+    - {shortcode: rcalf, type: armorlocation}
+    - {shortcode: lfoot, type: armorlocation}
+    - {shortcode: rfoot, type: armorlocation}
+    - {shortcode: climbing, type: skill, system: {masteryLevel: 35, skillBase: {value: 9}}}
+    - {shortcode: condition, type: skill, system: {masteryLevel: 38, skillBase: {value: 8}}}
+    - {shortcode: dancing, type: skill, system: {masteryLevel: 21, skillBase: {value: 8}}}
+    - {shortcode: jumping, type: skill, system: {masteryLevel: 42, skillBase: {value: 11}}}
+    - {shortcode: stealth, type: skill, system: {masteryLevel: 18, skillBase: {value: 7}}}
+    - {shortcode: throwing, type: skill, system: {masteryLevel: 37, skillBase: {value: 10}}}
+    - {shortcode: awareness, type: skill, system: {masteryLevel: 27, skillBase: {value: 8}}}
+    - {shortcode: intrigue, type: skill, system: {masteryLevel: 23, skillBase: {value: 9}}}
+    - {shortcode: oratory, type: skill, system: {masteryLevel: 55, skillBase: {value: 10}}}
+    - {shortcode: rhetoric, type: skill, system: {masteryLevel: 19, skillBase: {value: 8}}}
+    - {shortcode: singing, type: skill, system: {masteryLevel: 23, skillBase: {value: 8}}}
+    - shortcode: language
+      type: skill
+      name: "Language: Harnic"
+      system: {masteryLevel: 78, skillBase: {value: 8}}
+    - shortcode: script
+      type: skill
+      name: "Script: Lakise"
+      system: {masteryLevel: 79, skillBase: {value: 9}}
+    - shortcode: larani
+      type: skill
+      system: {masteryLevel: 25, skillBase: {value: 10}, ritual: {piety: 35}}
+    - {shortcode: initiative, type: skill, system: {masteryLevel: 37, skillBase: {value: 7}}}
+    - {shortcode: unarmed, type: skill, system: {masteryLevel: 33, skillBase: {value: 9}}}
+    - {shortcode: dodge, type: skill, system: {masteryLevel: 35, skillBase: {value: 8}}}
+    - {shortcode: riding, type: skill, system: {masteryLevel: 43, skillBase: {value: 8}}}
+    - {shortcode: axe, type: skill, system: {masteryLevel: 43, skillBase: {value: 10}}}
+    - shortcode: axe
+      type: skill
+      name: Handaxe (Axe)
+      system: {shortcode: handaxeaxe, masteryLevel: 46, skillBase: {value: 10}}
+    - {shortcode: dagger, type: skill, system: {masteryLevel: 54, skillBase: {value: 11}}}
+    - {shortcode: polearm, type: skill, system: {masteryLevel: 47, skillBase: {value: 11}}}
+    - shortcode: polearm
+      type: skill
+      name: Lance (Polearm)
+      system: {shortcode: lancepolearm, masteryLevel: 64, skillBase: {value: 11}}
+    - {shortcode: shield, type: skill, system: {masteryLevel: 44, skillBase: {value: 9}}}
+    - shortcode: shield
+      type: skill
+      name: Knight (Shield)
+      system: {shortcode: knightshield, masteryLevel: 48, skillBase: {value: 9}}
+    - {shortcode: sword, type: skill, system: {masteryLevel: 47, skillBase: {value: 12}}}
+    - shortcode: sword
+      type: skill
+      name: Broadsword (Sword)
+      system: {shortcode: broadswordsword, masteryLevel: 54, skillBase: {value: 12}}
+    - {shortcode: foraging, type: skill, system: {masteryLevel: 29, skillBase: {value: 8}}}
+    - {shortcode: heraldry, type: skill, system: {masteryLevel: 31, skillBase: {value: 8}}}
+    - {shortcode: physician, type: skill, system: {masteryLevel: 15, skillBase: {value: 9}}}
+    - {shortcode: survival, type: skill, system: {masteryLevel: 32, skillBase: {value: 9}}}
+    - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 15, skillBase: {value: 9}}}
+    - {shortcode: pursebuckram, type: containergear, name: "Coin purse, leather"}
+    - {shortcode: BrdSwd, type: weapongear}
+    - {shortcode: Dgr, type: weapongear}
+    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
+    - {shortcode: SgRobe, type: armorgear}
+    - {shortcode: SgLeg, type: armorgear}
+    - {shortcode: LtShoe, type: armorgear}
+    - {shortcode: WClk, type: armorgear}
+    - name: Cane
+      type: miscgear
+      system: {notes: "Ornately carved, personal gift from Archbishop", value: 120, weight: 1}
+    - name: Holy Symbol, silver
+      type: miscgear
+      system: {notes: "Worn on a chain around his neck", value: 75, weight: 0.1}
+    - name: Ring, Gold
+      type: miscgear
+      system:
+        notes: "Large signet ring bearing the arms of Clan Karondal"
+        value: 240
+        weight: 0.03
+    - {shortcode: pence, type: miscgear, system: {quantity: 332}}
+    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 2}}
+  system:
+    species: human
+    sunsign: angberelius/nadai
+    move: {base: 8}
+    abilities:
+      strength: {base: 10}
+      stamina: {base: 6}
+      dexterity: {base: 9}
+      agility: {base: 8}
+      intelligence: {base: 8}
+      aura: {base: 12}
+      will: {base: 7}
+      eyesight: {base: 9}
+      hearing: {base: 7}
+      smell: {base: 7}
+      voice: {base: 10}
+      comeliness: {base: 12}
+      morality: {base: 16}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}
@@ -88,8 +212,18 @@ sohl:
     - {model: sohl-sohl-armorgear-sgleg}
     - {model: sohl-sohl-armorgear-ltshoe}
     - {model: sohl-sohl-armorgear-wclk}
+    - {model: sohl-sohl-miscgear-holysymsilver}
+    - {model: sohl-sohl-miscgear-ringgold}
     - {model: sohl-sohl-miscgear-pence, system: {quantity: 332}}
     - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 2}}
+    - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
+    - name: Larani
+      type: skill
+      system:
+        subType: mystical
+        shortcode: larani
+        skillBaseFormula: sb(attr.wil, attr.rea)
+        masteryLevelBase: 25
   system:
     body:
       structure:
@@ -517,7 +651,8 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   and Smell, and Creativity, Empathy and Eloquence are solved from the HM3 skill
   bases of the skills SoHL shares.
 - Melee 50 is the mean of the HM3 weapon skills Axe 43, Handaxe (Axe) 46, Dagger
-  54, Polearm 47, Lance (Polearm) 64, Shield 44, Sword 47, Broadsword (Sword) 54.
+  54, Polearm 47, Lance (Polearm) 64, Shield 44, Knight (Shield) 48, Sword 47,
+  Broadsword (Sword) 54.
 - HM3 skills carried under the SoHL skill nearest to them: Rhetoric 19 as
   Discourse.
 - HM3 skills with no SoHL counterpart, left off the sheet: Condition 38, Oratory
@@ -526,5 +661,7 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   leather as the catalogue's Belt pouch, leather, sm; Beltpouch, leather as the
   catalogue's Belt pouch, leather, sm.
 - HM3 gear with no SoHL counterpart, left off the sheet: Cane.
+- Ritual Larani 25 as a mystical skill, beside the Larani affiliation. Piety 35
+  has no SoHL counterpart.
 - The body and movement are SoHL's Basic Folk; skills the HM3 actor does not
   state open at Basic Folk's initial mastery.

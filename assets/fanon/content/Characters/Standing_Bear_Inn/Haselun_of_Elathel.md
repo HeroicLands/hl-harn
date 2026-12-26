@@ -16,8 +16,105 @@ data:
   height: '6'' 5"'
   weight: "176 lbs"
   frame: light
-  appearance: {eye_color: hazel, hair_color: brown, complexion: [], extra_features: []}
+  appearance:
+    eye_color: hazel
+    hair_color: brown
+    skin_color: fair
+    complexion: []
+    extra_features: []
   packFolder: standingbearinn
+hm3:
+  type: character
+  items:
+    - {shortcode: skull, type: armorlocation}
+    - {shortcode: face, type: armorlocation}
+    - {shortcode: neck, type: armorlocation}
+    - {shortcode: lshoulder, type: armorlocation}
+    - {shortcode: rshoulder, type: armorlocation}
+    - {shortcode: luparm, type: armorlocation}
+    - {shortcode: ruparm, type: armorlocation}
+    - {shortcode: lelb, type: armorlocation}
+    - {shortcode: relb, type: armorlocation}
+    - {shortcode: lhand, type: armorlocation}
+    - {shortcode: rhand, type: armorlocation}
+    - {shortcode: thorax, type: armorlocation}
+    - {shortcode: abdm, type: armorlocation}
+    - {shortcode: groin, type: armorlocation}
+    - {shortcode: lhip, type: armorlocation}
+    - {shortcode: rhip, type: armorlocation}
+    - {shortcode: lthigh, type: armorlocation}
+    - {shortcode: rthigh, type: armorlocation}
+    - {shortcode: lknee, type: armorlocation}
+    - {shortcode: rknee, type: armorlocation}
+    - {shortcode: lcalf, type: armorlocation}
+    - {shortcode: rcalf, type: armorlocation}
+    - {shortcode: lfoot, type: armorlocation}
+    - {shortcode: rfoot, type: armorlocation}
+    - {shortcode: climbing, type: skill, system: {masteryLevel: 33, skillBase: {value: 8}}}
+    - {shortcode: condition, type: skill, system: {masteryLevel: 56, skillBase: {value: 11}}}
+    - {shortcode: jumping, type: skill, system: {masteryLevel: 34, skillBase: {value: 8}}}
+    - {shortcode: stealth, type: skill, system: {masteryLevel: 38, skillBase: {value: 12}}}
+    - {shortcode: throwing, type: skill, system: {masteryLevel: 48, skillBase: {value: 11}}}
+    - {shortcode: awareness, type: skill, system: {masteryLevel: 57, skillBase: {value: 13}}}
+    - {shortcode: intrigue, type: skill, system: {masteryLevel: 66, skillBase: {value: 13}}}
+    - {shortcode: oratory, type: skill, system: {masteryLevel: 28, skillBase: {value: 12}}}
+    - {shortcode: rhetoric, type: skill, system: {masteryLevel: 63, skillBase: {value: 12}}}
+    - {shortcode: singing, type: skill, system: {masteryLevel: 33, skillBase: {value: 10}}}
+    - shortcode: language
+      type: skill
+      name: "Language: Harnic"
+      system: {masteryLevel: 82, skillBase: {value: 12}}
+    - shortcode: language
+      type: skill
+      name: "Language: Emela"
+      system: {shortcode: languageemela, masteryLevel: 72, skillBase: {value: 12}}
+    - shortcode: script
+      type: skill
+      name: "Script: Lakise"
+      system: {masteryLevel: 82, skillBase: {value: 12}}
+    - shortcode: larani
+      type: skill
+      system: {masteryLevel: 11, skillBase: {value: 11}, ritual: {piety: 29}}
+    - {shortcode: initiative, type: skill, system: {masteryLevel: 58, skillBase: {value: 11}}}
+    - {shortcode: unarmed, type: skill, system: {masteryLevel: 37, skillBase: {value: 8}}}
+    - {shortcode: dodge, type: skill, system: {masteryLevel: 44, skillBase: {value: 8}}}
+    - {shortcode: club, type: skill, system: {masteryLevel: 34, skillBase: {value: 8}}}
+    - {shortcode: dagger, type: skill, system: {masteryLevel: 32, skillBase: {value: 10}}}
+    - {shortcode: shield, type: skill, system: {masteryLevel: 38, skillBase: {value: 9}}}
+    - {shortcode: spear, type: skill, system: {masteryLevel: 34, skillBase: {value: 8}}}
+    - {shortcode: brewing, type: skill, system: {masteryLevel: 63, skillBase: {value: 10}}}
+    - {shortcode: cookery, type: skill, system: {masteryLevel: 55, skillBase: {value: 10}}}
+    - {shortcode: foraging, type: skill, system: {masteryLevel: 46, skillBase: {value: 11}}}
+    - {shortcode: heraldry, type: skill, system: {masteryLevel: 40, skillBase: {value: 11}}}
+    - {shortcode: mathematics, type: skill, system: {masteryLevel: 36, skillBase: {value: 13}}}
+    - {shortcode: physician, type: skill, system: {masteryLevel: 32, skillBase: {value: 11}}}
+    - {shortcode: survival, type: skill, system: {masteryLevel: 43, skillBase: {value: 10}}}
+    - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 25, skillBase: {value: 10}}}
+    - {shortcode: Dgr, type: weapongear}
+    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
+    - {shortcode: RTunic, type: armorgear}
+    - {shortcode: RLeg, type: armorgear}
+    - {shortcode: LtShoe, type: armorgear}
+    - {shortcode: pursebuckram, type: containergear}
+    - {shortcode: pence, type: miscgear, system: {quantity: 122}}
+  system:
+    species: human
+    sunsign: tarael
+    move: {base: 8}
+    abilities:
+      strength: {base: 8}
+      stamina: {base: 13}
+      dexterity: {base: 9}
+      agility: {base: 8}
+      intelligence: {base: 12}
+      aura: {base: 9}
+      will: {base: 12}
+      eyesight: {base: 13}
+      hearing: {base: 10}
+      smell: {base: 11}
+      voice: {base: 10}
+      comeliness: {base: 10}
+      morality: {base: 11}
 sohl:
   items:
     - {model: sohl-sohl-attribute-str, system: {scoreBase: 8}}
@@ -83,12 +180,21 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 40}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 25}}
-    - {model: sohl-sohl-weapongear-dgr, system: {quantity: 2}}
+    - {model: sohl-sohl-weapongear-dgr}
     - {model: sohl-sohl-containergear-beltpouchl3, name: "Beltpouch, leather"}
     - {model: sohl-sohl-armorgear-rtunic}
     - {model: sohl-sohl-armorgear-rleg}
     - {model: sohl-sohl-armorgear-ltshoe}
+    - {model: sohl-sohl-containergear-pouchbuckram}
     - {model: sohl-sohl-miscgear-pence, system: {quantity: 122}}
+    - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
+    - name: Larani
+      type: skill
+      system:
+        subType: mystical
+        shortcode: larani
+        skillBaseFormula: sb(attr.wil, attr.rea)
+        masteryLevelBase: 11
   system:
     body:
       structure:
@@ -495,7 +601,7 @@ Needless to say, they are not thrilled to travel home for a holiday.
 Really, The Best Candidate? Haselun is currently the head of the Olokand Mangai,
 a largely ineffective organization. The Sheriff of Olokand has little time for
 the organization and no one else wanted the job. However, after several years
-under Haselun's "leadership" the oth guildsmen want anyone else. Haselun hires
+under Haselun's "leadership" the other guildsmen want anyone else. Haselun hires
 the PCs to help find enough votes to get him returned for another term. It is a
 thankless job but he pays very well.
 
@@ -524,5 +630,7 @@ This SoHL actor is a first-pass conversion of the HM3 actor of the same name.
   28, Unarmed 37, Foraging 46.
 - Gear carried under its HM3 name on the nearest catalogue item: Beltpouch,
   leather as the catalogue's Belt pouch, leather, sm.
+- Ritual Larani 11 as a mystical skill, beside the Larani affiliation. Piety 29
+  has no SoHL counterpart.
 - The body and movement are SoHL's Basic Folk; skills the HM3 actor does not
   state open at Basic Folk's initial mastery.
