@@ -5,4 +5,4 @@ type: folder
 data: {id: qMuHnSAsOeMdf5vZ}
 ---
 
-Holds the cast of Bastard Bailiff, in the Song of Heroic Lands actor compendium.
+Holds The Bastard Bailiff: its cast in the Song of Heroic Lands actor compendium, and its journal.
