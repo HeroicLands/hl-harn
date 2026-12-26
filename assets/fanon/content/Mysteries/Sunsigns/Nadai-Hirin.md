@@ -51,6 +51,4 @@ sohl:
       _key: "!items.effects!xAbc5b0dM5lVNQj0.0Irw7mClS4KEznS8"
 ---
 
-Nadái-Hîrin is a birthsign.
-
-Please see _HârnMaster and the World of Kethira_ documentation for more information.
+Please refer to rulebook for details.

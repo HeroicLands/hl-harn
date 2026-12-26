@@ -51,6 +51,4 @@ sohl:
       _key: "!items.effects!RkYBc011zgoDKlc9.zB61HMEg3vf4HKtW"
 ---
 
-Tai-Skôrus is a birthsign.
-
-Please see _HârnMaster and the World of Kethira_ documentation for more information.
+Please refer to rulebook for details.

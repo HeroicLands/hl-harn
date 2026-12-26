@@ -14,6 +14,4 @@ data:
 sohl: {system: {masteryLevelBase: 0, levelBase: 0, charges: {value: null, max: null}}}
 ---
 
-Enthral is an arcane talent.
-
-Please see _HârnMaster and the World of Kethira_ documentation for more information.
+Please refer to rulebook for details.

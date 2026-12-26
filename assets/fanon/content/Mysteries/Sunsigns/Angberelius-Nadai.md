@@ -51,6 +51,4 @@ sohl:
       _key: "!items.effects!TdjxTKZFnadjcNx8.t7dpHNcD33fH4Hle"
 ---
 
-Angberélius-Nadái is a birthsign.
-
-Please see _HârnMaster and the World of Kethira_ documentation for more information.
+Please refer to rulebook for details.

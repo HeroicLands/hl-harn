@@ -51,6 +51,4 @@ sohl:
       _key: "!items.effects!Hjv8cFoLgH5ywN7B.Y8TSP63fCBfuMHo7"
 ---
 
-Skôrus-Masâra is a birthsign.
-
-Please see _HârnMaster and the World of Kethira_ documentation for more information.
+Please refer to rulebook for details.

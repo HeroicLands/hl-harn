@@ -59,6 +59,4 @@ sohl:
       _key: "!items.effects!hTjG4MP2ILxzInZ1.Pos2f7LeD68tMusn"
 ---
 
-Masâra is a birthsign.
-
-Please see _HârnMaster and the World of Kethira_ documentation for more information.
+Please refer to rulebook for details.

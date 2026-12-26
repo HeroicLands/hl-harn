@@ -43,6 +43,4 @@ sohl:
       _key: "!items.effects!OM8f6ntS6Ro08wSH.flw6c7dgKEOihmaq"
 ---
 
-Táræl is a birthsign.
-
-Please see _HârnMaster and the World of Kethira_ documentation for more information.
+Please refer to rulebook for details.

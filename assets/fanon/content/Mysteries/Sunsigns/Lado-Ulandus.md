@@ -51,6 +51,4 @@ sohl:
       _key: "!items.effects!lXWpXFfh9Dbw3vJt.CgOp2KzvXK01KMjh"
 ---
 
-Ládo-Ùlándus is a birthsign.
-
-Please see _HârnMaster and the World of Kethira_ documentation for more information.
+Please refer to rulebook for details.

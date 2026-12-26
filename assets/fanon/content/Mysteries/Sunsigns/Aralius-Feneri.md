@@ -51,6 +51,4 @@ sohl:
       _key: "!items.effects!TBfKIrDH7Oj8axKT.JwqLZZd3HMLMumQB"
 ---
 
-Arálius-Fenéri is a birthsign.
-
-Please see _HârnMaster and the World of Kethira_ documentation for more information.
+Please refer to rulebook for details.

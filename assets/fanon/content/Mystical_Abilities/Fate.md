@@ -15,6 +15,4 @@ sohl:
   system: {assocSkillCode: "", masteryLevelBase: 50, levelBase: 0, charges: {value: 5, max: 5}}
 ---
 
-Fate is a divination.
-
-Please see _HârnMaster and the World of Kethira_ documentation for more information.
+Please refer to rulebook for details.

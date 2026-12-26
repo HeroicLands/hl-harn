@@ -43,6 +43,4 @@ sohl:
       _key: "!items.effects!c6TTc2Ax2tjiyWcV.XruQ1Khz9nvYLiB6"
 ---
 
-Ládo is a birthsign.
-
-Please see _HârnMaster and the World of Kethira_ documentation for more information.
+Please refer to rulebook for details.

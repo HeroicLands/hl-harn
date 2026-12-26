@@ -20,6 +20,4 @@ sohl:
     impairedByRoles: [vital, core, manipulator]
 ---
 
-Khrúni is a script.
-
-Please see _HârnMaster and the World of Kethira_ documentation for more information.
+Please refer to rulebook for details.

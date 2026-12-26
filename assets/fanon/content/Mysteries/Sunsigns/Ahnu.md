@@ -43,6 +43,4 @@ sohl:
       _key: "!items.effects!hKLc4IN1kA86hA15.PCqLkTt8J1rCeYjh"
 ---
 
-Áhnù is a birthsign.
-
-Please see _HârnMaster and the World of Kethira_ documentation for more information.
+Please refer to rulebook for details.

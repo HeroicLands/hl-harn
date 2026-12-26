@@ -59,6 +59,4 @@ sohl:
       _key: "!items.effects!hSyl2FBaJd2z4cBw.jTIgz4TotiDyirAY"
 ---
 
-Angberélius is a birthsign.
-
-Please see _HârnMaster and the World of Kethira_ documentation for more information.
+Please refer to rulebook for details.

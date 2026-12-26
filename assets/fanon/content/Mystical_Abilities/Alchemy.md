@@ -14,6 +14,4 @@ data:
 sohl: {system: {assocSkillCode: "", masteryLevelBase: 0, levelBase: 0}}
 ---
 
-Preparing elixirs and worked substances that carry mystical potency.
-
-Please see _HârnMaster and the World of Kethira_ documentation for more information.
+Please refer to rulebook for details.

@@ -51,6 +51,4 @@ sohl:
       _key: "!items.effects!Lk9xrTRAj6O4oNNd.c6643q2LKPinxQH7"
 ---
 
-Áhnù-Angberélius is a birthsign.
-
-Please see _HârnMaster and the World of Kethira_ documentation for more information.
+Please refer to rulebook for details.

@@ -51,6 +51,4 @@ sohl:
       _key: "!items.effects!Cx98NqPIY4BNzuja.7duRWyQfWrTWV9f7"
 ---
 
-Ùlándus-Arálius is a birthsign.
-
-Please see _HârnMaster and the World of Kethira_ documentation for more information.
+Please refer to rulebook for details.
