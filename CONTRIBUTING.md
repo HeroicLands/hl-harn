@@ -78,9 +78,9 @@ Every script a person runs is listed here. Most are thin wrappers of one `packag
 
 The module holds three bodies of material, and each keeps its own rules.
 
-- **Ensemble NPCs** live under `assets/content/Characters/Extras` and
-  `Characters/FFF`. Extras are original characters. FFF characters come from
-  "Friends, Foes, and Followers" on Lythia.com, used by written permission of
+- **Friends, Foes, and Followers characters** live under
+  `assets/content/Characters/FFF`. They come from "Friends, Foes, and
+  Followers" on Lythia.com, used by written permission of
   their authors. That permission requires every contributor and art sponsor to
   stay credited.
 - **Adventures** are the Adventure documents and HârnMaster 3 actors under

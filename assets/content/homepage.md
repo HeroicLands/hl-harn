@@ -14,16 +14,13 @@ one. The actors and items ship for HârnMaster 3 and for
 [Song of Heroic Lands](/sohl/). The journals, maps and tables carry no system
 data, so they import into a world running any game system.
 
-## The Ensemble NPCs
+## Friends, Foes, and Followers
 
-The Ensemble holds over a thousand pre-generated characters of many occupations
-and abilities. A referee pulls a character into a game when the game needs one.
-Each character ships as an actor for both systems, with a journal entry that
-describes it.
-
-The characters under Extras are original. The FFF characters come from the
-"Friends, Foes, and Followers" series on Lythia.com, used with the written
-permission of their authors. The [Credits](doc-credits/) page names their
+The FFF characters come from the "Friends, Foes, and Followers" series on
+Lythia.com. They are used with the written permission of their authors. They
+are pre-generated characters of many occupations and abilities. A referee pulls
+a character into a game when the game needs one. Each character ships as an
+actor for both systems, with a journal entry that describes it. The [Credits](doc-credits/) page names their
 authors, editors, artists and art sponsors.
 
 ## The adventures

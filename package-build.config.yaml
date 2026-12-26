@@ -1,9 +1,8 @@
-# The Hârn setting in one module: the Ensemble NPCs under
-# `assets/content/Characters/Extras` and `Characters/FFF`, the Lythia
-# adventures as prebuilt Adventure and HârnMaster 3 Actor JSON beside their Song
-# of Heroic Lands cast notes, and the HârnMaster Kethira pieces (skills,
-# mystical abilities, mysteries, characters and creatures). The shared gear
-# comes from hl-commons.
+# The Hârn setting in one module: the Friends, Foes, and Followers characters
+# under `assets/content/Characters/FFF`, the Lythia adventures as prebuilt
+# Adventure and HârnMaster 3 Actor JSON beside their Song of Heroic Lands cast
+# notes, and the HârnMaster Kethira pieces (skills, mystical abilities,
+# mysteries, characters and creatures). The shared gear comes from hl-commons.
 contentPackage: harn
 packageKind: modules
 userAgentUrl: https://www.heroiclands.org/
@@ -154,7 +153,7 @@ pdf:
 site:
     assets: https://cdn.heroiclands.org
 
-    description: The Hârn setting for Foundry VTT. Over a thousand ready-made NPCs, adventures adapted from Lythia.com, and the mechanical pieces of HârnMaster Kethira.
+    description: The Hârn setting for Foundry VTT. Ready-made NPCs from Friends, Foes, and Followers, adventures adapted from Lythia.com, and the mechanical pieces of HârnMaster Kethira.
 
     notfound:
         tagline: This site has no page at
@@ -210,8 +209,9 @@ packageBuild:
     manifest:
         title: Hârn
         descriptionHtml: >-
-            The Hârn setting for Foundry VTT: over a thousand ready-made NPCs,
-            adventures adapted from fan-written works on Lythia.com, and the
+            The Hârn setting for Foundry VTT: ready-made NPCs from Friends,
+            Foes, and Followers, adventures adapted from fan-written works on
+            Lythia.com, and the
             mechanical pieces of HârnMaster Kethira. Maps, journals and roll
             tables carry no system data and import into any game system.
         license: LICENSE

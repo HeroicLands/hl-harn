@@ -2,7 +2,7 @@
 
 hl-harn is a Foundry VTT module for the [HârnWorld](https://columbiagames.com/harnworld/) setting. It gathers the HeroicLands Hârn material in one place. The module holds three parts:
 
-- **Ensemble NPCs.** Over a thousand ready-made NPCs of many occupations, for HârnMaster 3 and for Song of Heroic Lands.
+- **Friends, Foes, and Followers.** Ready-made NPCs from the "Friends, Foes, and Followers" series on Lythia.com, for HârnMaster 3 and for Song of Heroic Lands.
 - **Adventures.** Fourteen ready-to-play adventures, adapted from fan-written works published on [Lythia.com](https://www.lythia.com/).
 - **Kethira.** The mechanical pieces for playing HârnMaster Kethira under Song of Heroic Lands: skills, mystical abilities, sunsigns, gods, characters and creatures.
 
@@ -31,23 +31,23 @@ The content package name uses letters and digits only, because addresses join th
 
 ## Packs
 
-| Pack                   | Type         | System               | Holds                                                              |
-| ---------------------- | ------------ | -------------------- | ------------------------------------------------------------------ |
-| `adventures`           | Adventure    | Any                  | The adventures' scenes, journals, tables                           |
-| `actors-hm3`           | Actor        | HârnMaster 3         | The Ensemble NPCs                                                  |
-| `adventure-actors-hm3` | Actor        | HârnMaster 3         | The adventures' cast                                               |
-| `actors-sohl`          | Actor        | Song of Heroic Lands | The Ensemble NPCs, the adventures' cast and the Kethira characters |
-| `items-sohl`           | Item         | Song of Heroic Lands | Ensemble affiliations and the Hârn weapons                         |
-| `items-hm3`            | Item         | HârnMaster 3         | The Hârn weapons                                                   |
-| `characteristics`      | Item         | Song of Heroic Lands | Kethira skills                                                     |
-| `mysteries`            | Item         | Song of Heroic Lands | Kethira mystical abilities, sunsigns and affiliations              |
-| `journals`             | JournalEntry | Any                  | Each character's description                                       |
+| Pack                   | Type         | System               | Holds                                                               |
+| ---------------------- | ------------ | -------------------- | ------------------------------------------------------------------- |
+| `adventures`           | Adventure    | Any                  | The adventures' scenes, journals, tables                            |
+| `actors-hm3`           | Actor        | HârnMaster 3         | The FFF characters                                                  |
+| `adventure-actors-hm3` | Actor        | HârnMaster 3         | The adventures' cast                                                |
+| `actors-sohl`          | Actor        | Song of Heroic Lands | The FFF characters, the adventures' cast and the Kethira characters |
+| `items-sohl`           | Item         | Song of Heroic Lands | FFF affiliations and the Hârn weapons                               |
+| `items-hm3`            | Item         | HârnMaster 3         | The Hârn weapons                                                    |
+| `characteristics`      | Item         | Song of Heroic Lands | Kethira skills                                                      |
+| `mysteries`            | Item         | Song of Heroic Lands | Kethira mystical abilities, sunsigns and affiliations               |
+| `journals`             | JournalEntry | Any                  | Each character's description                                        |
 
 The Adventure documents carry no system data, so they import into a world running any game system. Only the actors and items are system-specific.
 
-## The Ensemble NPCs
+## Friends, Foes, and Followers
 
-The Ensemble is a large set of pre-generated characters. A referee pulls a character into a game when the game needs one. Characters under `Characters/Extras` are original content, copyright Tom Rodriguez (c) 2020-2026. Characters under `Characters/FFF` come from the "Friends, Foes, and Followers" series on Lythia.com.
+The FFF characters are pre-generated characters from the "Friends, Foes, and Followers" series on Lythia.com. A referee pulls a character into a game when the game needs one. They live under `Characters/FFF`.
 
 Characters marked **FFFv1** are from "Friends, Foes, and Followers, Vol. 1" (<https://www.lythia.com/game_aides/friends-foes-followers-volume-1/>), by Kerry Mould, with illustrations by Richard Luschek and Juha Makkonen. The copyright statement of that volume applies to every work sourced from it:
 
@@ -133,7 +133,7 @@ This part is made possible by the people at Keléstia Productions and by N. Robi
 
 Hârn, HârnWorld and HârnMaster, and the Hârn setting, belong to their respective owners. This module is unofficial Hârn fan material.
 
-[LICENSE](LICENSE) sets out the terms. Tom Rodriguez's original material is licensed under CC BY-NC-SA 4.0. The adapted works and the images are by their authors and artists, used under Hârn Fanon. The icons that the notes name from the Game-Icons project (<https://game-icons.net>) are not covered by those terms or by CC BY-NC-SA 4.0. Each is under the terms of its contributor, CC BY 3.0 (<https://creativecommons.org/licenses/by/3.0/>) unless marked CC0, and each is a recoloured, resized copy of the original. [LICENSE](LICENSE) has a separate Game-Icons section that names the contributors. The license texts and credits that came with each source repository are under [`licenses/`](licenses/README.md).
+[LICENSE](LICENSE) sets out the terms. All the notes, packs, adventures and images are fan material by other people, used under Hârn Fanon. Tom Rodriguez converted them to Foundry VTT, split them into journal notes, arranged them and made light edits. That work gives no right in the original works. Tom Rodriguez's own work is the README, the documentation, the configuration and the code. It is © 2020-2026 Tom Rodriguez and licensed under CC BY-NC-SA 4.0. Each image folder has a provenance record that names its artists. The icons that the notes name from the Game-Icons project (<https://game-icons.net>) are not covered by those terms or by CC BY-NC-SA 4.0. Each is under the terms of its contributor, CC BY 3.0 (<https://creativecommons.org/licenses/by/3.0/>) unless marked CC0, and each is a recoloured, resized copy of the original. [LICENSE](LICENSE) has a separate Game-Icons section that names the contributors. The license texts and credits that came with each source repository are under [`licenses/`](licenses/README.md).
 
 ## Contributing
 
