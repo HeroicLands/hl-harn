@@ -69,7 +69,7 @@ relationships:
         - id: hl-commons
           contentPackage: commons
           type: module
-          manifest: https://github.com/HeroicLands/hl-commons/releases/download/v0.0.3/module.json
+          manifest: https://github.com/HeroicLands/hl-commons/releases/download/v0.0.4/module.json
           itemCatalog: true
 
 itemBuilders: [sohl, hm3]
