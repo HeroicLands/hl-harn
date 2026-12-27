@@ -23,6 +23,31 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffunguilded
   occupation: Trapper
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ccap, model: commons-note-armorgear-ccap, hm3: {system: {isEquipped: false}}}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - key: lbw100
+      model: commons-note-weapongear-lbw100
+      hm3: {system: {assocSkill: "Longbow (Bow)"}}
+    - key: arwstd
+      model: commons-note-projectilegear-arwstd
+      data: {quantity: 24}
+      hm3: {system: {assocSkill: "Longbow (Bow)"}}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {assocSkill: "Handaxe (Axe)", blunt: 3, edged: 4, piercing: -1}}
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      hm3: {system: {assocSkill: "Dagger (Dagger)", blunt: 0, edged: 1, piercing: 4}}
+    - {key: litebdrl, model: commons-note-miscgear-litebdrl}
+    - {key: bowstring, model: commons-note-miscgear-bowstring}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 182}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -98,37 +123,18 @@ hm3:
       type: skill
       name: Longbow (Weaponcraft)
       system: {shortcode: longbowweaponcraft, masteryLevel: 66, skillBase: {value: 11}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
     - name: Fur tunic
       type: armorgear
       system:
         material: ""
         locations: [Upper Arm, Shoulder, Thorax, Abdomen, Hip, Groin]
         isEquipped: false
-    - {shortcode: CCap, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: KVamb, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: LBw, type: weapongear, system: {assocSkill: "Longbow (Bow)"}}
     - {shortcode: quiversmsh, type: miscgear}
-    - {shortcode: ArwLbw, type: missilegear, system: {assocSkill: "Longbow (Bow)", quantity: 24}}
-    - shortcode: HAxe
-      type: weapongear
-      system: {assocSkill: "Handaxe (Axe)", blunt: 3, edged: 4, piercing: -1}
-    - shortcode: Dgr
-      type: weapongear
-      system: {assocSkill: "Dagger (Dagger)", blunt: 0, edged: 1, piercing: 4}
-    - {shortcode: LiteBdrl, type: miscgear}
     - {name: Leather shoulder pouch containing hardtack, type: miscgear, system: {quantity: 1}}
     - {name: Cheese, type: miscgear, system: {quantity: 1}}
     - {name: Deer jerky, type: miscgear, system: {quantity: 1}}
     - {name: Sharpening stone, type: miscgear, system: {quantity: 1}}
-    - {shortcode: bowstring, type: miscgear}
     - {name: Fetching supplies, type: miscgear, system: {quantity: 1}}
-    - {shortcode: tndrbx, type: miscgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 182}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
     - {name: Silver rings, type: miscgear, system: {quantity: 3, notes: Total value 124d}}
     - {name: Lumps of pure gold, type: miscgear, system: {quantity: 1, value: 889}}
   system:
@@ -212,19 +218,8 @@ sohl:
     - model: sohl-sohl-skill-wpnc
       name: Longbow (Weaponcraft)
       system: {shortcode: wpnclongbowweaponcraft, masteryLevelBase: 66}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ccap}
-    - {model: sohl-sohl-armorgear-kvamb}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltcboot}
     - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-miscgear-litebdrl}
     - {model: sohl-sohl-miscgear-fletchkit}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 182}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir

@@ -24,6 +24,26 @@ data:
   packFolder: fffmilitary
   affiliations: {fffroughnecks: {rank: 1}}
   occupation: Skirmisher
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - key: wdmce
+      model: commons-note-weapongear-wdmce
+      hm3: {system: {assocSkill: "Mace (Club)"}}
+    - key: falcn
+      model: commons-note-weapongear-falcn
+      hm3: {system: {assocSkill: "Falchion (Sword)"}}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {piercing: -1, assocSkill: "Round (Shield)"}}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 21}}
 hm3:
   type: character
   items:
@@ -102,17 +122,12 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 39, skillBase: {value: 13}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 56, skillBase: {value: 14}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 36, skillBase: {value: 18}}}
-    - {shortcode: CTunic, type: armorgear}
     - name: Cloth Cowl
       type: armorgear
       system:
         material: Cloth
         locations: [Skull, Neck]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtCBoot, type: armorgear}
     - name: Surcoat
       type: armorgear
       system:
@@ -122,14 +137,6 @@ hm3:
     - name: Bracers
       type: armorgear
       system: {material: "", locations: [Forearm], isEquipped: false}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Mce, type: weapongear, system: {assocSkill: "Mace (Club)"}}
-    - {shortcode: Falcn, type: weapongear, system: {assocSkill: "Falchion (Sword)"}}
-    - {shortcode: RndSh, type: weapongear, system: {piercing: -1, assocSkill: "Round (Shield)"}}
-    - {shortcode: Spr, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 21}}
   system:
     species: human
     sunsign: feniri
@@ -212,17 +219,6 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 36}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-falcn}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 21}}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

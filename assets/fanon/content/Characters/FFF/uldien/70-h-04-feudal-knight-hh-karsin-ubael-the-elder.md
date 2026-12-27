@@ -16,6 +16,14 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Baron of Uldien
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
 hm3:
   type: character
   items:
@@ -97,20 +105,13 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 39, skillBase: {value: 13}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 56, skillBase: {value: 14}}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 64, skillBase: {value: 16}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
     - name: Cloth Cloak
       type: armorgear
       system:
         material: Cloth
         locations: [Upper Arm, Shoulder, Thorax, Abdomen, Hip]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: CScoat, type: armorgear}
     - {name: Undergarments, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LtKBoot, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
   system:
     species: human
     sunsign: aralius/feniri
@@ -200,12 +201,6 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 78}}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 56}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 64}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-cscoat}
-    - {model: sohl-sohl-armorgear-ltkboot}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

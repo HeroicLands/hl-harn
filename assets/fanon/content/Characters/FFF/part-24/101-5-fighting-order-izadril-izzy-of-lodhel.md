@@ -24,6 +24,28 @@ data:
   packFolder: fffmilitary
   affiliations: {fffroughnecks: {rank: 1}}
   occupation: Fighting Order CB
+  items:
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: svest, model: commons-note-armorgear-svest}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - key: kish
+      model: commons-note-weapongear-kish
+      hm3: {system: {piercing: -1, assocSkill: "Kiteshield (Shield)"}}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword (Sword)"}}
+    - key: wcxbw80
+      model: commons-note-weapongear-wcxbw80
+      hm3: {system: {blunt: 1, assocSkill: "Crossbow (Bow)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr, hm3: {system: {weaponQuality: 12}}}
+    - key: mgstr
+      model: commons-note-weapongear-mgstr
+      hm3: {system: {assocSkill: "Morningstar (Club)"}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 32}}
 hm3:
   type: character
   items:
@@ -116,15 +138,12 @@ hm3:
         material: Cloth
         locations: [Forearm, Elbow, Upper Arm, Shoulder, Thorax, Abdomen]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: CScoat, type: armorgear}
     - name: Cloth Gloves
       type: armorgear
       system:
         material: Cloth
         locations: [Hand]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: SVest, type: armorgear}
     - {name: Quilt short aketon, type: miscgear, system: {quantity: 1}}
     - name: Ring Vambraces
       type: armorgear
@@ -132,18 +151,6 @@ hm3:
         material: Ring
         locations: [Forearm]
         protection: {blunt: 3, edged: 6, piercing: 4, fire: 3}
-    - {shortcode: PlHHelm, type: armorgear}
-    - shortcode: KiSh
-      type: weapongear
-      system: {piercing: -1, assocSkill: "Kiteshield (Shield)"}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: "Broadsword (Sword)"}}
-    - {shortcode: CxBw, type: weapongear, system: {blunt: 1, assocSkill: "Crossbow (Bow)"}}
-    - {shortcode: Dgr, type: weapongear, system: {weaponQuality: 12}}
-    - {shortcode: MgStr, type: weapongear, system: {assocSkill: "Morningstar (Club)"}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 32}}
   system:
     species: human
     sunsign: aralius-ulandus
@@ -229,19 +236,7 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 26}}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-cscoat}
-    - {model: sohl-sohl-armorgear-svest}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-weapongear-kish}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-brdswd}
     - {model: sohl-sohl-weapongear-wcxbw160}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-mgstr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 32}}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

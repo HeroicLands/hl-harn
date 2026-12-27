@@ -23,6 +23,24 @@ data:
   harnworld: {realm: "", ritual: [halea]}
   packFolder: fffguilded
   occupation: Able Seaman
+  items:
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: kbrst, model: commons-note-armorgear-kbrst}
+    - {key: kback, model: commons-note-armorgear-kback, hm3: {system: {isEquipped: false}}}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - key: bklr
+      model: commons-note-weapongear-bklr
+      hm3: {system: {assocSkill: "Buckler (Shield)", piercing: -1}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 3}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 943}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -105,21 +123,8 @@ hm3:
     - {shortcode: shipwright, type: skill, system: {masteryLevel: 24, skillBase: {value: 11}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 55, skillBase: {value: 13}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 53, skillBase: {value: 10}}}
-    - {shortcode: WTunic, type: armorgear}
-    - {shortcode: WLeg, type: armorgear}
     - {name: Bright red silk bandana, type: miscgear, system: {quantity: 1}}
     - {name: Handkerchief, type: miscgear, system: {quantity: 1}}
-    - {shortcode: KBrst, type: armorgear}
-    - {shortcode: KBack, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: KVamb, type: armorgear}
-    - {shortcode: LtKBoot, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: "Broadsword (Sword)"}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Bklr, type: weapongear, system: {assocSkill: "Buckler (Shield)", piercing: -1}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 3}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 943}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
     - {name: Talbars, type: miscgear, system: {quantity: 8}}
     - {name: Large, type: miscgear, system: {quantity: 1}}
   system:
@@ -207,17 +212,6 @@ sohl:
     - {model: sohl-sohl-skill-pilt, system: {masteryLevelBase: 45}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 72}}
     - {model: sohl-sohl-skill-shpw, system: {masteryLevelBase: 24}}
-    - {model: sohl-sohl-armorgear-wtunic}
-    - {model: sohl-sohl-armorgear-wleg}
-    - {model: sohl-sohl-armorgear-kbrst}
-    - {model: sohl-sohl-armorgear-kvamb}
-    - {model: sohl-sohl-armorgear-ltkboot}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-bklr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 3}}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 943}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea

@@ -17,6 +17,17 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffunguilded
   occupation: Herdsman and Uthriem Roliri Ranger
+  items:
+    - {key: qtnc, model: commons-note-armorgear-qtnc}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - key: stf
+      model: commons-note-weapongear-stf
+      hm3: {system: {weaponQuality: 12, blunt: 6, assocSkill: "Staff (Spear)"}}
 hm3:
   type: character
   items:
@@ -83,16 +94,6 @@ hm3:
       system: {diety: Siem, circle: 1}
     - {name: Uldin’s Tent (I), type: invocation, system: {diety: Siem, circle: 1}}
     - {name: Spark (I), type: invocation, system: {diety: Siem, circle: 1}}
-    - {shortcode: QTnc, type: armorgear}
-    - {shortcode: QCwl, type: armorgear}
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: HAxe, type: weapongear}
-    - {shortcode: SBw, type: weapongear}
-    - shortcode: Stf
-      type: weapongear
-      system: {weaponQuality: 12, blunt: 6, assocSkill: "Staff (Spear)"}
   system:
     species: human
     sunsign: masara
@@ -177,13 +178,6 @@ sohl:
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 78}}
-    - {model: sohl-sohl-armorgear-qtnc}
-    - {model: sohl-sohl-armorgear-qcwl}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-stf}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

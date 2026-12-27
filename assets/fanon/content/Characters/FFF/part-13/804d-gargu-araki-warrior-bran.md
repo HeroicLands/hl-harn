@@ -19,6 +19,14 @@ data:
   harnworld: {realm: "", ritual: []}
   packFolder: fffnonhumans
   occupation: Warrior
+  items:
+    - {key: mang, model: weapongear-mang}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: plgrvs, model: commons-note-armorgear-plgrvs}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 39}}
 hm3:
   type: character
   items:
@@ -77,7 +85,6 @@ hm3:
     - {shortcode: hidework, type: skill, system: {masteryLevel: 24}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 52}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 60}}
-    - {shortcode: Mang, type: weapongear}
     - {shortcode: HndArm, type: weapongear}
     - {shortcode: Head, type: weapongear}
     - {shortcode: FtLgKn, type: weapongear}
@@ -91,12 +98,6 @@ hm3:
         protection.edged: 3
         protection.piercing: 1
         protection.fire: 3
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: PlGrvs, type: armorgear}
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 39}}
   system:
     species: gargu-araki
     sunsign: angberelius

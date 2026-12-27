@@ -23,6 +23,19 @@ data:
   harnworld: {realm: "", ritual: [peoni, siem]}
   packFolder: fffguilded
   occupation: Apothecary
+  items:
+    - {key: wdress, model: commons-note-armorgear-wdress}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: stf, model: commons-note-weapongear-stf, hm3: {system: {assocSkill: "Staff (Spear)"}}}
+    - {key: sbw, model: commons-note-weapongear-sbw, hm3: {system: {assocSkill: "Shortbow (Bow)"}}}
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      hm3: {system: {weaponQuality: 15, piercing: 6}}
+    - {key: kni, model: commons-note-weapongear-kni, name: "Taelda knife"}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 81}}
 hm3:
   type: character
   items:
@@ -113,18 +126,8 @@ hm3:
     - {shortcode: timbercraft, type: skill, system: {masteryLevel: 30, skillBase: {value: 15}}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 84, skillBase: {value: 18}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 60, skillBase: {value: 15}}}
-    - {shortcode: WDress, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtShoe, type: armorgear}
     - {name: Shoulder bag, type: miscgear, system: {quantity: 1}}
-    - {shortcode: Stf, type: weapongear, system: {assocSkill: Staff (Spear)}}
-    - {shortcode: SBw, type: weapongear, system: {assocSkill: Shortbow (Bow)}}
     - {shortcode: ArwSbw, type: missilegear, system: {quantity: 12}}
-    - {shortcode: Dgr, type: weapongear, system: {weaponQuality: 15, piercing: 6}}
-    - {shortcode: Kni, type: weapongear, name: Taelda knife}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: tndrbx, type: miscgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 81}}
   system:
     species: human
     sunsign: aralius-ulandus
@@ -211,15 +214,6 @@ sohl:
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 84}}
-    - {model: sohl-sohl-armorgear-wdress}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-kni, name: Taelda knife}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 81}}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

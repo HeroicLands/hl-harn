@@ -23,6 +23,24 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffguilded
   occupation: Metalsmith
+  items:
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {assocSkill: "Roundshield (Shield)", piercing: -1}}
+    - key: falcn
+      model: commons-note-weapongear-falcn
+      hm3: {system: {assocSkill: "Falchion (Sword)"}}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 64}}
 hm3:
   type: character
   items:
@@ -105,23 +123,8 @@ hm3:
       type: armorgear
       system: {material: "", locations: [Hip, Groin, Thigh, Knee, Calf, Foot], isEquipped: false}
     - {name: Cap, type: armorgear, system: {material: "", locations: [Skull], isEquipped: false}}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
     - {name: Leather apron when metalworking, type: miscgear, system: {quantity: 1}}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: QGmb, type: armorgear}
-    - {shortcode: QCwl, type: armorgear}
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - shortcode: RndSh
-      type: weapongear
-      system: {assocSkill: "Roundshield (Shield)", piercing: -1}
-    - {shortcode: Falcn, type: weapongear, system: {assocSkill: "Falchion (Sword)"}}
-    - {shortcode: Spr, type: weapongear}
     - {name: Leather purse, type: miscgear, system: {quantity: 1}}
-    - {shortcode: tndrbx, type: miscgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 64}}
   system:
     species: human
     sunsign: ahru
@@ -201,18 +204,7 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 29}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 78}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 62}}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-armorgear-plhhelm}
     - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-qcwl}
-    - {model: sohl-sohl-armorgear-mbyr}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-falcn}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 64}}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

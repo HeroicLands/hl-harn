@@ -23,6 +23,21 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffunguilded
   occupation: Teamster
+  items:
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: ltcap, model: commons-note-armorgear-ltcap}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - key: shrtswd
+      model: commons-note-weapongear-shrtswd
+      hm3: {system: {assocSkill: "Shortsword (Sword)"}}
+    - key: whp
+      model: commons-note-weapongear-whp
+      name: "Bullwhip"
+      hm3: {system: {assocSkill: "Bullwhip (Whip)"}}
+    - {key: clb, model: commons-note-weapongear-clb, hm3: {system: {piercing: -1}}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 40}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -109,16 +124,7 @@ hm3:
       type: skill
       name: Wheelwright (Woodcraft)
       system: {shortcode: wheelwrightwoodcraft, masteryLevel: 74, skillBase: {value: 19}}
-    - {shortcode: LtTunic, type: armorgear}
-    - {shortcode: LtCap, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: ShrtSwd, type: weapongear, system: {assocSkill: Shortsword (Sword)}}
-    - {shortcode: Whp, type: weapongear, name: Bullwhip, system: {assocSkill: Bullwhip (Whip)}}
-    - {shortcode: Clb, type: weapongear, system: {piercing: -1}}
     - {name: Vemion pipes, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 40}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
   system:
     species: human
     sunsign: ulandus
@@ -206,14 +212,6 @@ sohl:
     - model: sohl-sohl-skill-wood
       name: Wheelwright (Woodcraft)
       system: {shortcode: woodwheelwrightwoodcraft, masteryLevelBase: 74}
-    - {model: sohl-sohl-armorgear-lttunic}
-    - {model: sohl-sohl-armorgear-ltcap}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-weapongear-whp, name: Bullwhip}
-    - {model: sohl-sohl-weapongear-clb}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 40}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir

@@ -23,6 +23,28 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffmilitary
   occupation: Laranian Erken
+  items:
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broad (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: spr, model: commons-note-weapongear-spr, hm3: {system: {isEquipped: false}}}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {assocSkill: "Round (Shield)", isEquipped: false}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: litebdrl, model: commons-note-miscgear-litebdrl}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 107}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
+    - {key: pipesmokin, model: commons-note-miscgear-pipesmokin}
 hm3:
   type: character
   items:
@@ -105,31 +127,12 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 65, skillBase: {value: 13}}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 48, skillBase: {value: 12}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 28, skillBase: {value: 14}}}
-    - {shortcode: QGmb, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: CHood, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: "Broad (Sword)"}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: Spr, type: weapongear, system: {isEquipped: false}}
-    - shortcode: RndSh
-      type: weapongear
-      system: {assocSkill: "Round (Shield)", isEquipped: false}
-    - {shortcode: beltpouchl3, type: containergear}
     - {name: Letter of introduction, type: miscgear, system: {quantity: 1}}
     - name: Orders from her Reblena
       type: miscgear
       system: {quantity: 1, notes: In a waxed leather tube}
-    - {shortcode: tndrbx, type: miscgear}
     - {name: Mess kit, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LiteBdrl, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 107}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
-    - {shortcode: pipesmokin, type: miscgear}
   system:
     species: human
     sunsign: angberelius
@@ -214,21 +217,7 @@ sohl:
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 48}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-armorgear-mbyr}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-litebdrl}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 107}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
-    - {model: sohl-sohl-miscgear-pipesmokin}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

@@ -17,6 +17,17 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffunguilded
   occupation: Uthriem Roliri Ranger
+  items:
+    - {key: svest, model: commons-note-armorgear-svest}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: wcxbw80, model: commons-note-weapongear-wcxbw80}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: rndsh, model: commons-note-weapongear-rndsh, hm3: {system: {piercing: -1}}}
 hm3:
   type: character
   items:
@@ -87,16 +98,6 @@ hm3:
     - {name: Diagnose Plant or Animal Disease, type: invocation, system: {diety: Siem}}
     - {name: Uldin’s Tent, type: invocation, system: {diety: Siem}}
     - {name: Spark, type: invocation, system: {diety: Siem}}
-    - {shortcode: SVest, type: armorgear}
-    - {shortcode: LtCowl, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtKBoot, type: armorgear}
-    - {shortcode: KVamb, type: armorgear}
-    - {shortcode: CxBw, type: weapongear}
-    - {shortcode: Spr, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: ShrtSwd, type: weapongear}
-    - {shortcode: RndSh, type: weapongear, system: {piercing: -1}}
   system:
     species: human
     sunsign: tarael
@@ -182,16 +183,7 @@ sohl:
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 22}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 48}}
-    - {model: sohl-sohl-armorgear-svest}
-    - {model: sohl-sohl-armorgear-ltcowl}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltkboot}
-    - {model: sohl-sohl-armorgear-kvamb}
     - {model: sohl-sohl-weapongear-wcxbw160}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-weapongear-rndsh}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

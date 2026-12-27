@@ -24,6 +24,33 @@ data:
   packFolder: fffunguilded
   affiliations: {fffbaggagetrain: {rank: 1}}
   occupation: Teamster
+  items:
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: rnvest, model: commons-note-armorgear-rnvest}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: taburi, model: weapongear-taburi, hm3: {system: {assocSkill: "Taburi (Dagger)"}}}
+    - {key: shorkana, model: weapongear-shorkana, hm3: {system: {assocSkill: "Shorkana (Axe)"}}}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword (Sword)"}}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 35}}
+    - key: glv
+      model: commons-note-weapongear-glv
+      hm3: {system: {assocSkill: "Glaive (Polearm)"}}
+    - key: wdmce
+      model: commons-note-weapongear-wdmce
+      hm3: {system: {assocSkill: "Mace (Club)"}}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {piercing: -1, assocSkill: "Roundshield (Shield)"}}
+    - key: shrtswd
+      model: commons-note-weapongear-shrtswd
+      hm3: {system: {assocSkill: "Shortsword (Sword)"}}
+    - {key: whp, model: commons-note-weapongear-whp}
 hm3:
   type: character
   items:
@@ -136,24 +163,6 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 55, skillBase: {value: 11}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 48, skillBase: {value: 12}}}
     - {shortcode: woodcraft, type: skill, system: {masteryLevel: 44, skillBase: {value: 11}}}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: RnVest, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: Taburi, type: weapongear, system: {assocSkill: "Taburi (Dagger)"}}
-    - {shortcode: Shrkna, type: weapongear, system: {assocSkill: "Shorkana (Axe)"}}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: "Broadsword (Sword)"}}
-    - {shortcode: Spr, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 35}}
-    - {shortcode: Glv, type: weapongear, system: {assocSkill: "Glaive (Polearm)"}}
-    - {shortcode: Mce, type: weapongear, system: {assocSkill: "Mace (Club)"}}
-    - shortcode: RndSh
-      type: weapongear
-      system: {piercing: -1, assocSkill: "Roundshield (Shield)"}
-    - {shortcode: ShrtSwd, type: weapongear, system: {assocSkill: "Shortsword (Sword)"}}
-    - {shortcode: Whp, type: weapongear}
     - {shortcode: ShrkThr, type: missilegear}
   system:
     species: human
@@ -243,20 +252,6 @@ sohl:
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 33}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 48}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 44}}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-rnvest}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-taburi}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 35}}
-    - {model: sohl-sohl-weapongear-glv}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-weapongear-whp}
     - {name: Ilver, type: affiliation, system: {shortcode: ilver, subType: divine}}
     - name: Ilver
       type: skill

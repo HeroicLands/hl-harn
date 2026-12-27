@@ -23,6 +23,11 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Lady / Bailiff
+  items:
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: ldress, model: commons-note-armorgear-ldress}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 122}}
 hm3:
   type: character
   items:
@@ -90,11 +95,7 @@ hm3:
       type: skill
       name: Needlecraft (Textilecraft)
       system: {shortcode: needlecrafttextilecraft, masteryLevel: 81, skillBase: {value: 9}}
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: LDress, type: armorgear}
     - {name: Fine leather girdle, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 122}}
     - {name: Jewelled silver necklace, type: miscgear, system: {quantity: 1, value: 230}}
     - {name: Gold ring, type: miscgear, system: {quantity: 1, value: 150}}
   system:
@@ -183,10 +184,6 @@ sohl:
     - model: sohl-sohl-skill-txtl
       name: Needlecraft (Textilecraft)
       system: {shortcode: txtlneedlecrafttextilecraft, masteryLevelBase: 81}
-    - {model: sohl-sohl-armorgear-ltunic}
-    - {model: sohl-sohl-armorgear-ldress}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 122}}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

@@ -23,6 +23,34 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Fighting Order (MH)
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: shaub, model: commons-note-armorgear-shaub}
+    - {key: kcou, model: commons-note-armorgear-kcou}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: wclk, model: commons-note-armorgear-wclk, hm3: {system: {isEquipped: false}}}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - key: kish
+      model: commons-note-weapongear-kish
+      hm3: {system: {assocSkill: "Kite (Shield)", piercing: -1}}
+    - key: lnc
+      model: commons-note-weapongear-lnc
+      hm3: {system: {assocSkill: "Lance (Polearm)"}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 247}}
+    - key: spr
+      model: commons-note-weapongear-spr
+      hm3: {system: {assocSkill: "Falcastra (Spear)"}}
 hm3:
   type: character
   items:
@@ -110,25 +138,7 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 67, skillBase: {value: 14}}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 80, skillBase: {value: 12}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 31, skillBase: {value: 14}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: SHaub, type: armorgear}
     - {shortcode: KRebr, type: armorgear}
-    - {shortcode: KCou, type: armorgear}
-    - {shortcode: KVamb, type: armorgear}
-    - {shortcode: LtCowl, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: WClk, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: "Broadsword (Sword)"}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: HAxe, type: weapongear}
-    - {shortcode: KiSh, type: weapongear, system: {assocSkill: "Kite (Shield)", piercing: -1}}
-    - {shortcode: Lnc, type: weapongear, system: {assocSkill: "Lance (Polearm)"}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: tndrbx, type: miscgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 247}}
     - {name: Brass holy symbol, type: miscgear, system: {quantity: 1}}
     - name: Falcastra
       type: weapongear
@@ -139,7 +149,6 @@ hm3:
         blunt: 3
         edged: 5
         piercing: 6
-    - {shortcode: Spr, type: weapongear, system: {assocSkill: "Falcastra (Spear)"}}
   system:
     species: human
     sunsign: lado
@@ -226,25 +235,7 @@ sohl:
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 81}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 80}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 31}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-shaub}
     - {model: sohl-sohl-armorgear-krebr}
-    - {model: sohl-sohl-armorgear-kcou}
-    - {model: sohl-sohl-armorgear-kvamb}
-    - {model: sohl-sohl-armorgear-ltcowl}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-armorgear-wclk}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-kish}
-    - {model: sohl-sohl-weapongear-lnc}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 247}}
-    - {model: sohl-sohl-weapongear-spr}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

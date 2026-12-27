@@ -23,6 +23,12 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffclergy
   occupation: Ilviran Priest
+  items:
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Knife (Dagger)"}}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 51}}
 hm3:
   type: character
   items:
@@ -117,13 +123,8 @@ hm3:
     - {shortcode: tarotry, type: skill, system: {masteryLevel: 34, skillBase: {value: 11}}}
     - {shortcode: ilvirtongues, type: invocation}
     - {shortcode: ilvirtruthsense, type: invocation}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "Knife (Dagger)"}}
     - {name: Staff, type: miscgear, system: {weight: 4, value: 36}}
     - {name: Holy book, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 51}}
   system:
     species: human
     sunsign: angberelius
@@ -226,12 +227,7 @@ sohl:
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 27}}
     - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 34}}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-weapongear-kni}
     - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 51}}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

@@ -24,6 +24,15 @@ data:
   harnworld: {realm: "", ritual: []}
   packFolder: fffnonhumans
   occupation: Thief
+  items:
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: clb, model: commons-note-weapongear-clb}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
 hm3:
   type: character
   items:
@@ -85,12 +94,6 @@ hm3:
     - {shortcode: tracking, type: skill, system: {masteryLevel: 70}}
     - {shortcode: hunting, type: skill, name: Trapping (Hunting), system: {masteryLevel: 30}}
     - {shortcode: woodcraft, type: skill, system: {masteryLevel: 36}}
-    - {shortcode: Kni, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: ShrtSwd, type: weapongear}
-    - {shortcode: Clb, type: weapongear}
-    - {shortcode: RndSh, type: weapongear}
-    - {shortcode: SBw, type: weapongear}
     - {shortcode: HndArm, type: weapongear}
     - {shortcode: Head, type: weapongear}
     - {shortcode: FtLgKn, type: weapongear}
@@ -104,8 +107,6 @@ hm3:
         protection.edged: 3
         protection.piercing: 1
         protection.fire: 3
-    - {shortcode: LLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
     - {shortcode: ArwSbw, type: missilegear, name: Arrow (Shortbow), system: {quantity: 20}}
     - {shortcode: quiverlgsh, type: miscgear}
   system:

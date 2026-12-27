@@ -23,6 +23,21 @@ data:
     complexion: [clear]
     extra_features: []
   packFolder: ashowerofsilver
+  items:
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: khlfhelm, model: commons-note-armorgear-khlfhelm}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: bpchmd, model: commons-note-containergear-bpchmd}
+    - {key: lshirt, model: commons-note-armorgear-lshirt}
 hm3:
   type: character
   items:
@@ -120,22 +135,8 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 65, skillBase: {value: 13}}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 36, skillBase: {value: 12}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 42, skillBase: {value: 14}}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: RndSh, type: weapongear}
-    - {shortcode: SBw, type: weapongear}
-    - {shortcode: ShrtSwd, type: weapongear}
-    - {shortcode: Spr, type: weapongear}
     - {shortcode: ArwSbw, type: missilegear, name: Arrow (Shortbow), system: {quantity: 12}}
-    - {shortcode: QCwl, type: armorgear}
-    - {shortcode: QGmb, type: armorgear}
-    - {shortcode: KHlfHelm, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: LtKBoot, type: armorgear}
     - {shortcode: quiversmsh, type: miscgear}
-    - {shortcode: bpchmd, type: containergear}
-    - {shortcode: LShirt, type: armorgear}
   system:
     species: human
     sunsign: masara
@@ -219,22 +220,11 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-rndsh}
     - {model: sohl-sohl-weapongear-lbw50, name: "Shortbow"}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-weapongear-spr}
     - {model: sohl-sohl-projectilegear-arwstd, name: "Arrow", system: {quantity: 12}}
-    - {model: sohl-sohl-armorgear-qcwl, name: "Quilt Cowl"}
     - {model: sohl-sohl-armorgear-gtnc, name: "Quilt Gambeson"}
-    - {model: sohl-sohl-armorgear-khlfhelm}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ctunic}
     - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
-    - {model: sohl-sohl-armorgear-ltkboot}
     - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-containergear-bpchmd}
-    - {model: sohl-sohl-armorgear-lshirt}
   system:
     body:
       structure:

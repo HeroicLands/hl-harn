@@ -24,6 +24,25 @@ data:
   packFolder: fffbarbarians
   affiliations: {fffwulfricsraiders: {rank: 1}}
   occupation: Hunter / Mercenary (LF)
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: plvamb, model: commons-note-armorgear-plvamb, hm3: {system: {isEquipped: false}}}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {piercing: -1, assocSkill: "Handaxe (Axe)"}}
+    - key: shrtswd
+      model: commons-note-weapongear-shrtswd
+      hm3: {system: {assocSkill: "Shortsword (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {piercing: -1, assocSkill: "Roundshield (Shield)"}}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 51}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -100,18 +119,6 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 56, skillBase: {value: 13}}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 63, skillBase: {value: 12}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 55, skillBase: {value: 13}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: MHbk, type: armorgear}
-    - {shortcode: PlVamb, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: HAxe, type: weapongear, system: {piercing: -1, assocSkill: "Handaxe (Axe)"}}
-    - {shortcode: ShrtSwd, type: weapongear, system: {assocSkill: "Shortsword (Sword)"}}
-    - {shortcode: Dgr, type: weapongear}
-    - shortcode: RndSh
-      type: weapongear
-      system: {piercing: -1, assocSkill: "Roundshield (Shield)"}
-    - {shortcode: SBw, type: weapongear}
     - {shortcode: quiversmsh, type: miscgear, system: {quantity: 24}}
     - name: Cloth Cloak
       type: armorgear
@@ -121,8 +128,6 @@ hm3:
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
         isEquipped: false
     - {name: Camping gear, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 51}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
   system:
     species: human
     sunsign: tarael
@@ -205,17 +210,7 @@ sohl:
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 63}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-mhbk}
-    - {model: sohl-sohl-armorgear-plvamb}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-rndsh}
     - {model: sohl-sohl-containergear-quiversmsh, system: {quantity: 24}}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 51}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Kemlar, type: affiliation, system: {shortcode: kemlar, subType: divine}}
     - name: Kemlar

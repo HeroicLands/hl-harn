@@ -23,6 +23,16 @@ data:
   harnworld: {realm: "", ritual: [morgath]}
   packFolder: fffclergy
   occupation: Priest of Morgath
+  items:
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      hm3: {system: {assocSkill: "Dagger (Dagger)", weaponQuality: 15}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 89}}
 hm3:
   type: character
   items:
@@ -118,13 +128,6 @@ hm3:
     - {shortcode: cloakofklyss, type: invocation}
     - {shortcode: klysscommand, type: invocation}
     - {shortcode: throatofklyss, type: invocation}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Dgr, type: weapongear, system: {assocSkill: Dagger (Dagger), weaponQuality: 15}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
-    - {shortcode: pence, type: miscgear, system: {quantity: 89}}
     - {name: Silver holy symbol, type: miscgear, system: {quantity: 1, value: 75}}
     - name: Wax paper package containing 12 Potion of Right fanosel lozenges
       type: miscgear
@@ -226,13 +229,7 @@ sohl:
     - model: sohl-sohl-skill-wood
       name: Masks (Woodcraft)
       system: {shortcode: woodmaskswoodcraft, masteryLevelBase: 37}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 89}}
     - {name: Morgath, type: affiliation, system: {shortcode: morgath, subType: divine}}
     - name: Morgath
       type: skill

@@ -22,6 +22,25 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffunguilded
   occupation: Forester/Ranger
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {assocSkill: "Handaxe (Axe)", blunt: 3, edged: 4, piercing: -1}}
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      hm3: {system: {assocSkill: "Dagger (Dagger)", blunt: 0, edged: 1, piercing: 4}}
+    - {key: sbw, model: commons-note-weapongear-sbw, hm3: {system: {assocSkill: "Shortbow (Bow)"}}}
+    - key: slng
+      model: commons-note-weapongear-slng
+      hm3: {system: {assocSkill: "Sling (Sling)"}}
+    - {key: litebdrl, model: commons-note-miscgear-litebdrl}
+    - {key: bowstring, model: commons-note-miscgear-bowstring}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 29}}
 hm3:
   type: character
   items:
@@ -134,28 +153,12 @@ hm3:
           - Knee
           - Calf
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CHood, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtShoe, type: armorgear}
     - {name: Over-the-shoulder leather pouch, type: miscgear, system: {quantity: 1}}
     - {shortcode: quiversmsh, type: miscgear}
-    - shortcode: HAxe
-      type: weapongear
-      system: {assocSkill: "Handaxe (Axe)", blunt: 3, edged: 4, piercing: -1}
-    - shortcode: Dgr
-      type: weapongear
-      system: {assocSkill: "Dagger (Dagger)", blunt: 0, edged: 1, piercing: 4}
-    - {shortcode: SBw, type: weapongear, system: {assocSkill: "Shortbow (Bow)"}}
     - {shortcode: ArwSbw, type: missilegear, system: {assocSkill: "Shortbow (Bow)", quantity: 12}}
-    - {shortcode: Slng, type: weapongear, system: {assocSkill: "Sling (Sling)"}}
     - {name: Siemist holy symbol, type: miscgear, system: {quantity: 1}}
     - {name: Sharpening stone, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LiteBdrl, type: miscgear}
-    - {shortcode: bowstring, type: miscgear}
     - {name: Fetching supplies, type: miscgear, system: {quantity: 1}}
-    - {shortcode: tndrbx, type: miscgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 29}}
   system:
     species: human
     sunsign: nadai
@@ -248,18 +251,8 @@ sohl:
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 32}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 38}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 75}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltshoe}
     - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-slng}
-    - {model: sohl-sohl-miscgear-litebdrl}
     - {model: sohl-sohl-miscgear-fletchkit}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 29}}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

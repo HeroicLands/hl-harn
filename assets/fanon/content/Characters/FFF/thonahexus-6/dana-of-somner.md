@@ -17,6 +17,11 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffclergy
   occupation: Priestess of Larani
+  items:
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: knsh, model: commons-note-weapongear-knsh}
 hm3:
   type: character
   items:
@@ -92,10 +97,6 @@ hm3:
     - {shortcode: shieldofhyvrik, type: invocation}
     - {shortcode: laranidivination, type: invocation}
     - {shortcode: laranitruesight, type: invocation}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear}
-    - {shortcode: KnSh, type: weapongear}
   system:
     species: human
     sunsign: feniri
@@ -178,10 +179,6 @@ sohl:
     - model: sohl-sohl-skill-script
       name: "Script: Khruni"
       system: {shortcode: scriptkhruni, masteryLevelBase: 65}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-knsh}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

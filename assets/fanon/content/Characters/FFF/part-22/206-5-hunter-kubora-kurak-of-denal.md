@@ -24,6 +24,24 @@ data:
   packFolder: fffbarbarians
   affiliations: {fffwulfricsraiders: {rank: 1}}
   occupation: Hunter/Gladiator
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {piercing: -1, assocSkill: "Handaxe (Axe)"}}
+    - key: shrtswd
+      model: commons-note-weapongear-shrtswd
+      hm3: {system: {blunt: 5, assocSkill: "Shortsword (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {piercing: -1, assocSkill: "Roundshield (Shield)"}}
+    - {key: sbw, model: commons-note-weapongear-sbw, hm3: {system: {assocSkill: "Shortbow (Bow)"}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 16}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -106,9 +124,6 @@ hm3:
     - {shortcode: seamanship, type: skill, system: {masteryLevel: 64, skillBase: {value: 15}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 69, skillBase: {value: 13}}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 76, skillBase: {value: 15}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: LtTunic, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
     - name: Fur hat
       type: armorgear
       system:
@@ -118,17 +133,7 @@ hm3:
         notes: Quilt
     - {shortcode: LtTunic, type: armorgear, system: {shortcode: lttunic2, isEquipped: false}}
     - {name: Barefoot, type: miscgear, system: {quantity: 1}}
-    - {shortcode: HAxe, type: weapongear, system: {piercing: -1, assocSkill: "Handaxe (Axe)"}}
-    - {shortcode: ShrtSwd, type: weapongear, system: {blunt: 5, assocSkill: "Shortsword (Sword)"}}
-    - {shortcode: Dgr, type: weapongear}
-    - shortcode: RndSh
-      type: weapongear
-      system: {piercing: -1, assocSkill: "Roundshield (Shield)"}
-    - {shortcode: SBw, type: weapongear, system: {assocSkill: "Shortbow (Bow)"}}
     - {shortcode: quiversmsh, type: miscgear, system: {quantity: 24}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 16}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
   system:
     species: human
     sunsign: skorus
@@ -209,17 +214,8 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 52}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 64}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 76}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-lttunic}
-    - {model: sohl-sohl-armorgear-lttrsr}
     - {model: sohl-sohl-armorgear-lttunic, system: {shortcode: lttunic2}}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-rndsh}
     - {model: sohl-sohl-containergear-quiversmsh, system: {quantity: 24}}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 16}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Kemlar, type: affiliation, system: {shortcode: kemlar, subType: divine}}
     - name: Kemlar

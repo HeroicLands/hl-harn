@@ -17,6 +17,11 @@ data:
   harnworld: {realm: "", ritual: [halea]}
   packFolder: fffguilded
   occupation: Fur Merchant
+  items:
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: slscloak, model: commons-note-armorgear-slscloak}
+    - {key: kni, model: commons-note-weapongear-kni}
 hm3:
   type: character
   items:
@@ -90,10 +95,6 @@ hm3:
     - {shortcode: sword, type: skill, system: {masteryLevel: 24, skillBase: {value: 13}}}
     - {shortcode: throwing, type: skill, system: {masteryLevel: 32, skillBase: {value: 12}}}
     - {name: Fine clothes, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: SlsCloak, type: armorgear}
-    - {shortcode: Kni, type: weapongear}
   system:
     species: human
     sunsign: feniri
@@ -183,10 +184,6 @@ sohl:
     - model: sohl-sohl-skill-script
       name: "Script: Lakise"
       system: {shortcode: scriptlakise, masteryLevelBase: 59}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-slscloak}
-    - {model: sohl-sohl-weapongear-kni}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

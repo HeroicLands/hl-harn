@@ -16,6 +16,12 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Baroness of Uldien
+  items:
+    - {key: slkdress, model: commons-note-armorgear-slkdress}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: ltglove, model: commons-note-armorgear-ltglove}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: dgr, model: commons-note-weapongear-dgr}
 hm3:
   type: character
   items:
@@ -101,13 +107,8 @@ hm3:
       type: psionic
       name: Sensitivity (F1)
       system: {masteryLevel: 34, skillBase: {value: 17}}
-    - {shortcode: SlkDress, type: armorgear}
     - {name: Silk Cap, type: armorgear, system: {material: Silk, locations: [Skull]}}
     - {name: Undergarments, type: miscgear, system: {quantity: 1}}
-    - {shortcode: WClk, type: armorgear}
-    - {shortcode: LtGlove, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
   system:
     species: human
     sunsign: hirin
@@ -203,11 +204,6 @@ sohl:
     - model: sohl-sohl-skill-txtl
       name: Embroidery (Textilecraft)
       system: {shortcode: txtlembroiderytextilecraft, masteryLevelBase: 45}
-    - {model: sohl-sohl-armorgear-slkdress}
-    - {model: sohl-sohl-armorgear-wclk}
-    - {model: sohl-sohl-armorgear-ltglove}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

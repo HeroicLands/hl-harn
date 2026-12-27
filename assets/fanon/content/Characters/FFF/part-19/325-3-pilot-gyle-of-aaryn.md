@@ -23,6 +23,16 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffguilded
   occupation: Pilot
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: qtnc, model: commons-note-armorgear-qtnc}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: stf, model: commons-note-weapongear-stf, hm3: {system: {assocSkill: "Staff (Spear)"}}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 90}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -142,19 +152,10 @@ hm3:
     - {shortcode: ilvirrevelation, type: invocation}
     - {shortcode: serpentoftheclaw, type: invocation}
     - {shortcode: ilvircommand, type: invocation}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: QTnc, type: armorgear}
     - {name: Fur cape, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Stf, type: weapongear, system: {assocSkill: "Staff (Spear)"}}
     - name: "Sextant,"
       type: miscgear
       system: {quantity: 1, notes: For sightings and to determine location}
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 90}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
   system:
     species: tave
     sunsign: aralius
@@ -270,14 +271,6 @@ sohl:
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 91}}
     - {model: sohl-sohl-skill-shpw, system: {masteryLevelBase: 63}}
     - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 57}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-qtnc}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-miscgear-gldcrwn}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 90}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir

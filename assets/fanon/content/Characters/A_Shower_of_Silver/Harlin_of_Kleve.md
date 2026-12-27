@@ -22,6 +22,15 @@ data:
     complexion: [clear]
     extra_features: []
   packFolder: ashowerofsilver
+  items:
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: qtnc, model: commons-note-armorgear-qtnc}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
 hm3:
   type: character
   items:
@@ -112,14 +121,6 @@ hm3:
       name: Horsecraft (Animalcraft)
       system: {masteryLevel: 70, skillBase: {value: 15}}
     - {shortcode: metalcraft, type: skill, system: {masteryLevel: 13, skillBase: {value: 13}}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: RndSh, type: weapongear}
-    - {shortcode: Spr, type: weapongear}
-    - {shortcode: QCwl, type: armorgear}
-    - {shortcode: QTnc, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: CTunic, type: armorgear}
   system:
     species: ""
     sunsign: ulandus
@@ -204,14 +205,6 @@ sohl:
       name: "Horsecraft (Animalcraft)"
       system: {shortcode: anmcftanimalcrafhorsecraft, masteryLevelBase: 70}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 13}}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-armorgear-qcwl, name: "Quilt Cowl"}
-    - {model: sohl-sohl-armorgear-qtnc, name: "Quilt Tunic"}
-    - {model: sohl-sohl-armorgear-lttrsr, name: "Leather Leggings"}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-ctunic}
   system:
     body:
       structure:

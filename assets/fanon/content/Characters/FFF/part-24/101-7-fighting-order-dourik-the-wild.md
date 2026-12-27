@@ -24,6 +24,26 @@ data:
   packFolder: fffmilitary
   affiliations: {fffroughnecks: {rank: 1}}
   occupation: Infantry MF
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: mcwl, model: commons-note-armorgear-mcwl}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl, hm3: {system: {isEquipped: false}}}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - key: kish
+      model: commons-note-weapongear-kish
+      hm3: {system: {piercing: -1, assocSkill: "Kite (Shield)"}}
+    - key: wfl
+      model: commons-note-weapongear-wfl
+      name: "Spiked war flail"
+      hm3: {system: {assocSkill: "War Flail (Flail)"}}
+    - {key: skl, model: commons-note-weapongear-skl, hm3: {system: {assocSkill: "Sickle (Axe)"}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 29}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: spr, model: commons-note-weapongear-spr, hm3: {system: {assocSkill: "Spear (Spear)"}}}
 hm3:
   type: character
   items:
@@ -115,23 +135,6 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 26, skillBase: {value: 13}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 56, skillBase: {value: 14}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 39, skillBase: {value: 13}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: MHbk, type: armorgear}
-    - {shortcode: MCwl, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: KiSh, type: weapongear, system: {piercing: -1, assocSkill: "Kite (Shield)"}}
-    - shortcode: WFl
-      type: weapongear
-      name: Spiked war flail
-      system: {assocSkill: "War Flail (Flail)"}
-    - {shortcode: Skl, type: weapongear, system: {assocSkill: "Sickle (Axe)"}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 29}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Spr, type: weapongear, system: {assocSkill: "Spear (Spear)"}}
   system:
     species: human
     sunsign: hirin-tarael cusp
@@ -211,19 +214,6 @@ sohl:
       system: {shortcode: scriptlakise, masteryLevelBase: 74}
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 39}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-mhbk}
-    - {model: sohl-sohl-armorgear-mcwl}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-weapongear-kish}
-    - {model: sohl-sohl-weapongear-wfl, name: Spiked war flail}
-    - {model: sohl-sohl-weapongear-skl}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 29}}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-spr}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

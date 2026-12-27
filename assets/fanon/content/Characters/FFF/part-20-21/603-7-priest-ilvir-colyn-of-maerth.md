@@ -23,6 +23,15 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffclergy
   occupation: Ilviran Priest
+  items:
+    - {key: ccap, model: commons-note-armorgear-ccap}
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: cleg, model: commons-note-armorgear-cleg, hm3: {system: {isEquipped: false}}}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Knife (Dagger)"}}}
+    - {key: pipesmokin, model: commons-note-miscgear-pipesmokin}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 116}}
 hm3:
   type: character
   items:
@@ -123,16 +132,8 @@ hm3:
     - {shortcode: ilvirtongues, type: invocation}
     - {shortcode: ilvirtruthsense, type: invocation}
     - {name: Fine, type: miscgear, system: {quantity: 1}}
-    - {shortcode: CCap, type: armorgear}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: CLeg, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "Knife (Dagger)"}}
     - {name: Holy book, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pipesmokin, type: miscgear}
     - {name: Pouch of pipeweed, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 116}}
     - {name: Ilviran holy symbol, type: miscgear, system: {quantity: 1}}
   system:
     species: human
@@ -237,14 +238,6 @@ sohl:
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 29}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 31}}
-    - {model: sohl-sohl-armorgear-ccap}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-miscgear-pipesmokin}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 116}}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

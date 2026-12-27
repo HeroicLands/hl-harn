@@ -24,6 +24,16 @@ data:
   packFolder: fffmilitary
   affiliations: {fffbaggagetrain: {rank: 1}}
   occupation: "Laundress, tailor"
+  items:
+    - {key: lshirt, model: commons-note-armorgear-lshirt}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: lapn, model: commons-note-armorgear-lapn}
+    - {key: lcap, model: commons-note-armorgear-lcap}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: clb, model: commons-note-weapongear-clb, hm3: {system: {piercing: -1}}}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Knife (Dagger)"}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 163}}
 hm3:
   type: character
   items:
@@ -117,7 +127,6 @@ hm3:
           - Knee
           - Calf
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: LShirt, type: armorgear}
     - name: Cloth x4 Loincloth
       type: armorgear
       system:
@@ -125,14 +134,6 @@ hm3:
         locations: [Groin]
         protection: {blunt: 2, edged: 4, piercing: 2, fire: 4}
         isEquipped: false
-    - {shortcode: LLeg, type: armorgear}
-    - {shortcode: LApn, type: armorgear}
-    - {shortcode: LCap, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Clb, type: weapongear, system: {piercing: -1}}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "Knife (Dagger)"}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 163}}
   system:
     species: human
     sunsign: feniri
@@ -223,15 +224,6 @@ sohl:
     - model: sohl-sohl-skill-txtl
       name: Tailoring (Textilecraft)
       system: {shortcode: txtltailoringtextilecraft, masteryLevelBase: 65}
-    - {model: sohl-sohl-armorgear-lshirt}
-    - {model: sohl-sohl-armorgear-lleg}
-    - {model: sohl-sohl-armorgear-lapn}
-    - {model: sohl-sohl-armorgear-lcap}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-clb}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 163}}
     - {name: Naveh, type: affiliation, system: {shortcode: naveh, subType: divine}}
     - name: Naveh
       type: skill

@@ -24,6 +24,25 @@ data:
   packFolder: fffnobles
   affiliations: {fffroughnecks: {rank: 1}}
   occupation: Knight Med. Horse
+  items:
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - key: wdmce
+      model: commons-note-weapongear-wdmce
+      hm3: {system: {assocSkill: "Mace (Club)"}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 132}}
+    - key: knsh
+      model: commons-note-weapongear-knsh
+      hm3: {system: {piercing: -1, assocSkill: "Knight shield (Shield)"}}
 hm3:
   type: character
   items:
@@ -126,20 +145,6 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 68, skillBase: {value: 17}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 45, skillBase: {value: 15}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 60, skillBase: {value: 12}}}
-    - {shortcode: MHbk, type: armorgear}
-    - {shortcode: QGmb, type: armorgear}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: "Broadsword (Sword)"}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Mce, type: weapongear, system: {assocSkill: "Mace (Club)"}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 132}}
-    - shortcode: KnSh
-      type: weapongear
-      system: {piercing: -1, assocSkill: "Knight shield (Shield)"}
   system:
     species: human
     sunsign: ulandus
@@ -228,17 +233,7 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 45}}
-    - {model: sohl-sohl-armorgear-mhbk}
     - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-gldcrwn}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 132}}
-    - {model: sohl-sohl-weapongear-knsh}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

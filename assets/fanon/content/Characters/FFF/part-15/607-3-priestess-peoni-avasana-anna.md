@@ -23,6 +23,10 @@ data:
   harnworld: {realm: "", ritual: [peoni]}
   packFolder: fffclergy
   occupation: Priestess of Peoni
+  items:
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 2}}
 hm3:
   type: character
   items:
@@ -104,9 +108,6 @@ hm3:
     - {shortcode: peonipassageofthesoul, type: invocation}
     - {name: Peace of Valon (II), type: invocation, system: {diety: Peoni, circle: 2}}
     - {shortcode: tirralascure, type: invocation}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 2}}
     - {name: Wooden holy symbol, type: miscgear, system: {quantity: 1}}
   system:
     species: human
@@ -200,9 +201,6 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 84}}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 2}}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

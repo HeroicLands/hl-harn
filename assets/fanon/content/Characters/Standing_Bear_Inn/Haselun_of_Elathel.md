@@ -23,6 +23,14 @@ data:
     complexion: []
     extra_features: []
   packFolder: standingbearinn
+  items:
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3, name: "Beltpouch, leather"}
+    - {key: rtunic, model: commons-note-armorgear-rtunic}
+    - {key: rleg, model: commons-note-armorgear-rleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 122}}
 hm3:
   type: character
   items:
@@ -90,13 +98,6 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 32, skillBase: {value: 11}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 43, skillBase: {value: 10}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 25, skillBase: {value: 10}}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
-    - {shortcode: RTunic, type: armorgear}
-    - {shortcode: RLeg, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: pursebuckram, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 122}}
   system:
     species: human
     sunsign: tarael
@@ -180,13 +181,7 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 40}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 25}}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Beltpouch, leather"}
-    - {model: sohl-sohl-armorgear-rtunic}
-    - {model: sohl-sohl-armorgear-rleg}
-    - {model: sohl-sohl-armorgear-ltshoe}
     - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 122}}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

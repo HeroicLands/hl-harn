@@ -23,6 +23,15 @@ data:
     complexion: []
     extra_features: [Obese]
   packFolder: standingbearinn
+  items:
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3, name: "Beltpouch, leather"}
+    - {key: wdress, model: commons-note-armorgear-wdress}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: ltapn, model: commons-note-armorgear-ltapn}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist, name: "Belt, leather"}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 46}}
 hm3:
   type: character
   items:
@@ -102,14 +111,6 @@ hm3:
         blunt: 2
         edged: 3
         piercing: -1
-    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
-    - {shortcode: WDress, type: armorgear}
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: LtApn, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear, name: "Belt, leather"}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: pursebuckram, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 46}}
   system:
     species: human
     sunsign: nadai
@@ -196,14 +197,7 @@ sohl:
       name: "Tailoring (Textilecraft)"
       system: {shortcode: txtltextilecratailoring, masteryLevelBase: 88}
     - {model: sohl-sohl-weapongear-haxe, name: "Cleaver"}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Beltpouch, leather"}
-    - {model: sohl-sohl-armorgear-wdress}
-    - {model: sohl-sohl-armorgear-ltunic}
-    - {model: sohl-sohl-armorgear-ltapn}
-    - {model: sohl-sohl-miscgear-beltwaist, name: "Belt, leather"}
-    - {model: sohl-sohl-armorgear-ltshoe}
     - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 46}}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

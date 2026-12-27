@@ -23,6 +23,17 @@ data:
     complexion: [pockmarked]
     extra_features: []
   packFolder: standingbearinn
+  items:
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: clb, model: commons-note-weapongear-clb}
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: ltapn, model: commons-note-armorgear-ltapn}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist, name: "Belt, leather"}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3, name: "Beltpouch, leather"}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 46}}
 hm3:
   type: character
   items:
@@ -101,16 +112,6 @@ hm3:
       name: Meselyneshire (Folklore)
       system: {shortcode: meselyneshirefolklore, masteryLevel: 74, skillBase: {value: 10}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 37, skillBase: {value: 9}}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Clb, type: weapongear}
-    - {shortcode: WTunic, type: armorgear}
-    - {shortcode: WLeg, type: armorgear}
-    - {shortcode: LtApn, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear, name: "Belt, leather"}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
-    - {shortcode: pursebuckram, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 46}}
   system:
     species: human
     sunsign: aralius
@@ -196,16 +197,7 @@ sohl:
     - model: sohl-sohl-skill-folklr
       name: "Meselyneshire (Folklore)"
       system: {shortcode: folklrfolkloremeselynesh, masteryLevelBase: 74}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-clb}
-    - {model: sohl-sohl-armorgear-wtunic}
-    - {model: sohl-sohl-armorgear-wleg}
-    - {model: sohl-sohl-armorgear-ltapn}
-    - {model: sohl-sohl-miscgear-beltwaist, name: "Belt, leather"}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Beltpouch, leather"}
     - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 46}}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

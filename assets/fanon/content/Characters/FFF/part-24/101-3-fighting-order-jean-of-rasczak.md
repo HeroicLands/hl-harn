@@ -24,6 +24,25 @@ data:
   packFolder: fffmilitary
   affiliations: {fffroughnecks: {rank: 1}}
   occupation: Copper Hook Sgt
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - key: batlswd
+      model: commons-note-weapongear-batlswd
+      hm3: {system: {assocSkill: "Battlesword (Sword)"}}
+    - key: wdmce
+      model: commons-note-weapongear-wdmce
+      hm3: {system: {assocSkill: "Mace (Club)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 88}}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: kish, model: commons-note-weapongear-kish, hm3: {system: {piercing: -1}}}
 hm3:
   type: character
   items:
@@ -122,21 +141,7 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 39, skillBase: {value: 13}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 60, skillBase: {value: 15}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 39, skillBase: {value: 13}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: MByr, type: armorgear}
     - {name: Hood/cowl, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LtKBoot, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: BatlSwd, type: weapongear, system: {assocSkill: "Battlesword (Sword)"}}
-    - {shortcode: Mce, type: weapongear, system: {assocSkill: "Mace (Club)"}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 88}}
-    - {shortcode: BrdSwd, type: weapongear}
-    - {shortcode: Spr, type: weapongear}
-    - {shortcode: KiSh, type: weapongear, system: {piercing: -1}}
   system:
     species: human
     sunsign: aralius
@@ -225,18 +230,6 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 48}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 48}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 39}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-mbyr}
-    - {model: sohl-sohl-armorgear-ltkboot}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-weapongear-batlswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 88}}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-weapongear-kish}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

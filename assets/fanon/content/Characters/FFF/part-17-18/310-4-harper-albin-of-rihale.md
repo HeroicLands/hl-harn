@@ -26,6 +26,16 @@ data:
   harnworld: {realm: "", ritual: [halea]}
   packFolder: fffguilded
   occupation: Harper
+  items:
+    - {key: vtunic, model: commons-note-armorgear-vtunic}
+    - {key: vleg, model: commons-note-armorgear-vleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      hm3: {system: {assocSkill: "Dagger (Dagger)"}}
+    - {key: stf, model: commons-note-weapongear-stf, hm3: {system: {assocSkill: "Staff (Spear)"}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 37}}
 hm3:
   type: character
   items:
@@ -98,14 +108,7 @@ hm3:
     - {shortcode: foraging, type: skill, system: {masteryLevel: 39, skillBase: {value: 13}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 39, skillBase: {value: 13}}}
     - {shortcode: woodcraft, type: skill, system: {masteryLevel: 60, skillBase: {value: 15}}}
-    - {shortcode: VTunic, type: armorgear}
-    - {shortcode: VLeg, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Dgr, type: weapongear, system: {assocSkill: Dagger (Dagger)}}
-    - {shortcode: Stf, type: weapongear, system: {assocSkill: Staff (Spear)}}
-    - {shortcode: beltpouchl3, type: containergear}
     - {name: Shoulder bag, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 37}}
     - {name: Fine Melderyni flute, type: miscgear, system: {quantity: 1, value: 90}}
   system:
     species: human
@@ -187,13 +190,6 @@ sohl:
       name: Vemionshire (Folklore)
       system: {shortcode: folklrvemionshirefolklore, masteryLevelBase: 98}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-armorgear-vtunic}
-    - {model: sohl-sohl-armorgear-vleg}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 37}}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

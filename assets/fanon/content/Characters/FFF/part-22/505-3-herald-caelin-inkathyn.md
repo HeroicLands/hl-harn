@@ -24,6 +24,23 @@ data:
   packFolder: fffnobles
   affiliations: {fffwulfricsraiders: {rank: 1}}
   occupation: Herald
+  items:
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: kbrst, model: commons-note-armorgear-kbrst}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: kgrvs, model: commons-note-armorgear-kgrvs}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: cscoat, model: commons-note-armorgear-cscoat, hm3: {system: {isEquipped: false}}}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {piercing: -1, assocSkill: "Knight Shield (Shield)"}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 130}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -122,15 +139,6 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 30, skillBase: {value: 14}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 41, skillBase: {value: 13}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 16, skillBase: {value: 13}}}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: "Broadsword (Sword)"}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: KBrst, type: armorgear}
-    - {shortcode: KVamb, type: armorgear}
-    - {shortcode: KGrvs, type: armorgear}
-    - {shortcode: LtKBoot, type: armorgear}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: CScoat, type: armorgear, system: {isEquipped: false}}
     - name: Cloth Cloak
       type: armorgear
       system:
@@ -138,12 +146,7 @@ hm3:
         locations: [Upper Arm, Shoulder, Thorax, Abdomen, Hip]
         protection: {blunt: 2, edged: 2, piercing: 2, fire: 2}
         isEquipped: false
-    - shortcode: RndSh
-      type: weapongear
-      system: {piercing: -1, assocSkill: "Knight Shield (Shield)"}
     - {name: Plate half helm when expecting combat, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 130}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
     - {name: Kandian usurer’s notes totalling £3, type: miscgear, system: {quantity: 1}}
     - {name: Silver signet ring, type: miscgear, system: {quantity: 1, value: 70}}
     - {name: Silver cloak pin, type: miscgear, system: {quantity: 1, value: 60}}
@@ -238,17 +241,6 @@ sohl:
       system: {shortcode: hrldthardaheraldry, masteryLevelBase: 65}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 45}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 16}}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-armorgear-kbrst}
-    - {model: sohl-sohl-armorgear-kvamb}
-    - {model: sohl-sohl-armorgear-kgrvs}
-    - {model: sohl-sohl-armorgear-ltkboot}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-cscoat}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 130}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani

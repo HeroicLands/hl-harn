@@ -24,6 +24,21 @@ data:
   packFolder: fffmilitary
   affiliations: {fffwulfricsraiders: {rank: 1}}
   occupation: Mercenary (MF)
+  items:
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: qtnc, model: commons-note-armorgear-qtnc}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: sbw, model: commons-note-weapongear-sbw, hm3: {system: {assocSkill: "Shortbow (Bow)"}}}
+    - key: falcn
+      model: commons-note-weapongear-falcn
+      hm3: {system: {assocSkill: "Falchion (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {piercing: -1, assocSkill: "Roundshield (Shield)"}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 14}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -96,20 +111,8 @@ hm3:
     - {shortcode: lockcraft, type: skill, system: {masteryLevel: 73, skillBase: {value: 12}}}
     - {shortcode: piloting, type: skill, system: {masteryLevel: 28, skillBase: {value: 12}}}
     - {shortcode: seamanship, type: skill, system: {masteryLevel: 56, skillBase: {value: 13}}}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: QTnc, type: armorgear}
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: SBw, type: weapongear, system: {assocSkill: "Shortbow (Bow)"}}
     - {shortcode: quiversmsh, type: miscgear}
     - {shortcode: ArwSbw, type: missilegear, system: {quantity: 24}}
-    - {shortcode: Falcn, type: weapongear, system: {assocSkill: "Falchion (Sword)"}}
-    - {shortcode: Dgr, type: weapongear}
-    - shortcode: RndSh
-      type: weapongear
-      system: {piercing: -1, assocSkill: "Roundshield (Shield)"}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 14}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
   system:
     species: human
     sunsign: angberelius
@@ -189,15 +192,7 @@ sohl:
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 73}}
     - {model: sohl-sohl-skill-pilt, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 56}}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-armorgear-qtnc}
-    - {model: sohl-sohl-armorgear-mbyr}
     - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-weapongear-falcn}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 14}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni

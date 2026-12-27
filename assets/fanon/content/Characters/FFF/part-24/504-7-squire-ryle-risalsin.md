@@ -24,6 +24,25 @@ data:
   packFolder: fffnobles
   affiliations: {fffroughnecks: {rank: 1}}
   occupation: Squire
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword (Sword)"}}
+    - {key: taburi, model: weapongear-taburi, hm3: {system: {assocSkill: "Taburi (Dagger)"}}}
+    - key: wdmce
+      model: commons-note-weapongear-wdmce
+      hm3: {system: {assocSkill: "Mace (Club)"}}
+    - key: kish
+      model: commons-note-weapongear-kish
+      hm3: {system: {piercing: -1, assocSkill: "Kite shield (Shield)"}}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 73}}
 hm3:
   type: character
   items:
@@ -103,20 +122,6 @@ hm3:
     - {name: Horsecraft, type: skill, system: {masteryLevel: 26, skillBase: {value: 13}}}
     - {shortcode: law, type: skill, system: {masteryLevel: 24, skillBase: {value: 12}}}
     - {shortcode: physician, type: skill, system: {masteryLevel: 30, skillBase: {value: 15}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: QGmb, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: "Broadsword (Sword)"}}
-    - {shortcode: Taburi, type: weapongear, system: {assocSkill: "Taburi (Dagger)"}}
-    - {shortcode: Mce, type: weapongear, system: {assocSkill: "Mace (Club)"}}
-    - shortcode: KiSh
-      type: weapongear
-      system: {piercing: -1, assocSkill: "Kite shield (Shield)"}
-    - {shortcode: Spr, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 73}}
   system:
     species: human
     sunsign: lado-masara
@@ -195,17 +200,7 @@ sohl:
       system: {shortcode: scriptlakise, masteryLevelBase: 83}
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 24}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltshoe}
     - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-taburi}
-    - {model: sohl-sohl-weapongear-kish}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 73}}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

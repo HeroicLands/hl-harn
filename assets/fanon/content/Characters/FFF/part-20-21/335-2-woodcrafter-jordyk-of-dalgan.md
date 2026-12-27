@@ -23,6 +23,25 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffguilded
   occupation: Woodcrafter
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltapn, model: commons-note-armorgear-ltapn, hm3: {system: {isEquipped: false}}}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: kbrst, model: commons-note-armorgear-kbrst}
+    - {key: kback, model: commons-note-armorgear-kback, hm3: {system: {isEquipped: false}}}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {assocSkill: "Roundshield (Shield)", piercing: -1}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 110}}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {assocSkill: "Handaxe (Axe)"}}
 hm3:
   type: character
   items:
@@ -89,25 +108,9 @@ hm3:
     - {shortcode: timbercraft, type: skill, system: {masteryLevel: 45, skillBase: {value: 14}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 60, skillBase: {value: 11}}}
     - {shortcode: woodcraft, type: skill, system: {masteryLevel: 88, skillBase: {value: 16}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtApn, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtShoe, type: armorgear}
     - {name: Knife, type: miscgear, system: {weight: 1, value: 6}}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: KBrst, type: armorgear}
-    - {shortcode: KBack, type: armorgear, system: {isEquipped: false}}
     - {name: Club, type: miscgear, system: {weight: 3, value: 12}}
-    - {shortcode: Spr, type: weapongear}
-    - shortcode: RndSh
-      type: weapongear
-      system: {assocSkill: "Roundshield (Shield)", piercing: -1}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: tndrbx, type: miscgear}
     - {name: Woodworking tools, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 110}}
-    - {shortcode: HAxe, type: weapongear, system: {assocSkill: "Handaxe (Axe)"}}
   system:
     species: human
     sunsign: ahnu
@@ -186,21 +189,8 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 32}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 45}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 88}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltapn}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltshoe}
     - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-armorgear-kbrst}
     - {model: sohl-sohl-weapongear-clb}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 110}}
-    - {model: sohl-sohl-weapongear-haxe}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

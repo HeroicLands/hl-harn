@@ -16,6 +16,13 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Squire and heir to the Barony of Uldien
+  items:
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
 hm3:
   type: character
   items:
@@ -85,15 +92,9 @@ hm3:
     - {shortcode: law, type: skill, system: {masteryLevel: 30, skillBase: {value: 15}}}
     - {shortcode: physician, type: skill, system: {masteryLevel: 15, skillBase: {value: 15}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 30, skillBase: {value: 15}}}
-    - {shortcode: WTunic, type: armorgear}
-    - {shortcode: WLeg, type: armorgear}
-    - {shortcode: WClk, type: armorgear}
     - {name: Linen undergarments, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LtShoe, type: armorgear}
     - {name: Carrying harness with travel supplies, type: miscgear, system: {quantity: 1}}
     - {name: Notebooks, type: miscgear, system: {quantity: 1}}
-    - {shortcode: ShrtSwd, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
   system:
     species: human
     sunsign: tai
@@ -178,12 +179,6 @@ sohl:
       system: {shortcode: drawdrawing, masteryLevelBase: 42}
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 30}}
-    - {model: sohl-sohl-armorgear-wtunic}
-    - {model: sohl-sohl-armorgear-wleg}
-    - {model: sohl-sohl-armorgear-wclk}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-weapongear-dgr}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

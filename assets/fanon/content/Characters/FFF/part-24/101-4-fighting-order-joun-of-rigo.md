@@ -24,6 +24,25 @@ data:
   packFolder: fffmilitary
   affiliations: {fffroughnecks: {rank: 1}}
   occupation: Fighting order MF
+  items:
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - key: kish
+      model: commons-note-weapongear-kish
+      hm3: {system: {piercing: -1, assocSkill: "Kite shield (Shield)"}}
+    - key: falcn
+      model: commons-note-weapongear-falcn
+      hm3: {system: {edged: 7, assocSkill: "Falchion (Sword)"}}
+    - key: wdmce
+      model: commons-note-weapongear-wdmce
+      hm3: {system: {assocSkill: "Mace (Club)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 19}}
+    - {key: spr, model: commons-note-weapongear-spr}
 hm3:
   type: character
   items:
@@ -111,20 +130,6 @@ hm3:
         material: Cloth
         locations: [Forearm, Elbow, Upper Arm, Shoulder, Thorax, Abdomen]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: MHbk, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - shortcode: KiSh
-      type: weapongear
-      system: {piercing: -1, assocSkill: "Kite shield (Shield)"}
-    - {shortcode: Falcn, type: weapongear, system: {edged: 7, assocSkill: "Falchion (Sword)"}}
-    - {shortcode: Mce, type: weapongear, system: {assocSkill: "Mace (Club)"}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 19}}
-    - {shortcode: Spr, type: weapongear}
   system:
     species: human
     sunsign: angberelius
@@ -208,16 +213,6 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 30}}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-mhbk}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-weapongear-kish}
-    - {model: sohl-sohl-weapongear-falcn}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 19}}
-    - {model: sohl-sohl-weapongear-spr}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

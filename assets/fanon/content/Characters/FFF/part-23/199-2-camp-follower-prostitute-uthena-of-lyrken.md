@@ -24,6 +24,13 @@ data:
   packFolder: fffmilitary
   affiliations: {fffbaggagetrain: {rank: 1}}
   occupation: Prostitute
+  items:
+    - {key: cloin, model: commons-note-armorgear-cloin, hm3: {system: {isEquipped: false}}}
+    - {key: cshoe, model: commons-note-armorgear-cshoe}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 130}}
 hm3:
   type: character
   items:
@@ -95,12 +102,6 @@ hm3:
           - Knee
           - Calf
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: CLoin, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: CShoe, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 130}}
   system:
     species: human
     sunsign: tarael
@@ -175,12 +176,6 @@ sohl:
     - model: sohl-sohl-skill-lang
       name: "Language: Harnic"
       system: {shortcode: langharnic, masteryLevelBase: 73}
-    - {model: sohl-sohl-armorgear-cloin}
-    - {model: sohl-sohl-armorgear-cshoe}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 130}}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

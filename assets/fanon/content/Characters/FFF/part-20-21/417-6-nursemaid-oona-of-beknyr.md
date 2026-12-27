@@ -23,6 +23,11 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffunguilded
   occupation: Domestic
+  items:
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 66}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -102,10 +107,6 @@ hm3:
           - Knee
           - Calf
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 66}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
     - {name: Gold rings, type: miscgear, system: {quantity: 2, notes: "92d & 104d"}}
     - {name: Jarin knotwork silver necklace, type: miscgear, system: {quantity: 1, value: 100}}
     - name: Buried in a cask in the back garden are several Clan Cysemet treasures worth £8+
@@ -192,9 +193,6 @@ sohl:
     - model: sohl-sohl-skill-txtl
       name: Needlecraft (Textilecraft)
       system: {shortcode: txtlneedlecrafttextilecraft, masteryLevelBase: 66}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 66}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir

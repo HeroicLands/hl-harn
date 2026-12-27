@@ -23,6 +23,15 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffguilded
   occupation: Physician/apothecary
+  items:
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      hm3: {system: {assocSkill: "Dagger (Dagger)"}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 159}}
 hm3:
   type: character
   items:
@@ -99,15 +108,9 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 77, skillBase: {value: 12}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 38, skillBase: {value: 12}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 27, skillBase: {value: 9}}}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: CHood, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Dgr, type: weapongear, system: {assocSkill: "Dagger (Dagger)"}}
-    - {shortcode: beltpouchl3, type: containergear}
     - {name: Large selection of herbal remedies, type: miscgear, system: {quantity: 1}}
     - {shortcode: bandagesperinjurylevel, type: miscgear}
     - {name: Other medical equipment in a leather satchel, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 159}}
   system:
     species: human
     sunsign: ulandus
@@ -195,13 +198,7 @@ sohl:
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 73}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 35}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 27}}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
     - {model: sohl-sohl-miscgear-medsupil}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 159}}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

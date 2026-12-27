@@ -23,6 +23,31 @@ data:
   harnworld: {realm: "", ritual: [siem, peoni]}
   packFolder: fffunguilded
   occupation: Uthriem Roliri Ranger
+  items:
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - key: lbw100
+      model: commons-note-weapongear-lbw100
+      hm3: {system: {assocSkill: "Long (Bow)"}}
+    - key: arwstd
+      model: commons-note-projectilegear-arwstd
+      data: {quantity: 24}
+      hm3: {system: {assocSkill: "Long (Bow)"}}
+    - {key: stf, model: commons-note-weapongear-stf, hm3: {system: {assocSkill: "Staff (Spear)"}}}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Knife (Dagger)"}}}
+    - {key: sgtunic, model: commons-note-armorgear-sgtunic}
+    - {key: sgcowl, model: commons-note-armorgear-sgcowl, hm3: {system: {isEquipped: false}}}
+    - {key: sgclk, model: commons-note-armorgear-sgclk, hm3: {system: {isEquipped: false}}}
+    - {key: backpk, model: commons-note-containergear-backpk, name: "Knapsack"}
+    - {key: whetstone, model: commons-note-miscgear-whetstone}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: bowlwooden, model: commons-note-miscgear-bowlwooden}
+    - {key: candlestal, model: commons-note-miscgear-candlestal}
+    - {key: comb, model: commons-note-miscgear-comb}
+    - {key: bowstring, model: commons-note-miscgear-bowstring}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 26}}
 hm3:
   type: character
   items:
@@ -113,39 +138,20 @@ hm3:
     - {name: Uldin’s Tent (I), type: invocation, system: {diety: Siem, circle: 1}}
     - {name: Cure Plant or Animal (II), type: invocation, system: {diety: Siem, circle: 2}}
     - {name: Forget (III), type: invocation, system: {diety: Siem, circle: 3}}
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
     - name: Leather Vambraces
       type: armorgear
       system:
         material: Leather
         locations: [Forearm]
         protection: {blunt: 2, edged: 4, piercing: 3, fire: 3}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: LBw, type: weapongear, system: {assocSkill: "Long (Bow)"}}
     - {shortcode: quiversmsh, type: miscgear}
-    - {shortcode: ArwLbw, type: missilegear, system: {assocSkill: "Long (Bow)", quantity: 24}}
-    - {shortcode: Stf, type: weapongear, system: {assocSkill: "Staff (Spear)"}}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "Knife (Dagger)"}}
     - {shortcode: axefellers, type: miscgear}
-    - {shortcode: SgTunic, type: armorgear}
-    - {shortcode: SgCowl, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: SgClk, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: backpk, type: containergear, name: Knapsack}
-    - {shortcode: whetstone, type: miscgear}
-    - {shortcode: tndrbx, type: miscgear}
-    - {shortcode: bowlwooden, type: miscgear}
-    - {shortcode: candlestal, type: miscgear}
     - {name: Waterproofing oil, type: miscgear, system: {quantity: 1}}
-    - {shortcode: comb, type: miscgear}
     - {name: Leather cord, type: miscgear, system: {quantity: 1}}
-    - {shortcode: bowstring, type: miscgear}
     - {name: Fletching tools, type: miscgear, system: {quantity: 1}}
-    - {shortcode: beltpouchl3, type: containergear}
     - name: Uthriem Roliri badge
       type: miscgear
       system: {quantity: 1, notes: Silver cloak clasp with oak leaves and acorns}
-    - {shortcode: pence, type: miscgear, system: {quantity: 26}}
   system:
     species: human
     sunsign: ulandus
@@ -232,25 +238,12 @@ sohl:
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltcboot}
     - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-weapongear-kni}
     - {model: sohl-sohl-miscgear-woodwrkkit}
-    - {model: sohl-sohl-armorgear-sgtunic}
-    - {model: sohl-sohl-armorgear-sgcowl}
-    - {model: sohl-sohl-armorgear-sgclk}
-    - {model: sohl-sohl-containergear-backpk, name: Knapsack}
     - {model: sohl-sohl-miscgear-wpnsup}
-    - {model: sohl-sohl-miscgear-tndrbx}
     - {model: sohl-sohl-miscgear-bowlcer}
-    - {model: sohl-sohl-miscgear-candlestal}
     - {model: sohl-sohl-miscgear-groomkit}
     - {model: sohl-sohl-miscgear-fletchkit}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 26}}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

@@ -24,6 +24,7 @@ data:
   harnworld: {realm: "", ritual: []}
   packFolder: fffnonhumans
   occupation: Queen
+  items: [{key: stf, model: commons-note-weapongear-stf}]
 hm3:
   type: character
   items:
@@ -81,7 +82,6 @@ hm3:
     - {shortcode: metalcraft, type: skill, system: {masteryLevel: 65}}
     - {shortcode: mining, type: skill, system: {masteryLevel: 84}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 16}}
-    - {shortcode: Stf, type: weapongear}
     - {shortcode: FtLgKn, type: weapongear}
     - {shortcode: HndArm, type: weapongear}
     - {shortcode: Head, type: weapongear}

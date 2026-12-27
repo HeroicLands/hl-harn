@@ -23,6 +23,15 @@ data:
     complexion: []
     extra_features: []
   packFolder: standingbearinn
+  items:
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3, name: "Beltpouch, leather"}
+    - {key: wdress, model: commons-note-armorgear-wdress}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist, name: "Belt, leather"}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 172}}
 hm3:
   type: character
   items:
@@ -96,14 +105,6 @@ hm3:
       type: skill
       name: Needlework (Textilecraft)
       system: {shortcode: needleworktextilecraft, masteryLevel: 64, skillBase: {value: 11}}
-    - {shortcode: Kni, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
-    - {shortcode: WDress, type: armorgear}
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear, name: "Belt, leather"}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: pursebuckram, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 172}}
   system:
     species: human
     sunsign: ahnu
@@ -194,14 +195,7 @@ sohl:
     - model: sohl-sohl-skill-txtl
       name: "Needlework (Textilecraft)"
       system: {shortcode: txtltextilecraneedlework, masteryLevelBase: 64}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Beltpouch, leather"}
-    - {model: sohl-sohl-armorgear-wdress}
-    - {model: sohl-sohl-armorgear-ltunic}
-    - {model: sohl-sohl-miscgear-beltwaist, name: "Belt, leather"}
-    - {model: sohl-sohl-armorgear-ltshoe}
     - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 172}}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

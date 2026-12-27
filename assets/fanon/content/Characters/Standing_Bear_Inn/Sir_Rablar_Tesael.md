@@ -23,6 +23,24 @@ data:
     complexion: []
     extra_features: [Moustache, goatee]
   packFolder: standingbearinn
+  items:
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - {key: lnc, model: commons-note-weapongear-lnc}
+    - {key: knsh, model: commons-note-weapongear-knsh}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3, name: "Beltpouch, leather"}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: lcowl, model: commons-note-armorgear-lcowl}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: mhbk, model: commons-note-armorgear-mhbk, name: "Long Mail Hauberk"}
+    - {key: mcwl, model: commons-note-armorgear-mcwl, name: "Long Mail Cowl"}
+    - {key: mleg, model: commons-note-armorgear-mleg}
+    - {key: kail, model: commons-note-armorgear-kail}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: plgthlm, model: commons-note-armorgear-plgthlm}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 171}}
 hm3:
   type: character
   items:
@@ -111,23 +129,6 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 34, skillBase: {value: 13}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 65, skillBase: {value: 14}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 37, skillBase: {value: 15}}}
-    - {shortcode: BrdSwd, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: HAxe, type: weapongear}
-    - {shortcode: Lnc, type: weapongear}
-    - {shortcode: KnSh, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: LLeg, type: armorgear}
-    - {shortcode: LCowl, type: armorgear}
-    - {shortcode: CScoat, type: armorgear}
-    - {shortcode: MHbk, type: armorgear, name: Long Mail Hauberk}
-    - {shortcode: MCwl, type: armorgear, name: Long Mail Cowl}
-    - {shortcode: MLeg, type: armorgear}
-    - {shortcode: KAil, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: PlGtHlm, type: armorgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 171}}
   system:
     species: human
     sunsign: tai
@@ -209,23 +210,9 @@ sohl:
       name: "Horsecraft (Animalcraft)"
       system: {shortcode: anmcftanimalcrafhorsecraft, masteryLevelBase: 25}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 37}}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-lnc}
-    - {model: sohl-sohl-weapongear-knsh, name: "Knight Shield"}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Beltpouch, leather"}
-    - {model: sohl-sohl-armorgear-ltunic}
-    - {model: sohl-sohl-armorgear-lleg}
-    - {model: sohl-sohl-armorgear-lcowl}
-    - {model: sohl-sohl-armorgear-cscoat}
     - {model: sohl-sohl-armorgear-mlhbk, name: "Long Mail Hauberk"}
     - {model: sohl-sohl-armorgear-mlcowl, name: "Long Mail Cowl"}
-    - {model: sohl-sohl-armorgear-mleg}
-    - {model: sohl-sohl-armorgear-kail}
     - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
-    - {model: sohl-sohl-armorgear-plgthlm}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 171}}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

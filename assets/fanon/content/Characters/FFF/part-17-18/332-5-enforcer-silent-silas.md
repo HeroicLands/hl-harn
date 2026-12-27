@@ -23,6 +23,19 @@ data:
   harnworld: {realm: "", ritual: [naveh]}
   packFolder: fffguilded
   occupation: Slapper
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltcap, model: commons-note-armorgear-ltcap}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      hm3: {system: {assocSkill: "Dagger (Dagger)"}}
+    - {key: sbw, model: commons-note-weapongear-sbw, hm3: {system: {assocSkill: "Shortbow (Bow)"}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 73}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -89,17 +102,7 @@ hm3:
       system: {shortcode: daggerdagger, masteryLevel: 110, skillBase: {value: 12}}
     - {shortcode: fletching, type: skill, system: {masteryLevel: 27, skillBase: {value: 12}}}
     - {shortcode: lockcraft, type: skill, system: {masteryLevel: 51, skillBase: {value: 11}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtCap, type: armorgear}
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Dgr, type: weapongear, system: {assocSkill: Dagger (Dagger)}}
-    - {shortcode: SBw, type: weapongear, system: {assocSkill: Shortbow (Bow)}}
     - {shortcode: ArwSbw, type: missilegear, system: {quantity: 12}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 73}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
   system:
     species: human
     sunsign: aralius
@@ -180,14 +183,6 @@ sohl:
       system: {shortcode: scriptlakise, masteryLevelBase: 33}
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 27}}
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 51}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltcap}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 73}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Naveh, type: affiliation, system: {shortcode: naveh, subType: divine}}
     - name: Naveh

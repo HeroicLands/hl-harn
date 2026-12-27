@@ -23,6 +23,13 @@ data:
   harnworld: {realm: "", ritual: [saveknor]}
   packFolder: fffmages
   occupation: Shek-Pvar
+  items:
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: dgr, model: commons-note-weapongear-dgr, hm3: {system: {weaponQuality: 12}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 1200}}
 hm3:
   type: character
   items:
@@ -136,7 +143,6 @@ hm3:
     - {shortcode: wellofanasiron, type: spell}
     - {shortcode: sanctum, type: spell}
     - {shortcode: maskofshinjur, type: spell}
-    - {shortcode: CRobe, type: armorgear}
     - name: Cloth Cloak
       type: armorgear
       system:
@@ -144,14 +150,9 @@ hm3:
         locations: [Upper Arm, Shoulder, Thorax, Abdomen, Hip]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
         isEquipped: false
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: Dgr, type: weapongear, system: {weaponQuality: 12}}
-    - {shortcode: beltpouchl3, type: containergear}
     - name: Vial of water on neck chain
       type: miscgear
       system: {quantity: 1, notes: "Odivshe Focus, +8"}
-    - {shortcode: pence, type: miscgear, system: {quantity: 1200}}
     - {name: Silver anklet with ivory inlay, type: miscgear, system: {quantity: 1}}
     - {name: Silver necklace with three 1-carat emeralds, type: miscgear, system: {quantity: 1}}
     - name: Khuzan writing box with crystal inkpot and silver cap
@@ -252,12 +253,6 @@ sohl:
     - {model: sohl-sohl-skill-pilt, system: {masteryLevelBase: 32}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 28}}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 1200}}
     - {name: "Save-K'nor", type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: "Save-K'nor"
       type: skill

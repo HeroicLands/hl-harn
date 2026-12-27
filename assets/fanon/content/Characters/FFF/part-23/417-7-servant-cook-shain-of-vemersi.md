@@ -24,6 +24,19 @@ data:
   packFolder: fffunguilded
   affiliations: {fffbaggagetrain: {rank: 1}}
   occupation: Camp Cook
+  items:
+    - {key: ccap, model: commons-note-armorgear-ccap}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cloin, model: commons-note-armorgear-cloin, hm3: {system: {isEquipped: false}}}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Knife (Dagger)"}}}
+    - key: hcht
+      model: commons-note-weapongear-hcht
+      hm3: {system: {assocSkill: "Hatchet (Axe)"}}
+    - {key: slng, model: commons-note-weapongear-slng}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 24}}
 hm3:
   type: character
   items:
@@ -106,16 +119,6 @@ hm3:
       type: skill
       name: Tailoring (Textilecraft)
       system: {shortcode: tailoringtextilecraft, masteryLevel: 52, skillBase: {value: 10}}
-    - {shortcode: CCap, type: armorgear}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLoin, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "Knife (Dagger)"}}
-    - {shortcode: Hcht, type: weapongear, system: {assocSkill: "Hatchet (Axe)"}}
-    - {shortcode: Slng, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 24}}
   system:
     species: human
     sunsign: angberelius
@@ -200,16 +203,6 @@ sohl:
     - model: sohl-sohl-skill-txtl
       name: Tailoring (Textilecraft)
       system: {shortcode: txtltailoringtextilecraft, masteryLevelBase: 52}
-    - {model: sohl-sohl-armorgear-ccap}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cloin}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-weapongear-hcht}
-    - {model: sohl-sohl-weapongear-slng}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 24}}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

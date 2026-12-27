@@ -17,6 +17,7 @@ data:
   harnworld: {realm: "", ritual: [saveknor]}
   packFolder: fffmages
   occupation: Odivshe Shek P’var
+  items: [{key: kni, model: commons-note-weapongear-kni}]
 hm3:
   type: character
   items:
@@ -126,7 +127,6 @@ hm3:
     - name: Morning’s Breath
       type: spell
       system: {convocation: Odivshe, notes: The sheet gives this spell ML 38.}
-    - {shortcode: Kni, type: weapongear}
     - {name: Warm clothes, type: miscgear, system: {quantity: 1}}
   system:
     species: human
@@ -219,7 +219,6 @@ sohl:
     - model: sohl-sohl-skill-script
       name: "Script: Runic"
       system: {shortcode: scriptrunic, masteryLevelBase: 62}
-    - {model: sohl-sohl-weapongear-kni}
     - {name: "Save-K'nor", type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: "Save-K'nor"
       type: skill

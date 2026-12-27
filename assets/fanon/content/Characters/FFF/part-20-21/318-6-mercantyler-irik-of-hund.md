@@ -23,6 +23,17 @@ data:
   harnworld: {realm: "", ritual: [halea]}
   packFolder: fffguilded
   occupation: Mercantyler
+  items:
+    - {key: wclk, model: commons-note-armorgear-wclk, hm3: {system: {isEquipped: false}}}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: ltglove, model: commons-note-armorgear-ltglove}
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      hm3: {system: {assocSkill: "Dagger (Dagger)"}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 3}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 781}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -130,15 +141,7 @@ hm3:
         material: Cloth
         locations: [Skull]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: WClk, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: LtGlove, type: armorgear}
     - {name: Carries walking cane, type: miscgear, system: {quantity: 1}}
-    - {shortcode: Dgr, type: weapongear, system: {assocSkill: "Dagger (Dagger)"}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 3}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 781}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
     - name: Black walking cane with a silver knob
       type: miscgear
       system: {quantity: 1, value: 200}
@@ -242,13 +245,6 @@ sohl:
     - model: sohl-sohl-skill-txtl
       name: "Assess* (Textilecraft)"
       system: {shortcode: txtlassesstextilecraft, masteryLevelBase: 74}
-    - {model: sohl-sohl-armorgear-wclk}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-ltglove}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 3}}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 781}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea

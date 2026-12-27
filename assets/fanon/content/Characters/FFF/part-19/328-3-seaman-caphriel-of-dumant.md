@@ -23,6 +23,18 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffguilded
   occupation: Seaman (1st Mate)
+  items:
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: qtnc, model: commons-note-armorgear-qtnc}
+    - {key: kvamb, model: commons-note-armorgear-kvamb, hm3: {system: {isEquipped: false}}}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 90}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
+    - {key: dgr, model: commons-note-weapongear-dgr}
 hm3:
   type: character
   items:
@@ -110,22 +122,12 @@ hm3:
     - {shortcode: shipwright, type: skill, system: {masteryLevel: 41, skillBase: {value: 17}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 63, skillBase: {value: 17}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 75, skillBase: {value: 13}}}
-    - {shortcode: WTunic, type: armorgear}
-    - {shortcode: WLeg, type: armorgear}
-    - {shortcode: QTnc, type: armorgear}
-    - {shortcode: KVamb, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Kni, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear}
     - {name: Leather choker, type: miscgear, system: {quantity: 1, notes: Gift from him mother}}
     - name: Leaf of the Forest
       type: miscgear
       system:
         quantity: 1
         notes: "Holy relic of Siem, +4 bonus to requests for divine aid 30pp/6 charges"
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 90}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
     - name: Boarding axe
       type: weapongear
       system:
@@ -143,7 +145,6 @@ hm3:
         weaponQuality: 10
         blunt: 3
         edged: 3
-    - {shortcode: Dgr, type: weapongear}
   system:
     species: human
     sunsign: ahnu
@@ -237,17 +238,7 @@ sohl:
     - {model: sohl-sohl-skill-pilt, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 82}}
     - {model: sohl-sohl-skill-shpw, system: {masteryLevelBase: 41}}
-    - {model: sohl-sohl-armorgear-wtunic}
-    - {model: sohl-sohl-armorgear-wleg}
-    - {model: sohl-sohl-armorgear-qtnc}
-    - {model: sohl-sohl-armorgear-kvamb}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-gldcrwn}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 90}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
-    - {model: sohl-sohl-weapongear-dgr}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

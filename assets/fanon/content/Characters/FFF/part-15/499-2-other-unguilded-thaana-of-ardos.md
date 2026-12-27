@@ -23,6 +23,16 @@ data:
   harnworld: {realm: "", ritual: [peoni]}
   packFolder: fffunguilded
   occupation: Farmer’s daughter
+  items:
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Knife (Dagger)"}}}
+    - {key: slng, model: commons-note-weapongear-slng}
+    - {key: sston, model: commons-note-projectilegear-sston, data: {quantity: 12}}
+    - {key: stf, model: commons-note-weapongear-stf, hm3: {system: {assocSkill: "Staff (Spear)"}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3, name: "Leather pouch"}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 6}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -120,15 +130,6 @@ hm3:
           - Knee
           - Calf
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "Knife (Dagger)"}}
-    - {shortcode: Slng, type: weapongear}
-    - {shortcode: SSton, type: missilegear, system: {quantity: 12}}
-    - {shortcode: Stf, type: weapongear, system: {assocSkill: "Staff (Spear)"}}
-    - {shortcode: beltpouchl3, type: containergear, name: Leather pouch}
-    - {shortcode: tndrbx, type: miscgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 6}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
   system:
     species: human
     sunsign: skorus
@@ -218,14 +219,6 @@ sohl:
     - model: sohl-sohl-skill-txtl
       name: Weaving (Textilecraft)
       system: {shortcode: txtlweavingtextilecraft, masteryLevelBase: 64}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-weapongear-slng}
-    - {model: sohl-sohl-projectilegear-sston, system: {quantity: 12}}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: Leather pouch}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 6}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni

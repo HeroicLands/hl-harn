@@ -25,6 +25,13 @@ data:
   harnworld: {realm: "", ritual: [saveknor]}
   packFolder: fffmages
   occupation: Shek-Pvar
+  items:
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: lrobe, model: commons-note-armorgear-lrobe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: penquill, model: commons-note-miscgear-penquill, data: {quantity: 4}}
 hm3:
   type: character
   items:
@@ -94,13 +101,7 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 78}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 67}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 48}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: LRobe, type: armorgear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: tndrbx, type: miscgear}
-    - {shortcode: Kni, type: weapongear}
     - {shortcode: inkwellgla, type: miscgear}
-    - {shortcode: penquill, type: miscgear, system: {quantity: 4}}
     - name: Parchment scraps
       type: miscgear
       data: {icon: sohl-none-icon-miscgear}
@@ -205,13 +206,7 @@ sohl:
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 77}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 82}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 67}}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-armorgear-lrobe}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-weapongear-kni}
     - {model: sohl-sohl-containergear-inkwellgla}
-    - {model: sohl-sohl-miscgear-penquill, system: {quantity: 4}}
     - {name: Save-K'nor, type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - {name: Fyvria, type: affiliation, system: {shortcode: fyvria, subType: arcane}}
     - {name: Neutral, type: affiliation, system: {shortcode: neutral, subType: arcane}}

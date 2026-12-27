@@ -23,6 +23,14 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffclergy
   occupation: Ilviran Acolyte
+  items:
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: ltcap, model: commons-note-armorgear-ltcap}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Knife (Dagger)"}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3, name: "Leather pouch"}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 11}}
 hm3:
   type: character
   items:
@@ -128,16 +136,9 @@ hm3:
     - {shortcode: ilvircommune, type: invocation}
     - {shortcode: ilvirliturgy, type: invocation}
     - {shortcode: ilvirpassageofthesoul, type: invocation}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: LtCap, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "Knife (Dagger)"}}
     - name: Skaigeth Hook if he has time to prepare
       type: miscgear
       system: {quantity: 1, notes: "Note: May be used for tangle attacks"}
-    - {shortcode: beltpouchl3, type: containergear, name: Leather pouch}
-    - {shortcode: pence, type: miscgear, system: {quantity: 11}}
     - {name: Ilviran holy symbol, type: miscgear, system: {quantity: 1}}
     - name: Skaigeth Hook
       type: weapongear
@@ -247,13 +248,6 @@ sohl:
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 25}}
     - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 25}}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-ltcap}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: Leather pouch}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 11}}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

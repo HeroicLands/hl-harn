@@ -23,6 +23,19 @@ data:
     complexion: []
     extra_features: [Scars]
   packFolder: standingbearinn
+  items:
+    - key: pursebuckram
+      model: commons-note-containergear-pursebuckram
+      name: "Coin purse, leather"
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3, name: "Beltpouch, leather"}
+    - {key: sgrobe, model: commons-note-armorgear-sgrobe}
+    - {key: sgleg, model: commons-note-armorgear-sgleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 332}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 2}}
 hm3:
   type: character
   items:
@@ -102,14 +115,6 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 15, skillBase: {value: 9}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 32, skillBase: {value: 9}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 15, skillBase: {value: 9}}}
-    - {shortcode: pursebuckram, type: containergear, name: "Coin purse, leather"}
-    - {shortcode: BrdSwd, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
-    - {shortcode: SgRobe, type: armorgear}
-    - {shortcode: SgLeg, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: WClk, type: armorgear}
     - name: Cane
       type: miscgear
       system: {notes: "Ornately carved, personal gift from Archbishop", value: 120, weight: 1}
@@ -122,8 +127,6 @@ hm3:
         notes: "Large signet ring bearing the arms of Clan Karondal"
         value: 240
         weight: 0.03
-    - {shortcode: pence, type: miscgear, system: {quantity: 332}}
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 2}}
   system:
     species: human
     sunsign: angberelius/nadai
@@ -202,20 +205,11 @@ sohl:
       system: {shortcode: scriptlakise, masteryLevelBase: 79}
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 31}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 15}}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Coin purse, leather"}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
     - model: sohl-sohl-containergear-beltpouchl3
       name: "Beltpouch, leather"
       system: {shortcode: beltpouchleather}
-    - {model: sohl-sohl-armorgear-sgrobe}
-    - {model: sohl-sohl-armorgear-sgleg}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-armorgear-wclk}
     - {model: sohl-sohl-miscgear-holysymsilver}
     - {model: sohl-sohl-miscgear-ringgold}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 332}}
-    - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 2}}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

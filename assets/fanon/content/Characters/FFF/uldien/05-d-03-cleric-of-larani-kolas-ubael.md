@@ -16,6 +16,13 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffclergy
   occupation: Laranian priest
+  items:
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: wcowl, model: commons-note-armorgear-wcowl}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: dgr, model: commons-note-weapongear-dgr}
 hm3:
   type: character
   items:
@@ -114,12 +121,6 @@ hm3:
     - {shortcode: laraniconsecration, type: invocation}
     - {shortcode: laraniexorcism, type: invocation}
     - {shortcode: laranitranscendence, type: invocation}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: CScoat, type: armorgear}
-    - {shortcode: WClk, type: armorgear}
-    - {shortcode: WCowl, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
     - {name: Laranian holy symbol with precious stones, type: miscgear, system: {quantity: 1}}
     - {name: "Serolan's ring set with a huge garnet", type: miscgear, system: {quantity: 1}}
   system:
@@ -214,12 +215,6 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 64}}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 85}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 38}}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-cscoat}
-    - {model: sohl-sohl-armorgear-wclk}
-    - {model: sohl-sohl-armorgear-wcowl}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

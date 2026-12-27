@@ -23,6 +23,41 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Noble Bailiff
+  items:
+    - {key: crobe, model: commons-note-armorgear-crobe, hm3: {system: {isEquipped: false}}}
+    - {key: cleg, model: commons-note-armorgear-cleg, hm3: {system: {isEquipped: false}}}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot, hm3: {system: {isEquipped: false}}}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl, hm3: {system: {isEquipped: false}}}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broad (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: qtrsr, model: commons-note-armorgear-qtrsr}
+    - {key: mcwl, model: commons-note-armorgear-mcwl}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: mleg, model: commons-note-armorgear-mleg}
+    - {key: mmtn, model: commons-note-armorgear-mmtn}
+    - {key: plgthlm, model: commons-note-armorgear-plgthlm}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {assocSkill: "Hand (Axe)", isEquipped: false}}
+    - key: lnc
+      model: commons-note-weapongear-lnc
+      hm3: {system: {assocSkill: "Lance (Polearm)", isEquipped: false}}
+    - key: knsh
+      model: commons-note-weapongear-knsh
+      hm3:
+        system:
+          assocSkill: "Knight (Shield)"
+          isEquipped: false
+          weaponQuality: 14
+          blunt: 3
+          piercing: -1
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 5}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 196}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -100,35 +135,6 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 32, skillBase: {value: 14}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 55, skillBase: {value: 12}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 32, skillBase: {value: 13}}}
-    - {shortcode: CRobe, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: CLeg, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtCBoot, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtGntl, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: "Broad (Sword)"}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: QCwl, type: armorgear}
-    - {shortcode: QGmb, type: armorgear}
-    - {shortcode: QLeg, type: armorgear}
-    - {shortcode: MCwl, type: armorgear}
-    - {shortcode: MHbk, type: armorgear}
-    - {shortcode: MLeg, type: armorgear}
-    - {shortcode: MMtn, type: armorgear}
-    - {shortcode: PlGtHlm, type: armorgear}
-    - {shortcode: HAxe, type: weapongear, system: {assocSkill: "Hand (Axe)", isEquipped: false}}
-    - shortcode: Lnc
-      type: weapongear
-      system: {assocSkill: "Lance (Polearm)", isEquipped: false}
-    - shortcode: KnSh
-      type: weapongear
-      system:
-        assocSkill: "Knight (Shield)"
-        isEquipped: false
-        weaponQuality: 14
-        blunt: 3
-        piercing: -1
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 5}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 196}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
   system:
     species: human
     sunsign: tai
@@ -209,24 +215,7 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 73}}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 71}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 32}}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-armorgear-qcwl}
     - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-qtrsr}
-    - {model: sohl-sohl-armorgear-mcwl}
-    - {model: sohl-sohl-armorgear-mhbk}
-    - {model: sohl-sohl-armorgear-mleg}
-    - {model: sohl-sohl-armorgear-mmtn}
-    - {model: sohl-sohl-armorgear-plgthlm}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-lnc}
-    - {model: sohl-sohl-weapongear-knsh}
-    - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 5}}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 196}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani

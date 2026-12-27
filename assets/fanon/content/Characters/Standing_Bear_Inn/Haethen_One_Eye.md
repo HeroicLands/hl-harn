@@ -23,6 +23,24 @@ data:
     complexion: []
     extra_features: [Missing left eye, scars on left side of his face, Beard, moustache]
   packFolder: standingbearinn
+  items:
+    - key: pursebuckram
+      model: commons-note-containergear-pursebuckram
+      name: "Coin purse, leather"
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: baxe, model: commons-note-weapongear-baxe}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3, name: "Beltpouch, leather"}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: shorkana, model: weapongear-shorkana, data: {quantity: 2}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 223}}
 hm3:
   type: character
   items:
@@ -120,21 +138,6 @@ hm3:
       system: {shortcode: torture, masteryLevel: 82, skillBase: {value: 14}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 30, skillBase: {value: 14}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 45, skillBase: {value: 13}}}
-    - {shortcode: pursebuckram, type: containergear, name: "Coin purse, leather"}
-    - {shortcode: BrdSwd, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: BAxe, type: weapongear}
-    - {shortcode: RndSh, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
-    - {shortcode: WClk, type: armorgear}
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: LLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: Shrkna, type: weapongear, system: {quantity: 2}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 223}}
   system:
     species: human
     sunsign: masara
@@ -219,23 +222,11 @@ sohl:
     - {model: sohl-sohl-skill-pilt, system: {masteryLevelBase: 33}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 80}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 30}}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Coin purse, leather"}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-baxe}
-    - {model: sohl-sohl-weapongear-rndsh}
     - model: sohl-sohl-containergear-beltpouchl3
       name: "Beltpouch, leather"
       system: {shortcode: beltpouchleather}
-    - {model: sohl-sohl-armorgear-wclk}
-    - {model: sohl-sohl-armorgear-ltunic}
-    - {model: sohl-sohl-armorgear-lleg}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-mbyr}
     - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
-    - {model: sohl-sohl-armorgear-plhhelm}
     - {model: sohl-sohl-weapongear-haxe, name: "Shorkana", system: {quantity: 2}}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 223}}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin
       type: skill

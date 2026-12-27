@@ -17,6 +17,21 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffmilitary
   occupation: Scout and Uthriem Roliri Ranger
+  items:
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - key: lkni
+      model: commons-note-weapongear-lkni
+      hm3: {system: {assocSkill: "Longknife (Sword)"}}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {assocSkill: "Handaxe (Axe)"}}
+    - key: lbw100
+      model: commons-note-weapongear-lbw100
+      hm3: {system: {assocSkill: "Longbow (Bow)"}}
 hm3:
   type: character
   items:
@@ -98,14 +113,6 @@ hm3:
     - {name: Little Sun (II), type: invocation, system: {diety: Siem, circle: 2}}
     - {name: Forget (III), type: invocation, system: {diety: Siem, circle: 3}}
     - {name: Sweet Dreams (III), type: invocation, system: {diety: Siem, circle: 3}}
-    - {shortcode: LtCowl, type: armorgear}
-    - {shortcode: LtTunic, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: KVamb, type: armorgear}
-    - {shortcode: LKni, type: weapongear, system: {assocSkill: "Longknife (Sword)"}}
-    - {shortcode: HAxe, type: weapongear, system: {assocSkill: "Handaxe (Axe)"}}
-    - {shortcode: LBw, type: weapongear, system: {assocSkill: "Longbow (Bow)"}}
   system:
     species: human
     sunsign: hirin/tarael
@@ -206,13 +213,6 @@ sohl:
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 48}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-armorgear-ltcowl}
-    - {model: sohl-sohl-armorgear-lttunic}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-kvamb}
-    - {model: sohl-sohl-weapongear-lkni}
-    - {model: sohl-sohl-weapongear-haxe}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

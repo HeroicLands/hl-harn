@@ -18,6 +18,15 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Squire
+  items:
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: knsh, model: commons-note-weapongear-knsh}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
 hm3:
   type: character
   items:
@@ -82,15 +91,7 @@ hm3:
     - {shortcode: sword, type: skill, system: {masteryLevel: 48, skillBase: {value: 14}}}
     - {shortcode: throwing, type: skill, system: {masteryLevel: 36, skillBase: {value: 14}}}
     - {name: Worn noble clothes, type: miscgear, system: {quantity: 1, notes: Hand-me-downs}}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear}
-    - {shortcode: Kni, type: weapongear}
-    - {shortcode: SBw, type: weapongear}
     - {shortcode: ArwSbw, type: missilegear, system: {quantity: 1}}
-    - {shortcode: LtTunic, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: KnSh, type: weapongear}
-    - {shortcode: PlHHelm, type: armorgear}
   system:
     species: human
     sunsign: ulandus
@@ -170,13 +171,6 @@ sohl:
     - model: sohl-sohl-skill-lang
       name: "Language: Harnic"
       system: {shortcode: langharnic, masteryLevelBase: 75}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-armorgear-lttunic}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-weapongear-knsh}
-    - {model: sohl-sohl-armorgear-plhhelm}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

@@ -19,6 +19,16 @@ data:
   harnworld: {realm: "", ritual: []}
   packFolder: fffnonhumans
   occupation: Warrior
+  items:
+    - {key: wdmce, model: commons-note-weapongear-wdmce}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: plail, model: commons-note-armorgear-plail}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 150}}
 hm3:
   type: character
   items:
@@ -76,9 +86,6 @@ hm3:
     - {shortcode: hidework, type: skill, system: {masteryLevel: 47}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 91}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 24}}
-    - {shortcode: Mce, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: HAxe, type: weapongear}
     - {shortcode: HndArm, type: weapongear}
     - {shortcode: Head, type: weapongear}
     - {shortcode: FtLgKn, type: weapongear}
@@ -92,11 +99,6 @@ hm3:
         protection.edged: 3
         protection.piercing: 1
         protection.fire: 3
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: PlAil, type: armorgear}
     - name: Necklace, Bone/Horn
       type: miscgear
       data: {icon: sohl-none-icon-sack}
@@ -118,7 +120,6 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-sack}
       system: {value: 1, weight: 0.01}
-    - {shortcode: pence, type: miscgear, system: {quantity: 150}}
   system:
     species: gargu-khanu
     sunsign: ahnu

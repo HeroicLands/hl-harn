@@ -23,6 +23,11 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffmages
   occupation: Shek-Pvar (Peleahn)
+  items:
+    - key: baxe
+      model: commons-note-weapongear-baxe
+      hm3: {system: {weaponQuality: 16, piercing: -1}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 68}}
 hm3:
   type: character
   items:
@@ -131,7 +136,6 @@ hm3:
       name: Pyrokinesis (F3)
       system: {masteryLevel: 34, skillBase: {value: 17}}
     - {name: "Hiri-Delyn* [18]", type: miscgear, system: {quantity: 1, notes: Vest}}
-    - {shortcode: BAxe, type: weapongear, system: {weaponQuality: 16, piercing: -1}}
     - name: Badge of office
       type: miscgear
       system: {quantity: 1, notes: White hand on a field of white}
@@ -142,7 +146,6 @@ hm3:
     - {name: "Amulet of defeating portals +10 [100]", type: miscgear, system: {quantity: 1}}
     - {name: "Girdle of Ineffable Power [12]", type: miscgear, system: {quantity: 1}}
     - {name: "Horn of Kergis [12]", type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 68}}
     - name: Cloth tunic
       type: armorgear
       system:
@@ -303,8 +306,6 @@ sohl:
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-mysticalability-runecft, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 75}}
-    - {model: sohl-sohl-weapongear-baxe}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 68}}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

@@ -23,6 +23,32 @@ data:
   harnworld: {realm: "", ritual: [agrik]}
   packFolder: fffmilitary
   occupation: Man-at-Arms (CB)
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: rbyr, model: commons-note-armorgear-rbyr}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {assocSkill: "Round (Shield)", piercing: -1}}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {assocSkill: "Handaxe (Axe)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - key: falcn
+      model: commons-note-weapongear-falcn
+      hm3: {system: {assocSkill: "Falchion (Sword)", edged: 7}}
+    - key: wcxbw80
+      model: commons-note-weapongear-wcxbw80
+      hm3: {system: {assocSkill: "Crossbow (Bow)"}}
+    - key: bltstd
+      model: commons-note-projectilegear-bltstd
+      data: {quantity: 24}
+      hm3: {system: {assocSkill: "Crossbow (Bow)"}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 80}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -97,20 +123,6 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 33, skillBase: {value: 13}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 46, skillBase: {value: 11}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 30, skillBase: {value: 12}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: RByr, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: RndSh, type: weapongear, system: {assocSkill: Round (Shield), piercing: -1}}
-    - {shortcode: HAxe, type: weapongear, system: {assocSkill: Handaxe (Axe)}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Falcn, type: weapongear, system: {assocSkill: Falchion (Sword), edged: 7}}
-    - {shortcode: CxBw, type: weapongear, system: {assocSkill: Crossbow (Bow)}}
-    - {shortcode: BltCxb, type: missilegear, system: {assocSkill: Crossbow (Bow), quantity: 24}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 80}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
   system:
     species: human
     sunsign: skorus
@@ -187,18 +199,7 @@ sohl:
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 51}}
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 30}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-rbyr}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-falcn}
     - {model: sohl-sohl-weapongear-wcxbw160}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 80}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik

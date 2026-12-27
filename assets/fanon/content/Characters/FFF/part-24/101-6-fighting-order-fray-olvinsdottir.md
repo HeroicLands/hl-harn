@@ -24,6 +24,28 @@ data:
   packFolder: fffmilitary
   affiliations: {fffroughnecks: {rank: 1}}
   occupation: Infantry (LF)
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ccboot, model: commons-note-armorgear-ccboot}
+    - {key: chood, model: commons-note-armorgear-chood, hm3: {system: {isEquipped: false}}}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword (Sword)"}}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {piercing: -1, assocSkill: "Round (Shield)"}}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 23}}
+    - key: wdmce
+      model: commons-note-weapongear-wdmce
+      hm3: {system: {assocSkill: "Mace (Club)"}}
 hm3:
   type: character
   items:
@@ -119,9 +141,6 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 28, skillBase: {value: 14}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 52, skillBase: {value: 13}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 42, skillBase: {value: 14}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: CCBoot, type: armorgear}
     - name: Cloth Cowl
       type: armorgear
       system:
@@ -129,20 +148,8 @@ hm3:
         locations: [Skull, Neck]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
         isEquipped: false
-    - {shortcode: CHood, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: "Broadsword (Sword)"}}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: RndSh, type: weapongear, system: {piercing: -1, assocSkill: "Round (Shield)"}}
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: tndrbx, type: miscgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 23}}
     - {name: Copper hook, type: miscgear, system: {quantity: 1}}
     - {name: Teeth necklace, type: miscgear, system: {quantity: 1}}
-    - {shortcode: Mce, type: weapongear, system: {assocSkill: "Mace (Club)"}}
     - {shortcode: ShrkThr, type: missilegear}
   system:
     species: human
@@ -235,20 +242,6 @@ sohl:
       name: Blacksmith (Metalcraft)
       system: {shortcode: mtlcblacksmithmetalcraft, masteryLevelBase: 66}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ccboot}
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-armorgear-mbyr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 23}}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

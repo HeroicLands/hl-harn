@@ -16,6 +16,16 @@ data:
   harnworld: {realm: "", ritual: [peoni]}
   packFolder: fffunguilded
   occupation: Falconer
+  items:
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: wcowl, model: commons-note-armorgear-wcowl}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lcap, model: commons-note-armorgear-lcap}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: lbw100, model: commons-note-weapongear-lbw100}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: dgr, model: commons-note-weapongear-dgr}
 hm3:
   type: character
   items:
@@ -86,22 +96,13 @@ hm3:
     - {shortcode: hidework, type: skill, system: {masteryLevel: 42, skillBase: {value: 14}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 60, skillBase: {value: 15}}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 72, skillBase: {value: 18}}}
-    - {shortcode: WClk, type: armorgear}
-    - {shortcode: WCowl, type: armorgear}
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: LCap, type: armorgear}
     - name: Leather Vambraces
       type: armorgear
       system:
         material: Leather
         locations: [Forearm]
         protection: {blunt: 2, edged: 4, piercing: 3, fire: 3}
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: LtKBoot, type: armorgear}
-    - {shortcode: LBw, type: weapongear}
     - {shortcode: quiversmsh, type: miscgear}
-    - {shortcode: Spr, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
   system:
     species: human
     sunsign: aralius
@@ -187,15 +188,7 @@ sohl:
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 72}}
-    - {model: sohl-sohl-armorgear-wclk}
-    - {model: sohl-sohl-armorgear-wcowl}
-    - {model: sohl-sohl-armorgear-ltunic}
-    - {model: sohl-sohl-armorgear-lcap}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-armorgear-ltkboot}
     - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-weapongear-dgr}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

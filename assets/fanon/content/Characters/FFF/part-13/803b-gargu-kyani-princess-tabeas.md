@@ -24,6 +24,14 @@ data:
   harnworld: {realm: "", ritual: []}
   packFolder: fffnonhumans
   occupation: Princess
+  items:
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: mankar, model: weapongear-mankar}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: lskirt, model: commons-note-armorgear-lskirt}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: plail, model: commons-note-armorgear-plail}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 180}}
 hm3:
   type: character
   items:
@@ -81,10 +89,7 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 67}}
     - {shortcode: textilecraft, type: skill, system: {masteryLevel: 30}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 55}}
-    - {shortcode: RndSh, type: weapongear}
-    - {shortcode: Mankar, type: weapongear}
     - {shortcode: SprThr, type: missilegear, name: Spear (thrown)}
-    - {shortcode: Spr, type: weapongear, system: {quantity: 0}}
     - {shortcode: HndArm, type: weapongear}
     - {shortcode: FtLgKn, type: weapongear}
     - name: Gargun Hide
@@ -105,14 +110,10 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-sack}
       system: {quantity: 2, value: 15, weight: 0.01}
-    - {shortcode: LSkirt, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
     - name: Sandals, leather
       type: miscgear
       data: {icon: sohl-none-icon-sack}
       system: {value: 8, weight: 1}
-    - {shortcode: PlAil, type: armorgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 180}}
   system:
     species: kyani
     sunsign: ahnu

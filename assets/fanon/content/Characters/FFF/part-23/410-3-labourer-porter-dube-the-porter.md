@@ -24,6 +24,19 @@ data:
   packFolder: fffunguilded
   affiliations: {fffbaggagetrain: {rank: 1}}
   occupation: Labourer/Porter
+  items:
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: chood, model: commons-note-armorgear-chood, hm3: {system: {isEquipped: false}}}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Knife (Dagger)"}}}
+    - key: slngstf
+      model: commons-note-weapongear-slngstf
+      hm3: {system: {assocSkill: "Staff sling (Sling)"}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 10}}
+    - key: hcht
+      model: commons-note-weapongear-hcht
+      hm3: {system: {assocSkill: "Hatchet (Axe)"}}
 hm3:
   type: character
   items:
@@ -101,20 +114,12 @@ hm3:
         material: Cloth
         locations: [Forearm, Elbow, Upper Arm, Shoulder, Thorax, Abdomen]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: CLeg, type: armorgear}
     - name: Crude fur cloak
       type: armorgear
       system:
         material: ""
         locations: [Upper Arm, Shoulder, Thorax, Abdomen, Hip]
         isEquipped: false
-    - {shortcode: CHood, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "Knife (Dagger)"}}
-    - {shortcode: SlngStf, type: weapongear, system: {assocSkill: "Staff sling (Sling)"}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 10}}
-    - {shortcode: Hcht, type: weapongear, system: {assocSkill: "Hatchet (Axe)"}}
     - name: Stick
       type: weapongear
       system: {weight: 2, weaponQuality: 9, blunt: 2, assocSkill: "Stick (Club)"}
@@ -196,14 +201,6 @@ sohl:
       name: Staff sling (Sling)
       system: {shortcode: slngstaffslingsling, masteryLevelBase: 71}
     - {model: sohl-sohl-skill-anmcft, system: {masteryLevelBase: 52}}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-weapongear-slngstf}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 10}}
-    - {model: sohl-sohl-weapongear-hcht}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

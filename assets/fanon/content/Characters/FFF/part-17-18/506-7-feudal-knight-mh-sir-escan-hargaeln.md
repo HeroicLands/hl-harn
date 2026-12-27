@@ -23,6 +23,30 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Knight Bachelor (MH)
+  items:
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot, hm3: {system: {isEquipped: false}}}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - key: bklr
+      model: commons-note-weapongear-bklr
+      hm3: {system: {assocSkill: "Buckler (Shield)", piercing: -1}}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - key: knsh
+      model: commons-note-weapongear-knsh
+      hm3: {system: {assocSkill: "Knight (Shield)", piercing: -1}}
+    - key: shrtswd
+      model: commons-note-weapongear-shrtswd
+      hm3: {system: {assocSkill: "Shortsword (Sword)"}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 182}}
+    - {key: sbw, model: commons-note-weapongear-sbw, hm3: {system: {assocSkill: "Shortbow (Bow)"}}}
 hm3:
   type: character
   items:
@@ -138,22 +162,7 @@ hm3:
     - {shortcode: tracking, type: skill, system: {masteryLevel: 65, skillBase: {value: 13}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 35, skillBase: {value: 17}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 55, skillBase: {value: 11}}}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: QGmb, type: armorgear}
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: Bklr, type: weapongear, system: {assocSkill: Buckler (Shield), piercing: -1}}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: Broadsword (Sword)}}
-    - {shortcode: Dgr, type: weapongear}
     - {shortcode: ArwSbw, type: missilegear, system: {quantity: 1}}
-    - {shortcode: KnSh, type: weapongear, system: {assocSkill: Knight (Shield), piercing: -1}}
-    - {shortcode: ShrtSwd, type: weapongear, system: {assocSkill: Shortsword (Sword)}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 182}}
-    - {shortcode: SBw, type: weapongear, system: {assocSkill: Shortbow (Bow)}}
   system:
     species: human
     sunsign: ahnu
@@ -240,19 +249,7 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 35}}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-armorgear-ctunic}
     - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-mbyr}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-bklr}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-knsh}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 182}}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

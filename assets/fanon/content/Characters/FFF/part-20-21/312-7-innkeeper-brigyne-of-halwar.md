@@ -23,6 +23,16 @@ data:
   harnworld: {realm: "", ritual: [peoni, halea, ilvir]}
   packFolder: fffguilded
   occupation: Innkeeper
+  items:
+    - {key: wrobe, model: commons-note-armorgear-wrobe}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      hm3: {system: {assocSkill: "Dagger (Dagger)", weaponQuality: 12}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 944}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -101,15 +111,6 @@ hm3:
     - {shortcode: herblore, type: skill, system: {masteryLevel: 37, skillBase: {value: 14}}}
     - {shortcode: mathematics, type: skill, system: {masteryLevel: 27, skillBase: {value: 13}}}
     - {shortcode: textilecraft, type: skill, system: {masteryLevel: 51, skillBase: {value: 11}}}
-    - {shortcode: WRobe, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - shortcode: Dgr
-      type: weapongear
-      system: {assocSkill: "Dagger (Dagger)", weaponQuality: 12}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 944}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
     - {name: Pearl necklace, type: miscgear, system: {quantity: 1, value: 310}}
   system:
     species: human
@@ -197,12 +198,6 @@ sohl:
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 37}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 27}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 51}}
-    - {model: sohl-sohl-armorgear-wrobe}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 944}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni

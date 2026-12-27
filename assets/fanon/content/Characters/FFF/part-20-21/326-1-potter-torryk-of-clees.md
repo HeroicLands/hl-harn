@@ -23,6 +23,20 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffguilded
   occupation: Potter
+  items:
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Knife (Dagger)"}}}
+    - {key: ltcap, model: commons-note-armorgear-ltcap}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - key: shrtswd
+      model: commons-note-weapongear-shrtswd
+      hm3: {system: {assocSkill: "Shortsword (Sword)"}}
+    - {key: sbw, model: commons-note-weapongear-sbw, hm3: {system: {assocSkill: "Shortbow (Bow)"}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 1469}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -92,19 +106,8 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 49, skillBase: {value: 12}}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 38, skillBase: {value: 11}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 60, skillBase: {value: 13}}}
-    - {shortcode: WTunic, type: armorgear}
-    - {shortcode: WLeg, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "Knife (Dagger)"}}
-    - {shortcode: LtCap, type: armorgear}
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: ShrtSwd, type: weapongear, system: {assocSkill: "Shortsword (Sword)"}}
-    - {shortcode: SBw, type: weapongear, system: {assocSkill: "Shortbow (Bow)"}}
     - {shortcode: quiversmsh, type: miscgear}
     - {shortcode: ArwSbw, type: missilegear, system: {assocSkill: "Shortbow (Bow)", quantity: 24}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 1469}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
   system:
     species: human
     sunsign: lado
@@ -181,16 +184,7 @@ sohl:
     - {model: sohl-sohl-skill-cmcs, system: {masteryLevelBase: 78}}
     - {model: sohl-sohl-skill-glas, system: {masteryLevelBase: 35}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 38}}
-    - {model: sohl-sohl-armorgear-wtunic}
-    - {model: sohl-sohl-armorgear-wleg}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-armorgear-ltcap}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-weapongear-shrtswd}
     - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 1469}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir

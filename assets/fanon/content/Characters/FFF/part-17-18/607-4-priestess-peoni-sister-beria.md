@@ -23,6 +23,12 @@ data:
   harnworld: {realm: "", ritual: [peoni]}
   packFolder: fffclergy
   occupation: Priestess (Peoni)
+  items:
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
 hm3:
   type: character
   items:
@@ -123,11 +129,6 @@ hm3:
     - {shortcode: peaceofvalon, type: invocation}
     - {shortcode: tirralascure, type: invocation}
     - {name: Harbraen’s Well (III), type: invocation, system: {diety: Peoni, circle: 3}}
-    - {shortcode: CHood, type: armorgear}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: beltpouchl3, type: containergear}
   system:
     species: human
     sunsign: ulandus
@@ -224,11 +225,6 @@ sohl:
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 52}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 32}}
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-containergear-beltpouchl3}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

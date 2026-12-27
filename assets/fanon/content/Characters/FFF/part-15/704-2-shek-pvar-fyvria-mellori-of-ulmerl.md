@@ -23,6 +23,21 @@ data:
   harnworld: {realm: "", ritual: [saveknor, peoni]}
   packFolder: fffmages
   occupation: Fyvrian Shenava
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: stf, model: commons-note-weapongear-stf, hm3: {system: {assocSkill: "Staff (Spear)"}}}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Knife (Dagger)"}}}
+    - {key: backpk, model: commons-note-containergear-backpk, name: "Knapsack"}
+    - {key: litebdrl, model: commons-note-miscgear-litebdrl}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: bowlwooden, model: commons-note-miscgear-bowlwooden}
+    - {key: spoonwooden, model: commons-note-miscgear-spoonwooden}
+    - {key: needlethread, model: commons-note-miscgear-needlethread}
+    - {key: bgsmcvs, model: commons-note-containergear-bgsmcvs}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 95}}
 hm3:
   type: character
   items:
@@ -132,8 +147,6 @@ hm3:
     - {shortcode: dreamofgalega, type: spell}
     - {name: Silme’s Ward (V), type: spell, system: {convocation: Fyvria, level: 5}}
     - {name: Raiment of the Falcon (V), type: spell, system: {convocation: Fyvria, level: 5}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
     - name: Cloth Cloak
       type: armorgear
       system:
@@ -147,22 +160,10 @@ hm3:
         material: Leather
         locations: [Forearm]
         protection: {blunt: 2, edged: 4, piercing: 3, fire: 3}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Stf, type: weapongear, system: {assocSkill: "Staff (Spear)"}}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "Knife (Dagger)"}}
-    - {shortcode: backpk, type: containergear, name: Knapsack}
-    - {shortcode: LiteBdrl, type: miscgear}
-    - {shortcode: tndrbx, type: miscgear}
-    - {shortcode: bowlwooden, type: miscgear}
-    - {shortcode: spoonwooden, type: miscgear}
     - {name: Clay cup, type: miscgear, system: {quantity: 1}}
     - {shortcode: potcooking2, type: miscgear}
     - {shortcode: bandagesperinjurylevel, type: miscgear}
-    - {shortcode: needlethread, type: miscgear}
     - {name: Few small pouches of cooking herbs, type: miscgear, system: {quantity: 1}}
-    - {shortcode: bgsmcvs, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 95}}
     - {shortcode: berilik, type: miscgear, system: {quantity: 2}}
   system:
     species: human
@@ -260,22 +261,11 @@ sohl:
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 34}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 14}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-containergear-backpk, name: Knapsack}
-    - {model: sohl-sohl-miscgear-litebdrl}
-    - {model: sohl-sohl-miscgear-tndrbx}
     - {model: sohl-sohl-miscgear-bowlcer}
     - {model: sohl-sohl-miscgear-spoonpewte}
     - {model: sohl-sohl-containergear-potcooking2}
     - {model: sohl-sohl-miscgear-medsupil}
     - {model: sohl-sohl-miscgear-sewkit}
-    - {model: sohl-sohl-containergear-bgsmcvs}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 95}}
     - {model: sohl-sohl-concoctiongear-berilik, system: {quantity: 2}}
     - {name: "Save-K'nor", type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: "Save-K'nor"

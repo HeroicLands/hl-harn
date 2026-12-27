@@ -24,6 +24,15 @@ data:
   harnworld: {realm: "", ritual: []}
   packFolder: fffnonhumans
   occupation: King
+  items:
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: baxe, model: commons-note-weapongear-baxe}
+    - {key: mankar, model: weapongear-mankar}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: cvcloak, model: commons-note-armorgear-cvcloak}
+    - {key: sshhaub, model: commons-note-armorgear-sshhaub}
 hm3:
   type: character
   items:
@@ -86,13 +95,9 @@ hm3:
     - {shortcode: drawing, type: skill, system: {masteryLevel: 45}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 70}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 36}}
-    - {shortcode: RndSh, type: weapongear}
-    - {shortcode: BAxe, type: weapongear}
-    - {shortcode: Mankar, type: weapongear}
     - {shortcode: HndArm, type: weapongear}
     - {shortcode: FtLgKn, type: weapongear}
     - {shortcode: SprThr, type: missilegear, name: Spear (thrown)}
-    - {shortcode: Spr, type: weapongear, system: {quantity: 0}}
     - name: Gargun Hide
       type: armorgear
       data: {icon: sohl-none-icon-armor}
@@ -103,10 +108,6 @@ hm3:
         protection.edged: 3
         protection.piercing: 1
         protection.fire: 3
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: LLeg, type: armorgear}
-    - {shortcode: CvCloak, type: armorgear}
-    - {shortcode: SShHaub, type: armorgear}
     - {shortcode: KRebr, type: armorgear}
   system:
     species: gargu-viasal

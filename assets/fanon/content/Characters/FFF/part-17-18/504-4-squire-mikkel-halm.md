@@ -23,6 +23,34 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Squire
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: wscoat, model: commons-note-armorgear-wscoat}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword (Sword)"}}
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      hm3: {system: {assocSkill: "Dagger (Dagger)"}}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: mcwl, model: commons-note-armorgear-mcwl}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: kknee, model: commons-note-armorgear-kknee}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - key: spr
+      model: commons-note-weapongear-spr
+      name: "Boar Spear"
+      hm3: {system: {assocSkill: "Boar Spear (Spear)", weaponQuality: 12, blunt: 5, piercing: 9}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 68}}
+    - key: kish
+      model: commons-note-weapongear-kish
+      hm3: {system: {assocSkill: "Kite (Shield)", weaponQuality: 18, blunt: 4, piercing: -1}}
 hm3:
   type: character
   items:
@@ -126,29 +154,6 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 65, skillBase: {value: 15}}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 25, skillBase: {value: 11}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 34, skillBase: {value: 15}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: WScoat, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: Broadsword (Sword)}}
-    - {shortcode: Dgr, type: weapongear, system: {assocSkill: Dagger (Dagger)}}
-    - {shortcode: MHbk, type: armorgear}
-    - {shortcode: MCwl, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: KVamb, type: armorgear}
-    - {shortcode: KKnee, type: armorgear}
-    - {shortcode: CHood, type: armorgear}
-    - {shortcode: LtTunic, type: armorgear}
-    - shortcode: Spr
-      type: weapongear
-      name: Boar Spear
-      system: {assocSkill: Boar Spear (Spear), weaponQuality: 12, blunt: 5, piercing: 9}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 68}}
-    - shortcode: KiSh
-      type: weapongear
-      system: {assocSkill: Kite (Shield), weaponQuality: 18, blunt: 4, piercing: -1}
   system:
     species: human
     sunsign: ahnu
@@ -235,23 +240,6 @@ sohl:
       system: {shortcode: hrldvemionshireheraldry, masteryLevelBase: 48}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 25}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 34}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-wscoat}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-armorgear-mhbk}
-    - {model: sohl-sohl-armorgear-mcwl}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-armorgear-kvamb}
-    - {model: sohl-sohl-armorgear-kknee}
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-armorgear-lttunic}
-    - {model: sohl-sohl-weapongear-spr, name: Boar Spear}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 68}}
-    - {model: sohl-sohl-weapongear-kish}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

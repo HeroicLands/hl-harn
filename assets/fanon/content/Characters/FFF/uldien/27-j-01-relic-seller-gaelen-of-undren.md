@@ -16,6 +16,13 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffunguilded
   occupation: Relic Seller
+  items:
+    - {key: wrobe, model: commons-note-armorgear-wrobe}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: wcowl, model: commons-note-armorgear-wcowl}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: stf, model: commons-note-weapongear-stf, hm3: {system: {assocSkill: "Staff (Spear)"}}}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Sword"}}}
 hm3:
   type: character
   items:
@@ -98,15 +105,9 @@ hm3:
     - {shortcode: law, type: skill, system: {masteryLevel: 30, skillBase: {value: 15}}}
     - {shortcode: physician, type: skill, system: {masteryLevel: 30, skillBase: {value: 15}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 48, skillBase: {value: 12}}}
-    - {shortcode: WRobe, type: armorgear}
-    - {shortcode: WClk, type: armorgear}
-    - {shortcode: WCowl, type: armorgear}
     - {name: Linen undergarments, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LtCBoot, type: armorgear}
     - {name: Large slingbag with relics, type: miscgear, system: {quantity: 1}}
     - {name: Forged documents, type: miscgear, system: {quantity: 1}}
-    - {shortcode: Stf, type: weapongear, system: {assocSkill: "Staff (Spear)"}}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: Sword}}
   system:
     species: human
     sunsign: tai
@@ -199,12 +200,6 @@ sohl:
     - {model: sohl-sohl-skill-embl, system: {masteryLevelBase: 52}}
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 30}}
-    - {model: sohl-sohl-armorgear-wrobe}
-    - {model: sohl-sohl-armorgear-wclk}
-    - {model: sohl-sohl-armorgear-wcowl}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-weapongear-kni}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

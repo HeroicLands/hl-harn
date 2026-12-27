@@ -22,6 +22,11 @@ data:
     complexion: [clear]
     extra_features: [Birthmark on neck]
   packFolder: ashowerofsilver
+  items:
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
 hm3:
   type: character
   items:
@@ -137,10 +142,6 @@ hm3:
     - {shortcode: tirralascure, type: invocation}
     - {shortcode: peonisaid, type: invocation}
     - {shortcode: HndArm, type: weapongear}
-    - {shortcode: CHood, type: armorgear}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
   system:
     species: human
     sunsign: aralius
@@ -326,10 +327,6 @@ sohl:
         assocSkillCode: peoni
         assocAffiliationCode: peoni
         levelBase: 4
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-ltshoe}
   system:
     body:
       structure:

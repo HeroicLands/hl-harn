@@ -23,6 +23,19 @@ data:
     complexion: []
     extra_features: []
   packFolder: standingbearinn
+  items:
+    - key: pursebuckram
+      model: commons-note-containergear-pursebuckram
+      name: "Coin purse, leather"
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: stk, model: commons-note-weapongear-stk}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3, name: "Beltpouch, leather"}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist, name: "Belt, leather"}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: ltcap, model: commons-note-armorgear-ltcap}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 139}}
 hm3:
   type: character
   items:
@@ -91,17 +104,7 @@ hm3:
       type: skill
       name: Horsecraft (Animalcraft)
       system: {masteryLevel: 102, skillBase: {value: 17}}
-    - {shortcode: pursebuckram, type: containergear, name: "Coin purse, leather"}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Stk, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: LLeg, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear, name: "Belt, leather"}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: LtCap, type: armorgear}
     - {name: "Scarf, linen", type: miscgear, system: {notes: Bright red, weight: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 139}}
   system:
     species: human
     sunsign: ulandus
@@ -183,18 +186,9 @@ sohl:
     - model: sohl-sohl-skill-anmcft
       name: "Horsecraft (Animalcraft)"
       system: {shortcode: anmcftanimalcrafhorsecraft, masteryLevelBase: 102}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Coin purse, leather"}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-stk, name: "Stick (2ft)"}
     - model: sohl-sohl-containergear-beltpouchl3
       name: "Beltpouch, leather"
       system: {shortcode: beltpouchleather}
-    - {model: sohl-sohl-armorgear-ltunic}
-    - {model: sohl-sohl-armorgear-lleg}
-    - {model: sohl-sohl-miscgear-beltwaist, name: "Belt, leather"}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-ltcap}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 139}}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

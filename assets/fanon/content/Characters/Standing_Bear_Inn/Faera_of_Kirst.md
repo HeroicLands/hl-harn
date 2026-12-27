@@ -23,6 +23,14 @@ data:
     complexion: []
     extra_features: []
   packFolder: standingbearinn
+  items:
+    - {key: wdress, model: commons-note-armorgear-wdress}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist, name: "Belt, leather"}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3, name: "Beltpouch, leather"}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 99}}
 hm3:
   type: character
   items:
@@ -94,13 +102,6 @@ hm3:
       name: Painting (Drawing)
       system: {shortcode: paintingdrawing, masteryLevel: 82, skillBase: {value: 13}}
     - {shortcode: mathematics, type: skill, system: {masteryLevel: 33, skillBase: {value: 16}}}
-    - {shortcode: WDress, type: armorgear}
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear, name: "Belt, leather"}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
-    - {shortcode: pursebuckram, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 99}}
   system:
     species: human
     sunsign: tai/skorus
@@ -191,13 +192,7 @@ sohl:
       system: {shortcode: scriptlakise, masteryLevelBase: 83}
     - {model: sohl-sohl-skill-brew, system: {masteryLevelBase: 90}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 33}}
-    - {model: sohl-sohl-armorgear-wdress}
-    - {model: sohl-sohl-armorgear-ltunic}
-    - {model: sohl-sohl-miscgear-beltwaist, name: "Belt, leather"}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Beltpouch, leather"}
     - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 99}}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

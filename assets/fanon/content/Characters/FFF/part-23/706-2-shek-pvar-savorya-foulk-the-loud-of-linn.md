@@ -24,6 +24,17 @@ data:
   packFolder: fffmages
   affiliations: {fffbaggagetrain: {rank: 1}}
   occupation: Savorya Shek-Pvar
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ccboot, model: commons-note-armorgear-ccboot, hm3: {system: {isEquipped: false}}}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: stf, model: commons-note-weapongear-stf, hm3: {system: {assocSkill: "Staff (Spear)"}}}
+    - {key: whp, model: commons-note-weapongear-whp}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 19}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -122,18 +133,8 @@ hm3:
       type: psionic
       name: Telepathy (F3)
       system: {masteryLevel: 54, skillBase: {value: 18}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: CCBoot, type: armorgear, system: {isEquipped: false}}
     - {name: Fur great cloak/coat, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LtCowl, type: armorgear}
     - {shortcode: LtCowl, type: armorgear, system: {shortcode: ltcowl2, isEquipped: false}}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: Kni, type: weapongear}
-    - {shortcode: Stf, type: weapongear, system: {assocSkill: "Staff (Spear)"}}
-    - {shortcode: Whp, type: weapongear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 19}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
   system:
     species: human
     sunsign: tai-tarael
@@ -239,16 +240,7 @@ sohl:
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 38}}
     - {model: sohl-sohl-mysticalability-runecft, system: {masteryLevelBase: 57}}
     - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 54}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ccboot}
-    - {model: sohl-sohl-armorgear-ltcowl}
     - {model: sohl-sohl-armorgear-ltcowl, system: {shortcode: ltcowl2}}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-weapongear-whp}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 19}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: "Save-K'nor", type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: "Save-K'nor"

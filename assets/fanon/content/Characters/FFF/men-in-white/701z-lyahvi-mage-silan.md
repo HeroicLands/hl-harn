@@ -22,6 +22,11 @@ data:
   harnworld: {realm: "", ritual: [saveknor]}
   packFolder: fffmages
   occupation: Shek-Pvar (Lyahvi)
+  items:
+    - key: stf
+      model: commons-note-weapongear-stf
+      hm3: {system: {assocSkill: "Staff", weaponQuality: 15}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 68}}
 hm3:
   type: character
   items:
@@ -114,7 +119,6 @@ hm3:
       name: Telekinesis (F3)
       system: {masteryLevel: 32, skillBase: {value: 16}}
     - {name: "Hiri-Delyn* [18]", type: miscgear, system: {quantity: 1, notes: Vest}}
-    - {shortcode: Stf, type: weapongear, system: {assocSkill: Staff, weaponQuality: 15}}
     - name: Badge of office
       type: miscgear
       system: {quantity: 1, notes: White hand on a field of white}
@@ -128,7 +132,6 @@ hm3:
       system: {quantity: 1, notes: "Periapt of Crimson Perception [24]"}
     - {name: "Viel of Nathatara [24]", type: miscgear, system: {quantity: 1}}
     - {name: "Hooded Robe of Non-being [24]", type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 68}}
     - name: Cloth tunic
       type: armorgear
       system:
@@ -280,8 +283,6 @@ sohl:
     - {model: sohl-sohl-skill-glas, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 65}}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 68}}
     - {name: "Save-K'nor", type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: "Save-K'nor"
       type: skill

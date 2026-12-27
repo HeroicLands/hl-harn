@@ -23,6 +23,18 @@ data:
     complexion: [clear]
     extra_features: [Scars on both arms]
   packFolder: ashowerofsilver
+  items:
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: falcn, model: commons-note-weapongear-falcn}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: khlfhelm, model: commons-note-armorgear-khlfhelm}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: rhbk, model: commons-note-armorgear-rhbk}
+    - {key: lshirt, model: commons-note-armorgear-lshirt}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: bpchmd, model: commons-note-containergear-bpchmd}
 hm3:
   type: character
   items:
@@ -107,17 +119,6 @@ hm3:
     - {shortcode: mining, type: skill, system: {masteryLevel: 52, skillBase: {value: 13}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 33, skillBase: {value: 11}}}
     - {shortcode: woodcraft, type: skill, system: {masteryLevel: 24, skillBase: {value: 12}}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Falcn, type: weapongear}
-    - {shortcode: RndSh, type: weapongear}
-    - {shortcode: Spr, type: weapongear}
-    - {shortcode: KHlfHelm, type: armorgear}
-    - {shortcode: LtCowl, type: armorgear}
-    - {shortcode: RHbk, type: armorgear}
-    - {shortcode: LShirt, type: armorgear}
-    - {shortcode: LLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: bpchmd, type: containergear}
     - {shortcode: dagger, type: skill, system: {masteryLevel: 45, skillBase: {value: 15}}}
   system:
     species: human
@@ -198,17 +199,6 @@ sohl:
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 12}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 24}}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-falcn}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-armorgear-khlfhelm}
-    - {model: sohl-sohl-armorgear-ltcowl}
-    - {model: sohl-sohl-armorgear-rhbk}
-    - {model: sohl-sohl-armorgear-lshirt}
-    - {model: sohl-sohl-armorgear-lleg}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-containergear-bpchmd}
   system:
     body:
       structure:

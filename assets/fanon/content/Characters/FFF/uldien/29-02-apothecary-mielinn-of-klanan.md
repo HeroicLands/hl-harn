@@ -16,6 +16,11 @@ data:
   harnworld: {realm: "", ritual: [peoni]}
   packFolder: fffguilded
   occupation: Apothecary
+  items:
+    - {key: wdress, model: commons-note-armorgear-wdress}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: lcowl, model: commons-note-armorgear-lcowl}
+    - {key: kni, model: commons-note-weapongear-kni}
 hm3:
   type: character
   items:
@@ -98,13 +103,9 @@ hm3:
       name: Sewing (Textilecraft)
       system: {masteryLevel: 42, skillBase: {value: 14}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 60, skillBase: {value: 15}}}
-    - {shortcode: WDress, type: armorgear}
-    - {shortcode: WClk, type: armorgear}
-    - {shortcode: LCowl, type: armorgear}
     - {name: Undergarments, type: miscgear, system: {quantity: 1}}
     - {name: Large herb-collecting bag, type: miscgear, system: {quantity: 1}}
     - {name: Medical supplies, type: miscgear, system: {quantity: 1}}
-    - {shortcode: Kni, type: weapongear}
   system:
     species: human
     sunsign: ulandus
@@ -197,10 +198,6 @@ sohl:
     - model: sohl-sohl-skill-txtl
       name: Sewing (Textilecraft)
       system: {shortcode: txtlsewingtextilecraft, masteryLevelBase: 42}
-    - {model: sohl-sohl-armorgear-wdress}
-    - {model: sohl-sohl-armorgear-wclk}
-    - {model: sohl-sohl-armorgear-lcowl}
-    - {model: sohl-sohl-weapongear-kni}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

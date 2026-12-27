@@ -24,6 +24,16 @@ data:
   packFolder: fffclergy
   affiliations: {fffroughnecks: {rank: 1}}
   occupation: Agnichari Acolyte
+  items:
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - key: wdmce
+      model: commons-note-weapongear-wdmce
+      hm3: {system: {assocSkill: "Mace (Club)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr, hm3: {system: {assocSkill: "knife (Dagger)"}}}
+    - {key: skl, model: commons-note-weapongear-skl, hm3: {system: {assocSkill: "Sickle (Axe)"}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 29}}
+    - {key: rndsh, model: commons-note-weapongear-rndsh, hm3: {system: {piercing: -1}}}
 hm3:
   type: character
   items:
@@ -136,14 +146,7 @@ hm3:
         locations: [Hand]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
     - {name: Hooded mantle, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LtCBoot, type: armorgear}
     - {name: Quilt aketon, type: miscgear, system: {quantity: 1}}
-    - {shortcode: Mce, type: weapongear, system: {assocSkill: "Mace (Club)"}}
-    - {shortcode: Dgr, type: weapongear, system: {assocSkill: "knife (Dagger)"}}
-    - {shortcode: Skl, type: weapongear, system: {assocSkill: "Sickle (Axe)"}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 29}}
-    - {shortcode: RndSh, type: weapongear, system: {piercing: -1}}
   system:
     species: human
     sunsign: ahnu
@@ -235,12 +238,6 @@ sohl:
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 56}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 45}}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-skl}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 29}}
-    - {model: sohl-sohl-weapongear-rndsh}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

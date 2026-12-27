@@ -23,6 +23,31 @@ data:
   harnworld: {realm: "", ritual: [larani, morgath, naveh]}
   packFolder: fffnobles
   occupation: Inquisitor
+  items:
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: qtrsr, model: commons-note-armorgear-qtrsr}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - key: knsh
+      model: commons-note-weapongear-knsh
+      hm3: {system: {assocSkill: "Knight (Shield)", piercing: -1}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broad (Sword)", weaponQuality: 15}}
+    - {key: wclk, model: commons-note-armorgear-wclk, hm3: {system: {isEquipped: false}}}
+    - {key: wcowl, model: commons-note-armorgear-wcowl, hm3: {system: {isEquipped: false}}}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {assocSkill: "Hand (Axe)", piercing: -1}}
+    - {key: sbw, model: commons-note-weapongear-sbw, hm3: {system: {assocSkill: "Short (Bow)"}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 2}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 135}}
 hm3:
   type: character
   items:
@@ -154,31 +179,11 @@ hm3:
     - {shortcode: laranirevelation, type: invocation}
     - {shortcode: orthasfaith, type: invocation}
     - {shortcode: protectionofangcaradina, type: invocation}
-    - {shortcode: CScoat, type: armorgear}
-    - {shortcode: QCwl, type: armorgear}
-    - {shortcode: QGmb, type: armorgear}
-    - {shortcode: QLeg, type: armorgear}
-    - {shortcode: MHbk, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: KnSh, type: weapongear, system: {assocSkill: "Knight (Shield)", piercing: -1}}
-    - {shortcode: Dgr, type: weapongear}
-    - shortcode: BrdSwd
-      type: weapongear
-      system: {assocSkill: "Broad (Sword)", weaponQuality: 15}
-    - {shortcode: WClk, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: WCowl, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: HAxe, type: weapongear, system: {assocSkill: "Hand (Axe)", piercing: -1}}
-    - {shortcode: SBw, type: weapongear, system: {assocSkill: "Short (Bow)"}}
     - {shortcode: quiversmsh, type: miscgear}
     - {shortcode: ArwSbw, type: missilegear, system: {assocSkill: "Short (Bow)", quantity: 24}}
-    - {shortcode: beltpouchl3, type: containergear}
     - name: Silver sword amulet – Talisman of St. Lucidin
       type: miscgear
       system: {quantity: 1, notes: "+2 to willpower for all Laranians within 100 ft"}
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 2}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 135}}
   system:
     species: human
     sunsign: angberelius
@@ -282,23 +287,8 @@ sohl:
       name: Torture (Physician)
       system: {shortcode: pysntorturephysician, masteryLevelBase: 52}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-armorgear-cscoat}
-    - {model: sohl-sohl-armorgear-qcwl}
     - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-qtrsr}
-    - {model: sohl-sohl-armorgear-mhbk}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-weapongear-knsh}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-armorgear-wclk}
-    - {model: sohl-sohl-armorgear-wcowl}
-    - {model: sohl-sohl-weapongear-haxe}
     - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 2}}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 135}}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

@@ -24,6 +24,13 @@ data:
   harnworld: {realm: "", ritual: []}
   packFolder: fffnonhumans
   occupation: Gladiator
+  items:
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: ltapn, model: commons-note-armorgear-ltapn}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: kail, model: commons-note-armorgear-kail}
 hm3:
   type: character
   items:
@@ -82,13 +89,10 @@ hm3:
     - {shortcode: foraging, type: skill, system: {masteryLevel: 51}}
     - {shortcode: timbercraft, type: skill, system: {masteryLevel: 28}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 16}}
-    - {shortcode: BrdSwd, type: weapongear}
     - {shortcode: HndArm, type: weapongear}
     - {shortcode: Head, type: weapongear}
     - {shortcode: FtLgKn, type: weapongear}
-    - {shortcode: RndSh, type: weapongear}
     - {shortcode: SprThr, type: missilegear, name: Spear (thrown)}
-    - {shortcode: Spr, type: weapongear, system: {quantity: 0}}
     - name: Gargun Hide
       type: armorgear
       data: {icon: sohl-none-icon-armor}
@@ -103,9 +107,6 @@ hm3:
       type: miscgear
       data: {icon: sohl-none-icon-sack}
       system: {quantity: 20, value: 1, weight: 0.03}
-    - {shortcode: LtApn, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: KAil, type: armorgear}
   system:
     species: gargu-khanu
     sunsign: lado-ulandus

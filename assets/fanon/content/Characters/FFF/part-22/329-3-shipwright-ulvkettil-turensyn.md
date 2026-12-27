@@ -24,6 +24,24 @@ data:
   packFolder: fffguilded
   affiliations: {fffwulfricsraiders: {rank: 1}}
   occupation: Shipwright
+  items:
+    - {key: sbyrn, model: commons-note-armorgear-sbyrn}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {piercing: -1, assocSkill: "Handaxe (Axe)"}}
+    - key: shrtswd
+      model: commons-note-weapongear-shrtswd
+      hm3: {system: {assocSkill: "Shortsword (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {piercing: -1, assocSkill: "Roundshield (Shield)"}}
+    - {key: sbw, model: commons-note-weapongear-sbw, hm3: {system: {assocSkill: "Shortbow (Bow)"}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 3}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -149,21 +167,8 @@ hm3:
     - name: Leggings
       type: armorgear
       system: {material: "", locations: [Hip, Groin, Thigh, Knee, Calf, Foot], isEquipped: false}
-    - {shortcode: SByrn, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: HAxe, type: weapongear, system: {piercing: -1, assocSkill: "Handaxe (Axe)"}}
-    - {shortcode: ShrtSwd, type: weapongear, system: {assocSkill: "Shortsword (Sword)"}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Kni, type: weapongear}
-    - shortcode: RndSh
-      type: weapongear
-      system: {piercing: -1, assocSkill: "Roundshield (Shield)"}
-    - {shortcode: SBw, type: weapongear, system: {assocSkill: "Shortbow (Bow)"}}
     - {shortcode: quiversmsh, type: miscgear}
     - {shortcode: ArwSbw, type: missilegear, system: {quantity: 24}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 3}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
   system:
     species: human
     sunsign: masara
@@ -264,16 +269,7 @@ sohl:
     - model: sohl-sohl-skill-wood
       name: Carving (Woodcraft)
       system: {shortcode: woodcarvingwoodcraft, masteryLevelBase: 104}
-    - {model: sohl-sohl-armorgear-sbyrn}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-weapongear-rndsh}
     - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 3}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin

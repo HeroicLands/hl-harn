@@ -24,6 +24,26 @@ data:
   packFolder: fffguilded
   affiliations: {fffwulfricsraiders: {rank: 1}}
   occupation: Thief
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: clb
+      model: commons-note-weapongear-clb
+      hm3: {system: {blunt: -1, edged: 4, piercing: -1}}
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      hm3: {system: {assocSkill: "Dagger (Dagger)"}}
+    - key: taburi
+      model: weapongear-taburi
+      data: {quantity: 3}
+      hm3: {system: {assocSkill: "Taburi (Dagger)"}}
+    - key: slng
+      model: commons-note-weapongear-slng
+      hm3: {system: {assocSkill: "Sling (Sling)"}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 79}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -94,17 +114,7 @@ hm3:
     - {shortcode: seamanship, type: skill, system: {masteryLevel: 61, skillBase: {value: 12}}}
     - {shortcode: shipwright, type: skill, system: {masteryLevel: 25, skillBase: {value: 11}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 53, skillBase: {value: 13}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Clb, type: weapongear, system: {blunt: -1, edged: 4, piercing: -1}}
-    - {shortcode: Dgr, type: weapongear, system: {assocSkill: "Dagger (Dagger)"}}
-    - {shortcode: Taburi, type: weapongear, system: {quantity: 3, assocSkill: "Taburi (Dagger)"}}
-    - {shortcode: Slng, type: weapongear, system: {assocSkill: "Sling (Sling)"}}
     - {name: Lead bullets, type: miscgear, system: {quantity: 24}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 79}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
   system:
     species: human
     sunsign: nadai
@@ -189,15 +199,6 @@ sohl:
     - {model: sohl-sohl-skill-pilt, system: {masteryLevelBase: 27}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 61}}
     - {model: sohl-sohl-skill-shpw, system: {masteryLevelBase: 25}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-clb}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-taburi, system: {quantity: 3}}
-    - {model: sohl-sohl-weapongear-slng}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 79}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Naveh, type: affiliation, system: {shortcode: naveh, subType: divine}}
     - name: Naveh

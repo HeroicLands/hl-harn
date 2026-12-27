@@ -23,6 +23,25 @@ data:
   harnworld: {realm: "", ritual: [sarajin]}
   packFolder: fffmilitary
   occupation: Clansman (MF)
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: sbyrn, model: commons-note-armorgear-sbyrn}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {assocSkill: "Handaxe (Axe)", piercing: -1}}
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      hm3: {system: {weaponQuality: 12, blunt: 2, edged: 0, piercing: 3}}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {assocSkill: "Round (Shield)", piercing: -1}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 76}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -112,21 +131,7 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 59, skillBase: {value: 13}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 25, skillBase: {value: 11}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 57, skillBase: {value: 12}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: SByrn, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: Spr, type: weapongear}
-    - {shortcode: HAxe, type: weapongear, system: {assocSkill: Handaxe (Axe), piercing: -1}}
-    - shortcode: Dgr
-      type: weapongear
-      system: {weaponQuality: 12, blunt: 2, edged: 0, piercing: 3}
     - {name: Shorkana, type: miscgear, system: {quantity: 2}}
-    - {shortcode: RndSh, type: weapongear, system: {assocSkill: Round (Shield), piercing: -1}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 76}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
     - name: Shorkana
       type: weapongear
       system:
@@ -220,17 +225,6 @@ sohl:
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 80}}
     - {model: sohl-sohl-skill-shpw, system: {masteryLevelBase: 23}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 25}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-sbyrn}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 76}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin

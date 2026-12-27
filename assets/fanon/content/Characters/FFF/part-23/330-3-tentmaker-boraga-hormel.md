@@ -24,6 +24,15 @@ data:
   packFolder: fffguilded
   affiliations: {fffbaggagetrain: {rank: 1}}
   occupation: Tentmaker
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ccap, model: commons-note-armorgear-ccap}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 61}}
+    - {key: spr, model: commons-note-weapongear-spr}
 hm3:
   type: character
   items:
@@ -102,14 +111,6 @@ hm3:
       type: skill
       name: Carpentry (Woodcraft)
       system: {shortcode: carpentrywoodcraft, masteryLevel: 102, skillBase: {value: 14}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: CCap, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 61}}
-    - {shortcode: Spr, type: weapongear}
   system:
     species: human
     sunsign: nadai
@@ -202,14 +203,6 @@ sohl:
     - model: sohl-sohl-skill-wood
       name: Carpentry (Woodcraft)
       system: {shortcode: woodcarpentrywoodcraft, masteryLevelBase: 102}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ccap}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 61}}
-    - {model: sohl-sohl-weapongear-spr}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

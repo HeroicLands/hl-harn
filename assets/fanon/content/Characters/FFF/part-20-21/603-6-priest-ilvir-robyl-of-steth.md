@@ -23,6 +23,26 @@ data:
   harnworld: {realm: "", ritual: [agrik, ilvir]}
   packFolder: fffclergy
   occupation: Ilviran Priest
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: rbyr, model: commons-note-armorgear-rbyr}
+    - {key: kcou, model: commons-note-armorgear-kcou}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: kknee, model: commons-note-armorgear-kknee}
+    - {key: pl34hlm, model: commons-note-armorgear-pl34hlm}
+    - key: shrtswd
+      model: commons-note-weapongear-shrtswd
+      hm3: {system: {assocSkill: "Shortsword (Sword)"}}
+    - {key: whp, model: commons-note-weapongear-whp}
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      hm3: {system: {assocSkill: "Dagger (Dagger)", blunt: 0, edged: 1, piercing: 4}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 26}}
 hm3:
   type: character
   items:
@@ -145,23 +165,6 @@ hm3:
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 29, skillBase: {value: 13}}}
     - {shortcode: communingwiththecycle, type: invocation}
     - {shortcode: ivashusong, type: invocation}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: QCwl, type: armorgear}
-    - {shortcode: QGmb, type: armorgear}
-    - {shortcode: RByr, type: armorgear}
-    - {shortcode: KCou, type: armorgear}
-    - {shortcode: KVamb, type: armorgear}
-    - {shortcode: KKnee, type: armorgear}
-    - {shortcode: Pl34Hlm, type: armorgear}
-    - {shortcode: ShrtSwd, type: weapongear, system: {assocSkill: "Shortsword (Sword)"}}
-    - {shortcode: Whp, type: weapongear}
-    - shortcode: Dgr
-      type: weapongear
-      system: {assocSkill: "Dagger (Dagger)", blunt: 0, edged: 1, piercing: 4}
-    - {shortcode: pence, type: miscgear, system: {quantity: 26}}
     - {name: Ilviran holy symbol, type: miscgear, system: {quantity: 1}}
     - name: Skaigeth Hook
       type: weapongear
@@ -276,20 +279,7 @@ sohl:
       name: Ivashu (Tracking)
       system: {shortcode: trakivashutracking, masteryLevelBase: 84}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 29}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-qcwl}
     - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-rbyr}
-    - {model: sohl-sohl-armorgear-kcou}
-    - {model: sohl-sohl-armorgear-kvamb}
-    - {model: sohl-sohl-armorgear-kknee}
-    - {model: sohl-sohl-armorgear-pl34hlm}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-weapongear-whp}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 26}}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

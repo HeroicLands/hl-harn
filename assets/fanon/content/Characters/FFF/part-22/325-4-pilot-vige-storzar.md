@@ -24,6 +24,21 @@ data:
   packFolder: fffguilded
   affiliations: {fffwulfricsraiders: {rank: 1}}
   occupation: Pilot
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: rbyr, model: commons-note-armorgear-rbyr}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {piercing: -1, assocSkill: "Handaxe (Axe)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {blunt: -1, edged: 2, piercing: -1, assocSkill: "Roundshield (Shield)"}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 14}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
+    - {key: sbw, model: commons-note-weapongear-sbw, hm3: {system: {assocSkill: "Shortbow (Bow)"}}}
 hm3:
   type: character
   items:
@@ -111,23 +126,11 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 60, skillBase: {value: 15}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 32, skillBase: {value: 14}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 71, skillBase: {value: 14}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: RByr, type: armorgear}
     - {name: Oiled wool cape, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LtShoe, type: armorgear}
     - {name: Wrist guard, type: miscgear, system: {quantity: 1}}
-    - {shortcode: HAxe, type: weapongear, system: {piercing: -1, assocSkill: "Handaxe (Axe)"}}
-    - {shortcode: Dgr, type: weapongear}
     - {shortcode: quiversmsh, type: miscgear}
     - {shortcode: ArwSbw, type: missilegear, system: {quantity: 24}}
-    - shortcode: RndSh
-      type: weapongear
-      system: {blunt: -1, edged: 2, piercing: -1, assocSkill: "Roundshield (Shield)"}
     - {name: Personal rutter, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 14}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
-    - {shortcode: SBw, type: weapongear, system: {assocSkill: "Shortbow (Bow)"}}
   system:
     species: human
     sunsign: ulandus/lado
@@ -216,15 +219,7 @@ sohl:
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 71}}
     - {model: sohl-sohl-skill-shpw, system: {masteryLevelBase: 35}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 32}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-rbyr}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-dgr}
     - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 14}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin

@@ -23,6 +23,17 @@ data:
     complexion: [clear]
     extra_features: []
   packFolder: ashowerofsilver
+  items:
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: bpchmd, model: commons-note-containergear-bpchmd}
 hm3:
   type: character
   items:
@@ -111,18 +122,8 @@ hm3:
       type: skill
       name: "Language: Harnic"
       system: {masteryLevel: 72, skillBase: {value: 12}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: SBw, type: weapongear}
-    - {shortcode: Spr, type: weapongear}
-    - {shortcode: LtCowl, type: armorgear}
-    - {shortcode: LtTunic, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: CTunic, type: armorgear}
     - {shortcode: ArwSbw, type: missilegear, name: Arrow (Shortbow), system: {quantity: 12}}
     - {shortcode: quiversmsh, type: miscgear}
-    - {shortcode: bpchmd, type: containergear}
   system:
     species: human
     sunsign: ulandus
@@ -204,18 +205,10 @@ sohl:
     - model: sohl-sohl-skill-lang
       name: "Language: Hârnic"
       system: {shortcode: langharnic, masteryLevelBase: 72}
-    - {model: sohl-sohl-weapongear-dgr}
     - {model: sohl-sohl-weapongear-lbw50, name: "Shortbow"}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-armorgear-ltcowl}
-    - {model: sohl-sohl-armorgear-lttunic}
-    - {model: sohl-sohl-armorgear-lttrsr, name: "Leather Leggings"}
     - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-ctunic}
     - {model: sohl-sohl-projectilegear-arwstd, name: "Arrow", system: {quantity: 12}}
     - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-containergear-bpchmd}
   system:
     body:
       structure:

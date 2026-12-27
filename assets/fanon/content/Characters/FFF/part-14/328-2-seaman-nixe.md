@@ -23,6 +23,17 @@ data:
   harnworld: {realm: "", ritual: [peoni]}
   packFolder: fffguilded
   occupation: Seaman
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltcloak, model: commons-note-armorgear-ltcloak}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: clb, model: commons-note-weapongear-clb, hm3: {system: {piercing: -1}}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: taburi, model: weapongear-taburi, data: {quantity: 2}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 71}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
 hm3:
   type: character
   items:
@@ -107,16 +118,6 @@ hm3:
       type: psionic
       name: Sensitivity (F1)
       system: {masteryLevel: 16, skillBase: {value: 16}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtCloak, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: Clb, type: weapongear, system: {piercing: -1}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Taburi, type: weapongear, system: {quantity: 2}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 71}}
-    - {shortcode: beltpouchl3, type: containergear}
   system:
     species: human
     sunsign: lado
@@ -210,16 +211,6 @@ sohl:
     - {model: sohl-sohl-skill-pilt, system: {masteryLevelBase: 54}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 102}}
     - {model: sohl-sohl-skill-shpw, system: {masteryLevelBase: 37}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltcloak}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-clb}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-taburi, system: {quantity: 2}}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 71}}
-    - {model: sohl-sohl-containergear-beltpouchl3}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

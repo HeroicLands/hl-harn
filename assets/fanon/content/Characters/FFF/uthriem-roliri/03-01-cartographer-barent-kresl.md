@@ -17,6 +17,21 @@ data:
   harnworld: {realm: "", ritual: [siem, larani, saveknor]}
   packFolder: fffunguilded
   occupation: "Cartographer, Scout, and Uthriem Roliri Ranger"
+  items:
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: khlfhelm, model: commons-note-armorgear-khlfhelm}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - key: falcn
+      model: commons-note-weapongear-falcn
+      hm3: {system: {assocSkill: "Falchion (Sword)"}}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {assocSkill: "Handaxe (Axe)"}}
+    - {key: sbw, model: commons-note-weapongear-sbw, hm3: {system: {assocSkill: "Shortbow (Bow)"}}}
+    - {key: bowstring, model: commons-note-miscgear-bowstring}
 hm3:
   type: character
   items:
@@ -96,16 +111,6 @@ hm3:
     - {name: Sleeper, type: invocation, system: {diety: Siem}}
     - {shortcode: curseofsloth, type: invocation}
     - {shortcode: siemsblessing, type: invocation}
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: LtTunic, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: KHlfHelm, type: armorgear}
-    - {shortcode: KVamb, type: armorgear}
-    - {shortcode: Falcn, type: weapongear, system: {assocSkill: "Falchion (Sword)"}}
-    - {shortcode: HAxe, type: weapongear, system: {assocSkill: "Handaxe (Axe)"}}
-    - {shortcode: SBw, type: weapongear, system: {assocSkill: "Shortbow (Bow)"}}
-    - {shortcode: bowstring, type: miscgear}
   system:
     species: human
     sunsign: ulandus/aralius
@@ -196,14 +201,6 @@ sohl:
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 54}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 102}}
-    - {model: sohl-sohl-armorgear-mbyr}
-    - {model: sohl-sohl-armorgear-lttunic}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-khlfhelm}
-    - {model: sohl-sohl-armorgear-kvamb}
-    - {model: sohl-sohl-weapongear-falcn}
-    - {model: sohl-sohl-weapongear-haxe}
     - {model: sohl-sohl-miscgear-fletchkit}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem

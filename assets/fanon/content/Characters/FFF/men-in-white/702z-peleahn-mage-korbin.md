@@ -22,6 +22,11 @@ data:
   harnworld: {realm: "", ritual: [saveknor]}
   packFolder: fffmages
   occupation: Shek-Pvar (Peleahn)
+  items:
+    - {key: taburi, model: weapongear-taburi}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: slng, model: commons-note-weapongear-slng}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 68}}
 hm3:
   type: character
   items:
@@ -124,9 +129,6 @@ hm3:
       name: Pyrokinesis (F3)
       system: {masteryLevel: 38, skillBase: {value: 18}}
     - {name: "Hiri-Delyn* [18]", type: miscgear, system: {quantity: 1, notes: Vest}}
-    - {shortcode: Taburi, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Slng, type: weapongear}
     - name: Badge of office
       type: miscgear
       system: {quantity: 1, notes: White hand on a field of white}
@@ -138,7 +140,6 @@ hm3:
     - {name: "Orbs of Sislana [6]", type: miscgear, system: {quantity: 1, notes: Smoke}}
     - {name: "Chandela’s Bowl [10]", type: miscgear, system: {quantity: 1}}
     - {name: "Eye of Xaral-Akyr [100]", type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 68}}
     - name: Cloth tunic
       type: armorgear
       system:
@@ -294,10 +295,6 @@ sohl:
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 70}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 45}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 64}}
-    - {model: sohl-sohl-weapongear-taburi}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-slng}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 68}}
     - {name: "Save-K'nor", type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: "Save-K'nor"
       type: skill

@@ -24,6 +24,21 @@ data:
   packFolder: fffunguilded
   affiliations: {fffbaggagetrain: {rank: 1}}
   occupation: Huntsman
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ccboot, model: commons-note-armorgear-ccboot}
+    - {key: ltcloak, model: commons-note-armorgear-ltcloak}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: clb, model: commons-note-weapongear-clb, hm3: {system: {piercing: -1}}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - key: hcht
+      model: commons-note-weapongear-hcht
+      hm3: {system: {assocSkill: "Hatchet (Axe)"}}
+    - {key: sbw, model: commons-note-weapongear-sbw, hm3: {system: {assocSkill: "Shortbow (Bow)"}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 39}}
 hm3:
   type: character
   items:
@@ -116,18 +131,6 @@ hm3:
     - {shortcode: tracking, type: skill, system: {masteryLevel: 72, skillBase: {value: 14}}}
     - {name: Trapping, type: skill, system: {masteryLevel: 56, skillBase: {value: 14}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 60, skillBase: {value: 15}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: CCBoot, type: armorgear}
-    - {shortcode: LtCloak, type: armorgear}
-    - {shortcode: LtCowl, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: Clb, type: weapongear, system: {piercing: -1}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Hcht, type: weapongear, system: {assocSkill: "Hatchet (Axe)"}}
-    - {shortcode: SBw, type: weapongear, system: {assocSkill: "Shortbow (Bow)"}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 39}}
     - name: Billhook
       type: weapongear
       system:
@@ -226,17 +229,6 @@ sohl:
     - {model: sohl-sohl-skill-fltch, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 72}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ccboot}
-    - {model: sohl-sohl-armorgear-ltcloak}
-    - {model: sohl-sohl-armorgear-ltcowl}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-clb}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-hcht}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 39}}
     - {name: Ilver, type: affiliation, system: {shortcode: ilver, subType: divine}}
     - name: Ilver
       type: skill

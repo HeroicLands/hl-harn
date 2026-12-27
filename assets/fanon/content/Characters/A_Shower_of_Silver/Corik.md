@@ -11,6 +11,13 @@ data:
   gender: male
   occupation: "Circus Performer - Knife Thrower"
   packFolder: ashowerofsilver
+  items:
+    - {key: lshirt, model: commons-note-armorgear-lshirt}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: taburi, model: weapongear-taburi, data: {quantity: 5}}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
 hm3:
   type: character
   items:
@@ -88,12 +95,6 @@ hm3:
     - shortcode: dagger
       type: skill
       system: {shortcode: dagger, masteryLevel: 80, skillBase: {value: 13}}
-    - {shortcode: LShirt, type: armorgear}
-    - {shortcode: LtKBoot, type: armorgear}
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Taburi, type: weapongear, system: {quantity: 5}}
-    - {shortcode: LtLeg, type: armorgear}
   system:
     species: human
     sunsign: ulandus
@@ -167,12 +168,6 @@ sohl:
     - model: sohl-sohl-skill-lang
       name: "Language: Hârnic"
       system: {shortcode: langharnic, masteryLevelBase: 71}
-    - {model: sohl-sohl-armorgear-lshirt}
-    - {model: sohl-sohl-armorgear-ltkboot}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-taburi, system: {quantity: 5}}
-    - {model: sohl-sohl-armorgear-lttrsr, name: "Leather Leggings"}
   system:
     body:
       structure:

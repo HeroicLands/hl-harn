@@ -23,6 +23,23 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffunguilded
   occupation: Cook
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: ccap, model: commons-note-armorgear-ccap}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 24}}
+    - key: clb
+      model: commons-note-weapongear-clb
+      name: "Frying pan"
+      hm3: {system: {piercing: -1}}
+    - key: wcxbw80
+      model: commons-note-weapongear-wcxbw80
+      hm3: {system: {assocSkill: "Crossbow (Bow)"}}
 hm3:
   type: character
   items:
@@ -84,21 +101,10 @@ hm3:
     - {shortcode: cookery, type: skill, system: {masteryLevel: 83, skillBase: {value: 15}}}
     - {shortcode: herblore, type: skill, system: {masteryLevel: 40, skillBase: {value: 17}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 32, skillBase: {value: 16}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CCap, type: armorgear}
-    - {shortcode: LtTunic, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: KVamb, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
     - {shortcode: potcooking2, type: miscgear, system: {quantity: 2}}
-    - {shortcode: tndrbx, type: miscgear}
     - {name: Cleaver, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 24}}
     - {shortcode: Dgr, type: weapongear, system: {shortcode: dgr2}}
     - {name: Signet ring, type: miscgear, system: {quantity: 1, value: 12}}
-    - {shortcode: Clb, type: weapongear, name: Frying pan, system: {piercing: -1}}
-    - {shortcode: CxBw, type: weapongear, system: {assocSkill: "Crossbow (Bow)"}}
   system:
     species: human
     sunsign: ulandus
@@ -177,18 +183,8 @@ sohl:
       name: "Script: Lakise"
       system: {shortcode: scriptlakise, masteryLevelBase: 87}
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 40}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-ccap}
-    - {model: sohl-sohl-armorgear-lttunic}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-kvamb}
-    - {model: sohl-sohl-weapongear-dgr}
     - {model: sohl-sohl-containergear-potcooking2, system: {quantity: 2}}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 24}}
     - {model: sohl-sohl-weapongear-dgr, system: {shortcode: dgr2}}
-    - {model: sohl-sohl-weapongear-clb, name: Frying pan}
     - {model: sohl-sohl-weapongear-wcxbw160}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani

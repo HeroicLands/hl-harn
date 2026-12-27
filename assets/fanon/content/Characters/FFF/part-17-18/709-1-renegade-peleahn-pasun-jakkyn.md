@@ -23,6 +23,28 @@ data:
   harnworld: {realm: "", ritual: [agrik]}
   packFolder: fffmages
   occupation: Renegade Peleahn
+  items:
+    - {key: lrobe, model: commons-note-armorgear-lrobe}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: shrtswd
+      model: commons-note-weapongear-shrtswd
+      hm3:
+        system:
+          assocSkill: "Shortsword (Sword)"
+          weaponQuality: 14
+          blunt: 6
+          edged: 8
+          piercing: 8
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      hm3:
+        system: {assocSkill: "Dagger (Dagger)", weaponQuality: 13, blunt: 3, edged: 4, piercing: 7}
+    - {key: stf, model: commons-note-weapongear-stf, hm3: {system: {assocSkill: "Staff (Spear)"}}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 179}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -123,30 +145,16 @@ hm3:
     - {shortcode: ward, type: spell}
     - {shortcode: focus, type: spell}
     - {name: Well of Anasirion (III), type: spell, system: {convocation: Neutral, level: 3}}
-    - {shortcode: LRobe, type: armorgear}
-    - {shortcode: LLeg, type: armorgear}
     - name: Linen Cloak
       type: armorgear
       system:
         material: Linen
         locations: [Upper Arm, Shoulder, Thorax, Abdomen, Hip]
         isEquipped: false
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - shortcode: ShrtSwd
-      type: weapongear
-      system: {assocSkill: Shortsword (Sword), weaponQuality: 14, blunt: 6, edged: 8, piercing: 8}
-    - shortcode: Dgr
-      type: weapongear
-      system: {assocSkill: Dagger (Dagger), weaponQuality: 13, blunt: 3, edged: 4, piercing: 7}
-    - {shortcode: Stf, type: weapongear, system: {assocSkill: Staff (Spear)}}
     - {name: Personal grimoire, type: miscgear, system: {quantity: 1}}
     - name: Scrolls with unique Peleahn spells Pasun stole from other Satia-Mavari
       type: miscgear
       system: {quantity: 3, notes: GM’s discretion}
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 179}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
     - name: Peleahn focus +8
       type: miscgear
       system: {quantity: 1, notes: Steel striker on a necklace}
@@ -240,15 +248,6 @@ sohl:
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 33}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 18}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 18}}
-    - {model: sohl-sohl-armorgear-lrobe}
-    - {model: sohl-sohl-armorgear-lleg}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-miscgear-gldcrwn}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 179}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik

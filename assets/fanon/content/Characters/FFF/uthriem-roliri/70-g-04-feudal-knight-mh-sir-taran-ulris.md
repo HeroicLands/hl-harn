@@ -17,6 +17,26 @@ data:
   harnworld: {realm: "", ritual: [siem, larani]}
   packFolder: fffnobles
   occupation: "Bailiff, Uthriem Roliri Warden"
+  items:
+    - {key: lttunic, model: commons-note-armorgear-lttunic, hm3: {system: {isEquipped: false}}}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr, hm3: {system: {isEquipped: false}}}
+    - {key: brdswd, model: commons-note-weapongear-brdswd, hm3: {system: {weaponQuality: 13}}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: hartbow, model: weapongear-hartbow}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: qtrsr, model: commons-note-armorgear-qtrsr}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: mcwl, model: commons-note-armorgear-mcwl}
+    - {key: mmtn, model: commons-note-armorgear-mmtn}
+    - {key: pl34hlm, model: commons-note-armorgear-pl34hlm}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: knsh, model: commons-note-weapongear-knsh, hm3: {system: {piercing: -1}}}
+    - {key: haxe, model: commons-note-weapongear-haxe, hm3: {system: {weaponQuality: 10}}}
+    - key: lnc
+      model: commons-note-weapongear-lnc
+      hm3: {system: {assocSkill: "Lance (Polearm)"}}
 hm3:
   type: character
   items:
@@ -107,23 +127,6 @@ hm3:
     - {shortcode: yaelscalm, type: invocation}
     - {name: Forget (III), type: invocation, system: {diety: Siem, circle: 3}}
     - {name: Sweet Dreams (III), type: invocation, system: {diety: Siem, circle: 3}}
-    - {shortcode: LtTunic, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtKBoot, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: BrdSwd, type: weapongear, system: {weaponQuality: 13}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: HBw, type: weapongear}
-    - {shortcode: QGmb, type: armorgear}
-    - {shortcode: QCwl, type: armorgear}
-    - {shortcode: QLeg, type: armorgear}
-    - {shortcode: MHbk, type: armorgear}
-    - {shortcode: MCwl, type: armorgear}
-    - {shortcode: MMtn, type: armorgear}
-    - {shortcode: Pl34Hlm, type: armorgear}
-    - {shortcode: CScoat, type: armorgear}
-    - {shortcode: KnSh, type: weapongear, system: {piercing: -1}}
-    - {shortcode: HAxe, type: weapongear, system: {weaponQuality: 10}}
-    - {shortcode: Lnc, type: weapongear, system: {assocSkill: "Lance (Polearm)"}}
   system:
     species: human
     sunsign: skorus
@@ -218,22 +221,7 @@ sohl:
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 45}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 28}}
-    - {model: sohl-sohl-armorgear-lttunic}
-    - {model: sohl-sohl-armorgear-ltkboot}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
     - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-qcwl}
-    - {model: sohl-sohl-armorgear-qtrsr}
-    - {model: sohl-sohl-armorgear-mhbk}
-    - {model: sohl-sohl-armorgear-mcwl}
-    - {model: sohl-sohl-armorgear-mmtn}
-    - {model: sohl-sohl-armorgear-pl34hlm}
-    - {model: sohl-sohl-armorgear-cscoat}
-    - {model: sohl-sohl-weapongear-knsh}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-lnc}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

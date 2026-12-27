@@ -10,6 +10,14 @@ data:
   archetypes: [commoner]
   gender: male
   packFolder: bastardbailiff
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
 hm3:
   type: character
   items:
@@ -100,13 +108,6 @@ hm3:
       type: skill
       name: Shortsword (Sword)
       system: {masteryLevel: 58, skillBase: {value: 12}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CHood, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtTunic, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: ShrtSwd, type: weapongear}
   system:
     species: human
     sunsign: skorus
@@ -193,13 +194,6 @@ sohl:
     - model: sohl-sohl-skill-ritual
       name: "Halea"
       system: {shortcode: halea, masteryLevelBase: 9}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-lttunic}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-shrtswd}
   system:
     body:
       structure:

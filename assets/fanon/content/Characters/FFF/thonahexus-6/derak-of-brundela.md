@@ -17,6 +17,11 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Knight of Larani
+  items:
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: knsh, model: commons-note-weapongear-knsh}
 hm3:
   type: character
   items:
@@ -78,10 +83,6 @@ hm3:
     - {shortcode: sword, type: skill, system: {masteryLevel: 92, skillBase: {value: 18}}}
     - {shortcode: throwing, type: skill, system: {masteryLevel: 34, skillBase: {value: 13}}}
     - {shortcode: laranisshield, type: invocation}
-    - {shortcode: MHbk, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear}
-    - {shortcode: KnSh, type: weapongear}
   system:
     species: human
     sunsign: angberelius
@@ -160,10 +161,6 @@ sohl:
     - model: sohl-sohl-skill-lang
       name: "Language: Emela"
       system: {shortcode: langemela, masteryLevelBase: 14}
-    - {model: sohl-sohl-armorgear-mhbk}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-knsh}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

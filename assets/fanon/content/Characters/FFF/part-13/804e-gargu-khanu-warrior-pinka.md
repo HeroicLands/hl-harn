@@ -24,6 +24,9 @@ data:
   harnworld: {realm: "", ritual: []}
   packFolder: fffnonhumans
   occupation: Warrior
+  items:
+    - {key: baxe, model: commons-note-weapongear-baxe}
+    - {key: khlfhelm, model: commons-note-armorgear-khlfhelm}
 hm3:
   type: character
   items:
@@ -59,7 +62,6 @@ hm3:
     - {shortcode: unarmed, type: skill, system: {masteryLevel: 90}}
     - {shortcode: dodge, type: skill, system: {masteryLevel: 60}}
     - {shortcode: axe, type: skill, name: Battleaxe (Axe), system: {masteryLevel: 112}}
-    - {shortcode: BAxe, type: weapongear}
     - {shortcode: FtLgKn, type: weapongear}
     - {shortcode: HndArm, type: weapongear}
     - {shortcode: Head, type: weapongear}
@@ -85,7 +87,6 @@ hm3:
         protection.edged: 5
         protection.piercing: 4
         protection.fire: 3
-    - {shortcode: KHlfHelm, type: armorgear}
     - name: Necklace, Bone/Horn
       type: miscgear
       data: {icon: sohl-none-icon-sack}

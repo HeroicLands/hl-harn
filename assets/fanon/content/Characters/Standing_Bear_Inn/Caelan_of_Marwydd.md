@@ -23,6 +23,17 @@ data:
     complexion: []
     extra_features: []
   packFolder: standingbearinn
+  items:
+    - key: pursebuckram
+      model: commons-note-containergear-pursebuckram
+      name: "Coin purse, leather"
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3, name: "Beltpouch, leather"}
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 12}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 59}}
 hm3:
   type: character
   items:
@@ -101,8 +112,6 @@ hm3:
     - {shortcode: herblore, type: skill, system: {masteryLevel: 16, skillBase: {value: 14}}}
     - {shortcode: mining, type: skill, system: {masteryLevel: 51, skillBase: {value: 14}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 56, skillBase: {value: 13}}}
-    - {shortcode: pursebuckram, type: containergear, name: "Coin purse, leather"}
-    - {shortcode: Kni, type: weapongear}
     - name: Frying Pan (Club)
       type: weapongear
       system:
@@ -113,12 +122,6 @@ hm3:
         blunt: 2
         edged: -1
         piercing: -1
-    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
-    - {shortcode: WTunic, type: armorgear}
-    - {shortcode: WLeg, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 12}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 59}}
   system:
     species: human
     sunsign: aralius
@@ -205,17 +208,10 @@ sohl:
     - {model: sohl-sohl-skill-brew, system: {masteryLevelBase: 29}}
     - {model: sohl-sohl-skill-fish, system: {masteryLevelBase: 44}}
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 16}}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Coin purse, leather"}
-    - {model: sohl-sohl-weapongear-kni}
     - {model: sohl-sohl-weapongear-clb, name: "Frying Pan"}
     - model: sohl-sohl-containergear-beltpouchl3
       name: "Beltpouch, leather"
       system: {shortcode: beltpouchleather}
-    - {model: sohl-sohl-armorgear-wtunic}
-    - {model: sohl-sohl-armorgear-wleg}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 12}}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 59}}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

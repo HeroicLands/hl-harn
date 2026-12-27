@@ -23,6 +23,33 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffclergy
   occupation: Priestess of Larani
+  items:
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: rhbk, model: commons-note-armorgear-rhbk}
+    - key: bstdswd
+      model: commons-note-weapongear-bstdswd
+      hm3: {system: {assocSkill: "Bastard (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {assocSkill: "Round (Shield)", piercing: -1}}
+    - key: firstaidbagwinstruments
+      model: commons-note-miscgear-firstaidbagwinstruments
+      name: "Medical kit"
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: soap, model: commons-note-miscgear-soap}
+    - {key: needlethread, model: commons-note-miscgear-needlethread}
+    - {key: gobletpewt, model: commons-note-miscgear-gobletpewt}
+    - {key: platepewte, model: commons-note-miscgear-platepewte}
+    - {key: backpk, model: commons-note-containergear-backpk, name: "Leather backpack"}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 57}}
 hm3:
   type: character
   items:
@@ -114,29 +141,9 @@ hm3:
     - {shortcode: laranimarriage, type: invocation}
     - {shortcode: laranitruthsense, type: invocation}
     - {name: Light f Dolithor (II), type: invocation, system: {diety: Larani, circle: 2}}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: CHood, type: armorgear}
-    - {shortcode: CScoat, type: armorgear}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: LtCowl, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: LtKBoot, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: RHbk, type: armorgear}
-    - {shortcode: BstdSwd, type: weapongear, system: {assocSkill: "Bastard (Sword)"}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: RndSh, type: weapongear, system: {assocSkill: "Round (Shield)", piercing: -1}}
-    - {shortcode: firstaidbagwinstruments, type: miscgear, name: Medical kit}
     - {shortcode: waterskinsm, type: miscgear, name: Wineskin}
-    - {shortcode: tndrbx, type: miscgear}
-    - {shortcode: soap, type: miscgear}
     - {name: Waterproof blanket, type: miscgear, system: {quantity: 1}}
-    - {shortcode: needlethread, type: miscgear}
-    - {shortcode: gobletpewt, type: miscgear}
-    - {shortcode: platepewte, type: miscgear}
-    - {shortcode: backpk, type: containergear, name: Leather backpack}
     - {shortcode: quessel, type: miscgear, system: {quantity: 10}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 57}}
     - {name: Brass holy symbol, type: miscgear, system: {quantity: 1}}
     - {name: Small book, type: miscgear, system: {quantity: 1, notes: Holy text}}
     - {name: Silver eagle’s wing pendant, type: miscgear, system: {quantity: 1, value: 12}}
@@ -229,26 +236,9 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 68}}
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 17}}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 39}}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-armorgear-cscoat}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-ltcowl}
-    - {model: sohl-sohl-armorgear-ltkboot}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-rhbk}
-    - {model: sohl-sohl-weapongear-bstdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-rndsh}
     - {model: sohl-sohl-miscgear-medsupil, name: Medical kit}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-soap}
     - {model: sohl-sohl-miscgear-sewkit}
-    - {model: sohl-sohl-miscgear-gobletpewt}
-    - {model: sohl-sohl-miscgear-platepewte}
-    - {model: sohl-sohl-containergear-backpk, name: Leather backpack}
     - {model: sohl-sohl-concoctiongear-quessel, system: {quantity: 10}}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 57}}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

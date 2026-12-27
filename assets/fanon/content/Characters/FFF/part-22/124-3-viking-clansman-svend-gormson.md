@@ -24,6 +24,27 @@ data:
   packFolder: fffmilitary
   affiliations: {fffwulfricsraiders: {rank: 1}}
   occupation: Viking Clansman (MF)
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: shaub, model: commons-note-armorgear-shaub}
+    - {key: pl34hlm, model: commons-note-armorgear-pl34hlm}
+    - key: baxe
+      model: commons-note-weapongear-baxe
+      hm3: {system: {piercing: -1, assocSkill: "Battleaxe (Axe)"}}
+    - key: shorkana
+      model: weapongear-shorkana
+      data: {quantity: 2}
+      hm3: {system: {assocSkill: "Shorkana (Axe)"}}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: litebdrl, model: commons-note-miscgear-litebdrl}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 36}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {piercing: -1, assocSkill: "Roundshield (Shield)"}}
 hm3:
   type: character
   items:
@@ -98,15 +119,6 @@ hm3:
     - {shortcode: seamanship, type: skill, system: {masteryLevel: 49, skillBase: {value: 15}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 56, skillBase: {value: 13}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 29, skillBase: {value: 14}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: SHaub, type: armorgear}
-    - {shortcode: Pl34Hlm, type: armorgear}
-    - {shortcode: BAxe, type: weapongear, system: {piercing: -1, assocSkill: "Battleaxe (Axe)"}}
-    - {shortcode: Shrkna, type: weapongear, system: {quantity: 2, assocSkill: "Shorkana (Axe)"}}
-    - {shortcode: ShrtSwd, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
     - name: Cloth Cloak
       type: armorgear
       system:
@@ -114,12 +126,6 @@ hm3:
         locations: [Upper Arm, Shoulder, Thorax, Abdomen, Hip]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
         isEquipped: false
-    - {shortcode: LiteBdrl, type: miscgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 36}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
-    - shortcode: RndSh
-      type: weapongear
-      system: {piercing: -1, assocSkill: "Roundshield (Shield)"}
     - {shortcode: ShrkThr, type: missilegear}
   system:
     species: human
@@ -201,18 +207,7 @@ sohl:
     - {model: sohl-sohl-skill-pilt, system: {masteryLevelBase: 32}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 49}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 29}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-shaub}
-    - {model: sohl-sohl-armorgear-pl34hlm}
-    - {model: sohl-sohl-weapongear-baxe}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-miscgear-litebdrl}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 36}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
-    - {model: sohl-sohl-weapongear-rndsh}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin
       type: skill

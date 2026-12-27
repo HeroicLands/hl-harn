@@ -16,6 +16,10 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Lady-in-waiting and awakening psionicist
+  items:
+    - {key: ldress, model: commons-note-armorgear-ldress}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: dgr, model: commons-note-weapongear-dgr}
 hm3:
   type: character
   items:
@@ -102,12 +106,9 @@ hm3:
       type: psionic
       name: Sensitivity (F1)
       system: {masteryLevel: 17, skillBase: {value: 17}}
-    - {shortcode: LDress, type: armorgear}
     - {name: Undergarments, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LtShoe, type: armorgear}
     - {name: Holy symbol of Larani, type: miscgear, system: {quantity: 1}}
     - {name: "Blessed pilgrim's badge of Saint Uldine", type: miscgear, system: {quantity: 1}}
-    - {shortcode: Dgr, type: weapongear}
   system:
     species: human
     sunsign: nadai
@@ -207,9 +208,6 @@ sohl:
     - model: sohl-sohl-skill-txtl
       name: Embroidery (Textilecraft)
       system: {shortcode: txtlembroiderytextilecraft, masteryLevelBase: 24}
-    - {model: sohl-sohl-armorgear-ldress}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

@@ -23,6 +23,16 @@ data:
   harnworld: {realm: "", ritual: [peoni]}
   packFolder: fffmages
   occupation: "Weaponcrafter (public), Jmorvi Satia-Mavari (secret)"
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe, hm3: {system: {isEquipped: false}}}
+    - {key: ltcap, model: commons-note-armorgear-ltcap}
+    - {key: ltapn, model: commons-note-armorgear-ltapn}
+    - {key: wclk, model: commons-note-armorgear-wclk, hm3: {system: {isEquipped: false}}}
+    - {key: lockpickslongpackof12, model: commons-note-miscgear-lockpickslongpackof12}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 330}}
+    - {key: kni, model: commons-note-weapongear-kni}
 hm3:
   type: character
   items:
@@ -123,25 +133,16 @@ hm3:
     - {shortcode: dispell, type: spell}
     - {shortcode: falsesoul, type: spell}
     - {shortcode: focus, type: spell}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtCap, type: armorgear}
-    - {shortcode: LtApn, type: armorgear}
-    - {shortcode: WClk, type: armorgear, system: {isEquipped: false}}
     - {name: Cross-Peen, type: miscgear, system: {quantity: 1}}
     - {name: Double Sledge hammers, type: miscgear, system: {quantity: 1}}
     - {name: Horseshoe, type: miscgear, system: {quantity: 1}}
-    - {shortcode: lockpickslongpackof12, type: miscgear}
     - {name: Valric’s Belt of Power, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 330}}
     - name: Double sledge
       type: weapongear
       system: {assocSkill: Hammer (Axe), weight: 8, weaponQuality: 11, blunt: 8}
     - name: Cross Peen
       type: weapongear
       system: {assocSkill: Hammer (Axe), weight: 4, weaponQuality: 11, blunt: 4}
-    - {shortcode: Kni, type: weapongear}
   system:
     species: human
     sunsign: feniri
@@ -233,15 +234,7 @@ sohl:
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-mtlc, system: {masteryLevelBase: 76}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 95}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-armorgear-ltcap}
-    - {model: sohl-sohl-armorgear-ltapn}
-    - {model: sohl-sohl-armorgear-wclk}
     - {model: sohl-sohl-miscgear-lkpickkit}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 330}}
-    - {model: sohl-sohl-weapongear-kni}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

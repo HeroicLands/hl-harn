@@ -23,6 +23,18 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Herald
+  items:
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broad (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 5}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 98}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
 hm3:
   type: character
   items:
@@ -125,8 +137,6 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 23, skillBase: {value: 11}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 43, skillBase: {value: 12}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 16, skillBase: {value: 12}}}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
     - name: Cloth Cloak
       type: armorgear
       system:
@@ -140,14 +150,7 @@ hm3:
         material: Quilt
         locations: [Skull]
         protection: {blunt: 5, edged: 3, piercing: 2, fire: 4}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: "Broad (Sword)"}}
-    - {shortcode: Dgr, type: weapongear}
     - {name: Wooden cane, type: miscgear, system: {quantity: 1}}
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 5}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 98}}
-    - {shortcode: beltpouchl3, type: containergear}
   system:
     species: human
     sunsign: tai
@@ -241,14 +244,6 @@ sohl:
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 67}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 40}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 16}}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 5}}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 98}}
-    - {model: sohl-sohl-containergear-beltpouchl3}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

@@ -23,6 +23,27 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffguilded
   occupation: Mercantyler
+  items:
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg, hm3: {system: {isEquipped: false}}}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - key: maul
+      model: commons-note-weapongear-maul
+      name: "Heavy Maul"
+      hm3: {system: {assocSkill: "Maul (Club)", weaponQuality: 12, blunt: 10}}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {weaponQuality: 15, piercing: -1}}
+    - {key: dgr, model: commons-note-weapongear-dgr, hm3: {system: {weaponQuality: 13}}}
+    - {key: pl34hlm, model: commons-note-armorgear-pl34hlm}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: litebdrl, model: commons-note-miscgear-litebdrl}
+    - {key: saddlebag, model: commons-note-miscgear-saddlebag}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 3}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 188}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -111,34 +132,16 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 66, skillBase: {value: 14}}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 71, skillBase: {value: 14}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 85, skillBase: {value: 15}}}
-    - {shortcode: MHbk, type: armorgear}
-    - {shortcode: KVamb, type: armorgear}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtCBoot, type: armorgear}
-    - shortcode: Maul
-      type: weapongear
-      name: Heavy Maul
-      system: {assocSkill: "Maul (Club)", weaponQuality: 12, blunt: 10}
-    - {shortcode: RndSh, type: weapongear, system: {weaponQuality: 15, piercing: -1}}
-    - {shortcode: Dgr, type: weapongear, system: {weaponQuality: 13}}
-    - {shortcode: Pl34Hlm, type: armorgear}
     - {name: Leather satchel, type: miscgear, system: {quantity: 1}}
     - {name: Ledger, type: miscgear, system: {quantity: 1}}
-    - {shortcode: tndrbx, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
     - {name: Pipe for smoking, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LiteBdrl, type: miscgear}
-    - {shortcode: saddlebag, type: miscgear}
     - name: Typically carries a container of Tharin Rocksalt
       type: miscgear
       system: {quantity: 1}
     - name: Vials of corruption jelly while on the Silver Way
       type: miscgear
       system: {quantity: 1}
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 3}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 188}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
     - {name: Faded farewell letter from his father Vradan, type: miscgear, system: {quantity: 1}}
   system:
     species: khuzdul
@@ -234,19 +237,6 @@ sohl:
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 45}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 64}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 71}}
-    - {model: sohl-sohl-armorgear-mhbk}
-    - {model: sohl-sohl-armorgear-kvamb}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-maul, name: Heavy Maul}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-armorgear-pl34hlm}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-litebdrl}
-    - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 3}}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 188}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem

@@ -23,6 +23,12 @@ data:
   harnworld: {realm: "", ritual: [peoni]}
   packFolder: fffguilded
   occupation: Thespian
+  items:
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: flutewoode, model: commons-note-miscgear-flutewoode}
+    - {key: drumhand, model: commons-note-miscgear-drumhand}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 5}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
 hm3:
   type: character
   items:
@@ -108,11 +114,6 @@ hm3:
           - Knee
           - Calf
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: flutewoode, type: miscgear}
-    - {shortcode: drumhand, type: miscgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 5}}
-    - {shortcode: beltpouchl3, type: containergear}
   system:
     species: human
     sunsign: nadai/hirin
@@ -198,11 +199,6 @@ sohl:
     - model: sohl-sohl-skill-wood
       name: Instruments (Woodcraft)
       system: {shortcode: woodinstrumentswoodcraft, masteryLevelBase: 72}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-miscgear-flutewoode}
-    - {model: sohl-sohl-miscgear-drumhand}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 5}}
-    - {model: sohl-sohl-containergear-beltpouchl3}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

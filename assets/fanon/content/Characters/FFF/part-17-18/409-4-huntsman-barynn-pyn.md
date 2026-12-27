@@ -23,6 +23,22 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffunguilded
   occupation: Forester/Ranger
+  items:
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr, hm3: {system: {isEquipped: false}}}
+    - {key: ltcap, model: commons-note-armorgear-ltcap}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot, hm3: {system: {isEquipped: false}}}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - key: lkni
+      model: commons-note-weapongear-lkni
+      hm3: {system: {assocSkill: "Longknife (Sword)"}}
+    - {key: sbw, model: commons-note-weapongear-sbw, hm3: {system: {assocSkill: "Shortbow (Bow)"}}}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: backpk, model: commons-note-containergear-backpk, name: "Knapsack"}
+    - {key: litebdrl, model: commons-note-miscgear-litebdrl}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 89}}
 hm3:
   type: character
   items:
@@ -131,24 +147,11 @@ hm3:
     - {name: Spark (I), type: invocation, system: {diety: Siem, circle: 1}}
     - {name: Cure Plant or Animal (II), type: invocation, system: {diety: Siem, circle: 2}}
     - {name: Little Sun (II), type: invocation, system: {diety: Siem, circle: 2}}
-    - {shortcode: CScoat, type: armorgear}
-    - {shortcode: CHood, type: armorgear}
-    - {shortcode: LtTunic, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtCap, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: KVamb, type: armorgear}
-    - {shortcode: LKni, type: weapongear, system: {assocSkill: Longknife (Sword)}}
-    - {shortcode: SBw, type: weapongear, system: {assocSkill: Shortbow (Bow)}}
     - {shortcode: ArwSbw, type: missilegear, system: {quantity: 24}}
-    - {shortcode: Spr, type: weapongear}
-    - {shortcode: backpk, type: containergear, name: Knapsack}
-    - {shortcode: LiteBdrl, type: miscgear}
     - {name: Assorted survival gear, type: miscgear, system: {quantity: 1}}
     - name: Uthriem Roliri badge
       type: miscgear
       system: {quantity: 1, notes: Silver cloak clasp with oak leaves and acorns}
-    - {shortcode: pence, type: miscgear, system: {quantity: 89}}
     - name: Leather sleeves
       type: armorgear
       system:
@@ -254,18 +257,6 @@ sohl:
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 48}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 70}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 30}}
-    - {model: sohl-sohl-armorgear-cscoat}
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-armorgear-lttunic}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltcap}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-kvamb}
-    - {model: sohl-sohl-weapongear-lkni}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-containergear-backpk, name: Knapsack}
-    - {model: sohl-sohl-miscgear-litebdrl}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 89}}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

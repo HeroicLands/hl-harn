@@ -23,6 +23,16 @@ data:
   harnworld: {realm: "", ritual: [peoni]}
   packFolder: fffguilded
   occupation: Thief (Freelance)
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3, name: "Leather pouch"}
+    - {key: lockpickslongpackof12, model: commons-note-miscgear-lockpickslongpackof12}
+    - {key: backpk, model: commons-note-containergear-backpk}
+    - {key: rope12hemp, model: commons-note-miscgear-rope12hemp}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 15}}
 hm3:
   type: character
   items:
@@ -79,18 +89,9 @@ hm3:
       name: Valuation (Jewelcraft)
       system: {masteryLevel: 35, skillBase: {value: 15}}
     - {shortcode: lockcraft, type: skill, system: {masteryLevel: 79, skillBase: {value: 15}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear, name: Leather pouch}
-    - {shortcode: lockpickslongpackof12, type: miscgear}
     - {name: Small amount of food, type: miscgear, system: {quantity: 1}}
-    - {shortcode: backpk, type: containergear}
-    - {shortcode: ropehempperft330lbcap, type: miscgear}
     - {shortcode: grapplinghooklight, type: miscgear}
     - {name: Pry bar, type: miscgear, system: {quantity: 1, notes: Hidden on a rooftop}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 15}}
     - {name: Various caches of valuable items, type: miscgear, system: {quantity: 1}}
   system:
     species: human
@@ -171,15 +172,7 @@ sohl:
       name: Valuation (Jewelcraft)
       system: {shortcode: jewlvaluationjewelcraft, masteryLevelBase: 35}
     - {model: sohl-sohl-skill-lock, system: {masteryLevelBase: 79}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: Leather pouch}
     - {model: sohl-sohl-miscgear-lkpickkit}
-    - {model: sohl-sohl-containergear-backpk}
-    - {model: sohl-sohl-miscgear-rope12hemp}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 15}}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

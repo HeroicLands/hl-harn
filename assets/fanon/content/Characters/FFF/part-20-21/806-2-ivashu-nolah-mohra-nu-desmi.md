@@ -18,6 +18,10 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffnonhumans
   occupation: Nolah
+  items:
+    - key: clb
+      model: commons-note-weapongear-clb
+      hm3: {system: {assocSkill: "Club (Club)", blunt: 8, piercing: -1}}
 hm3:
   type: character
   items:
@@ -94,9 +98,6 @@ hm3:
       type: psionic
       name: Sensitivity (F1)
       system: {masteryLevel: 63, skillBase: {value: 14}}
-    - shortcode: Clb
-      type: weapongear
-      system: {assocSkill: "Club (Club)", blunt: 8, piercing: -1}
     - {name: Enchanted Jarin silver bowl, type: miscgear, system: {quantity: 1}}
     - name: Natural armor
       type: armorgear
@@ -211,7 +212,6 @@ sohl:
       system: {shortcode: langoldharnic, masteryLevelBase: 61}
     - {model: sohl-sohl-skill-fish, system: {masteryLevelBase: 68}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 76}}
-    - {model: sohl-sohl-weapongear-clb}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

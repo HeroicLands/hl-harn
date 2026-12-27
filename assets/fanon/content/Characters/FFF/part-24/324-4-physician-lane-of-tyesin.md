@@ -24,6 +24,21 @@ data:
   packFolder: fffguilded
   affiliations: {fffroughnecks: {rank: 1}}
   occupation: Agrikan Physician
+  items:
+    - {key: rhbk, model: commons-note-armorgear-rhbk}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - key: wdmce
+      model: commons-note-weapongear-wdmce
+      hm3: {system: {assocSkill: "Mace (Club)"}}
+    - {key: whp, model: commons-note-weapongear-whp}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 38}}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {piercing: -1, assocSkill: "Roundshield"}}
+    - {key: spr, model: commons-note-weapongear-spr}
 hm3:
   type: character
   items:
@@ -114,23 +129,13 @@ hm3:
       name: Torture (Physician)
       system: {shortcode: torturephysician, masteryLevel: 69, skillBase: {value: 13}}
     - {shortcode: woodcraft, type: skill, system: {masteryLevel: 48, skillBase: {value: 12}}}
-    - {shortcode: RHbk, type: armorgear}
     - name: Cloth Shirt
       type: armorgear
       system:
         material: Cloth
         locations: [Forearm, Elbow, Upper Arm, Shoulder, Thorax, Abdomen]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: CLeg, type: armorgear}
     - {name: Wool long hood/cowl, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Mce, type: weapongear, system: {assocSkill: "Mace (Club)"}}
-    - {shortcode: Whp, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 38}}
-    - {shortcode: RndSh, type: weapongear, system: {piercing: -1, assocSkill: "Roundshield"}}
-    - {shortcode: Spr, type: weapongear}
   system:
     species: human
     sunsign: tarael
@@ -229,15 +234,6 @@ sohl:
       name: Torture (Physician)
       system: {shortcode: pysntorturephysician, masteryLevelBase: 69}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 48}}
-    - {model: sohl-sohl-armorgear-rhbk}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-whp}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 38}}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-spr}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

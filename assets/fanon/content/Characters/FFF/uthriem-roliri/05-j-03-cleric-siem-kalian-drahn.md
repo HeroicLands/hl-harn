@@ -17,6 +17,21 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffclergy
   occupation: Siemist cleric (Inthiar) and Uthriem Roliri Guardian
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltcap, model: commons-note-armorgear-ltcap}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: stf, model: commons-note-weapongear-stf, hm3: {system: {weaponQuality: 12, blunt: 6}}}
+    - {key: haxe, model: commons-note-weapongear-haxe, hm3: {system: {piercing: -1}}}
+    - {key: gcoat, model: commons-note-armorgear-gcoat, hm3: {system: {isEquipped: false}}}
+    - {key: qcwl, model: commons-note-armorgear-qcwl, hm3: {system: {isEquipped: false}}}
+    - {key: qtrsr, model: commons-note-armorgear-qtrsr, hm3: {system: {isEquipped: false}}}
+    - {key: mcwl, model: commons-note-armorgear-mcwl, hm3: {system: {isEquipped: false}}}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot, hm3: {system: {isEquipped: false}}}
+    - {key: kvamb, model: commons-note-armorgear-kvamb, hm3: {system: {isEquipped: false}}}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: sbw, model: commons-note-weapongear-sbw}
 hm3:
   type: character
   items:
@@ -99,20 +114,6 @@ hm3:
     - {shortcode: elmithrisshower, type: invocation}
     - {name: Command Spirit (V), type: invocation, system: {diety: Siem, circle: 5}}
     - {name: Rogyn’s Ghost (V), type: invocation, system: {diety: Siem, circle: 5}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtCap, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Stf, type: weapongear, system: {weaponQuality: 12, blunt: 6}}
-    - {shortcode: HAxe, type: weapongear, system: {piercing: -1}}
-    - {shortcode: QGmb, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: QCwl, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: QLeg, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: MCwl, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtKBoot, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: KVamb, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: Spr, type: weapongear}
-    - {shortcode: SBw, type: weapongear}
     - name: Billhook
       type: weapongear
       system: {weight: 2, weaponQuality: 9, blunt: 3, edged: 4, assocSkill: Axe}
@@ -219,19 +220,7 @@ sohl:
       name: Tree Care (Timbercraft)
       system: {shortcode: timbtreecaretimbercraft, masteryLevelBase: 80}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 48}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltcap}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-weapongear-haxe}
     - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-qcwl}
-    - {model: sohl-sohl-armorgear-qtrsr}
-    - {model: sohl-sohl-armorgear-mcwl}
-    - {model: sohl-sohl-armorgear-ltkboot}
-    - {model: sohl-sohl-armorgear-kvamb}
-    - {model: sohl-sohl-weapongear-spr}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

@@ -23,6 +23,22 @@ data:
     complexion: []
     extra_features: [Scar on face]
   packFolder: standingbearinn
+  items:
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - {key: lnc, model: commons-note-weapongear-lnc}
+    - {key: knsh, model: commons-note-weapongear-knsh}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3, name: "Beltpouch, leather"}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: mhbk, model: commons-note-armorgear-mhbk, name: "Long Mail Hauberk"}
+    - {key: qtnc, model: commons-note-armorgear-qtnc}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: plgthlm, model: commons-note-armorgear-plgthlm}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 182}}
 hm3:
   type: character
   items:
@@ -115,21 +131,6 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 56, skillBase: {value: 13}}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 47, skillBase: {value: 14}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 32, skillBase: {value: 15}}}
-    - {shortcode: BrdSwd, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: HAxe, type: weapongear}
-    - {shortcode: Lnc, type: weapongear}
-    - {shortcode: KnSh, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: CScoat, type: armorgear}
-    - {shortcode: MHbk, type: armorgear, name: Long Mail Hauberk}
-    - {shortcode: QTnc, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: PlGtHlm, type: armorgear}
-    - {shortcode: QCwl, type: armorgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 182}}
   system:
     species: human
     sunsign: angberelius
@@ -215,21 +216,8 @@ sohl:
       system: {shortcode: anmcftanimalcrafhorsecraft, masteryLevelBase: 43}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 47}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 32}}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-lnc}
-    - {model: sohl-sohl-weapongear-knsh, name: "Knight Shield"}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Beltpouch, leather"}
-    - {model: sohl-sohl-armorgear-ltunic}
-    - {model: sohl-sohl-armorgear-cscoat}
     - {model: sohl-sohl-armorgear-mlhbk, name: "Long Mail Hauberk"}
-    - {model: sohl-sohl-armorgear-qtnc, name: "Quilt Tunic"}
-    - {model: sohl-sohl-armorgear-lttrsr, name: "Leather Leggings"}
     - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
-    - {model: sohl-sohl-armorgear-plgthlm}
-    - {model: sohl-sohl-armorgear-qcwl, name: "Quilt Cowl"}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 182}}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

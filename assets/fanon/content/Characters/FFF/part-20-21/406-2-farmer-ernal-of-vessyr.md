@@ -23,6 +23,27 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffunguilded
   occupation: Farmer
+  items:
+    - {key: ccap, model: commons-note-armorgear-ccap, hm3: {system: {isEquipped: false}}}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {assocSkill: "Handaxe (Axe)", piercing: -1}}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Knife (Dagger)"}}}
+    - {key: khlfhelm, model: commons-note-armorgear-khlfhelm}
+    - {key: qtnc, model: commons-note-armorgear-qtnc}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {assocSkill: "Roundshield (Shield)", piercing: -1}}
+    - key: barjav
+      model: commons-note-weapongear-barjav
+      name: "Javelin x2"
+      data: {quantity: 2}
+      hm3: {system: {assocSkill: "Javelin (Spear)"}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 86}}
 hm3:
   type: character
   items:
@@ -103,23 +124,6 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 52, skillBase: {value: 12}}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 40, skillBase: {value: 11}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 50, skillBase: {value: 12}}}
-    - {shortcode: CCap, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: HAxe, type: weapongear, system: {assocSkill: "Handaxe (Axe)", piercing: -1}}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "Knife (Dagger)"}}
-    - {shortcode: KHlfHelm, type: armorgear}
-    - {shortcode: QTnc, type: armorgear}
-    - shortcode: RndSh
-      type: weapongear
-      system: {assocSkill: "Roundshield (Shield)", piercing: -1}
-    - shortcode: Jav
-      type: weapongear
-      system: {assocSkill: "Javelin (Spear)", quantity: 2}
-      name: Javelin x2
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 86}}
   system:
     species: human
     sunsign: nadai
@@ -199,17 +203,6 @@ sohl:
     - {model: sohl-sohl-skill-agri, system: {masteryLevelBase: 49}}
     - {model: sohl-sohl-skill-fish, system: {masteryLevelBase: 51}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 40}}
-    - {model: sohl-sohl-armorgear-ccap}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-armorgear-khlfhelm}
-    - {model: sohl-sohl-armorgear-qtnc}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 86}}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

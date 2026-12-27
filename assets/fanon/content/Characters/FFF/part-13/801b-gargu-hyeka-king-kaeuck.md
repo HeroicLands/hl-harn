@@ -24,6 +24,15 @@ data:
   harnworld: {realm: "", ritual: []}
   packFolder: fffnonhumans
   occupation: King
+  items:
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: mang, model: weapongear-mang}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: plvamb, model: commons-note-armorgear-plvamb}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 42}}
 hm3:
   type: character
   items:
@@ -75,8 +84,6 @@ hm3:
     - {shortcode: metalcraft, type: skill, system: {masteryLevel: 65}}
     - {shortcode: mining, type: skill, system: {masteryLevel: 63}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 27}}
-    - {shortcode: RndSh, type: weapongear}
-    - {shortcode: Mang, type: weapongear}
     - {shortcode: FtLgKn, type: weapongear}
     - {shortcode: HndArm, type: weapongear}
     - {shortcode: Head, type: weapongear}
@@ -90,12 +97,6 @@ hm3:
         protection.edged: 3
         protection.piercing: 1
         protection.fire: 3
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: PlVamb, type: armorgear}
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: LLeg, type: armorgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 42}}
   system:
     species: hyeka
     sunsign: angberelius

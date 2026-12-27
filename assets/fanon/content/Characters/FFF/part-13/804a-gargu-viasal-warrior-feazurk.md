@@ -24,6 +24,12 @@ data:
   harnworld: {realm: "", ritual: []}
   packFolder: fffnonhumans
   occupation: Warrior
+  items:
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: mang, model: weapongear-mang}
+    - {key: plvamb, model: commons-note-armorgear-plvamb}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 50}}
 hm3:
   type: character
   items:
@@ -79,8 +85,6 @@ hm3:
     - {shortcode: tracking, type: skill, system: {masteryLevel: 61}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 33}}
     - {shortcode: SprThr, type: missilegear, name: Spear (thrown)}
-    - {shortcode: Spr, type: weapongear, system: {quantity: 0}}
-    - {shortcode: Mang, type: weapongear}
     - {shortcode: FtLgKn, type: weapongear}
     - {shortcode: HndArm, type: weapongear}
     - {shortcode: Head, type: weapongear}
@@ -94,13 +98,10 @@ hm3:
         protection.edged: 3
         protection.piercing: 1
         protection.fire: 3
-    - {shortcode: PlVamb, type: armorgear}
-    - {shortcode: LLeg, type: armorgear}
     - name: Amulet, Stone
       type: miscgear
       data: {icon: sohl-none-icon-sack}
       system: {notes: "Enchanted, Amulet of Feazurk", value: 1, weight: 0.3125}
-    - {shortcode: pence, type: miscgear, system: {quantity: 50}}
   system:
     species: viasal
     sunsign: tarael-hirin

@@ -23,6 +23,26 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffguilded
   occupation: Mercantyler
+  items:
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: plbreast, model: commons-note-armorgear-plbreast}
+    - {key: plback, model: commons-note-armorgear-plback, hm3: {system: {isEquipped: false}}}
+    - {key: plvamb, model: commons-note-armorgear-plvamb}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - key: baxe
+      model: commons-note-weapongear-baxe
+      name: "Heavy Battleaxe"
+      hm3: {system: {weaponQuality: 15, blunt: 9, edged: 13, piercing: 9}}
+    - {key: shorkana, model: weapongear-shorkana, data: {quantity: 2}}
+    - {key: pl34hlm, model: commons-note-armorgear-pl34hlm}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: litebdrl, model: commons-note-miscgear-litebdrl}
+    - {key: saddlebag, model: commons-note-miscgear-saddlebag}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 4}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 207}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -112,39 +132,20 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 65, skillBase: {value: 15}}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 63, skillBase: {value: 14}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 70, skillBase: {value: 14}}}
-    - {shortcode: MHbk, type: armorgear}
-    - {shortcode: PlBreast, type: armorgear}
-    - {shortcode: PlBack, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: PlVamb, type: armorgear}
-    - {shortcode: QGmb, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
     - name: Fur cloak
       type: armorgear
       system:
         material: ""
         locations: [Upper Arm, Shoulder, Thorax, Abdomen, Hip]
         isEquipped: false
-    - shortcode: BAxe
-      type: weapongear
-      name: Heavy Battleaxe
-      system: {weaponQuality: 15, blunt: 9, edged: 13, piercing: 9}
-    - {shortcode: Shrkna, type: weapongear, system: {quantity: 2}}
-    - {shortcode: Pl34Hlm, type: armorgear}
     - {name: Leather satchel, type: miscgear, system: {quantity: 1}}
     - {name: Ledger, type: miscgear, system: {quantity: 1}}
-    - {shortcode: tndrbx, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear}
     - {name: Pipe for smoking his preferred pipeweed, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LiteBdrl, type: miscgear}
-    - {shortcode: saddlebag, type: miscgear}
     - name: Typically carries a container of Tharin Rocksalt
       type: miscgear
       system: {quantity: 1}
     - {name: Vials of corruption jelly while on the Way, type: miscgear, system: {quantity: 1}}
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 4}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 207}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
     - name: Gold beard braid clasps
       type: miscgear
       system: {quantity: 4, notes: "60d apiece, a gift from Sigam Dyrak in 703"}
@@ -243,18 +244,7 @@ sohl:
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 46}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 53}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 63}}
-    - {model: sohl-sohl-armorgear-mhbk}
-    - {model: sohl-sohl-armorgear-plbreast}
-    - {model: sohl-sohl-armorgear-plvamb}
     - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-baxe, name: Heavy Battleaxe}
-    - {model: sohl-sohl-armorgear-pl34hlm}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-litebdrl}
-    - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 4}}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 207}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem

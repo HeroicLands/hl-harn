@@ -23,6 +23,21 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffguilded
   occupation: Tentmaker
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: khlfhelm, model: commons-note-armorgear-khlfhelm}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {assocSkill: "Handaxe (Axe)"}}
+    - {key: sbw, model: commons-note-weapongear-sbw, hm3: {system: {assocSkill: "Shortbow (Bow)"}}}
+    - {key: needlethread, model: commons-note-miscgear-needlethread}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 42}}
 hm3:
   type: character
   items:
@@ -99,20 +114,8 @@ hm3:
       name: Ropemaking (Textilecraft)
       system: {shortcode: ropemakingtextilecraft, masteryLevel: 76, skillBase: {value: 12}}
     - {shortcode: woodcraft, type: skill, system: {masteryLevel: 57, skillBase: {value: 13}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: KHlfHelm, type: armorgear}
-    - {shortcode: KVamb, type: armorgear}
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: HAxe, type: weapongear, system: {assocSkill: "Handaxe (Axe)"}}
-    - {shortcode: SBw, type: weapongear, system: {assocSkill: "Shortbow (Bow)"}}
     - {shortcode: quiversmsh, type: miscgear}
     - {shortcode: ArwSbw, type: missilegear, system: {assocSkill: "Shortbow (Bow)", quantity: 24}}
-    - {shortcode: needlethread, type: miscgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 42}}
   system:
     species: human
     sunsign: hirin
@@ -199,18 +202,8 @@ sohl:
       name: Ropemaking (Textilecraft)
       system: {shortcode: txtlropemakingtextilecraft, masteryLevelBase: 76}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 57}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-armorgear-khlfhelm}
-    - {model: sohl-sohl-armorgear-kvamb}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-weapongear-haxe}
     - {model: sohl-sohl-containergear-quiversmsh}
     - {model: sohl-sohl-miscgear-sewkit}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 42}}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

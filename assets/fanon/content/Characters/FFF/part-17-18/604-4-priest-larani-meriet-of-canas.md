@@ -23,6 +23,29 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffclergy
   occupation: Laranian Priest
+  items:
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: backpk, model: commons-note-containergear-backpk, name: "Leather backpack"}
+    - key: firstaidbagwinstruments
+      model: commons-note-miscgear-firstaidbagwinstruments
+      name: "Medical kit"
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: soap, model: commons-note-miscgear-soap}
+    - {key: needlethread, model: commons-note-miscgear-needlethread}
+    - {key: gobletpewt, model: commons-note-miscgear-gobletpewt}
+    - {key: platepewte, model: commons-note-miscgear-platepewte}
+    - {key: litebdrl, model: commons-note-miscgear-litebdrl}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 137}}
 hm3:
   type: character
   items:
@@ -136,37 +159,19 @@ hm3:
     - {shortcode: bandageofstperelyne, type: invocation}
     - {shortcode: heraldoftheendoflife, type: invocation}
     - {shortcode: laranitruthsense, type: invocation}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: CHood, type: armorgear}
-    - {shortcode: LtVest, type: armorgear}
     - name: Leather Vambraces
       type: armorgear
       system:
         material: Leather
         locations: [Forearm]
         protection: {blunt: 2, edged: 4, piercing: 3, fire: 3}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: LtKBoot, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: Broadsword (Sword)}}
-    - {shortcode: Dgr, type: weapongear}
     - {name: Leather shoulder bag with parchment, type: miscgear, system: {quantity: 1}}
     - {name: Pen, type: miscgear, system: {quantity: 1}}
     - {name: Ink, type: miscgear, system: {quantity: 1}}
     - {name: Small book, type: miscgear, system: {quantity: 1, notes: Holy text}}
-    - {shortcode: backpk, type: containergear, name: Leather backpack}
-    - {shortcode: firstaidbagwinstruments, type: miscgear, name: Medical kit}
-    - {shortcode: tndrbx, type: miscgear}
-    - {shortcode: soap, type: miscgear}
-    - {shortcode: needlethread, type: miscgear}
-    - {shortcode: gobletpewt, type: miscgear}
-    - {shortcode: platepewte, type: miscgear}
     - {name: Food, type: miscgear, system: {quantity: 1}}
     - {name: Oiled canvas tarp, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LiteBdrl, type: miscgear}
     - {shortcode: waterskinsm, type: miscgear, name: Wineskin}
-    - {shortcode: pence, type: miscgear, system: {quantity: 137}}
     - {name: Laranian holy symbol, type: miscgear, system: {quantity: 1, notes: "Silver, 120d"}}
     - name: Ring with Archbishop of Kaldor coat of arms
       type: miscgear
@@ -270,23 +275,8 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 33}}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 50}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 28}}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-armorgear-ltkboot}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-backpk, name: Leather backpack}
     - {model: sohl-sohl-miscgear-medsupil, name: Medical kit}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-soap}
     - {model: sohl-sohl-miscgear-sewkit}
-    - {model: sohl-sohl-miscgear-gobletpewt}
-    - {model: sohl-sohl-miscgear-platepewte}
-    - {model: sohl-sohl-miscgear-litebdrl}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 137}}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

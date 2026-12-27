@@ -23,6 +23,16 @@ data:
     complexion: []
     extra_features: [Obese, a bad right knee]
   packFolder: standingbearinn
+  items:
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3, name: "Beltpouch, leather"}
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: ltapn, model: commons-note-armorgear-ltapn}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist, name: "Belt, leather"}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 160}}
 hm3:
   type: character
   items:
@@ -112,13 +122,6 @@ hm3:
       type: skill
       name: Cooper (Woodcraft)
       system: {shortcode: cooperwoodcraft, masteryLevel: 74, skillBase: {value: 13}}
-    - {shortcode: beltpouchl3, type: containergear, name: "Beltpouch, leather"}
-    - {shortcode: WTunic, type: armorgear}
-    - {shortcode: WLeg, type: armorgear}
-    - {shortcode: LtApn, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear, name: "Belt, leather"}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Kni, type: weapongear}
     - name: Heavy stick
       type: weapongear
       system:
@@ -129,8 +132,6 @@ hm3:
         blunt: 6
         edged: -1
         piercing: -1
-    - {shortcode: pursebuckram, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 160}}
   system:
     species: human
     sunsign: skorus
@@ -231,16 +232,8 @@ sohl:
     - model: sohl-sohl-skill-wood
       name: "Cooper (Woodcraft)"
       system: {shortcode: woodwoodcraftcooper, masteryLevelBase: 74}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Beltpouch, leather"}
-    - {model: sohl-sohl-armorgear-wtunic}
-    - {model: sohl-sohl-armorgear-wleg}
-    - {model: sohl-sohl-armorgear-ltapn}
-    - {model: sohl-sohl-miscgear-beltwaist, name: "Belt, leather"}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-kni}
     - {model: sohl-sohl-weapongear-stk, name: "Heavy stick"}
     - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 160}}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

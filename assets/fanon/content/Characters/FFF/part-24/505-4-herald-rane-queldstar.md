@@ -24,6 +24,21 @@ data:
   packFolder: fffnobles
   affiliations: {fffroughnecks: {rank: 1}}
   occupation: Herald
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: ccap, model: commons-note-armorgear-ccap}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - key: estc
+      model: commons-note-weapongear-estc
+      hm3: {system: {assocSkill: "Esctoc (Sword)"}}
+    - {key: keltan, model: weapongear-keltan, hm3: {system: {assocSkill: "Keltan (Dagger)"}}}
+    - key: wdmce
+      model: commons-note-weapongear-wdmce
+      hm3: {system: {assocSkill: "Mace (Club)"}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 132}}
 hm3:
   type: character
   items:
@@ -120,17 +135,7 @@ hm3:
       type: psionic
       name: Sensitivity (F1)
       system: {masteryLevel: 28, skillBase: {value: 14}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: CCap, type: armorgear}
     - {shortcode: LtCBoot, type: armorgear, system: {shortcode: ltcboot2, isEquipped: false}}
-    - {shortcode: QGmb, type: armorgear}
-    - {shortcode: Estc, type: weapongear, system: {assocSkill: "Esctoc (Sword)"}}
-    - {shortcode: Keltan, type: weapongear, system: {assocSkill: "Keltan (Dagger)"}}
-    - {shortcode: Mce, type: weapongear, system: {assocSkill: "Mace (Club)"}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 132}}
   system:
     species: human
     sunsign: angberelius
@@ -227,15 +232,8 @@ sohl:
     - model: sohl-sohl-skill-math
       name: Bookkeeping (Mathematics)
       system: {shortcode: mathbookkeepingmathematics, masteryLevelBase: 74}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-ccap}
     - {model: sohl-sohl-armorgear-ltcboot, system: {shortcode: ltcboot2}}
     - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-weapongear-estc}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 132}}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

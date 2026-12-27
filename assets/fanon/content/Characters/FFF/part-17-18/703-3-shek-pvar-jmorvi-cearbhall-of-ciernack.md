@@ -23,6 +23,28 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffmages
   occupation: "Weaponcrafter (public), Jmorvi Satia-Mavari (secret)"
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltapn, model: commons-note-armorgear-ltapn}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: bstdswd
+      model: commons-note-weapongear-bstdswd
+      hm3: {system: {assocSkill: "Bastard Sword (Sword)"}}
+    - key: shrtswd
+      model: commons-note-weapongear-shrtswd
+      hm3:
+        system:
+          assocSkill: "Shortsword (Sword)"
+          weaponQuality: 13
+          blunt: 3
+          edged: 6
+          piercing: 5
+    - {key: stf, model: commons-note-weapongear-stf, hm3: {system: {assocSkill: "Staff (Spear)"}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 240}}
 hm3:
   type: character
   items:
@@ -172,22 +194,9 @@ hm3:
     - {shortcode: fistofkuhan, type: spell}
     - {name: Ward of Akana (IV), type: spell, system: {convocation: Jmorvi, level: 4}}
     - {name: Krazma’s Blade (VII), type: spell, system: {convocation: Jmorvi, level: 7}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
     - {name: Wool kilt, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LtApn, type: armorgear}
     - {name: Right vambrace, type: miscgear, system: {quantity: 1}}
-    - {shortcode: beltwaist, type: miscgear}
     - {name: Calf wraps, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: BstdSwd, type: weapongear, system: {assocSkill: Bastard Sword (Sword)}}
-    - shortcode: ShrtSwd
-      type: weapongear
-      system: {assocSkill: Shortsword (Sword), weaponQuality: 13, blunt: 3, edged: 6, piercing: 5}
-    - {shortcode: Stf, type: weapongear, system: {assocSkill: Staff (Spear)}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: tndrbx, type: miscgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 240}}
     - {name: Steel necklace, type: miscgear, system: {quantity: 1, notes: Jmorvi focus +8}}
     - name: B/Sword (Baodan)
       type: weapongear
@@ -327,17 +336,6 @@ sohl:
     - model: sohl-sohl-skill-wpnc
       name: Swords (Weaponcraft)
       system: {shortcode: wpncswordsweaponcraft, masteryLevelBase: 97}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltapn}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-bstdswd}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 240}}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

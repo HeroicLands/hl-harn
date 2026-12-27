@@ -23,6 +23,25 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffguilded
   occupation: "Mulejack*"
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: qtnc, model: commons-note-armorgear-qtnc}
+    - {key: khlfhelm, model: commons-note-armorgear-khlfhelm}
+    - key: shrtswd
+      model: commons-note-weapongear-shrtswd
+      hm3: {system: {assocSkill: "Shortsword (Sword)", weaponQuality: 14}}
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      hm3: {system: {assocSkill: "Dagger (Dagger)", weaponQuality: 13}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: candlestal, model: commons-note-miscgear-candlestal}
+    - {key: litebdrl, model: commons-note-miscgear-litebdrl}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 50}}
 hm3:
   type: character
   items:
@@ -130,37 +149,19 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 57, skillBase: {value: 14}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 34, skillBase: {value: 14}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 41, skillBase: {value: 10}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
     - name: Vest
       type: armorgear
       system: {material: "", locations: [Shoulder, Thorax, Abdomen], isEquipped: false}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: QTnc, type: armorgear}
-    - {shortcode: KHlfHelm, type: armorgear}
-    - shortcode: ShrtSwd
-      type: weapongear
-      system: {assocSkill: "Shortsword (Sword)", weaponQuality: 14}
-    - shortcode: Dgr
-      type: weapongear
-      system: {assocSkill: "Dagger (Dagger)", weaponQuality: 13}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: tndrbx, type: miscgear}
     - {name: "50ft of high quality hemp rope", type: miscgear, system: {quantity: 1}}
     - {name: Hammer, type: miscgear, system: {quantity: 1}}
     - {name: Iron spikes, type: miscgear, system: {quantity: 1}}
     - {shortcode: grapplinghooklight, type: miscgear}
     - {name: Lantern, type: miscgear, system: {quantity: 1}}
     - {name: Oil, type: miscgear, system: {quantity: 1}}
-    - {shortcode: candlestal, type: miscgear}
     - {name: Food, type: miscgear, system: {quantity: 1}}
     - {shortcode: waterskinsm, type: miscgear}
     - {shortcode: bandagesperinjurylevel, type: miscgear}
-    - {shortcode: LiteBdrl, type: miscgear}
     - {name: Songbird in a cage, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 50}}
     - {name: Silver Ilviran holy symbol +, type: miscgear, system: {quantity: 1, value: 29}}
   system:
     species: human
@@ -259,20 +260,7 @@ sohl:
       name: Coracle (Seamanship)
       system: {shortcode: smshcoracleseamanship, masteryLevelBase: 74}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 34}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-armorgear-qtnc}
-    - {model: sohl-sohl-armorgear-khlfhelm}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-candlestal}
     - {model: sohl-sohl-miscgear-medsupil}
-    - {model: sohl-sohl-miscgear-litebdrl}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 50}}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

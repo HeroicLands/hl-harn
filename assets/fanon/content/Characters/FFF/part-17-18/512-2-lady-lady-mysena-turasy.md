@@ -23,6 +23,23 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Lady / Bailiff
+  items:
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: ldress, model: commons-note-armorgear-ldress}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword (Sword)"}}
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      hm3: {system: {assocSkill: "Dagger (Dagger)"}}
+    - key: knsh
+      model: commons-note-weapongear-knsh
+      hm3: {system: {assocSkill: "Knight (Shield)", piercing: -1}}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: khlfhelm, model: commons-note-armorgear-khlfhelm}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 142}}
 hm3:
   type: character
   items:
@@ -114,16 +131,6 @@ hm3:
       type: skill
       name: Needlecraft (Textilecraft)
       system: {shortcode: needlecrafttextilecraft, masteryLevel: 50, skillBase: {value: 15}}
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: LDress, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: Broadsword (Sword)}}
-    - {shortcode: Dgr, type: weapongear, system: {assocSkill: Dagger (Dagger)}}
-    - {shortcode: KnSh, type: weapongear, system: {assocSkill: Knight (Shield), piercing: -1}}
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: KHlfHelm, type: armorgear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 142}}
   system:
     species: human
     sunsign: ulandus/lado
@@ -219,16 +226,6 @@ sohl:
     - model: sohl-sohl-skill-txtl
       name: Needlecraft (Textilecraft)
       system: {shortcode: txtlneedlecrafttextilecraft, masteryLevelBase: 50}
-    - {model: sohl-sohl-armorgear-ltunic}
-    - {model: sohl-sohl-armorgear-ldress}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-knsh}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-armorgear-khlfhelm}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 142}}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

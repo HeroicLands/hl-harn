@@ -21,6 +21,9 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffmages
   occupation: Shek Pvar (Savorya)
+  items:
+    - {key: lkni, model: commons-note-weapongear-lkni, hm3: {system: {assocSkill: "Longknife"}}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 68}}
 hm3:
   type: character
   items:
@@ -145,7 +148,6 @@ hm3:
       name: Hex (F2)
       system: {masteryLevel: 40, skillBase: {value: 20}}
     - {name: "Hiri-Delyn* [18]", type: miscgear, system: {quantity: 1, notes: Vest}}
-    - {shortcode: LKni, type: weapongear, system: {assocSkill: Longknife}}
     - {name: Badge of office, type: miscgear, system: {quantity: 1}}
     - {name: White crystal visor, type: miscgear, system: {quantity: 1}}
     - {name: "Periapt of Essential Wizardry [30]", type: miscgear, system: {quantity: 1}}
@@ -154,7 +156,6 @@ hm3:
     - {name: Amulet, type: miscgear, system: {quantity: 1, notes: "Artifact of Negation [18]"}}
     - {name: "Cone of Esoteric Insight [18]", type: miscgear, system: {quantity: 1}}
     - {name: "Periapt of the Gift of Tongues [30]", type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 68}}
     - name: Cloth tunic
       type: armorgear
       system:
@@ -325,8 +326,6 @@ sohl:
     - {model: sohl-sohl-mysticalability-runecft, system: {masteryLevelBase: 115}}
     - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 100}}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-weapongear-lkni}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 68}}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

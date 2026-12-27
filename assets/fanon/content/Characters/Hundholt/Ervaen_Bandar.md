@@ -22,6 +22,34 @@ data:
     complexion: [clear]
     extra_features: []
   packFolder: hundholt
+  items:
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 240}}
+    - key: pursebuckram
+      model: commons-note-containergear-pursebuckram
+      name: "Coin purse, leather"
+    - {key: sgtunic, model: commons-note-armorgear-sgtunic}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: backpkcvs, model: commons-note-containergear-backpkcvs, name: "Backbag, small, canvas"}
+    - {key: comb, model: commons-note-miscgear-comb, name: "Comb, wood"}
+    - {key: flint, model: commons-note-miscgear-flint, name: "Flint & steel"}
+    - {key: spoonwooden, model: commons-note-miscgear-spoonwooden, name: "Spoon, wood"}
+    - {key: tankardwooden, model: commons-note-miscgear-tankardwooden, name: "Tankard, wood"}
+    - {key: mcwl, model: commons-note-armorgear-mcwl}
+    - {key: rhbk, model: commons-note-armorgear-rhbk}
+    - {key: kail, model: commons-note-armorgear-kail}
+    - {key: kcou, model: commons-note-armorgear-kcou}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: rbyr, model: commons-note-armorgear-rbyr}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: kknee, model: commons-note-armorgear-kknee}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: knsh, model: commons-note-weapongear-knsh}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - {key: jpole, model: commons-note-weapongear-jpole}
+    - {key: plgthlm, model: commons-note-armorgear-plgthlm}
 hm3:
   type: character
   items:
@@ -67,15 +95,6 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 24, skillBase: {value: 12}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 48, skillBase: {value: 12}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 26, skillBase: {value: 13}}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 240}}
-    - {shortcode: pursebuckram, type: containergear, name: "Coin purse, leather"}
-    - {shortcode: SgTunic, type: armorgear}
-    - {shortcode: Kni, type: weapongear}
-    - {shortcode: backbagsmcanvas, type: containergear, name: "Backbag, small, canvas"}
-    - {shortcode: comb, type: miscgear, name: "Comb, wood"}
-    - {shortcode: flint, type: miscgear, name: Flint & steel}
-    - {shortcode: spoonwooden, type: miscgear, name: "Spoon, wood"}
-    - {shortcode: tankardwooden, type: miscgear, name: "Tankard, wood"}
     - {name: "Wineskin, small", type: miscgear, system: {value: 6, weight: 6}}
     - shortcode: language
       type: skill
@@ -94,23 +113,7 @@ hm3:
     - {shortcode: axe, type: skill, system: {masteryLevel: 75, skillBase: {value: 15}}}
     - {shortcode: shield, type: skill, system: {masteryLevel: 84, skillBase: {value: 14}}}
     - {shortcode: dancing, type: skill, system: {masteryLevel: 36, skillBase: {value: 12}}}
-    - {shortcode: MCwl, type: armorgear}
-    - {shortcode: RHbk, type: armorgear}
-    - {shortcode: KAil, type: armorgear}
     - {shortcode: KRebr, type: armorgear}
-    - {shortcode: KCou, type: armorgear}
-    - {shortcode: KVamb, type: armorgear}
-    - {shortcode: RByr, type: armorgear}
-    - {shortcode: CScoat, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtKBoot, type: armorgear}
-    - {shortcode: KKnee, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear}
-    - {shortcode: KnSh, type: weapongear}
-    - {shortcode: HAxe, type: weapongear}
-    - {shortcode: JPole, type: weapongear}
-    - {shortcode: PlGtHlm, type: armorgear}
     - shortcode: script
       type: skill
       name: "Script: Lakise"
@@ -196,33 +199,15 @@ sohl:
     - model: sohl-sohl-skill-script
       name: "Script: Lakise"
       system: {shortcode: scriptlakise, masteryLevelBase: 82}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 240}}
     - {model: sohl-sohl-containergear-beltpouchl3, name: "Coin purse, leather"}
-    - {model: sohl-sohl-armorgear-sgtunic}
-    - {model: sohl-sohl-weapongear-kni}
     - {model: sohl-sohl-containergear-bgsmcvs, name: "Backbag, small, canvas"}
     - {model: sohl-sohl-miscgear-groomkitcom, name: "Comb, wood"}
     - {model: sohl-sohl-miscgear-tndrbx, name: "Flint & steel"}
     - {model: sohl-sohl-miscgear-spoonpewte, name: "Spoon, wood"}
     - {model: sohl-sohl-miscgear-tankardpew, name: "Tankard, wood"}
     - {model: sohl-sohl-containergear-wtrskin, name: "Wineskin, small"}
-    - {model: sohl-sohl-armorgear-mcwl}
-    - {model: sohl-sohl-armorgear-rhbk}
-    - {model: sohl-sohl-armorgear-kail}
     - {model: sohl-sohl-armorgear-krebr}
-    - {model: sohl-sohl-armorgear-kcou}
-    - {model: sohl-sohl-armorgear-kvamb}
-    - {model: sohl-sohl-armorgear-rbyr}
-    - {model: sohl-sohl-armorgear-cscoat}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltkboot}
-    - {model: sohl-sohl-armorgear-kknee}
     - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-knsh, name: "Knight Shield"}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-jpole}
-    - {model: sohl-sohl-armorgear-plgthlm}
   system:
     body:
       structure:

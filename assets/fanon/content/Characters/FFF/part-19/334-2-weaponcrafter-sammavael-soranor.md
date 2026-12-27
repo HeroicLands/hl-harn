@@ -23,6 +23,21 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffguilded
   occupation: Pilot
+  items:
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: plvamb, model: commons-note-armorgear-plvamb}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      name: "Macilromen"
+      hm3: {system: {weaponQuality: 16, blunt: 4, edged: 10, piercing: 7}}
+    - key: lkni
+      model: commons-note-weapongear-lkni
+      hm3: {system: {weaponQuality: 15, blunt: 4, edged: 6, piercing: 8}}
+    - {key: hartbow, model: weapongear-hartbow}
 hm3:
   type: character
   items:
@@ -145,20 +160,6 @@ hm3:
       type: psionic
       name: Transference (F4)
       system: {masteryLevel: 59, skillBase: {value: 19}}
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: PlVamb, type: armorgear}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtCowl, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - shortcode: BrdSwd
-      type: weapongear
-      name: Macilromen
-      system: {weaponQuality: 16, blunt: 4, edged: 10, piercing: 7}
-    - shortcode: LKni
-      type: weapongear
-      system: {weaponQuality: 15, blunt: 4, edged: 6, piercing: 8}
-    - {shortcode: HBw, type: weapongear}
     - {name: Harp, type: miscgear, system: {quantity: 1}}
     - {shortcode: quiversmsh, type: miscgear}
     - {shortcode: ArwHbw, type: missilegear, system: {quantity: 36}}
@@ -297,14 +298,6 @@ sohl:
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 103}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 88}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 115}}
-    - {model: sohl-sohl-armorgear-mbyr}
-    - {model: sohl-sohl-armorgear-plvamb}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltcowl}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-brdswd, name: Macilromen}
-    - {model: sohl-sohl-weapongear-lkni}
     - {model: sohl-sohl-containergear-quiversmsh}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem

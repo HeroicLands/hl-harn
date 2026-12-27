@@ -11,6 +11,12 @@ data:
   gender: male
   occupation: "Circus Performer: Animal Handler"
   packFolder: ashowerofsilver
+  items:
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: lshirt, model: commons-note-armorgear-lshirt}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: dgr, model: commons-note-weapongear-dgr}
 hm3:
   type: character
   items:
@@ -84,11 +90,6 @@ hm3:
     - {shortcode: peoni, type: skill, system: {masteryLevel: 12, skillBase: {value: 12}}}
     - {shortcode: dagger, type: skill, system: {masteryLevel: 65, skillBase: {value: 11}}}
     - {shortcode: animalcraft, type: skill, system: {masteryLevel: 88, skillBase: {value: 12}}}
-    - {shortcode: LLeg, type: armorgear}
-    - {shortcode: LShirt, type: armorgear}
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
   system:
     species: human
     sunsign: ulandus
@@ -166,11 +167,6 @@ sohl:
       name: "Peoni"
       system: {shortcode: peoni, masteryLevelBase: 12}
     - {model: sohl-sohl-skill-anmcft, system: {masteryLevelBase: 88}}
-    - {model: sohl-sohl-armorgear-lleg}
-    - {model: sohl-sohl-armorgear-lshirt}
-    - {model: sohl-sohl-armorgear-ltunic}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-dgr}
   system:
     body:
       structure:

@@ -16,6 +16,12 @@ data:
   harnworld: {realm: "", ritual: [halea]}
   packFolder: fffguilded
   occupation: Mercantyler
+  items:
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ccap, model: commons-note-armorgear-ccap}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: dgr, model: commons-note-weapongear-dgr}
 hm3:
   type: character
   items:
@@ -87,22 +93,17 @@ hm3:
     - {shortcode: mathematics, type: skill, system: {masteryLevel: 70, skillBase: {value: 14}}}
     - {shortcode: perfumery, type: skill, system: {masteryLevel: 22, skillBase: {value: 11}}}
     - {shortcode: textilecraft, type: skill, system: {masteryLevel: 20, skillBase: {value: 10}}}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
     - name: Cloth Shirt
       type: armorgear
       system:
         material: Cloth
         locations: [Forearm, Elbow, Upper Arm, Shoulder, Thorax, Abdomen]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: CCap, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
     - {name: Writing kit, type: miscgear, system: {quantity: 1}}
     - name: Purse with a layer of pebbles to make it look heavier
       type: miscgear
       system: {quantity: 1}
     - {name: Signet ring, type: miscgear, system: {quantity: 1}}
-    - {shortcode: Dgr, type: weapongear}
   system:
     species: human
     sunsign: feniri
@@ -193,11 +194,6 @@ sohl:
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 70}}
     - {model: sohl-sohl-skill-pfmy, system: {masteryLevelBase: 22}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 20}}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ccap}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

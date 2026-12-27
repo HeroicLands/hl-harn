@@ -24,6 +24,21 @@ data:
   packFolder: fffguilded
   affiliations: {fffbaggagetrain: {rank: 1}}
   occupation: Woodcrafter
+  items:
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: lshirt, model: commons-note-armorgear-lshirt}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe, hm3: {system: {isEquipped: false}}}
+    - {key: clb, model: commons-note-weapongear-clb, name: "Spiked club"}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "knife (Dagger)"}}}
+    - {key: shorkana, model: weapongear-shorkana, hm3: {system: {assocSkill: "Shorkana (Axe)"}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 13}}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {piercing: -1, assocSkill: "Roundshield (Shield)"}}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: whp, model: commons-note-weapongear-whp}
 hm3:
   type: character
   items:
@@ -108,20 +123,6 @@ hm3:
         material: Cloth
         locations: [Forearm, Elbow, Upper Arm, Shoulder, Thorax, Abdomen]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LShirt, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: Clb, type: weapongear, name: Spiked club}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "knife (Dagger)"}}
-    - {shortcode: Shrkna, type: weapongear, system: {assocSkill: "Shorkana (Axe)"}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 13}}
-    - shortcode: RndSh
-      type: weapongear
-      system: {piercing: -1, assocSkill: "Roundshield (Shield)"}
-    - {shortcode: Spr, type: weapongear}
-    - {shortcode: Whp, type: weapongear}
     - {shortcode: ShrkThr, type: missilegear}
   system:
     species: human
@@ -205,17 +206,6 @@ sohl:
       system: {shortcode: anmcftoxcraftanimalcraft, masteryLevelBase: 76}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 85}}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-lshirt}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-clb, name: Spiked club}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 13}}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-weapongear-whp}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin
       type: skill

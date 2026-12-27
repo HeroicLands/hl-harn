@@ -23,6 +23,12 @@ data:
   harnworld: {realm: "", ritual: [saveknor]}
   packFolder: fffmages
   occupation: Lyahvi Mavari
+  items:
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Knife (Dagger)"}}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 45}}
 hm3:
   type: character
   items:
@@ -128,13 +134,8 @@ hm3:
           - Knee
           - Calf
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: Knife (Dagger)}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
     - {name: Shoulder bag, type: miscgear, system: {quantity: 1}}
     - {name: Writing utensils, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 45}}
     - name: Silver ring on a thong around her neck
       type: miscgear
       system: {quantity: 1, value: 120}
@@ -230,11 +231,7 @@ sohl:
       name: Gemcutter (Jewelcraft)
       system: {shortcode: jewlgemcutterjewelcraft, masteryLevelBase: 50}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 30}}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-kni}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 45}}
     - {name: "Save-K'nor", type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: "Save-K'nor"
       type: skill

@@ -17,6 +17,11 @@ data:
   harnworld: {realm: "", ritual: [sarajin]}
   packFolder: fffclergy
   occupation: Priest of Sarajin
+  items:
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
 hm3:
   type: character
   items:
@@ -92,10 +97,6 @@ hm3:
     - {shortcode: idjarsmantle, type: invocation}
     - {shortcode: talagaadshonor, type: invocation}
     - {shortcode: sarajintruesight, type: invocation}
-    - {shortcode: MHbk, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: HAxe, type: weapongear}
-    - {shortcode: RndSh, type: weapongear}
   system:
     species: human
     sunsign: tai
@@ -178,10 +179,6 @@ sohl:
     - model: sohl-sohl-skill-script
       name: "Script: Runic"
       system: {shortcode: scriptrunic, masteryLevelBase: 54}
-    - {model: sohl-sohl-armorgear-mhbk}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-rndsh}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin
       type: skill

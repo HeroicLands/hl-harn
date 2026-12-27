@@ -24,6 +24,17 @@ data:
   packFolder: fffguilded
   affiliations: {fffbaggagetrain: {rank: 1}}
   occupation: Master Blacksmith
+  items:
+    - {key: ccap, model: commons-note-armorgear-ccap}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Knife (Dagger)"}}}
+    - key: falcn
+      model: commons-note-weapongear-falcn
+      hm3: {system: {assocSkill: "Falchion (Sword)"}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 81}}
 hm3:
   type: character
   items:
@@ -128,14 +139,6 @@ hm3:
         material: Cloth
         locations: [Forearm, Elbow, Upper Arm, Shoulder, Thorax, Abdomen]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: CCap, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: LtCowl, type: armorgear}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "Knife (Dagger)"}}
-    - {shortcode: Falcn, type: weapongear, system: {assocSkill: "Falchion (Sword)"}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 81}}
     - name: Hammer
       type: weapongear
       system: {assocSkill: Club, weight: 2, weaponQuality: 10, blunt: 4}
@@ -234,14 +237,6 @@ sohl:
       name: Blacksmith (Metalcraft)
       system: {shortcode: mtlcblacksmithmetalcraft, masteryLevelBase: 85}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 70}}
-    - {model: sohl-sohl-armorgear-ccap}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-ltcowl}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-weapongear-falcn}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 81}}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

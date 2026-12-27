@@ -23,6 +23,29 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffmilitary
   occupation: Mercenary (LH)
+  items:
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: ltglove, model: commons-note-armorgear-ltglove}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - key: knsh
+      model: commons-note-weapongear-knsh
+      hm3: {system: {assocSkill: "Knight (Shield)", blunt: 3, piercing: -1}}
+    - key: lnc
+      model: commons-note-weapongear-lnc
+      hm3: {system: {assocSkill: "Lance (Polearm)"}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 457}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -130,24 +153,6 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 30, skillBase: {value: 14}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 52, skillBase: {value: 14}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 28, skillBase: {value: 13}}}
-    - {shortcode: CHood, type: armorgear}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: CScoat, type: armorgear}
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: LtGlove, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: "Broadsword (Sword)"}}
-    - {shortcode: Dgr, type: weapongear}
-    - shortcode: KnSh
-      type: weapongear
-      system: {assocSkill: "Knight (Shield)", blunt: 3, piercing: -1}
-    - {shortcode: Lnc, type: weapongear, system: {assocSkill: "Lance (Polearm)"}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 457}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
   system:
     species: human
     sunsign: tai
@@ -246,21 +251,6 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 57}}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 35}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 28}}
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-cscoat}
-    - {model: sohl-sohl-armorgear-mbyr}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-ltglove}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-knsh}
-    - {model: sohl-sohl-weapongear-lnc}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-gldcrwn}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 457}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani

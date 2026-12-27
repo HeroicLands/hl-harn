@@ -21,6 +21,21 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffmilitary
   occupation: Ranger
+  items:
+    - {key: ltscoat, model: commons-note-armorgear-ltscoat}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: plvamb, model: commons-note-armorgear-plvamb}
+    - {key: hartbow, model: weapongear-hartbow, hm3: {system: {assocSkill: "Hartbow (Bow)"}}}
+    - key: lkni
+      model: commons-note-weapongear-lkni
+      hm3: {system: {assocSkill: "Longknife (Sword)", weaponQuality: 15}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: bowstring, model: commons-note-miscgear-bowstring}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 14}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -112,28 +127,14 @@ hm3:
     - {name: Spark (I), type: invocation, system: {diety: Siem, circle: 1}}
     - {name: Cure Plant or Animal (II), type: invocation, system: {diety: Siem, circle: 2}}
     - {name: Little Sun (II), type: invocation, system: {diety: Siem, circle: 2}}
-    - {shortcode: LtScoat, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: PlVamb, type: armorgear}
-    - {shortcode: HBw, type: weapongear, system: {assocSkill: "Hartbow (Bow)"}}
-    - shortcode: LKni
-      type: weapongear
-      system: {assocSkill: "Longknife (Sword)", weaponQuality: 15}
     - {name: Acorn cloak clasp, type: miscgear, system: {quantity: 1}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: bowstring, type: miscgear}
     - {name: Drydust x5, type: miscgear, system: {quantity: 1}}
     - {name: Flint, type: miscgear, system: {quantity: 1}}
     - {name: Steel, type: miscgear, system: {quantity: 1}}
-    - {shortcode: beltwaist, type: miscgear}
     - {shortcode: quiversmsh, type: miscgear}
     - {name: Rogryn’s acorns x4, type: miscgear, system: {quantity: 1}}
     - {shortcode: waterskinsm, type: miscgear}
     - {name: Wooden azure bowl, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 14}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
   system:
     species: aenarin
     sunsign: hirin
@@ -225,17 +226,8 @@ sohl:
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 47}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 63}}
-    - {model: sohl-sohl-armorgear-ltscoat}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-mbyr}
-    - {model: sohl-sohl-armorgear-plvamb}
-    - {model: sohl-sohl-weapongear-lkni}
-    - {model: sohl-sohl-containergear-beltpouchl3}
     - {model: sohl-sohl-miscgear-fletchkit}
-    - {model: sohl-sohl-miscgear-beltwaist}
     - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 14}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem

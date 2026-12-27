@@ -17,6 +17,13 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffunguilded
   occupation: Woodward and Uthriem Roliri Apprentice
+  items:
+    - {key: ltscoat, model: commons-note-armorgear-ltscoat}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe, hm3: {system: {isEquipped: false}}}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: dgr, model: commons-note-weapongear-dgr}
 hm3:
   type: character
   items:
@@ -82,12 +89,6 @@ hm3:
       system: {diety: Siem, circle: 1}
     - {name: Uldin’s Tent (I), type: invocation, system: {diety: Siem, circle: 1}}
     - {name: Cure Plant/Animal (II), type: invocation, system: {diety: Siem, circle: 2}}
-    - {shortcode: LtScoat, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: QCwl, type: armorgear}
-    - {shortcode: SBw, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
     - name: Billhook
       type: weapongear
       system:
@@ -178,11 +179,6 @@ sohl:
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 36}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 52}}
-    - {model: sohl-sohl-armorgear-ltscoat}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-armorgear-qcwl}
-    - {model: sohl-sohl-weapongear-dgr}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

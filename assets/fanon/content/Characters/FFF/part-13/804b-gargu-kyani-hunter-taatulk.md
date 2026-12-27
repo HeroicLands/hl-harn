@@ -24,6 +24,16 @@ data:
   harnworld: {realm: "", ritual: []}
   packFolder: fffnonhumans
   occupation: Warrior
+  items:
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: ltunic, model: commons-note-armorgear-ltunic}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: plvamb, model: commons-note-armorgear-plvamb}
+    - {key: ltcloak, model: commons-note-armorgear-ltcloak}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: pouchbuckram, model: commons-note-containergear-pouchbuckram}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 31}}
 hm3:
   type: character
   items:
@@ -82,7 +92,6 @@ hm3:
     - {shortcode: tracking, type: skill, system: {masteryLevel: 78}}
     - {shortcode: woodcraft, type: skill, system: {masteryLevel: 44}}
     - {shortcode: SprThr, type: missilegear, name: Spear (thrown)}
-    - {shortcode: Spr, type: weapongear, system: {quantity: 0}}
     - {shortcode: FtLgKn, type: weapongear}
     - {shortcode: HndArm, type: weapongear}
     - {shortcode: Head, type: weapongear}
@@ -96,14 +105,6 @@ hm3:
         protection.edged: 3
         protection.piercing: 1
         protection.fire: 3
-    - {shortcode: LTunic, type: armorgear}
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: PlVamb, type: armorgear}
-    - {shortcode: LtCloak, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: beltpouchbuckram, type: containergear}
-    - {shortcode: tndrbx, type: miscgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 31}}
   system:
     species: kyani
     sunsign: skorus

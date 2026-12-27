@@ -23,6 +23,15 @@ data:
   harnworld: {realm: "", ritual: [peoni]}
   packFolder: fffmages
   occupation: Fyvrian Shenava
+  items:
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: stf, model: commons-note-weapongear-stf, hm3: {system: {assocSkill: "Staff (Spear)"}}}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Knife (Dagger)"}}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
+    - {key: backpk, model: commons-note-containergear-backpk, name: "Knapsack"}
+    - {key: spoonwooden, model: commons-note-miscgear-spoonwooden}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 120}}
 hm3:
   type: character
   items:
@@ -156,19 +165,11 @@ hm3:
     - name: Leggings
       type: armorgear
       system: {material: "", locations: [Hip, Groin, Thigh, Knee, Calf, Foot], isEquipped: false}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Stf, type: weapongear, system: {assocSkill: "Staff (Spear)"}}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "Knife (Dagger)"}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
-    - {shortcode: backpk, type: containergear, name: Knapsack}
     - {name: Fork of Etosha, type: miscgear, system: {quantity: 1}}
-    - {shortcode: spoonwooden, type: miscgear}
     - {name: Mantle of the everlasting balm, type: miscgear, system: {quantity: 1}}
     - {name: Medicinal supplies, type: miscgear, system: {quantity: 1}}
     - {name: Fyvrian Focus +6, type: miscgear, system: {quantity: 1}}
     - {name: Periapt of Power, type: miscgear, system: {quantity: 1, notes: "12 charges"}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 120}}
     - {name: £1 usurer’s notes, type: miscgear, system: {quantity: 5}}
     - {name: Personal grimoire, type: miscgear, system: {quantity: 1}}
   system:
@@ -269,14 +270,8 @@ sohl:
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 85}}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-weapongear-kni}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
-    - {model: sohl-sohl-containergear-backpk, name: Knapsack}
     - {model: sohl-sohl-miscgear-spoonpewte}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 120}}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

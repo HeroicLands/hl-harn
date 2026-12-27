@@ -11,6 +11,14 @@ data:
   gender: male
   occupation: "Journeyman Timberwright"
   packFolder: bastardbailiff
+  items:
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: haxe, model: commons-note-weapongear-haxe}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
 hm3:
   type: character
   items:
@@ -96,14 +104,7 @@ hm3:
       type: skill
       name: Handaxe (Axe)
       system: {shortcode: handaxeaxe, masteryLevel: 50, skillBase: {value: 10}}
-    - {shortcode: CHood, type: armorgear}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtTunic, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: HAxe, type: weapongear}
     - {shortcode: ShrkThr, type: missilegear, name: Shorkana (thrown), system: {quantity: 2}}
-    - {shortcode: RndSh, type: weapongear}
   system:
     species: human
     sunsign: ulandus
@@ -183,13 +184,6 @@ sohl:
     - model: sohl-sohl-skill-ritual
       name: "Peoni"
       system: {shortcode: peoni, masteryLevelBase: 11}
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-lttunic}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-rndsh}
   system:
     body:
       structure:

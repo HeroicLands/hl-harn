@@ -22,6 +22,12 @@ data:
   harnworld: {realm: "", ritual: [saveknor]}
   packFolder: fffmages
   occupation: Shek-Pvar (Fyvria)
+  items:
+    - key: stf
+      model: commons-note-weapongear-stf
+      hm3: {system: {assocSkill: "Staff", weaponQuality: 15}}
+    - {key: dgr, model: commons-note-weapongear-dgr, hm3: {system: {weaponQuality: 15}}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 68}}
 hm3:
   type: character
   items:
@@ -122,8 +128,6 @@ hm3:
       name: Telekinesis (F3)
       system: {masteryLevel: 36, skillBase: {value: 18}}
     - {name: "Hiri-Delyn* [18]", type: miscgear, system: {quantity: 1, notes: Vest}}
-    - {shortcode: Stf, type: weapongear, system: {assocSkill: Staff, weaponQuality: 15}}
-    - {shortcode: Dgr, type: weapongear, system: {weaponQuality: 15}}
     - name: Badge of office
       type: miscgear
       system: {quantity: 1, notes: White hand on a field of white}
@@ -133,7 +137,6 @@ hm3:
     - {name: "Focus Boots of Amberthan [24]", type: miscgear, system: {quantity: 1, notes: "24"}}
     - {name: "Decanter of Marvelous Elixer [12]", type: miscgear, system: {quantity: 1}}
     - {name: "Mantle of Everlasting Balm [100]", type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 68}}
     - name: Cloth tunic
       type: armorgear
       system:
@@ -288,9 +291,6 @@ sohl:
       system: {shortcode: anmcfthorsesanimalcraft, masteryLevelBase: 70}
     - {model: sohl-sohl-skill-embl, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 90}}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 68}}
     - {name: "Save-K'nor", type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: "Save-K'nor"
       type: skill

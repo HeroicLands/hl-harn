@@ -11,6 +11,15 @@ data:
   gender: male
   occupation: "Mercenary - Medium Foot"
   packFolder: bastardbailiff
+  items:
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: rhbk, model: commons-note-armorgear-rhbk}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: falcn, model: commons-note-weapongear-falcn}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
 hm3:
   type: character
   items:
@@ -93,14 +102,6 @@ hm3:
       system: {masteryLevel: 70, skillBase: {value: 12}}
     - {shortcode: dagger, type: skill, system: {masteryLevel: 70, skillBase: {value: 12}}}
     - {shortcode: shield, type: skill, system: {masteryLevel: 70, skillBase: {value: 13}}}
-    - {shortcode: LtTunic, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: RHbk, type: armorgear}
-    - {shortcode: Spr, type: weapongear}
-    - {shortcode: Falcn, type: weapongear}
-    - {shortcode: RndSh, type: weapongear}
   system:
     species: human
     sunsign: lado
@@ -176,14 +177,6 @@ sohl:
     - model: sohl-sohl-skill-lang
       name: "Language: Hârnic"
       system: {shortcode: langharnic, masteryLevelBase: 72}
-    - {model: sohl-sohl-armorgear-lttunic}
-    - {model: sohl-sohl-armorgear-lttrsr, name: "Leather Leggings"}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-armorgear-rhbk}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-weapongear-falcn}
-    - {model: sohl-sohl-weapongear-rndsh}
   system:
     body:
       structure:

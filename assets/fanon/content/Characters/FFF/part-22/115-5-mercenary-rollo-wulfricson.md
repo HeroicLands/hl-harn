@@ -24,6 +24,22 @@ data:
   packFolder: fffmilitary
   affiliations: {fffwulfricsraiders: {rank: 1}}
   occupation: Huscarl (MF)
+  items:
+    - {key: pl34hlm, model: commons-note-armorgear-pl34hlm}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: qtnc, model: commons-note-armorgear-qtnc}
+    - key: baxe
+      model: commons-note-weapongear-baxe
+      hm3: {system: {piercing: -1, assocSkill: "Battleaxe (Axe)"}}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword (Sword)"}}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {piercing: -1, assocSkill: "Round-shield (Shield)"}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 36}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
+    - {key: dgr, model: commons-note-weapongear-dgr}
 hm3:
   type: character
   items:
@@ -109,21 +125,10 @@ hm3:
     - {shortcode: piloting, type: skill, system: {masteryLevel: 24, skillBase: {value: 12}}}
     - {shortcode: seamanship, type: skill, system: {masteryLevel: 36, skillBase: {value: 12}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 36, skillBase: {value: 12}}}
-    - {shortcode: Pl34Hlm, type: armorgear}
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: QTnc, type: armorgear}
-    - {shortcode: BAxe, type: weapongear, system: {piercing: -1, assocSkill: "Battleaxe (Axe)"}}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: "Broadsword (Sword)"}}
-    - shortcode: RndSh
-      type: weapongear
-      system: {piercing: -1, assocSkill: "Round-shield (Shield)"}
     - {name: Normal merchant’s equipment, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 36}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
     - name: Jade brooch
       type: miscgear
       system: {quantity: 1, value: 3500, notes: "Shaped like an Ouroboros, with carnelian eyes"}
-    - {shortcode: Dgr, type: weapongear}
     - {shortcode: ShrkThr, type: missilegear}
   system:
     species: human
@@ -210,15 +215,7 @@ sohl:
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-pilt, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 36}}
-    - {model: sohl-sohl-armorgear-pl34hlm}
-    - {model: sohl-sohl-armorgear-mbyr}
-    - {model: sohl-sohl-armorgear-qtnc}
-    - {model: sohl-sohl-weapongear-baxe}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 36}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
-    - {model: sohl-sohl-weapongear-dgr}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin
       type: skill

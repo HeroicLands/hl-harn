@@ -21,6 +21,24 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffmages
   occupation: Sjari Mage
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: qtnc, model: commons-note-armorgear-qtnc}
+    - {key: ltcap, model: commons-note-armorgear-ltcap}
+    - {key: ltscoat, model: commons-note-armorgear-ltscoat}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: hartbow, model: weapongear-hartbow, hm3: {system: {assocSkill: "Hartbow (Bow)"}}}
+    - key: lkni
+      model: commons-note-weapongear-lkni
+      hm3: {system: {assocSkill: "Longknife (Sword)"}}
+    - {key: keltan, model: weapongear-keltan, hm3: {system: {assocSkill: "Keltan (Dagger)"}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 6}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 480}}
 hm3:
   type: character
   items:
@@ -150,23 +168,8 @@ hm3:
     - {name: Aiden’s Hastening (II), type: spell, system: {convocation: Sjari, level: 2}}
     - {shortcode: feel, type: spell, system: {convocation: Sjari}}
     - {name: Well of Anisiron (III), type: spell, system: {convocation: Sjari, level: 3}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: QTnc, type: armorgear}
-    - {shortcode: LtCap, type: armorgear}
-    - {shortcode: LtScoat, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: HBw, type: weapongear, system: {assocSkill: "Hartbow (Bow)"}}
     - {shortcode: quiversmsh, type: miscgear}
     - {shortcode: ArwHbw, type: missilegear, system: {assocSkill: "Hartbow (Bow)", quantity: 24}}
-    - {shortcode: LKni, type: weapongear, system: {assocSkill: "Longknife (Sword)"}}
-    - {shortcode: Keltan, type: weapongear, system: {assocSkill: "Keltan (Dagger)"}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: tndrbx, type: miscgear}
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 6}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 480}}
   system:
     species: sindarin
     sunsign: lado
@@ -283,19 +286,7 @@ sohl:
     - {model: sohl-sohl-skill-pilt, system: {masteryLevelBase: 58}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 95}}
     - {model: sohl-sohl-skill-shpw, system: {masteryLevelBase: 67}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-qtnc}
-    - {model: sohl-sohl-armorgear-ltcap}
-    - {model: sohl-sohl-armorgear-ltscoat}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltcboot}
     - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-weapongear-lkni}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 6}}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 480}}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

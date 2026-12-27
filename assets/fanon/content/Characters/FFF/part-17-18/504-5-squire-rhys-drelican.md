@@ -23,6 +23,27 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Squire
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword (Sword)"}}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - key: kish
+      model: commons-note-weapongear-kish
+      hm3: {system: {assocSkill: "Kite (Shield)", piercing: -1}}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {assocSkill: "Handaxe (Axe)", piercing: -1}}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 98}}
 hm3:
   type: character
   items:
@@ -112,21 +133,7 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 60, skillBase: {value: 15}}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 34, skillBase: {value: 14}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 28, skillBase: {value: 14}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: CScoat, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: Broadsword (Sword)}}
     - {name: If prepared, type: miscgear, system: {quantity: 1}}
-    - {shortcode: MHbk, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: KiSh, type: weapongear, system: {assocSkill: Kite (Shield), piercing: -1}}
-    - {shortcode: HAxe, type: weapongear, system: {assocSkill: Handaxe (Axe), piercing: -1}}
-    - {shortcode: Spr, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 98}}
   system:
     species: human
     sunsign: skorus
@@ -209,19 +216,6 @@ sohl:
       system: {shortcode: hrldvemionshireheraldry, masteryLevelBase: 51}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 34}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 28}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-cscoat}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-armorgear-mhbk}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-weapongear-kish}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 98}}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

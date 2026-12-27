@@ -17,6 +17,27 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffclergy
   occupation: Siemist cleric (Inthiar) and Uthriem Roliri Warden
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: stf, model: commons-note-weapongear-stf, hm3: {system: {blunt: 6}}}
+    - key: lkni
+      model: commons-note-weapongear-lkni
+      hm3: {system: {weaponQuality: 14, blunt: 3, edged: 5, piercing: 7}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: gcoat, model: commons-note-armorgear-gcoat, hm3: {system: {isEquipped: false}}}
+    - {key: qcwl, model: commons-note-armorgear-qcwl, hm3: {system: {isEquipped: false}}}
+    - {key: qtrsr, model: commons-note-armorgear-qtrsr, hm3: {system: {isEquipped: false}}}
+    - {key: mhbk, model: commons-note-armorgear-mhbk, hm3: {system: {isEquipped: false}}}
+    - {key: mcwl, model: commons-note-armorgear-mcwl, hm3: {system: {isEquipped: false}}}
+    - {key: mmtn, model: commons-note-armorgear-mmtn, hm3: {system: {isEquipped: false}}}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot, hm3: {system: {isEquipped: false}}}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm, hm3: {system: {isEquipped: false}}}
+    - {key: rndsh, model: commons-note-weapongear-rndsh, hm3: {system: {piercing: -1}}}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: hartbow, model: weapongear-hartbow}
 hm3:
   type: character
   items:
@@ -109,26 +130,6 @@ hm3:
     - {shortcode: timbercraft, type: skill, system: {masteryLevel: 75}}
     - {shortcode: tracking, type: skill, system: {masteryLevel: 60}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 44}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Stf, type: weapongear, system: {blunt: 6}}
-    - shortcode: LKni
-      type: weapongear
-      system: {weaponQuality: 14, blunt: 3, edged: 5, piercing: 7}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: QGmb, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: QCwl, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: QLeg, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: MHbk, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: MCwl, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: MMtn, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtKBoot, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: PlHHelm, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: RndSh, type: weapongear, system: {piercing: -1}}
-    - {shortcode: Spr, type: weapongear}
-    - {shortcode: HBw, type: weapongear}
   system:
     species: human
     sunsign: ulandus
@@ -238,23 +239,7 @@ sohl:
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-weapongear-lkni}
-    - {model: sohl-sohl-weapongear-dgr}
     - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-qcwl}
-    - {model: sohl-sohl-armorgear-qtrsr}
-    - {model: sohl-sohl-armorgear-mhbk}
-    - {model: sohl-sohl-armorgear-mcwl}
-    - {model: sohl-sohl-armorgear-mmtn}
-    - {model: sohl-sohl-armorgear-ltkboot}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-spr}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

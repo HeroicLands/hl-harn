@@ -23,6 +23,20 @@ data:
   harnworld: {realm: "", ritual: [saveknor]}
   packFolder: fffmages
   occupation: Lyahvi Shenava
+  items:
+    - {key: wrobe, model: commons-note-armorgear-wrobe}
+    - {key: wcowl, model: commons-note-armorgear-wcowl}
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - key: stf
+      model: commons-note-weapongear-stf
+      name: "Staff of Maris"
+      hm3: {system: {assocSkill: "Staff (Spear)", weaponQuality: 13, blunt: 5}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 120}}
 hm3:
   type: character
   items:
@@ -136,19 +150,7 @@ hm3:
       system: {convocation: Lyahvi, level: 6, notes: New Lyahvi spell for ethereals}
     - {name: Wind of Ardain (VI), type: spell, system: {convocation: Lyahvi, level: 6}}
     - {shortcode: maslorscharm, type: spell}
-    - {shortcode: WRobe, type: armorgear}
-    - {shortcode: WCowl, type: armorgear}
-    - {shortcode: WTunic, type: armorgear}
-    - {shortcode: WLeg, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtKBoot, type: armorgear}
     - {name: Leather bag, type: miscgear, system: {quantity: 1}}
-    - shortcode: Stf
-      type: weapongear
-      name: Staff of Maris
-      system: {assocSkill: "Staff (Spear)", weaponQuality: 13, blunt: 5}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
     - {shortcode: Stf, type: weapongear, system: {assocSkill: "Staff (Spear)", shortcode: stf2}}
     - name: Amulet of Maris
       type: miscgear
@@ -161,7 +163,6 @@ hm3:
     - name: Crystal Wand of Isala
       type: miscgear
       system: {quantity: 1, notes: "Illuminates 2d6 x10 ft area, 21 charges"}
-    - {shortcode: pence, type: miscgear, system: {quantity: 120}}
     - {name: £1 usurer’s notes, type: miscgear, system: {quantity: 5}}
     - {name: Personal grimoire, type: miscgear, system: {quantity: 1}}
   system:
@@ -253,17 +254,8 @@ sohl:
     - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 48}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-armorgear-wrobe}
-    - {model: sohl-sohl-armorgear-wcowl}
-    - {model: sohl-sohl-armorgear-wtunic}
-    - {model: sohl-sohl-armorgear-wleg}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltkboot}
-    - {model: sohl-sohl-weapongear-stf, name: Staff of Maris}
-    - {model: sohl-sohl-weapongear-dgr}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {model: sohl-sohl-weapongear-stf, system: {shortcode: stf2}}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 120}}
     - {name: "Save-K'nor", type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: "Save-K'nor"
       type: skill

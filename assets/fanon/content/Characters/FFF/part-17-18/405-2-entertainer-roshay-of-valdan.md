@@ -23,6 +23,15 @@ data:
   harnworld: {realm: "", ritual: [peoni, sira, navi]}
   packFolder: fffunguilded
   occupation: Performer
+  items:
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      hm3: {system: {assocSkill: "Knives (Dagger)"}}
+    - key: kni
+      model: commons-note-weapongear-kni
+      hm3: {system: {assocSkill: "Knives (Dagger)"}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 16}}
 hm3:
   type: character
   items:
@@ -134,10 +143,6 @@ hm3:
           - Knee
           - Calf
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Dgr, type: weapongear, system: {assocSkill: Knives (Dagger)}}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: Knives (Dagger)}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 16}}
   system:
     species: human
     sunsign: masara
@@ -230,10 +235,6 @@ sohl:
       system: {shortcode: folklrmythicalcreaturesfolklore, masteryLevelBase: 82}
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 15}}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 50}}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 16}}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

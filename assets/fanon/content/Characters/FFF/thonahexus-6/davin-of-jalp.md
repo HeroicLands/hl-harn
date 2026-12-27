@@ -17,6 +17,11 @@ data:
   harnworld: {realm: "", ritual: [sarajin]}
   packFolder: fffnobles
   occupation: Valhakar
+  items:
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: baxe, model: commons-note-weapongear-baxe}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
 hm3:
   type: character
   items:
@@ -78,10 +83,6 @@ hm3:
     - {shortcode: sword, type: skill, system: {masteryLevel: 46, skillBase: {value: 17}}}
     - {shortcode: throwing, type: skill, system: {masteryLevel: 39, skillBase: {value: 15}}}
     - {shortcode: usnarlshug, type: invocation}
-    - {shortcode: MHbk, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: BAxe, type: weapongear}
-    - {shortcode: RndSh, type: weapongear}
   system:
     species: human
     sunsign: nadai
@@ -162,10 +163,6 @@ sohl:
     - model: sohl-sohl-skill-lang
       name: "Language: Orbaalese"
       system: {shortcode: langorbaalese, masteryLevelBase: 57}
-    - {model: sohl-sohl-armorgear-mhbk}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-weapongear-baxe}
-    - {model: sohl-sohl-weapongear-rndsh}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin
       type: skill

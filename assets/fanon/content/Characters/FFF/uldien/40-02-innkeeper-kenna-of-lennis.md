@@ -16,6 +16,10 @@ data:
   harnworld: {realm: "", ritual: [peoni]}
   packFolder: fffguilded
   occupation: Innkeeper
+  items:
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: dgr, model: commons-note-weapongear-dgr}
 hm3:
   type: character
   items:
@@ -93,10 +97,7 @@ hm3:
         material: Cloth
         locations: [Hip, Groin, Thigh, Knee, Calf]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
     - {name: Bright ribbons tied into hair, type: miscgear, system: {quantity: 1}}
-    - {shortcode: Dgr, type: weapongear}
   system:
     species: human
     sunsign: skorus
@@ -181,9 +182,6 @@ sohl:
       name: "Horsecraft, Driving (Animalcraft)"
       system: {shortcode: anmcfthorsecraftdrivinganimalcraft, masteryLevelBase: 30}
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 48}}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

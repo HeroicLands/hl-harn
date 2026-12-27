@@ -23,6 +23,20 @@ data:
   packFolder: fffmilitary
   affiliations: {fffwulfricsraiders: {rank: 1}}
   occupation: Huscarl (MF)
+  items:
+    - {key: pl34hlm, model: commons-note-armorgear-pl34hlm}
+    - {key: plbreast, model: commons-note-armorgear-plbreast}
+    - {key: qtnc, model: commons-note-armorgear-qtnc}
+    - {key: baxe, model: commons-note-weapongear-baxe, hm3: {system: {piercing: -1}}}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 30}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {piercing: -1, assocSkill: "Round Shield"}}
 hm3:
   type: character
   items:
@@ -102,20 +116,11 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 33, skillBase: {value: 11}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 22, skillBase: {value: 11}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 60, skillBase: {value: 12}}}
-    - {shortcode: Pl34Hlm, type: armorgear}
     - {name: Back, type: miscgear, system: {quantity: 1}}
-    - {shortcode: PlBreast, type: armorgear}
-    - {shortcode: QTnc, type: armorgear}
-    - {shortcode: BAxe, type: weapongear, system: {piercing: -1}}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: "Broadsword"}}
-    - {shortcode: Dgr, type: weapongear}
     - name: Lucky charm
       type: miscgear
       system: {quantity: 1, notes: Bracelet of human knucklebones}
-    - {shortcode: pence, type: miscgear, system: {quantity: 30}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
     - {name: Usurer’s note in his left boot, type: miscgear, system: {quantity: 1, value: 480}}
-    - {shortcode: RndSh, type: weapongear, system: {piercing: -1, assocSkill: "Round Shield"}}
     - {shortcode: ShrkThr, type: missilegear}
   system:
     species: human
@@ -205,15 +210,7 @@ sohl:
     - {model: sohl-sohl-skill-pilt, system: {masteryLevelBase: 20}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 55}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 22}}
-    - {model: sohl-sohl-armorgear-pl34hlm}
-    - {model: sohl-sohl-armorgear-plbreast}
-    - {model: sohl-sohl-armorgear-qtnc}
-    - {model: sohl-sohl-weapongear-baxe}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 30}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
-    - {model: sohl-sohl-weapongear-rndsh}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin
       type: skill

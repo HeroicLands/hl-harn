@@ -23,6 +23,24 @@ data:
   packFolder: fffmilitary
   affiliations: {fffwulfricsraiders: {rank: 1}}
   occupation: Huscarl (MF)
+  items:
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: qtnc, model: commons-note-armorgear-qtnc}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword (Sword)"}}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {piercing: -1, assocSkill: "Roundshield (Shield)"}}
+    - key: shorkana
+      model: weapongear-shorkana
+      data: {quantity: 2}
+      hm3: {system: {assocSkill: "Shorkana (Axe)"}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 22}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
 hm3:
   type: character
   items:
@@ -108,20 +126,8 @@ hm3:
     - {shortcode: shipwright, type: skill, system: {masteryLevel: 28, skillBase: {value: 14}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 60, skillBase: {value: 15}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 52, skillBase: {value: 13}}}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: QTnc, type: armorgear}
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: "Broadsword (Sword)"}}
-    - shortcode: RndSh
-      type: weapongear
-      system: {piercing: -1, assocSkill: "Roundshield (Shield)"}
-    - {shortcode: Shrkna, type: weapongear, system: {quantity: 2, assocSkill: "Shorkana (Axe)"}}
     - {name: Bag of runestones, type: miscgear, system: {quantity: 1}}
     - {name: Of which is jade, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 22}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
     - {name: Amber necklace that is an heirloom, type: miscgear, system: {quantity: 1, value: 288}}
     - name: Seax
       type: weapongear
@@ -211,13 +217,6 @@ sohl:
     - {model: sohl-sohl-mysticalability-runecft, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 95}}
     - {model: sohl-sohl-skill-shpw, system: {masteryLevelBase: 28}}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-armorgear-qtnc}
-    - {model: sohl-sohl-armorgear-mbyr}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 22}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin

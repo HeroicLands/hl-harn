@@ -16,6 +16,16 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Constable of Uldien
+  items:
+    - {key: mcwl, model: commons-note-armorgear-mcwl}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: knsh, model: commons-note-weapongear-knsh}
 hm3:
   type: character
   items:
@@ -93,21 +103,12 @@ hm3:
         material: Mail
         locations: [Forearm, Elbow, Upper Arm, Shoulder, Thorax, Abdomen]
         protection: {blunt: 2, edged: 8, piercing: 5, fire: 1}
-    - {shortcode: MCwl, type: armorgear}
-    - {shortcode: QCwl, type: armorgear}
     - name: Quilt Shirt
       type: armorgear
       system:
         material: Quilt
         locations: [Forearm, Elbow, Upper Arm, Shoulder, Thorax, Abdomen]
         protection: {blunt: 5, edged: 3, piercing: 2, fire: 4}
-    - {shortcode: CScoat, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: KnSh, type: weapongear}
   system:
     species: human
     sunsign: masara
@@ -190,14 +191,6 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 65}}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 52}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 44}}
-    - {model: sohl-sohl-armorgear-mcwl}
-    - {model: sohl-sohl-armorgear-qcwl}
-    - {model: sohl-sohl-armorgear-cscoat}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-knsh}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

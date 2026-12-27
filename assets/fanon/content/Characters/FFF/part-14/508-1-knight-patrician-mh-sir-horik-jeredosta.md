@@ -23,6 +23,35 @@ data:
   harnworld: {realm: "", ritual: [halea, agrik]}
   packFolder: fffnobles
   occupation: Knight Patrician
+  items:
+    - {key: crobe, model: commons-note-armorgear-crobe, hm3: {system: {isEquipped: false}}}
+    - {key: cleg, model: commons-note-armorgear-cleg, hm3: {system: {isEquipped: false}}}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot, hm3: {system: {isEquipped: false}}}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl, hm3: {system: {isEquipped: false}}}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broad (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: qtrsr, model: commons-note-armorgear-qtrsr}
+    - {key: mcwl, model: commons-note-armorgear-mcwl}
+    - {key: mhbk, model: commons-note-armorgear-mhbk}
+    - {key: mleg, model: commons-note-armorgear-mleg}
+    - {key: mmtn, model: commons-note-armorgear-mmtn}
+    - {key: pl34hlm, model: commons-note-armorgear-pl34hlm}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {assocSkill: "Hand (Axe)", isEquipped: false}}
+    - key: lnc
+      model: commons-note-weapongear-lnc
+      hm3: {system: {assocSkill: "Lance (Polearm)", isEquipped: false}}
+    - key: kish
+      model: commons-note-weapongear-kish
+      hm3: {system: {assocSkill: "Kite (Shield)", isEquipped: false, piercing: -1}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 2550}}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 8}}
 hm3:
   type: character
   items:
@@ -107,30 +136,6 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 33, skillBase: {value: 14}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 65, skillBase: {value: 14}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 31, skillBase: {value: 15}}}
-    - {shortcode: CRobe, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: CLeg, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtCBoot, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtGntl, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: "Broad (Sword)"}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: QCwl, type: armorgear}
-    - {shortcode: QGmb, type: armorgear}
-    - {shortcode: QLeg, type: armorgear}
-    - {shortcode: MCwl, type: armorgear}
-    - {shortcode: MHbk, type: armorgear}
-    - {shortcode: MLeg, type: armorgear}
-    - {shortcode: MMtn, type: armorgear}
-    - {shortcode: Pl34Hlm, type: armorgear}
-    - {shortcode: HAxe, type: weapongear, system: {assocSkill: "Hand (Axe)", isEquipped: false}}
-    - shortcode: Lnc
-      type: weapongear
-      system: {assocSkill: "Lance (Polearm)", isEquipped: false}
-    - shortcode: KiSh
-      type: weapongear
-      system: {assocSkill: "Kite (Shield)", isEquipped: false, piercing: -1}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 2550}}
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 8}}
     - {name: Usurers’ notes from western cities, type: miscgear, system: {quantity: 1}}
     - {name: Notebook, type: miscgear, system: {quantity: 1}}
   system:
@@ -214,25 +219,7 @@ sohl:
       system: {shortcode: anmcfthorsesanimalcraft, masteryLevelBase: 46}
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 47}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 31}}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-armorgear-qcwl}
     - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-qtrsr}
-    - {model: sohl-sohl-armorgear-mcwl}
-    - {model: sohl-sohl-armorgear-mhbk}
-    - {model: sohl-sohl-armorgear-mleg}
-    - {model: sohl-sohl-armorgear-mmtn}
-    - {model: sohl-sohl-armorgear-pl34hlm}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-lnc}
-    - {model: sohl-sohl-weapongear-kish}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 2550}}
-    - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 8}}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

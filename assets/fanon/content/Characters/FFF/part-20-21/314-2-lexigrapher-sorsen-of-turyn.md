@@ -23,6 +23,20 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffguilded
   occupation: Lexigrapher
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ccap, model: commons-note-armorgear-ccap}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: cshoe, model: commons-note-armorgear-cshoe, hm3: {system: {isEquipped: false}}}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {assocSkill: "Roundshield (Shield)", piercing: -1}}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {assocSkill: "Handaxe (Axe)", piercing: -1}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 98}}
 hm3:
   type: character
   items:
@@ -113,18 +127,7 @@ hm3:
     - {shortcode: inkcraft, type: skill, system: {masteryLevel: 61, skillBase: {value: 14}}}
     - {shortcode: mathematics, type: skill, system: {masteryLevel: 31, skillBase: {value: 11}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 61, skillBase: {value: 14}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: CCap, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: CShoe, type: armorgear, system: {isEquipped: false}}
     - {name: Knife, type: miscgear, system: {weight: 1, value: 6}}
-    - shortcode: RndSh
-      type: weapongear
-      system: {assocSkill: "Roundshield (Shield)", piercing: -1}
-    - {shortcode: HAxe, type: weapongear, system: {assocSkill: "Handaxe (Axe)", piercing: -1}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 98}}
   system:
     species: human
     sunsign: aralius
@@ -219,16 +222,7 @@ sohl:
       name: Parchment/Vellum (Hidework)
       system: {shortcode: hideparchmentvellumhidework, masteryLevelBase: 96}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 31}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ccap}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-cshoe}
     - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 98}}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

@@ -23,6 +23,18 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Bailiff
+  items:
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broadsword (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 2}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 439}}
 hm3:
   type: character
   items:
@@ -111,15 +123,6 @@ hm3:
     - {shortcode: survival, type: skill, system: {masteryLevel: 57, skillBase: {value: 12}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 32, skillBase: {value: 15}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 57, skillBase: {value: 12}}}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: CScoat, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: Broadsword (Sword)}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 2}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 439}}
   system:
     species: human
     sunsign: ahnu/feniri
@@ -204,15 +207,6 @@ sohl:
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 54}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 50}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 32}}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-cscoat}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 2}}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 439}}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

@@ -23,6 +23,38 @@ data:
   harnworld: {realm: "", ritual: [peoni, larani]}
   packFolder: fffnobles
   occupation: Fighting Order (MH)
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: plvamb, model: commons-note-armorgear-plvamb}
+    - {key: rhbk, model: commons-note-armorgear-rhbk}
+    - key: bcfl
+      model: commons-note-weapongear-bcfl
+      hm3: {system: {assocSkill: "Ball and Chain (Flail)", piercing: -1}}
+    - key: bstdswd
+      model: commons-note-weapongear-bstdswd
+      hm3: {system: {assocSkill: "Bastard (Sword)", edged: 6}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - key: knsh
+      model: commons-note-weapongear-knsh
+      hm3: {system: {assocSkill: "Knight (Shield)", piercing: -1}}
+    - key: lbw100
+      model: commons-note-weapongear-lbw100
+      hm3: {system: {assocSkill: "Long (Bow)"}}
+    - key: arwstd
+      model: commons-note-projectilegear-arwstd
+      data: {quantity: 24}
+      hm3: {system: {assocSkill: "Long (Bow)"}}
+    - key: lnc
+      model: commons-note-weapongear-lnc
+      hm3: {system: {assocSkill: "Lance (Polearm)", isEquipped: false}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: tndrbx, model: commons-note-miscgear-tndrbx}
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 236}}
 hm3:
   type: character
   items:
@@ -122,29 +154,7 @@ hm3:
     - {shortcode: tracking, type: skill, system: {masteryLevel: 16, skillBase: {value: 13}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 42, skillBase: {value: 13}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 24, skillBase: {value: 10}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: LtKBoot, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: PlVamb, type: armorgear}
-    - {shortcode: RHbk, type: armorgear}
-    - shortcode: BCFl
-      type: weapongear
-      system: {assocSkill: "Ball and Chain (Flail)", piercing: -1}
-    - {shortcode: BstdSwd, type: weapongear, system: {assocSkill: "Bastard (Sword)", edged: 6}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: KnSh, type: weapongear, system: {assocSkill: "Knight (Shield)", piercing: -1}}
-    - {shortcode: LBw, type: weapongear, system: {assocSkill: "Long (Bow)"}}
     - {shortcode: quiversmsh, type: miscgear}
-    - {shortcode: ArwLbw, type: missilegear, system: {assocSkill: "Long (Bow)", quantity: 24}}
-    - shortcode: Lnc
-      type: weapongear
-      system: {assocSkill: "Lance (Polearm)", isEquipped: false}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: tndrbx, type: miscgear}
-    - {shortcode: Kni, type: weapongear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 236}}
     - {name: Brass holy symbol, type: miscgear, system: {quantity: 1}}
   system:
     species: human
@@ -236,22 +246,7 @@ sohl:
     - {model: sohl-sohl-skill-txtl, system: {masteryLevelBase: 18}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 16}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-ltkboot}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-armorgear-plvamb}
-    - {model: sohl-sohl-armorgear-rhbk}
-    - {model: sohl-sohl-weapongear-bcfl}
-    - {model: sohl-sohl-weapongear-bstdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-knsh}
     - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-weapongear-lnc}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-tndrbx}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 236}}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

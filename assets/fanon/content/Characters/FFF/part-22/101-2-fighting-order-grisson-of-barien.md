@@ -24,6 +24,25 @@ data:
   packFolder: fffmilitary
   affiliations: {fffwulfricsraiders: {rank: 1}}
   occupation: Fighting Order (MF)
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: rnvest, model: commons-note-armorgear-rnvest}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: spr, model: commons-note-weapongear-spr}
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: dgr, model: commons-note-weapongear-dgr, data: {quantity: 2}}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {piercing: -1, assocSkill: "Roundshield (Shield)"}}
+    - {key: litebdrl, model: commons-note-miscgear-litebdrl}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 33}}
+    - {key: pursebuckram, model: commons-note-containergear-pursebuckram, name: "Coin purse"}
+    - key: falcn
+      model: commons-note-weapongear-falcn
+      hm3: {system: {assocSkill: "Falchion (Sword)"}}
 hm3:
   type: character
   items:
@@ -99,19 +118,7 @@ hm3:
     - {shortcode: tracking, type: skill, system: {masteryLevel: 30, skillBase: {value: 9}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 44, skillBase: {value: 14}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 38, skillBase: {value: 9}}}
-    - {shortcode: CTunic, type: armorgear}
     - {shortcode: CTunic, type: armorgear, system: {shortcode: ctunic2}}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: RnVest, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: KVamb, type: armorgear}
-    - {shortcode: Spr, type: weapongear}
-    - {shortcode: BrdSwd, type: weapongear}
-    - {shortcode: Dgr, type: weapongear, system: {quantity: 2}}
-    - shortcode: RndSh
-      type: weapongear
-      system: {piercing: -1, assocSkill: "Roundshield (Shield)"}
     - name: Cloth Cloak
       type: armorgear
       system:
@@ -119,11 +126,7 @@ hm3:
         locations: [Upper Arm, Shoulder, Thorax, Abdomen, Hip]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
         isEquipped: false
-    - {shortcode: LiteBdrl, type: miscgear}
     - {name: Camping gear, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 33}}
-    - {shortcode: pursebuckram, type: containergear, name: Coin purse}
-    - {shortcode: Falcn, type: weapongear, system: {assocSkill: "Falchion (Sword)"}}
   system:
     species: human
     sunsign: angberelius-nadai cusp
@@ -202,21 +205,8 @@ sohl:
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 26}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 44}}
-    - {model: sohl-sohl-armorgear-ctunic}
     - {model: sohl-sohl-armorgear-ctunic, system: {shortcode: ctunic2}}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-armorgear-rnvest}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-kvamb}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr, system: {quantity: 2}}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-miscgear-litebdrl}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 33}}
     - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
-    - {model: sohl-sohl-weapongear-falcn}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

@@ -23,6 +23,15 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffunguilded
   occupation: Fisherman
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: dgr, model: commons-note-weapongear-dgr, hm3: {system: {weaponQuality: 10}}}
+    - {key: clb, model: commons-note-weapongear-clb, hm3: {system: {piercing: -1}}}
+    - {key: lockpickslongpackof12, model: commons-note-miscgear-lockpickslongpackof12}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 12}}
 hm3:
   type: character
   items:
@@ -81,14 +90,6 @@ hm3:
     - {shortcode: shipwright, type: skill, system: {masteryLevel: 26, skillBase: {value: 12}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 50, skillBase: {value: 11}}}
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 53, skillBase: {value: 11}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Dgr, type: weapongear, system: {weaponQuality: 10}}
-    - {shortcode: Clb, type: weapongear, system: {piercing: -1}}
-    - {shortcode: lockpickslongpackof12, type: miscgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 12}}
     - {name: Wooden Ilviran holy symbol +, type: miscgear, system: {quantity: 1}}
   system:
     species: human
@@ -168,14 +169,7 @@ sohl:
     - {model: sohl-sohl-skill-pilt, system: {masteryLevelBase: 23}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-shpw, system: {masteryLevelBase: 26}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-clb}
     - {model: sohl-sohl-miscgear-lkpickkit}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 12}}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

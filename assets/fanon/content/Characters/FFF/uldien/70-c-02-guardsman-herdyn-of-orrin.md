@@ -16,6 +16,15 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffmilitary
   occupation: Nightwatchman
+  items:
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: wtunic, model: commons-note-armorgear-wtunic}
+    - {key: wleg, model: commons-note-armorgear-wleg}
+    - {key: wcap, model: commons-note-armorgear-wcap}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: paxe, model: commons-note-weapongear-paxe}
+    - {key: clb, model: commons-note-weapongear-clb}
+    - {key: dgr, model: commons-note-weapongear-dgr}
 hm3:
   type: character
   items:
@@ -77,19 +86,11 @@ hm3:
     - {shortcode: law, type: skill, system: {masteryLevel: 24, skillBase: {value: 12}}}
     - {shortcode: physician, type: skill, system: {masteryLevel: 26, skillBase: {value: 13}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 48, skillBase: {value: 16}}}
-    - {shortcode: WClk, type: armorgear}
-    - {shortcode: WTunic, type: armorgear}
-    - {shortcode: WLeg, type: armorgear}
     - {name: Linen undergarments, type: miscgear, system: {quantity: 1}}
-    - {shortcode: WCap, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
     - {name: Lantern, type: miscgear, system: {quantity: 1}}
     - {name: Horn, type: miscgear, system: {quantity: 1}}
     - {name: Keyring, type: miscgear, system: {quantity: 1}}
     - {name: Manacles, type: miscgear, system: {quantity: 1}}
-    - {shortcode: PAxe, type: weapongear}
-    - {shortcode: Clb, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
   system:
     species: human
     sunsign: aralius
@@ -169,14 +170,6 @@ sohl:
     - {model: sohl-sohl-skill-agri, system: {masteryLevelBase: 34}}
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 39}}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 24}}
-    - {model: sohl-sohl-armorgear-wclk}
-    - {model: sohl-sohl-armorgear-wtunic}
-    - {model: sohl-sohl-armorgear-wleg}
-    - {model: sohl-sohl-armorgear-wcap}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-paxe}
-    - {model: sohl-sohl-weapongear-clb}
-    - {model: sohl-sohl-weapongear-dgr}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

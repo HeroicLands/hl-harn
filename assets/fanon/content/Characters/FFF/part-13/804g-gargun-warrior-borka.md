@@ -17,6 +17,7 @@ data:
   harnworld: {realm: "", ritual: []}
   packFolder: fffnonhumans
   occupation: Warrior
+  items: [{key: mankar, model: weapongear-mankar}]
 hm3:
   type: character
   items:
@@ -65,7 +66,6 @@ hm3:
       system: {type: Combat, skillBase.value: 19, masteryLevel: 114}
     - {shortcode: herblore, type: skill, system: {masteryLevel: 70}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 60}}
-    - {shortcode: Mankar, type: weapongear}
     - name: Bite
       type: weapongear
       data: {icon: icon-skollfangs}

@@ -16,6 +16,11 @@ data:
   harnworld: {realm: "", ritual: [saveknor]}
   packFolder: fffmages
   occupation: Odivshe Shenava
+  items:
+    - {key: wrobe, model: commons-note-armorgear-wrobe}
+    - {key: wclk, model: commons-note-armorgear-wclk}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: dgr, model: commons-note-weapongear-dgr}
 hm3:
   type: character
   items:
@@ -158,11 +163,7 @@ hm3:
     - {shortcode: store, type: spell}
     - {name: Trigger (IV), type: spell, system: {convocation: Neutral, level: 4}}
     - {name: Dispell (VI), type: spell, system: {convocation: Neutral, level: 6}}
-    - {shortcode: WRobe, type: armorgear}
-    - {shortcode: WClk, type: armorgear}
     - {name: Fine linen undergarments, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
   system:
     species: human
     sunsign: masara
@@ -269,10 +270,6 @@ sohl:
     - {model: sohl-sohl-skill-fish, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 64}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 33}}
-    - {model: sohl-sohl-armorgear-wrobe}
-    - {model: sohl-sohl-armorgear-wclk}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
     - {name: "Save-K'nor", type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: "Save-K'nor"
       type: skill

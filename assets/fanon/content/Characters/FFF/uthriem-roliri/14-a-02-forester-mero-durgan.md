@@ -17,6 +17,21 @@ data:
   harnworld: {realm: "", ritual: [siem, larani]}
   packFolder: fffunguilded
   occupation: Royal Forester and Uthriem Roliri Ranger
+  items:
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: khlfhelm, model: commons-note-armorgear-khlfhelm}
+    - key: lbw100
+      model: commons-note-weapongear-lbw100
+      hm3: {system: {assocSkill: "Longbow (Bow)"}}
+    - {key: falcn, model: commons-note-weapongear-falcn}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: bklr, model: commons-note-weapongear-bklr, hm3: {system: {piercing: -1}}}
+    - {key: qtnc, model: commons-note-armorgear-qtnc, hm3: {system: {isEquipped: false}}}
+    - {key: mbyr, model: commons-note-armorgear-mbyr, hm3: {system: {isEquipped: false}}}
+    - {key: mcwl, model: commons-note-armorgear-mcwl, hm3: {system: {isEquipped: false}}}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm, hm3: {system: {isEquipped: false}}}
 hm3:
   type: character
   items:
@@ -82,18 +97,6 @@ hm3:
     - {shortcode: weatherlore, type: skill, system: {masteryLevel: 52}}
     - {name: Uldin’s Tent, type: invocation, system: {diety: Siem}}
     - {name: Spark, type: invocation, system: {diety: Siem}}
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: KHlfHelm, type: armorgear}
-    - {shortcode: LBw, type: weapongear, system: {assocSkill: "Longbow (Bow)"}}
-    - {shortcode: Falcn, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Bklr, type: weapongear, system: {piercing: -1}}
-    - {shortcode: QTnc, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: MByr, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: MCwl, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: PlHHelm, type: armorgear, system: {isEquipped: false}}
   system:
     species: human
     sunsign: hirin/nadai
@@ -179,17 +182,6 @@ sohl:
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 60}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 28}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-khlfhelm}
-    - {model: sohl-sohl-weapongear-falcn}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-bklr}
-    - {model: sohl-sohl-armorgear-qtnc}
-    - {model: sohl-sohl-armorgear-mbyr}
-    - {model: sohl-sohl-armorgear-mcwl}
-    - {model: sohl-sohl-armorgear-plhhelm}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

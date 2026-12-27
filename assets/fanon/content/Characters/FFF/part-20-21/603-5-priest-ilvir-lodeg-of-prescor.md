@@ -23,6 +23,13 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffclergy
   occupation: Ilviran Priest
+  items:
+    - {key: kni, model: commons-note-weapongear-kni}
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: cleg, model: commons-note-armorgear-cleg, hm3: {system: {isEquipped: false}}}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 29}}
 hm3:
   type: character
   items:
@@ -106,14 +113,8 @@ hm3:
     - {shortcode: laborofchuchlean, type: invocation}
     - {shortcode: vlastatears, type: invocation}
     - {name: Staff, type: miscgear, system: {weight: 4, value: 36}}
-    - {shortcode: Kni, type: weapongear}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: CHood, type: armorgear}
-    - {shortcode: CLeg, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtShoe, type: armorgear}
     - {name: Rope belt, type: miscgear, system: {quantity: 1}}
     - {name: Holy book, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 29}}
     - {name: Ilviran holy symbol, type: miscgear, system: {quantity: 1}}
   system:
     species: human
@@ -213,12 +214,6 @@ sohl:
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 33}}
     - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 29}}
     - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 29}}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

@@ -23,6 +23,20 @@ data:
   harnworld: {realm: "", ritual: [halea]}
   packFolder: fffguilded
   occupation: Perfumer
+  items:
+    - {key: vdress, model: commons-note-armorgear-vdress}
+    - {key: beltwaist, model: commons-note-miscgear-beltwaist}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: dgr, model: commons-note-weapongear-dgr, hm3: {system: {weaponQuality: 13}}}
+    - key: whp
+      model: commons-note-weapongear-whp
+      hm3: {system: {isEquipped: false, weaponQuality: 11, blunt: 4, edged: 6}}
+    - key: sbw
+      model: commons-note-weapongear-sbw
+      hm3: {system: {assocSkill: "Short (Bow)", isEquipped: false}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: gldcrwn, model: commons-note-miscgear-gldcrwn, data: {quantity: 2}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 183}}
 hm3:
   type: character
   items:
@@ -104,19 +118,8 @@ hm3:
     - {shortcode: law, type: skill, system: {masteryLevel: 50, skillBase: {value: 14}}}
     - {shortcode: mathematics, type: skill, system: {masteryLevel: 46, skillBase: {value: 15}}}
     - {shortcode: perfumery, type: skill, system: {masteryLevel: 74, skillBase: {value: 16}}}
-    - {shortcode: VDress, type: armorgear}
-    - {shortcode: beltwaist, type: miscgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Dgr, type: weapongear, system: {weaponQuality: 13}}
-    - shortcode: Whp
-      type: weapongear
-      system: {isEquipped: false, weaponQuality: 11, blunt: 4, edged: 6}
-    - {shortcode: SBw, type: weapongear, system: {assocSkill: "Short (Bow)", isEquipped: false}}
     - {shortcode: quiversmsh, type: miscgear}
     - {shortcode: ArwSbw, type: missilegear, system: {assocSkill: "Short (Bow)", quantity: 24}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: gldcrwn, type: miscgear, system: {quantity: 2}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 183}}
     - name: Usurers’ notes
       type: miscgear
       system: {quantity: 1, notes: From all the major cities on Hârn}
@@ -218,15 +221,7 @@ sohl:
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 50}}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 46}}
     - {model: sohl-sohl-skill-pfmy, system: {masteryLevelBase: 74}}
-    - {model: sohl-sohl-armorgear-vdress}
-    - {model: sohl-sohl-miscgear-beltwaist}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-whp}
     - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-gldcrwn, system: {quantity: 2}}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 183}}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

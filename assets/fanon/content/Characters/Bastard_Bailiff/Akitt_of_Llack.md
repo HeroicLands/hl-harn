@@ -11,6 +11,14 @@ data:
   gender: male
   occupation: "Bailiff and Master Timberwright"
   packFolder: bastardbailiff
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: sbw, model: commons-note-weapongear-sbw}
 hm3:
   type: character
   items:
@@ -95,13 +103,6 @@ hm3:
     - {shortcode: larani, type: skill, system: {masteryLevel: 11, skillBase: {value: 11}}}
     - {shortcode: sword, type: skill, system: {masteryLevel: 31, skillBase: {value: 7}}}
     - {shortcode: bow, type: skill, system: {masteryLevel: 28, skillBase: {value: 9}}}
-    - {shortcode: CTunic, type: armorgear}
-    - {shortcode: CHood, type: armorgear}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtTunic, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: ShrtSwd, type: weapongear}
-    - {shortcode: SBw, type: weapongear}
     - {shortcode: ArwSbw, type: missilegear, name: Arrow (Shortbow), system: {quantity: 12}}
   system:
     species: human
@@ -187,12 +188,6 @@ sohl:
     - model: sohl-sohl-skill-ritual
       name: "Larani"
       system: {shortcode: larani, masteryLevelBase: 11}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-lttunic}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-shrtswd}
     - {model: sohl-sohl-weapongear-lbw50, name: "Shortbow"}
     - {model: sohl-sohl-projectilegear-arwstd, name: "Arrow", system: {quantity: 12}}
   system:

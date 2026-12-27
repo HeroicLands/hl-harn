@@ -22,6 +22,9 @@ data:
   harnworld: {realm: "", ritual: [saveknor]}
   packFolder: fffmages
   occupation: Shek-Pvar (Odivshe)
+  items:
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 68}}
 hm3:
   type: character
   items:
@@ -103,7 +106,6 @@ hm3:
       name: Prescience (F2)
       system: {masteryLevel: 54, skillBase: {value: 18}}
     - {name: "Hiri-Delyn* [18]", type: miscgear, system: {quantity: 1, notes: Vest}}
-    - {shortcode: Dgr, type: weapongear}
     - name: Badge of office
       type: miscgear
       system: {quantity: 1, notes: White hand on a field of white}
@@ -115,7 +117,6 @@ hm3:
     - {name: "Cord of Querelia-Sim 100 ft. [100]", type: miscgear, system: {quantity: 1}}
     - {name: Cup, type: miscgear, system: {quantity: 1, notes: "Decanter of Tears [24]"}}
     - {name: "Bags of Indethen [100]", type: miscgear, system: {quantity: 1, notes: "1 pair"}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 68}}
     - name: Cloth tunic
       type: armorgear
       system:
@@ -257,8 +258,6 @@ sohl:
     - {model: sohl-sohl-skill-pilt, system: {masteryLevelBase: 70}}
     - {model: sohl-sohl-skill-smsh, system: {masteryLevelBase: 80}}
     - {model: sohl-sohl-skill-shpw, system: {masteryLevelBase: 80}}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 68}}
     - {name: "Save-K'nor", type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: "Save-K'nor"
       type: skill

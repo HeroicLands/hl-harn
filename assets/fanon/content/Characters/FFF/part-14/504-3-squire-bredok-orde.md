@@ -23,6 +23,37 @@ data:
   harnworld: {realm: "", ritual: [halea, agrik]}
   packFolder: fffnobles
   occupation: Squire
+  items:
+    - {key: crobe, model: commons-note-armorgear-crobe, hm3: {system: {isEquipped: false}}}
+    - {key: cleg, model: commons-note-armorgear-cleg, hm3: {system: {isEquipped: false}}}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - key: brdswd
+      model: commons-note-weapongear-brdswd
+      hm3: {system: {assocSkill: "Broad (Sword)"}}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: gcoat, model: commons-note-armorgear-gcoat}
+    - {key: qtrsr, model: commons-note-armorgear-qtrsr}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - key: haxe
+      model: commons-note-weapongear-haxe
+      hm3: {system: {assocSkill: "Hand (Axe)", isEquipped: false}}
+    - key: jpole
+      model: commons-note-weapongear-jpole
+      hm3:
+        system:
+          assocSkill: "Lance (Polearm)"
+          isEquipped: false
+          weaponQuality: 11
+          blunt: 4
+          piercing: 8
+    - key: kish
+      model: commons-note-weapongear-kish
+      hm3: {system: {assocSkill: "Kite (Shield)", isEquipped: false, piercing: -1}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 50}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
 hm3:
   type: character
   items:
@@ -106,31 +137,6 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 26, skillBase: {value: 13}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 51, skillBase: {value: 17}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 30, skillBase: {value: 15}}}
-    - {shortcode: CRobe, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: CLeg, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: BrdSwd, type: weapongear, system: {assocSkill: "Broad (Sword)"}}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: QCwl, type: armorgear}
-    - {shortcode: QGmb, type: armorgear}
-    - {shortcode: QLeg, type: armorgear}
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: HAxe, type: weapongear, system: {assocSkill: "Hand (Axe)", isEquipped: false}}
-    - shortcode: JPole
-      type: weapongear
-      system:
-        assocSkill: "Lance (Polearm)"
-        isEquipped: false
-        weaponQuality: 11
-        blunt: 4
-        piercing: 8
-    - shortcode: KiSh
-      type: weapongear
-      system: {assocSkill: "Kite (Shield)", isEquipped: false, piercing: -1}
-    - {shortcode: pence, type: miscgear, system: {quantity: 50}}
-    - {shortcode: beltpouchl3, type: containergear}
   system:
     species: human
     sunsign: aralius/ulandus
@@ -212,21 +218,7 @@ sohl:
       system: {shortcode: anmcfthorsesanimalcraft, masteryLevelBase: 80}
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 13}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 30}}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-armorgear-qcwl}
     - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-qtrsr}
-    - {model: sohl-sohl-armorgear-mbyr}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-weapongear-haxe}
-    - {model: sohl-sohl-weapongear-jpole}
-    - {model: sohl-sohl-weapongear-kish}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 50}}
-    - {model: sohl-sohl-containergear-beltpouchl3}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

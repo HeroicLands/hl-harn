@@ -17,6 +17,14 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffmages
   occupation: Fyvrian Shek Pvar and Uthriem Roliri Apprentice
+  items:
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: khlfhelm, model: commons-note-armorgear-khlfhelm}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: stf, model: commons-note-weapongear-stf, hm3: {system: {assocSkill: "Staff (Spear)"}}}
+    - {key: sbw, model: commons-note-weapongear-sbw}
 hm3:
   type: character
   items:
@@ -99,13 +107,6 @@ hm3:
     - {shortcode: tongueofpvara, type: spell}
     - {name: Ear of Pvara (I), type: spell, system: {convocation: Neutral, level: 1}}
     - {shortcode: focus, type: spell}
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: KHlfHelm, type: armorgear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Stf, type: weapongear, system: {assocSkill: "Staff (Spear)"}}
-    - {shortcode: SBw, type: weapongear}
   system:
     species: human
     sunsign: ulandus
@@ -195,12 +196,6 @@ sohl:
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 32}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 34}}
     - {model: sohl-sohl-skill-wood, system: {masteryLevelBase: 32}}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-khlfhelm}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-stf}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

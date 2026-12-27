@@ -23,6 +23,14 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffclergy
   occupation: Ilviran Priest
+  items:
+    - {key: stf, model: commons-note-weapongear-stf, hm3: {system: {assocSkill: "Staff (Spear)"}}}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Knife (Dagger)"}}}
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: cleg, model: commons-note-armorgear-cleg, hm3: {system: {isEquipped: false}}}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 14}}
 hm3:
   type: character
   items:
@@ -131,15 +139,8 @@ hm3:
     - {shortcode: serpentoftheclaw, type: invocation}
     - {name: Succor of Bakyn (IV), type: invocation, system: {diety: Ilvir, circle: 4}}
     - {shortcode: ilvirschild, type: invocation}
-    - {shortcode: Stf, type: weapongear, system: {assocSkill: "Staff (Spear)"}}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "Knife (Dagger)"}}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: CHood, type: armorgear}
-    - {shortcode: CLeg, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtShoe, type: armorgear}
     - {name: Rope belt, type: miscgear, system: {quantity: 1}}
     - {name: Holy book, type: miscgear, system: {quantity: 1}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 14}}
     - {name: Ilviran holy symbol, type: miscgear, system: {quantity: 1}}
   system:
     species: human
@@ -240,13 +241,6 @@ sohl:
     - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 31}}
     - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 35}}
     - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 35}}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 14}}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

@@ -17,6 +17,14 @@ data:
   harnworld: {realm: "", ritual: [siem]}
   packFolder: fffclergy
   occupation: "Herbalist, Inthiar, and Uthriem Roliri Guardian"
+  items:
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: crobe, model: commons-note-armorgear-crobe}
+    - {key: lkni, model: commons-note-weapongear-lkni}
+    - {key: hartbow, model: weapongear-hartbow}
 hm3:
   type: character
   items:
@@ -105,13 +113,6 @@ hm3:
     - {name: Restore Health (IV), type: invocation, system: {diety: Siem, circle: 4}}
     - {name: Sustenance (IV), type: invocation, system: {diety: Siem, circle: 4}}
     - {name: Bewilderment (IV), type: invocation, system: {diety: Siem, circle: 4}}
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: LtCowl, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: CRobe, type: armorgear}
-    - {shortcode: LKni, type: weapongear}
-    - {shortcode: HBw, type: weapongear}
   system:
     species: human
     sunsign: ulandus/lado
@@ -215,12 +216,6 @@ sohl:
     - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 52}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 75}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 28}}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-armorgear-ltcowl}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-armorgear-crobe}
-    - {model: sohl-sohl-weapongear-lkni}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

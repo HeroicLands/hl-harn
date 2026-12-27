@@ -24,6 +24,14 @@ data:
   harnworld: {realm: "", ritual: [agrik, larani]}
   packFolder: fffnonhumans
   occupation: King
+  items:
+    - {key: baxe, model: commons-note-weapongear-baxe}
+    - {key: mankar, model: weapongear-mankar}
+    - {key: cloin, model: commons-note-armorgear-cloin}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: kail, model: commons-note-armorgear-kail}
+    - {key: kvamb, model: commons-note-armorgear-kvamb}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 36}}
 hm3:
   type: character
   items:
@@ -83,8 +91,6 @@ hm3:
     - {shortcode: mining, type: skill, system: {masteryLevel: 91}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 48}}
     - {shortcode: timbercraft, type: skill, system: {masteryLevel: 20}}
-    - {shortcode: BAxe, type: weapongear}
-    - {shortcode: Mankar, type: weapongear}
     - {shortcode: HndArm, type: weapongear}
     - {shortcode: Head, type: weapongear}
     - {shortcode: FtLgKn, type: weapongear}
@@ -98,7 +104,6 @@ hm3:
         protection.edged: 3
         protection.piercing: 1
         protection.fire: 3
-    - {shortcode: CLoin, type: armorgear}
     - name: Kurbul Girdle
       type: armorgear
       data: {icon: sohl-none-icon-armor}
@@ -112,10 +117,6 @@ hm3:
         protection.edged: 5
         protection.piercing: 4
         protection.fire: 3
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: KAil, type: armorgear}
-    - {shortcode: KVamb, type: armorgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 36}}
   system:
     species: gargu-hyeka
     sunsign: nadal

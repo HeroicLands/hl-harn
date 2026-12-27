@@ -23,6 +23,13 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Young noble
+  items:
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: dgr, model: commons-note-weapongear-dgr, hm3: {system: {weaponQuality: 13, edged: 3}}}
+    - key: shrtswd
+      model: commons-note-weapongear-shrtswd
+      hm3: {system: {weaponQuality: 18, blunt: 3, edged: 6, piercing: 6}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 36}}
 hm3:
   type: character
   items:
@@ -116,18 +123,12 @@ hm3:
           - Knee
           - Calf
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Dgr, type: weapongear, system: {weaponQuality: 13, edged: 3}}
     - {name: Enchanted, type: miscgear, system: {quantity: 1}}
-    - shortcode: ShrtSwd
-      type: weapongear
-      system: {weaponQuality: 18, blunt: 3, edged: 6, piercing: 6}
     - name: Copy of the Shiran Handbook
       type: miscgear
       system: {quantity: 1, notes: "See Tomes & Scrolls"}
     - {name: Silver earrings with 8ct quartz, type: miscgear, system: {quantity: 1, value: 650}}
     - {name: Silver ring with 6ct carnelian, type: miscgear, system: {quantity: 1, value: 930}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 36}}
   system:
     species: human
     sunsign: tai
@@ -219,10 +220,6 @@ sohl:
     - model: sohl-sohl-skill-txtl
       name: Needlecraft (Textilecraft)
       system: {shortcode: txtlneedlecrafttextilecraft, masteryLevelBase: 52}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 36}}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

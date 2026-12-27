@@ -24,6 +24,22 @@ data:
   packFolder: fffguilded
   affiliations: {fffbaggagetrain: {rank: 1}}
   occupation: Ostler
+  items:
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - key: shrtswd
+      model: commons-note-weapongear-shrtswd
+      hm3: {system: {assocSkill: "Shortsword (Sword)"}}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Knife (Dagger)"}}}
+    - {key: whp, model: commons-note-weapongear-whp}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 28}}
+    - {key: clb, model: commons-note-weapongear-clb, hm3: {system: {piercing: -1}}}
+    - key: rndsh
+      model: commons-note-weapongear-rndsh
+      hm3: {system: {piercing: -1, assocSkill: "Round-shield (Shield)"}}
+    - {key: slng, model: commons-note-weapongear-slng}
 hm3:
   type: character
   items:
@@ -102,22 +118,9 @@ hm3:
         material: Cloth
         locations: [Forearm, Elbow, Upper Arm, Shoulder, Thorax, Abdomen]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: CLeg, type: armorgear}
-    - {shortcode: LtCowl, type: armorgear}
     - {shortcode: LtCowl, type: armorgear, system: {shortcode: ltcowl2, isEquipped: false}}
     - {name: Coat, type: miscgear, system: {quantity: 1}}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: ShrtSwd, type: weapongear, system: {assocSkill: "Shortsword (Sword)"}}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "Knife (Dagger)"}}
     - {shortcode: Kni, type: weapongear, system: {shortcode: kni2, assocSkill: "Knife (Dagger)"}}
-    - {shortcode: Whp, type: weapongear}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 28}}
-    - {shortcode: Clb, type: weapongear, system: {piercing: -1}}
-    - shortcode: RndSh
-      type: weapongear
-      system: {piercing: -1, assocSkill: "Round-shield (Shield)"}
-    - {shortcode: Slng, type: weapongear}
   system:
     species: human
     sunsign: hirin
@@ -197,19 +200,8 @@ sohl:
       name: Horsecraft (Animalcraft)
       system: {shortcode: anmcfthorsecraftanimalcraft, masteryLevelBase: 75}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ltcowl}
     - {model: sohl-sohl-armorgear-ltcowl, system: {shortcode: ltcowl2}}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-weapongear-kni}
     - {model: sohl-sohl-weapongear-kni, system: {shortcode: kni2}}
-    - {model: sohl-sohl-weapongear-whp}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 28}}
-    - {model: sohl-sohl-weapongear-clb}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-slng}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

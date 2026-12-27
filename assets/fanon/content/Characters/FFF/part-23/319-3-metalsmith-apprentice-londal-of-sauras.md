@@ -24,6 +24,14 @@ data:
   packFolder: fffguilded
   affiliations: {fffbaggagetrain: {rank: 1}}
   occupation: Blacksmith
+  items:
+    - {key: ctunic, model: commons-note-armorgear-ctunic}
+    - {key: cleg, model: commons-note-armorgear-cleg}
+    - {key: ccap, model: commons-note-armorgear-ccap}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "Knife (Dagger)"}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 8}}
 hm3:
   type: character
   items:
@@ -90,20 +98,13 @@ hm3:
       system: {shortcode: blacksmithmetalcraft, masteryLevel: 64, skillBase: {value: 17}}
     - {shortcode: mining, type: skill, system: {masteryLevel: 30, skillBase: {value: 15}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 34, skillBase: {value: 17}}}
-    - {shortcode: CTunic, type: armorgear}
     - name: Cloth Shirt
       type: armorgear
       system:
         material: Cloth
         locations: [Forearm, Elbow, Upper Arm, Shoulder, Thorax, Abdomen]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
-    - {shortcode: CLeg, type: armorgear}
     - {name: Swaddle, type: miscgear, system: {quantity: 1}}
-    - {shortcode: CCap, type: armorgear}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "Knife (Dagger)"}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 8}}
   system:
     species: human
     sunsign: feniri
@@ -186,13 +187,6 @@ sohl:
       name: Blacksmith (Metalcraft)
       system: {shortcode: mtlcblacksmithmetalcraft, masteryLevelBase: 64}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 34}}
-    - {model: sohl-sohl-armorgear-ctunic}
-    - {model: sohl-sohl-armorgear-cleg}
-    - {model: sohl-sohl-armorgear-ccap}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-containergear-beltpouchl3}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 8}}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

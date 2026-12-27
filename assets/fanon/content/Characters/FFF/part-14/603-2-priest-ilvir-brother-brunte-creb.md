@@ -23,6 +23,12 @@ data:
   harnworld: {realm: "", ritual: [ilvir]}
   packFolder: fffclergy
   occupation: Ilviran Priest
+  items:
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: stf, model: commons-note-weapongear-stf, hm3: {system: {assocSkill: "Staff (Spear)"}}}
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
+    - {key: herbalointment, model: concoctiongear-herbalointment}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 10}}
 hm3:
   type: character
   items:
@@ -154,12 +160,7 @@ hm3:
         locations: [Upper Arm, Shoulder, Thorax, Abdomen, Hip]
         protection: {blunt: 1, edged: 1, piercing: 1, fire: 1}
         isEquipped: false
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Stf, type: weapongear, system: {assocSkill: "Staff (Spear)"}}
-    - {shortcode: beltpouchl3, type: containergear}
-    - {shortcode: herbalointmentsperinjurylevel, type: miscgear}
     - {shortcode: bandagesperinjurylevel, type: miscgear}
-    - {shortcode: pence, type: miscgear, system: {quantity: 10}}
   system:
     species: human
     sunsign: skorus
@@ -263,12 +264,8 @@ sohl:
       system: {shortcode: lawtrehaenlaw, masteryLevelBase: 61}
     - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 34}}
     - {model: sohl-sohl-mysticalability-tarot, system: {masteryLevelBase: 29}}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-stf}
-    - {model: sohl-sohl-containergear-beltpouchl3}
     - {model: sohl-sohl-miscgear-herbkit}
     - {model: sohl-sohl-miscgear-medsupil}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 10}}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

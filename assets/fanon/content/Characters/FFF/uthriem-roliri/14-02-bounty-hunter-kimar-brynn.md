@@ -17,6 +17,16 @@ data:
   harnworld: {realm: "", ritual: [siem, kubora]}
   packFolder: fffunguilded
   occupation: Bounty Hunter and Uthriem Roliri Ranger
+  items:
+    - {key: qtnc, model: commons-note-armorgear-qtnc}
+    - {key: ltcap, model: commons-note-armorgear-ltcap}
+    - {key: ltvest, model: commons-note-armorgear-ltvest}
+    - {key: lttrsr, model: commons-note-armorgear-lttrsr}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: sbw, model: commons-note-weapongear-sbw, hm3: {system: {assocSkill: "Shortbow (Bow)"}}}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: shrtswd, model: commons-note-weapongear-shrtswd}
+    - {key: spr, model: commons-note-weapongear-spr}
 hm3:
   type: character
   items:
@@ -102,16 +112,7 @@ hm3:
     - {name: Bewilderment (IV), type: invocation, system: {diety: Siem, circle: 4}}
     - {shortcode: siemconsecration, type: invocation}
     - {shortcode: siemcommand, type: invocation}
-    - {shortcode: QTnc, type: armorgear}
-    - {shortcode: LtCap, type: armorgear}
-    - {shortcode: LtVest, type: armorgear}
-    - {shortcode: LtLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
     - {name: Long waterproofed canvas coat, type: miscgear, system: {quantity: 1}}
-    - {shortcode: SBw, type: weapongear, system: {assocSkill: "Shortbow (Bow)"}}
-    - {shortcode: RndSh, type: weapongear}
-    - {shortcode: ShrtSwd, type: weapongear}
-    - {shortcode: Spr, type: weapongear}
   system:
     species: human
     sunsign: tai
@@ -206,14 +207,6 @@ sohl:
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 30}}
     - {model: sohl-sohl-skill-timb, system: {masteryLevelBase: 48}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 84}}
-    - {model: sohl-sohl-armorgear-qtnc}
-    - {model: sohl-sohl-armorgear-ltcap}
-    - {model: sohl-sohl-armorgear-ltvest}
-    - {model: sohl-sohl-armorgear-lttrsr}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-shrtswd}
-    - {model: sohl-sohl-weapongear-spr}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

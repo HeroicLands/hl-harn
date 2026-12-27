@@ -17,6 +17,13 @@ data:
   harnworld: {realm: "", ritual: [larani]}
   packFolder: fffnobles
   occupation: Landed Knight
+  items:
+    - {key: brdswd, model: commons-note-weapongear-brdswd}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: knsh, model: commons-note-weapongear-knsh}
+    - {key: mbyr, model: commons-note-armorgear-mbyr}
+    - {key: mleg, model: commons-note-armorgear-mleg}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
 hm3:
   type: character
   items:
@@ -76,13 +83,7 @@ hm3:
     - {shortcode: shield, type: skill, system: {masteryLevel: 50, skillBase: {value: 13}}}
     - {shortcode: sword, type: skill, system: {masteryLevel: 63, skillBase: {value: 13}}}
     - {shortcode: throwing, type: skill, system: {masteryLevel: 33, skillBase: {value: 16}}}
-    - {shortcode: BrdSwd, type: weapongear}
-    - {shortcode: SBw, type: weapongear}
     - {shortcode: ArwSbw, type: missilegear, system: {quantity: 1}}
-    - {shortcode: KnSh, type: weapongear}
-    - {shortcode: MByr, type: armorgear}
-    - {shortcode: MLeg, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
   system:
     species: human
     sunsign: hirin
@@ -159,11 +160,6 @@ sohl:
     - model: sohl-sohl-skill-lang
       name: "Language: Harnic"
       system: {shortcode: langharnic, masteryLevelBase: 54}
-    - {model: sohl-sohl-weapongear-brdswd}
-    - {model: sohl-sohl-weapongear-knsh}
-    - {model: sohl-sohl-armorgear-mbyr}
-    - {model: sohl-sohl-armorgear-mleg}
-    - {model: sohl-sohl-armorgear-plhhelm}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

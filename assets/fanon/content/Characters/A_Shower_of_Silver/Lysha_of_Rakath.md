@@ -23,6 +23,20 @@ data:
     complexion: [clear]
     extra_features: [Scar across left cheek, Scar on Left Cheek]
   packFolder: ashowerofsilver
+  items:
+    - {key: bklr, model: commons-note-weapongear-bklr}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: falcn, model: commons-note-weapongear-falcn}
+    - {key: sbw, model: commons-note-weapongear-sbw}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: chood, model: commons-note-armorgear-chood}
+    - {key: lskirt, model: commons-note-armorgear-lskirt}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: lleg, model: commons-note-armorgear-lleg}
+    - {key: ltcboot, model: commons-note-armorgear-ltcboot}
+    - {key: lttunic, model: commons-note-armorgear-lttunic}
+    - {key: lshirt, model: commons-note-armorgear-lshirt}
+    - {key: bpchmd, model: commons-note-containergear-bpchmd}
 hm3:
   type: character
   items:
@@ -120,21 +134,8 @@ hm3:
       type: skill
       name: Shortbow (Bow)
       system: {masteryLevel: 84, skillBase: {value: 14}}
-    - {shortcode: Bklr, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: Falcn, type: weapongear}
-    - {shortcode: SBw, type: weapongear}
     - {shortcode: ArwSbw, type: missilegear, name: Arrow (Shortbow), system: {quantity: 12}}
-    - {shortcode: LtCowl, type: armorgear}
-    - {shortcode: CHood, type: armorgear}
-    - {shortcode: LSkirt, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: LLeg, type: armorgear}
-    - {shortcode: LtCBoot, type: armorgear}
-    - {shortcode: LtTunic, type: armorgear}
-    - {shortcode: LShirt, type: armorgear}
     - {shortcode: quiversmsh, type: miscgear}
-    - {shortcode: bpchmd, type: containergear}
   system:
     species: human
     sunsign: nadai
@@ -216,21 +217,10 @@ sohl:
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 42}}
     - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 48}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 39}}
-    - {model: sohl-sohl-weapongear-bklr}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-weapongear-falcn}
     - {model: sohl-sohl-weapongear-lbw50, name: "Shortbow"}
     - {model: sohl-sohl-projectilegear-arwstd, name: "Arrow", system: {quantity: 12}}
-    - {model: sohl-sohl-armorgear-ltcowl}
-    - {model: sohl-sohl-armorgear-chood}
-    - {model: sohl-sohl-armorgear-lskirt}
     - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
-    - {model: sohl-sohl-armorgear-lleg}
-    - {model: sohl-sohl-armorgear-ltcboot}
-    - {model: sohl-sohl-armorgear-lttunic}
-    - {model: sohl-sohl-armorgear-lshirt}
     - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-containergear-bpchmd}
   system:
     body:
       structure:

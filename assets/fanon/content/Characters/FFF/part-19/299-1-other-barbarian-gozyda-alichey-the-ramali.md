@@ -23,6 +23,19 @@ data:
   harnworld: {realm: "", ritual: [oyinath]}
   packFolder: fffbarbarians
   occupation: Slave
+  items:
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - key: dgr
+      model: commons-note-weapongear-dgr
+      name: "Bone dagger"
+      hm3:
+        system:
+          assocSkill: "Bone dagger (Dagger)"
+          weaponQuality: 9
+          blunt: 0
+          edged: 1
+          piercing: 3
+    - {key: beltpouchl3, model: commons-note-containergear-beltpouchl3}
 hm3:
   type: character
   items:
@@ -89,18 +102,7 @@ hm3:
     - {shortcode: hidework, type: skill, system: {masteryLevel: 26, skillBase: {value: 13}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 33, skillBase: {value: 11}}}
     - {name: Armband, type: miscgear, system: {quantity: 1, notes: Left}}
-    - {shortcode: LtShoe, type: armorgear}
     - {name: Throwing stick, type: miscgear, system: {quantity: 1}}
-    - shortcode: Dgr
-      type: weapongear
-      name: Bone dagger
-      system:
-        assocSkill: "Bone dagger (Dagger)"
-        weaponQuality: 9
-        blunt: 0
-        edged: 1
-        piercing: 3
-    - {shortcode: beltpouchl3, type: containergear}
     - {name: Necklace, type: miscgear, system: {quantity: 1, notes: Teeth}}
     - {name: Bandolier, type: miscgear, system: {quantity: 1, notes: Bones}}
     - {name: No value, type: miscgear, system: {quantity: 1}}
@@ -190,9 +192,6 @@ sohl:
       name: "Language: Harnic"
       system: {shortcode: langharnic, masteryLevelBase: 33}
     - {model: sohl-sohl-skill-hide, system: {masteryLevelBase: 26}}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-dgr, name: Bone dagger}
-    - {model: sohl-sohl-containergear-beltpouchl3}
     - {name: Oyinath, type: affiliation, system: {shortcode: oyinath, subType: divine}}
     - name: Oyinath
       type: skill

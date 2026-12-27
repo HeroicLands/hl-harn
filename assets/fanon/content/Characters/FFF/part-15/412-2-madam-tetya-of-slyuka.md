@@ -23,6 +23,12 @@ data:
   harnworld: {realm: "", ritual: [halea]}
   packFolder: fffunguilded
   occupation: Madam
+  items:
+    - {key: vdress, model: commons-note-armorgear-vdress}
+    - {key: slkclk, model: commons-note-armorgear-slkclk, hm3: {system: {isEquipped: false}}}
+    - {key: ltshoe, model: commons-note-armorgear-ltshoe}
+    - {key: kni, model: commons-note-weapongear-kni, hm3: {system: {assocSkill: "knife (Dagger)"}}}
+    - {key: pence, model: commons-note-miscgear-pence, data: {quantity: 304}}
 hm3:
   type: character
   items:
@@ -99,11 +105,6 @@ hm3:
       type: psionic
       name: Telepathy (F3)
       system: {masteryLevel: 47, skillBase: {value: 13}}
-    - {shortcode: VDress, type: armorgear}
-    - {shortcode: SlkClk, type: armorgear, system: {isEquipped: false}}
-    - {shortcode: LtShoe, type: armorgear}
-    - {shortcode: Kni, type: weapongear, system: {assocSkill: "knife (Dagger)"}}
-    - {shortcode: pence, type: miscgear, system: {quantity: 304}}
   system:
     species: human
     sunsign: feniri
@@ -193,11 +194,6 @@ sohl:
     - model: sohl-sohl-skill-txtl
       name: Needlework (Textilecraft)
       system: {shortcode: txtlneedleworktextilecraft, masteryLevelBase: 51}
-    - {model: sohl-sohl-armorgear-vdress}
-    - {model: sohl-sohl-armorgear-slkclk}
-    - {model: sohl-sohl-armorgear-ltshoe}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-miscgear-pence, system: {quantity: 304}}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

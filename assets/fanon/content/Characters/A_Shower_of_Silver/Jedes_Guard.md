@@ -11,6 +11,19 @@ data:
   gender: male
   occupation: "Guard (Medium Foot)"
   packFolder: ashowerofsilver
+  items:
+    - {key: spr, model: commons-note-weapongear-spr, data: {quantity: 0}}
+    - {key: rndsh, model: commons-note-weapongear-rndsh}
+    - {key: falcn, model: commons-note-weapongear-falcn}
+    - {key: dgr, model: commons-note-weapongear-dgr}
+    - {key: qcwl, model: commons-note-armorgear-qcwl}
+    - {key: ltcowl, model: commons-note-armorgear-ltcowl}
+    - {key: plhhelm, model: commons-note-armorgear-plhhelm}
+    - {key: rhbk, model: commons-note-armorgear-rhbk}
+    - {key: ltkboot, model: commons-note-armorgear-ltkboot}
+    - {key: rhgntl, model: commons-note-armorgear-rhgntl}
+    - {key: kgrvs, model: commons-note-armorgear-kgrvs}
+    - {key: cscoat, model: commons-note-armorgear-cscoat}
 hm3:
   type: character
   items:
@@ -96,18 +109,6 @@ hm3:
     - {shortcode: physician, type: skill, system: {masteryLevel: 24, skillBase: {value: 12}}}
     - {shortcode: survival, type: skill, system: {masteryLevel: 48, skillBase: {value: 14}}}
     - {shortcode: weaponcraft, type: skill, system: {masteryLevel: 26, skillBase: {value: 13}}}
-    - {shortcode: Spr, type: weapongear, system: {quantity: 0}}
-    - {shortcode: RndSh, type: weapongear}
-    - {shortcode: Falcn, type: weapongear}
-    - {shortcode: Dgr, type: weapongear}
-    - {shortcode: QCwl, type: armorgear}
-    - {shortcode: LtCowl, type: armorgear}
-    - {shortcode: PlHHelm, type: armorgear}
-    - {shortcode: RHbk, type: armorgear}
-    - {shortcode: LtKBoot, type: armorgear}
-    - {shortcode: LtGntl, type: armorgear}
-    - {shortcode: KGrvs, type: armorgear}
-    - {shortcode: CScoat, type: armorgear}
     - {shortcode: SprThr, type: missilegear, name: Spear (thrown)}
   system:
     species: human
@@ -184,18 +185,7 @@ sohl:
       system: {shortcode: langharnic, masteryLevelBase: 71}
     - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 24}}
     - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 26}}
-    - {model: sohl-sohl-weapongear-spr}
-    - {model: sohl-sohl-weapongear-rndsh}
-    - {model: sohl-sohl-weapongear-falcn}
-    - {model: sohl-sohl-weapongear-dgr}
-    - {model: sohl-sohl-armorgear-qcwl, name: "Quilt Cowl"}
-    - {model: sohl-sohl-armorgear-ltcowl}
-    - {model: sohl-sohl-armorgear-plhhelm}
-    - {model: sohl-sohl-armorgear-rhbk}
-    - {model: sohl-sohl-armorgear-ltkboot}
     - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
-    - {model: sohl-sohl-armorgear-kgrvs}
-    - {model: sohl-sohl-armorgear-cscoat}
   system:
     body:
       structure:
