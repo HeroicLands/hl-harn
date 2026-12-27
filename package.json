@@ -1,6 +1,6 @@
 {
     "name": "hl-harn",
-    "version": "0.0.0",
+    "version": "0.0.1",
     "private": true,
     "description": "The Hârn setting for Foundry VTT: NPCs, adventures and HârnMaster Kethira pieces",
     "license": "SEE LICENSE IN LICENSE",
