@@ -6,6 +6,9 @@ subType: mystical
 description: "Navéh is a mystical skill."
 tags: []
 data: {icon: image-kpnaveh, templatePriority: 0, packFolder: rituals, pack: characteristics}
+hm3:
+  flags: {hm3: {shortcode: naveh}}
+  system: {type: Ritual, skillBase: {formula: "@voi, @int, @wil, Masara:2, Skorus, Tarael"}}
 sohl:
   system:
     skillBaseFormula: sb(attr.wil, attr.rea)

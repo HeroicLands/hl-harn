@@ -10,6 +10,9 @@ data:
   templatePriority: 0
   packFolder: esoteric
   pack: characteristics
+hm3:
+  flags: {hm3: {shortcode: neutral}}
+  system: {type: Magic, skillBase: {formula: "@aur, @aur, @wil"}}
 sohl:
   system:
     skillBaseFormula: sb(attr.aur, attr.rea)
