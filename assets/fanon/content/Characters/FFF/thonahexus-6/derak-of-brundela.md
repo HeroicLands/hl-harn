@@ -103,62 +103,62 @@ hm3:
       morality: {base: 7}
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 17}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 17}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 7}}
-    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 8}}
-    - {model: sohl-sohl-skill-archery, system: {initSkillMult: 1}}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 33}}
-    - {model: sohl-sohl-skill-chrm, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 43}}
-    - {model: sohl-sohl-skill-cmd, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-cook, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-dnce, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-dscr, system: {masteryLevelBase: 28}}
-    - {model: sohl-sohl-skill-draw, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-folklr, system: {masteryLevelBase: 20}}
-    - {model: sohl-sohl-skill-guil, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 84}}
-    - {model: sohl-sohl-skill-shok, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 31}}
-    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 41}}
-    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 61}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 7}}
-    - {model: sohl-sohl-skill-ridg, system: {masteryLevelBase: 58}}
-    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 25}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 32}}
-    - {model: sohl-sohl-skill-srvl, system: {initSkillMult: 1}}
-    - {model: sohl-sohl-skill-spirit, system: {initSkillMult: 3}}
-    - {model: sohl-sohl-skill-swim, system: {initSkillMult: 1}}
-    - {model: sohl-sohl-skill-thtcs, system: {initSkillMult: 1}}
-    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 34}}
-    - {model: sohl-sohl-skill-bflkbite, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-bflkgrab, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-bflkheadbutt, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-bflkkick, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-limbblock, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-press, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-bflkpunch, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-skill-trip, system: {initSkillMult: 2}}
-    - {model: sohl-sohl-mysticalability-sprt}
-    - {model: sohl-sohl-skill-law, system: {masteryLevelBase: 14}}
-    - {model: sohl-sohl-skill-hrld, system: {masteryLevelBase: 33}}
-    - model: sohl-sohl-skill-lang
+    - {model: commons-sohl-attribute-str, system: {scoreBase: 17}}
+    - {model: commons-sohl-attribute-end, system: {scoreBase: 13}}
+    - {model: commons-sohl-attribute-dex, system: {scoreBase: 14}}
+    - {model: commons-sohl-attribute-agl, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-per, system: {scoreBase: 8}}
+    - {model: commons-sohl-attribute-snt, system: {scoreBase: 8}}
+    - {model: commons-sohl-attribute-cml, system: {scoreBase: 8}}
+    - {model: commons-sohl-attribute-aur, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-wil, system: {scoreBase: 17}}
+    - {model: commons-sohl-attribute-rea, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-cre, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-emp, system: {scoreBase: 14}}
+    - {model: commons-sohl-attribute-elo, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-mor, system: {scoreBase: 7}}
+    - {model: commons-sohl-attribute-voi, system: {scoreBase: 8}}
+    - {model: commons-sohl-skill-archery, system: {initSkillMult: 1}}
+    - {model: commons-sohl-skill-awar, system: {masteryLevelBase: 33}}
+    - {model: commons-sohl-skill-chrm, system: {initSkillMult: 3}}
+    - {model: commons-sohl-skill-clmb, system: {masteryLevelBase: 43}}
+    - {model: commons-sohl-skill-cmd, system: {initSkillMult: 2}}
+    - {model: commons-sohl-skill-cook, system: {initSkillMult: 2}}
+    - {model: commons-sohl-skill-dnce, system: {initSkillMult: 2}}
+    - {model: commons-sohl-skill-dscr, system: {masteryLevelBase: 28}}
+    - {model: commons-sohl-skill-draw, system: {initSkillMult: 2}}
+    - {model: commons-sohl-skill-folklr, system: {masteryLevelBase: 20}}
+    - {model: commons-sohl-skill-guil, system: {initSkillMult: 3}}
+    - {model: commons-sohl-skill-init, system: {masteryLevelBase: 84}}
+    - {model: commons-sohl-skill-shok, system: {initSkillMult: 3}}
+    - {model: commons-sohl-skill-intr, system: {masteryLevelBase: 31}}
+    - {model: commons-sohl-skill-jump, system: {masteryLevelBase: 41}}
+    - {model: commons-sohl-skill-melee, system: {masteryLevelBase: 61}}
+    - {model: commons-sohl-skill-dge, system: {masteryLevelBase: 60}}
+    - {model: commons-sohl-skill-pysn, system: {masteryLevelBase: 7}}
+    - {model: commons-sohl-skill-ridg, system: {masteryLevelBase: 58}}
+    - {model: commons-sohl-skill-sing, system: {masteryLevelBase: 25}}
+    - {model: commons-sohl-skill-stlth, system: {masteryLevelBase: 32}}
+    - {model: commons-sohl-skill-srvl, system: {initSkillMult: 1}}
+    - {model: commons-sohl-skill-spirit, system: {initSkillMult: 3}}
+    - {model: commons-sohl-skill-swim, system: {initSkillMult: 1}}
+    - {model: commons-sohl-skill-thtcs, system: {initSkillMult: 1}}
+    - {model: commons-sohl-skill-thro, system: {masteryLevelBase: 34}}
+    - {model: commons-sohl-skill-bflkbite, system: {initSkillMult: 2}}
+    - {model: commons-sohl-skill-bflkgrab, system: {initSkillMult: 2}}
+    - {model: commons-sohl-skill-bflkheadbutt, system: {initSkillMult: 2}}
+    - {model: commons-sohl-skill-bflkkick, system: {initSkillMult: 2}}
+    - {model: commons-sohl-skill-limbblock, system: {initSkillMult: 2}}
+    - {model: commons-sohl-skill-press, system: {initSkillMult: 2}}
+    - {model: commons-sohl-skill-bflkpunch, system: {initSkillMult: 2}}
+    - {model: commons-sohl-skill-trip, system: {initSkillMult: 2}}
+    - {model: commons-sohl-mysticalability-sprt}
+    - {model: commons-sohl-skill-law, system: {masteryLevelBase: 14}}
+    - {model: commons-sohl-skill-hrld, system: {masteryLevelBase: 33}}
+    - model: commons-sohl-skill-lang
       name: "Language: Harnic"
       system: {shortcode: langharnic, masteryLevelBase: 65}
-    - model: sohl-sohl-skill-lang
+    - model: commons-sohl-skill-lang
       name: "Language: Emela"
       system: {shortcode: langemela, masteryLevelBase: 14}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}

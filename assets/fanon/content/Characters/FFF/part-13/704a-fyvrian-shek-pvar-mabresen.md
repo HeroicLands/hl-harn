@@ -144,68 +144,70 @@ hm3:
       morality: {base: 9}
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 9}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 9}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 10}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 3}}
-    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 6}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 9}}
-    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 9}}
-    - {model: sohl-sohl-skill-archery}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 52}}
-    - {model: sohl-sohl-skill-chrm}
-    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 48}}
-    - {model: sohl-sohl-skill-cmd}
-    - {model: sohl-sohl-skill-cook}
-    - {model: sohl-sohl-skill-dnce}
-    - {model: sohl-sohl-skill-dscr}
-    - {model: sohl-sohl-skill-draw}
-    - {model: sohl-sohl-skill-folklr, name: "Folklore: Gargun", system: {masteryLevelBase: 96}}
-    - {model: sohl-sohl-skill-guil}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 50}}
-    - {model: sohl-sohl-skill-shok}
-    - {model: sohl-sohl-skill-intr, system: {masteryLevelBase: 45}}
-    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 52}}
-    - {model: sohl-sohl-skill-melee, system: {masteryLevelBase: 56}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 45}}
-    - {model: sohl-sohl-skill-pysn, system: {masteryLevelBase: 74}}
-    - {model: sohl-sohl-skill-ridg}
-    - {model: sohl-sohl-skill-sing, system: {masteryLevelBase: 36}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 78}}
-    - {model: sohl-sohl-skill-spirit}
-    - {model: sohl-sohl-skill-swim, system: {masteryLevelBase: 24}}
-    - {model: sohl-sohl-skill-thtcs}
-    - {model: sohl-sohl-skill-thro, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-skill-bflkbite}
-    - {model: sohl-sohl-skill-bflkgrab}
-    - {model: sohl-sohl-skill-bflkheadbutt}
-    - {model: sohl-sohl-skill-bflkkick}
-    - {model: sohl-sohl-skill-limbblock}
-    - {model: sohl-sohl-skill-press}
-    - {model: sohl-sohl-skill-bflkpunch}
-    - {model: sohl-sohl-skill-trip}
-    - {model: sohl-sohl-mysticalability-sprt}
-    - {model: sohl-sohl-skill-lang, name: "Language: Gargu-arak", system: {masteryLevelBase: 65}}
-    - model: sohl-sohl-skill-lang
+    - {model: commons-sohl-attribute-str, system: {scoreBase: 9}}
+    - {model: commons-sohl-attribute-end, system: {scoreBase: 13}}
+    - {model: commons-sohl-attribute-dex, system: {scoreBase: 13}}
+    - {model: commons-sohl-attribute-agl, system: {scoreBase: 9}}
+    - {model: commons-sohl-attribute-per, system: {scoreBase: 10}}
+    - {model: commons-sohl-attribute-snt, system: {scoreBase: 3}}
+    - {model: commons-sohl-attribute-cml, system: {scoreBase: 6}}
+    - {model: commons-sohl-attribute-aur, system: {scoreBase: 16}}
+    - {model: commons-sohl-attribute-wil, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-rea, system: {scoreBase: 18}}
+    - {model: commons-sohl-attribute-cre, system: {scoreBase: 15}}
+    - {model: commons-sohl-attribute-emp, system: {scoreBase: 8}}
+    - {model: commons-sohl-attribute-elo, system: {scoreBase: 8}}
+    - {model: commons-sohl-attribute-mor, system: {scoreBase: 9}}
+    - {model: commons-sohl-attribute-voi, system: {scoreBase: 9}}
+    - {model: commons-sohl-skill-archery}
+    - {model: commons-sohl-skill-awar, system: {masteryLevelBase: 52}}
+    - {model: commons-sohl-skill-chrm}
+    - {model: commons-sohl-skill-clmb, system: {masteryLevelBase: 48}}
+    - {model: commons-sohl-skill-cmd}
+    - {model: commons-sohl-skill-cook}
+    - {model: commons-sohl-skill-dnce}
+    - {model: commons-sohl-skill-dscr}
+    - {model: commons-sohl-skill-draw}
+    - {model: commons-sohl-skill-folklr, name: "Folklore: Gargun", system: {masteryLevelBase: 96}}
+    - {model: commons-sohl-skill-guil}
+    - {model: commons-sohl-skill-init, system: {masteryLevelBase: 50}}
+    - {model: commons-sohl-skill-shok}
+    - {model: commons-sohl-skill-intr, system: {masteryLevelBase: 45}}
+    - {model: commons-sohl-skill-jump, system: {masteryLevelBase: 52}}
+    - {model: commons-sohl-skill-melee, system: {masteryLevelBase: 56}}
+    - {model: commons-sohl-skill-dge, system: {masteryLevelBase: 45}}
+    - {model: commons-sohl-skill-pysn, system: {masteryLevelBase: 74}}
+    - {model: commons-sohl-skill-ridg}
+    - {model: commons-sohl-skill-sing, system: {masteryLevelBase: 36}}
+    - {model: commons-sohl-skill-stlth, system: {masteryLevelBase: 42}}
+    - {model: commons-sohl-skill-srvl, system: {masteryLevelBase: 78}}
+    - {model: commons-sohl-skill-spirit}
+    - {model: commons-sohl-skill-swim, system: {masteryLevelBase: 24}}
+    - {model: commons-sohl-skill-thtcs}
+    - {model: commons-sohl-skill-thro, system: {masteryLevelBase: 60}}
+    - {model: commons-sohl-skill-bflkbite}
+    - {model: commons-sohl-skill-bflkgrab}
+    - {model: commons-sohl-skill-bflkheadbutt}
+    - {model: commons-sohl-skill-bflkkick}
+    - {model: commons-sohl-skill-limbblock}
+    - {model: commons-sohl-skill-press}
+    - {model: commons-sohl-skill-bflkpunch}
+    - {model: commons-sohl-skill-trip}
+    - {model: commons-sohl-mysticalability-sprt}
+    - model: commons-sohl-skill-lang
+      name: "Language: Gargu-arak"
+      system: {masteryLevelBase: 65}
+    - model: commons-sohl-skill-lang
       name: "Language: Harnic"
       system: {shortcode: languageharnic, masteryLevelBase: 93}
-    - {model: sohl-sohl-skill-script, name: "Scripts: Lakise", system: {masteryLevelBase: 98}}
-    - {model: sohl-sohl-skill-agri, system: {masteryLevelBase: 82}}
-    - {model: sohl-sohl-skill-anmcft, system: {masteryLevelBase: 65}}
-    - {model: sohl-sohl-mysticalability-alch, system: {masteryLevelBase: 89}}
-    - {model: sohl-sohl-skill-embl, system: {masteryLevelBase: 74}}
-    - {model: sohl-sohl-skill-herb, system: {masteryLevelBase: 77}}
-    - {model: sohl-sohl-skill-math, system: {masteryLevelBase: 82}}
-    - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 67}}
+    - {model: commons-sohl-skill-script, name: "Scripts: Lakise", system: {masteryLevelBase: 98}}
+    - {model: commons-sohl-skill-agri, system: {masteryLevelBase: 82}}
+    - {model: commons-sohl-skill-anmcft, system: {masteryLevelBase: 65}}
+    - {model: commons-sohl-mysticalability-alch, system: {masteryLevelBase: 89}}
+    - {model: commons-sohl-skill-embl, system: {masteryLevelBase: 74}}
+    - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 77}}
+    - {model: commons-sohl-skill-math, system: {masteryLevelBase: 82}}
+    - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 67}}
     - {model: sohl-sohl-containergear-inkwellgla}
     - {name: Save-K'nor, type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - {name: Fyvria, type: affiliation, system: {shortcode: fyvria, subType: arcane}}

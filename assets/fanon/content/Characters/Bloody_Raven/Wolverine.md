@@ -170,20 +170,20 @@ hm3:
       morality: {base: 0}
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 10}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 5}}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 80}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 70}}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 80}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 80}}
-    - {model: sohl-sohl-skill-shok}
-    - {model: sohl-sohl-mysticalability-sprt}
+    - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}
+    - {model: commons-sohl-attribute-end, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-agl, system: {scoreBase: 18}}
+    - {model: commons-sohl-attribute-per, system: {scoreBase: 18}}
+    - {model: commons-sohl-attribute-snt, system: {scoreBase: 18}}
+    - {model: commons-sohl-attribute-aur, system: {scoreBase: 10}}
+    - {model: commons-sohl-attribute-wil, system: {scoreBase: 18}}
+    - {model: commons-sohl-attribute-rea, system: {scoreBase: 5}}
+    - {model: commons-sohl-skill-awar, system: {masteryLevelBase: 80}}
+    - {model: commons-sohl-skill-stlth, system: {masteryLevelBase: 70}}
+    - {model: commons-sohl-skill-init, system: {masteryLevelBase: 80}}
+    - {model: commons-sohl-skill-dge, system: {masteryLevelBase: 80}}
+    - {model: commons-sohl-skill-shok}
+    - {model: commons-sohl-mysticalability-sprt}
     - name: Raking Claws
       type: skill
       system:
@@ -226,8 +226,8 @@ sohl:
             block: {disabled: true, modifier: 0, successLevelMod: 0}
             counterstrike: {disabled: false, modifier: 0, successLevelMod: 0}
           traits: {noBlock: true}
-    - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 80}}
-    - {model: sohl-sohl-skill-cmd, system: {masteryLevelBase: 50}}
+    - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 80}}
+    - {model: commons-sohl-skill-cmd, system: {masteryLevelBase: 50}}
   system:
     body:
       structure:

@@ -19,23 +19,23 @@ sohl:
     emp: 1d4+6
     elo: 1d4+3
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 19}}
-    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 17}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 5}}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-skill-shok, system: {masteryLevelBase: 80}}
+    - {model: commons-sohl-attribute-str, system: {scoreBase: 14}}
+    - {model: commons-sohl-attribute-end, system: {scoreBase: 19}}
+    - {model: commons-sohl-attribute-dex, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-agl, system: {scoreBase: 17}}
+    - {model: commons-sohl-attribute-per, system: {scoreBase: 13}}
+    - {model: commons-sohl-attribute-aur, system: {scoreBase: 15}}
+    - {model: commons-sohl-attribute-wil, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-rea, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-cre, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-emp, system: {scoreBase: 8}}
+    - {model: commons-sohl-attribute-elo, system: {scoreBase: 5}}
+    - {model: commons-sohl-skill-awar, system: {masteryLevelBase: 60}}
+    - {model: commons-sohl-skill-init, system: {masteryLevelBase: 60}}
+    - {model: commons-sohl-skill-shok, system: {masteryLevelBase: 80}}
     - {model: mysticalability-sprt, system: {masteryLevelBase: 52}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 75}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 75}}
+    - {model: commons-sohl-skill-stlth, system: {masteryLevelBase: 75}}
+    - {model: commons-sohl-skill-dge, system: {masteryLevelBase: 75}}
     - name: Grab
       type: skill
       system:

@@ -38,21 +38,21 @@ hm3:
       morality: {base: 0}
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 10}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 15}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 10}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 6}}
-    - {model: sohl-sohl-skill-awar}
-    - {model: sohl-sohl-skill-stlth}
-    - {model: sohl-sohl-skill-init}
-    - {model: sohl-sohl-skill-dge}
-    - {model: sohl-sohl-skill-shok}
-    - {model: sohl-sohl-mysticalability-sprt}
-    - model: sohl-sohl-skill-spirit
+    - {model: commons-sohl-attribute-str, system: {scoreBase: 10}}
+    - {model: commons-sohl-attribute-end, system: {scoreBase: 14}}
+    - {model: commons-sohl-attribute-agl, system: {scoreBase: 16}}
+    - {model: commons-sohl-attribute-per, system: {scoreBase: 18}}
+    - {model: commons-sohl-attribute-snt, system: {scoreBase: 18}}
+    - {model: commons-sohl-attribute-aur, system: {scoreBase: 15}}
+    - {model: commons-sohl-attribute-wil, system: {scoreBase: 10}}
+    - {model: commons-sohl-attribute-rea, system: {scoreBase: 6}}
+    - {model: commons-sohl-skill-awar}
+    - {model: commons-sohl-skill-stlth}
+    - {model: commons-sohl-skill-init}
+    - {model: commons-sohl-skill-dge}
+    - {model: commons-sohl-skill-shok}
+    - {model: commons-sohl-mysticalability-sprt}
+    - model: commons-sohl-skill-spirit
       name: "Mental Bolt"
       system: {shortcode: psimentalbolt, masteryLevelBase: 90}
   system:

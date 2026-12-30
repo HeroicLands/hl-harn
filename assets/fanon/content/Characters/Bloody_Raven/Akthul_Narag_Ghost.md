@@ -104,31 +104,31 @@ hm3:
       morality: {base: 0}
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 0}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 0}}
-    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 0}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 0}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 0}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 0}}
-    - {model: sohl-sohl-attribute-cml, system: {scoreBase: 0}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 9}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 0}}
-    - {model: sohl-sohl-attribute-voi, system: {scoreBase: 0}}
-    - model: sohl-sohl-skill-spirit
+    - {model: commons-sohl-attribute-str, system: {scoreBase: 0}}
+    - {model: commons-sohl-attribute-end, system: {scoreBase: 0}}
+    - {model: commons-sohl-attribute-dex, system: {scoreBase: 0}}
+    - {model: commons-sohl-attribute-agl, system: {scoreBase: 0}}
+    - {model: commons-sohl-attribute-per, system: {scoreBase: 0}}
+    - {model: commons-sohl-attribute-snt, system: {scoreBase: 0}}
+    - {model: commons-sohl-attribute-cml, system: {scoreBase: 0}}
+    - {model: commons-sohl-attribute-aur, system: {scoreBase: 9}}
+    - {model: commons-sohl-attribute-wil, system: {scoreBase: 13}}
+    - {model: commons-sohl-attribute-rea, system: {scoreBase: 14}}
+    - {model: commons-sohl-attribute-cre, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-emp, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-elo, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-mor, system: {scoreBase: 0}}
+    - {model: commons-sohl-attribute-voi, system: {scoreBase: 0}}
+    - model: commons-sohl-skill-spirit
       name: "Telepathy (F3)"
       system: {shortcode: psitelepathyf3, masteryLevelBase: 62}
-    - model: sohl-sohl-skill-spirit
+    - model: commons-sohl-skill-spirit
       name: "Sensitivity (F1)"
       system: {shortcode: psisensitivityf1, masteryLevelBase: 59}
-    - model: sohl-sohl-skill-spirit
+    - model: commons-sohl-skill-spirit
       name: "Mental Conflict"
       system: {shortcode: psimentalconflict, masteryLevelBase: 54}
-    - model: sohl-sohl-skill-spirit
+    - model: commons-sohl-skill-spirit
       name: "Manifestation"
       system: {shortcode: psimanifestation, masteryLevelBase: 39}
 ---

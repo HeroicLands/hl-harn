@@ -20,28 +20,28 @@ sohl:
     elo: 1d6+8
     mor: 1d4+7
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 10}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 10}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 10}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 9}}
-    - {model: sohl-sohl-attribute-emp, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-elo, system: {scoreBase: 11}}
-    - {model: sohl-sohl-attribute-mor, system: {scoreBase: 9}}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 55}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 40}}
+    - {model: commons-sohl-attribute-str, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-end, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-dex, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-agl, system: {scoreBase: 10}}
+    - {model: commons-sohl-attribute-per, system: {scoreBase: 10}}
+    - {model: commons-sohl-attribute-aur, system: {scoreBase: 10}}
+    - {model: commons-sohl-attribute-wil, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-rea, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-cre, system: {scoreBase: 9}}
+    - {model: commons-sohl-attribute-emp, system: {scoreBase: 8}}
+    - {model: commons-sohl-attribute-elo, system: {scoreBase: 11}}
+    - {model: commons-sohl-attribute-mor, system: {scoreBase: 9}}
+    - {model: commons-sohl-skill-awar, system: {masteryLevelBase: 55}}
+    - {model: commons-sohl-skill-stlth, system: {masteryLevelBase: 40}}
     - {model: mysticalability-sprt, system: {masteryLevelBase: 33}}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 50}}
-    - {model: sohl-sohl-skill-shok, system: {masteryLevelBase: 55}}
-    - {model: sohl-sohl-skill-srvl, system: {masteryLevelBase: 55}}
-    - {model: sohl-sohl-skill-anmcft, system: {masteryLevelBase: 57}}
-    - {model: sohl-sohl-skill-jewl, system: {masteryLevelBase: 55}}
-    - {model: sohl-sohl-skill-wpnc, system: {masteryLevelBase: 60}}
+    - {model: commons-sohl-skill-init, system: {masteryLevelBase: 60}}
+    - {model: commons-sohl-skill-dge, system: {masteryLevelBase: 50}}
+    - {model: commons-sohl-skill-shok, system: {masteryLevelBase: 55}}
+    - {model: commons-sohl-skill-srvl, system: {masteryLevelBase: 55}}
+    - {model: commons-sohl-skill-anmcft, system: {masteryLevelBase: 57}}
+    - {model: commons-sohl-skill-jewl, system: {masteryLevelBase: 55}}
+    - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 60}}
     - name: Punch
       type: skill
       system:

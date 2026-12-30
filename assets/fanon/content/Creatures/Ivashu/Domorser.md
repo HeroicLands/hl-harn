@@ -17,23 +17,23 @@ sohl:
     rea: 1d4+6
     cre: 1d4+4
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-dex, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 14}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 20}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 12}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 8}}
-    - {model: sohl-sohl-attribute-cre, system: {scoreBase: 6}}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 90}}
-    - {model: sohl-sohl-skill-clmb, system: {masteryLevelBase: 55}}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-skill-shok, system: {masteryLevelBase: 75}}
-    - {model: sohl-sohl-skill-jump, system: {masteryLevelBase: 75}}
+    - {model: commons-sohl-attribute-str, system: {scoreBase: 16}}
+    - {model: commons-sohl-attribute-end, system: {scoreBase: 18}}
+    - {model: commons-sohl-attribute-dex, system: {scoreBase: 8}}
+    - {model: commons-sohl-attribute-agl, system: {scoreBase: 14}}
+    - {model: commons-sohl-attribute-per, system: {scoreBase: 20}}
+    - {model: commons-sohl-attribute-aur, system: {scoreBase: 12}}
+    - {model: commons-sohl-attribute-wil, system: {scoreBase: 16}}
+    - {model: commons-sohl-attribute-rea, system: {scoreBase: 8}}
+    - {model: commons-sohl-attribute-cre, system: {scoreBase: 6}}
+    - {model: commons-sohl-skill-awar, system: {masteryLevelBase: 90}}
+    - {model: commons-sohl-skill-clmb, system: {masteryLevelBase: 55}}
+    - {model: commons-sohl-skill-init, system: {masteryLevelBase: 60}}
+    - {model: commons-sohl-skill-shok, system: {masteryLevelBase: 75}}
+    - {model: commons-sohl-skill-jump, system: {masteryLevelBase: 75}}
     - {model: mysticalability-sprt, system: {masteryLevelBase: 56}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 85}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 85}}
+    - {model: commons-sohl-skill-stlth, system: {masteryLevelBase: 85}}
+    - {model: commons-sohl-skill-dge, system: {masteryLevelBase: 85}}
     - name: Bite
       type: skill
       system:

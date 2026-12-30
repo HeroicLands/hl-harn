@@ -152,20 +152,20 @@ hm3:
       morality: {base: 0}
 sohl:
   items:
-    - {model: sohl-sohl-attribute-str, system: {scoreBase: 16}}
-    - {model: sohl-sohl-attribute-end, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-agl, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-per, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-snt, system: {scoreBase: 18}}
-    - {model: sohl-sohl-attribute-aur, system: {scoreBase: 9}}
-    - {model: sohl-sohl-attribute-wil, system: {scoreBase: 13}}
-    - {model: sohl-sohl-attribute-rea, system: {scoreBase: 5}}
-    - {model: sohl-sohl-skill-awar, system: {masteryLevelBase: 68}}
-    - {model: sohl-sohl-skill-stlth, system: {masteryLevelBase: 52}}
-    - {model: sohl-sohl-skill-init, system: {masteryLevelBase: 65}}
-    - {model: sohl-sohl-skill-dge, system: {masteryLevelBase: 65}}
-    - {model: sohl-sohl-skill-shok}
-    - {model: sohl-sohl-mysticalability-sprt}
+    - {model: commons-sohl-attribute-str, system: {scoreBase: 16}}
+    - {model: commons-sohl-attribute-end, system: {scoreBase: 13}}
+    - {model: commons-sohl-attribute-agl, system: {scoreBase: 13}}
+    - {model: commons-sohl-attribute-per, system: {scoreBase: 18}}
+    - {model: commons-sohl-attribute-snt, system: {scoreBase: 18}}
+    - {model: commons-sohl-attribute-aur, system: {scoreBase: 9}}
+    - {model: commons-sohl-attribute-wil, system: {scoreBase: 13}}
+    - {model: commons-sohl-attribute-rea, system: {scoreBase: 5}}
+    - {model: commons-sohl-skill-awar, system: {masteryLevelBase: 68}}
+    - {model: commons-sohl-skill-stlth, system: {masteryLevelBase: 52}}
+    - {model: commons-sohl-skill-init, system: {masteryLevelBase: 65}}
+    - {model: commons-sohl-skill-dge, system: {masteryLevelBase: 65}}
+    - {model: commons-sohl-skill-shok}
+    - {model: commons-sohl-mysticalability-sprt}
     - name: Bite
       type: skill
       system:
@@ -187,7 +187,7 @@ sohl:
             block: {disabled: true, modifier: 0, successLevelMod: 0}
             counterstrike: {disabled: false, modifier: 0, successLevelMod: 0}
           traits: {noBlock: true, armorReduction: 1}
-    - {model: sohl-sohl-skill-trak, system: {masteryLevelBase: 75}}
+    - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 75}}
     - name: Claw
       type: skill
       system:
