@@ -1,6 +1,6 @@
 {
     "name": "hl-harn",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "private": true,
     "description": "The Hârn setting for Foundry VTT: NPCs, adventures and HârnMaster Kethira pieces",
     "license": "SEE LICENSE IN LICENSE",
@@ -57,7 +57,7 @@
     },
     "devDependencies": {
         "@changesets/cli": "^3.0.3",
-        "@heroiclands/package-build": "^25.13.31",
+        "@heroiclands/package-build": "^25.13.35",
         "npm-run-all": "^4.1.5"
     },
     "overrides": {
