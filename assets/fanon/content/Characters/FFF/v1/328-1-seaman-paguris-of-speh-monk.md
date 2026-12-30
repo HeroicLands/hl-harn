@@ -532,7 +532,7 @@ sohl:
 **Apparent Occupation**: Seaman
 **Apparent Wealth**: Some
 **Weapons**: Knife
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Able Seaman's tattoo
 

@@ -544,7 +544,7 @@ sohl:
 **Apparent Occupation**: Lady
 **Apparent Wealth**: Well off
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Lady-in-waiting
 **Other obvious features**: None
 

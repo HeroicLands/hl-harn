@@ -553,7 +553,7 @@ sohl:
 **Apparent Occupation**: Courtesan
 **Apparent Wealth**: Wealthy
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Crew of the Lorkin
 **Other obvious features**: None
 

@@ -1303,7 +1303,7 @@ sohl:
 **Apparent Occupation**: Sage
 **Apparent Wealth**: Well off
 **Weapons**: Staff, dagger
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: None
 

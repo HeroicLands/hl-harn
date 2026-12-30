@@ -569,7 +569,7 @@ sohl:
 **Obvious Medical Traits**: Scar across left cheecki
 **Apparent Occupation**: Yeoman
 **Weapons**: Buckler, dagger, falchion, and Shortbowl
-**Armour**: Leather Hood, Coat, Guantlets, and boots; Cloth hood, skirt, and leggings.
+**Armor**: Leather Hood, Coat, Guantlets, and boots; Cloth hood, skirt, and leggings.
 
 # Dossier {#dossier}
 

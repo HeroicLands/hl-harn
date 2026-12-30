@@ -409,7 +409,7 @@ sohl:
 | **Apparent Occupation**    | Bandit Leader                     |
 | **Apparent Wealth**        |                                   |
 | **Weapons**                |                                   |
-| **Armour**                 |                                   |
+| **Armor**                  |                                   |
 | **Companions**             |                                   |
 | **Other obvious features** | a tattoo of a serpent on the back |
 

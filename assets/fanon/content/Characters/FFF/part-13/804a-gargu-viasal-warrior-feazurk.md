@@ -142,7 +142,7 @@ hm3:
 **Apparent Occupation**: Warrior
 **Apparent Wealth**: Poor
 **Weapons**: Mang and spear
-**Armour**: Plate vambrace on right arm, cloth leggings
+**Armor**: Plate vambrace on right arm, cloth leggings
 **Companions**: None
 **Other obvious features**: None
 

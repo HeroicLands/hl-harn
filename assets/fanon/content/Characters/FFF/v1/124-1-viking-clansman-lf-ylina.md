@@ -571,7 +571,7 @@ sohl:
 **Apparent Occupation**: Weaponcrafter
 **Apparent Wealth**: Well off
 **Weapons**: Warhammer, dagger
-**Armour**: Plate half-helm, mail byrnie, round shield
+**Armor**: Plate half-helm, mail byrnie, round shield
 **Companions**: One or two mules
 **Other obvious features**: None
 

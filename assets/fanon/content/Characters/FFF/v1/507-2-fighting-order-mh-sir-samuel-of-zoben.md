@@ -558,7 +558,7 @@ sohl:
 **Apparent Occupation**: Mercenary (MF)
 **Apparent Wealth**: Moderate
 **Weapons**: Spear and two shortswords
-**Armour**: Kurbul
+**Armor**: Kurbul
 **Companions**: None
 **Other obvious features**: None
 

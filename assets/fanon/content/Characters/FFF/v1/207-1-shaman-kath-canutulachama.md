@@ -513,7 +513,7 @@ sohl:
 **Apparent Occupation**: Not obvious
 **Apparent Wealth**: Little
 **Weapons**: Staff and dagger
-**Armour**: Fur cloak
+**Armor**: Fur cloak
 **Companions**: None
 **Other obvious features**: None
 

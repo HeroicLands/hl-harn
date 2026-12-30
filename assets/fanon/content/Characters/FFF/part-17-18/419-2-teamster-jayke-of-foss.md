@@ -573,7 +573,7 @@ sohl:
 **Apparent Occupation**: Teamster
 **Apparent Wealth**: Some
 **Weapons**: Shortsword, whip
-**Armour**: Leather tunic
+**Armor**: Leather tunic
 **Companions**: None
 **Other obvious features**: Animals tend to follow him around
 

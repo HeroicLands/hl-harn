@@ -774,7 +774,7 @@ sohl:
 **Apparent Occupation**: Storyteller
 **Apparent Wealth**: Moderate
 **Weapons**: Staff, dagger
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: None
 

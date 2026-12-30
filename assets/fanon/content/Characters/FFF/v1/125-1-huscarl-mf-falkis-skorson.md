@@ -531,7 +531,7 @@ sohl:
 **Apparent Occupation**: Viking Warrior
 **Apparent Wealth**: Moderate
 **Weapons**: Battle axe, keltan
-**Armour**: Mail hauberk, round shield, plate half-helm
+**Armor**: Mail hauberk, round shield, plate half-helm
 **Companions**: Other vikings
 **Other obvious features**: None
 

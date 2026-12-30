@@ -659,7 +659,7 @@ sohl:
 **Apparent Occupation**: Weaponcrafter
 **Apparent Wealth**: Wealthy
 **Weapons**: Broadsword, longknife, hartbow
-**Armour**: Mail byrnie; plate vambraces; leather hood
+**Armor**: Mail byrnie; plate vambraces; leather hood
 **Companions**: Jarinese seamen
 **Other obvious features**: None
 

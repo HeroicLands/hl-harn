@@ -633,7 +633,7 @@ sohl:
 **Apparent Occupation**: Healer
 **Apparent Wealth**: Low
 **Weapons**: Longknife, bow
-**Armour**: Cloth and leather
+**Armor**: Cloth and leather
 **Companions**: None
 **Other obvious features**: None
 

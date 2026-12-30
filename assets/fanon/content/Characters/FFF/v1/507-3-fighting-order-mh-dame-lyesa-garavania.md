@@ -580,7 +580,7 @@ sohl:
 **Apparent Occupation**: Knight
 **Apparent Wealth**: Well-off
 **Weapons**: Mace, broadsword, dagger
-**Armour**: Mail hauberk, kite shield
+**Armor**: Mail hauberk, kite shield
 **Companions**: Her mother and/or female knights
 **Other obvious features**: Foreign accent
 

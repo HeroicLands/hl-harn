@@ -532,7 +532,7 @@ sohl:
 **Apparent Occupation**: Squire
 **Apparent Wealth**: Comfortable
 **Weapons**: Sword, Knife, and Bow & Arrows
-**Armour**: Leather Tunic and Leggings, Halfhelm and Shield
+**Armor**: Leather Tunic and Leggings, Halfhelm and Shield
 **Companions**: Sir Leon Enhargen
 **Other obvious features**: None
 

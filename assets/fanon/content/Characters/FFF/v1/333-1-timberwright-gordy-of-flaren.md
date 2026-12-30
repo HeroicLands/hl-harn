@@ -520,7 +520,7 @@ sohl:
 **Apparent Occupation**: Timberwright
 **Apparent Wealth**: Moderate
 **Weapons**: Billhook, handaxe
-**Armour**: None
+**Armor**: None
 **Companions**: Labourers
 **Other obvious features**: None
 

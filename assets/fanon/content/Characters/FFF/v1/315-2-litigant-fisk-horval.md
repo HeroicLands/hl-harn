@@ -559,7 +559,7 @@ sohl:
 **Apparent Occupation**: Viking
 **Apparent Wealth**: Moderate
 **Weapons**: Broadsword, shorkana, dagger
-**Armour**: Mail byrnie, round shield
+**Armor**: Mail byrnie, round shield
 **Companions**: Ship's crew
 **Other obvious features**: None
 

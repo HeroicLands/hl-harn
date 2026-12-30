@@ -572,7 +572,7 @@ sohl:
 **Apparent Occupation**: Mercenary
 **Apparent Wealth**: Little
 **Weapons**: Handaxe, shield
-**Armour**: Mail, plate vambraces
+**Armor**: Mail, plate vambraces
 **Companions**: Wulfric's Raiders
 **Other obvious features**: Kuboran ritual Arus facial branding
 

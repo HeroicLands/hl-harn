@@ -679,7 +679,7 @@ sohl:
 **Apparent Occupation**: Pilot
 **Apparent Wealth**: Wealthy
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Ship's crew
 **Other obvious features**: None
 

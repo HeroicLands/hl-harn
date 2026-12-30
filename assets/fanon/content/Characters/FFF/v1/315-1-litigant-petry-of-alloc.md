@@ -547,7 +547,7 @@ sohl:
 **Apparent Occupation**: Litigant
 **Apparent Wealth**: Wealthy
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Very pink skin
 

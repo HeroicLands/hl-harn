@@ -594,7 +594,7 @@ sohl:
 **Apparent Occupation**: Knight
 **Apparent Wealth**: Rich
 **Weapons**: Broadsword, Mace
-**Armour**: Chain Hauberk, Quilt Gambeson, Plate helm w/facemask
+**Armor**: Chain Hauberk, Quilt Gambeson, Plate helm w/facemask
 **Companions**: Copper Hook Men at Arms
 **Other obvious features**: None
 

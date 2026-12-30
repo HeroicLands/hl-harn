@@ -725,7 +725,7 @@ sohl:
 **Apparent Occupation**: Laranian Priest
 **Apparent Wealth**: Moderate
 **Weapons**: Broadsword, walking stick and dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Other priests and nobles
 **Other obvious features**: None
 

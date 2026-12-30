@@ -533,7 +533,7 @@ sohl:
 **Apparent Occupation**: Pilot
 **Apparent Wealth**: Well off
 **Weapons**: Falchion, Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Moustache and beard
 

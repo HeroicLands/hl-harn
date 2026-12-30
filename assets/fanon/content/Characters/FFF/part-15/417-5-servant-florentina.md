@@ -546,7 +546,7 @@ sohl:
 **Apparent Occupation**: Cook
 **Apparent Wealth**: Some
 **Weapons**: Dagger
-**Armour**: Kurbul vambraces
+**Armor**: Kurbul vambraces
 **Companions**: Two knights, a priestess of Larani, and a guardsman
 **Other obvious features**: None
 

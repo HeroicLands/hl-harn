@@ -612,7 +612,7 @@ sohl:
 **Apparent Occupation**: Mounted warrior
 **Apparent Wealth**: Moderate
 **Weapons**: Lance, broadsword
-**Armour**: Mail byrnie, knight shield
+**Armor**: Mail byrnie, knight shield
 **Companions**: Other mercenaries
 **Other obvious features**: None
 

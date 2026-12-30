@@ -539,7 +539,7 @@ sohl:
 **Apparent Occupation**: Herdsman/Beggar
 **Apparent Wealth**: Little
 **Weapons**: Staff, knife and sling
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Beard and moustache
 

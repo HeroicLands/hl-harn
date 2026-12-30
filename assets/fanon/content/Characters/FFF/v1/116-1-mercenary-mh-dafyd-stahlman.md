@@ -539,7 +539,7 @@ sohl:
 **Apparent Occupation**: Mounted warrior
 **Apparent Wealth**: Moderate
 **Weapons**: Lance, broadsword
-**Armour**: Mail hauberk, kite shield
+**Armor**: Mail hauberk, kite shield
 **Companions**: Other mercenaries
 **Other obvious features**: None
 

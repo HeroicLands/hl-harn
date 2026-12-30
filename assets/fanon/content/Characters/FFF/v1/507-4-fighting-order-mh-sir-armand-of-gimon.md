@@ -550,7 +550,7 @@ sohl:
 **arent Occupation**: Knight
 **Apparent Wealth**: Moderate
 **Weapons**: Broadsword, dagger
-**Armour**: Mail hauberk, kite shield
+**Armor**: Mail hauberk, kite shield
 **Companions**: Other knights
 **r obvious features**: None
 

@@ -519,7 +519,7 @@ sohl:
 **Apparent Occupation**: Noble retainer
 **Apparent Wealth**: Moderate
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Wife—Ortilla
 **Other obvious features**: Moustache
 

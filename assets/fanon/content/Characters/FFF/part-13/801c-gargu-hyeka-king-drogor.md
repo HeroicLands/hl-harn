@@ -157,7 +157,7 @@ hm3:
 **Apparent Occupation**: King
 **Apparent Wealth**: Moderate
 **Weapons**: Axe
-**Armour**: Girdle and ailettes
+**Armor**: Girdle and ailettes
 **Companions**: Gargun warriors
 **Other obvious features**: None
 

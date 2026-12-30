@@ -573,7 +573,7 @@ sohl:
 **Apparent Occupation**: Squire
 **Apparent Wealth**: Moderate
 **Weapons**: Broadsword, dagger
-**Armour**: Cloth, mail
+**Armor**: Cloth, mail
 **Companions**: Sir Melik Cesmir
 **Other obvious features**: None
 

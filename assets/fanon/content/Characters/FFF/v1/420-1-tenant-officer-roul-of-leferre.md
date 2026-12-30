@@ -526,7 +526,7 @@ sohl:
 **Apparent Occupation**: Reeve
 **Apparent Wealth**: Moderate
 **Weapons**: Staff
-**Armour**: None
+**Armor**: None
 **Companions**: Wife and children
 **Other obvious features**: Squints
 

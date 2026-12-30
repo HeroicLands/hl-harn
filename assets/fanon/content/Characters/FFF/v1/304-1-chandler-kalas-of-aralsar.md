@@ -517,7 +517,7 @@ sohl:
 **Apparent Occupation**: Chandler
 **Apparent Wealth**: Some
 **Weapons**: Knife
-**Armour**: None
+**Armor**: None
 **Companions**: A stubborn mule named Rodos
 **Other obvious features**: Moustache and beard
 

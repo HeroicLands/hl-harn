@@ -548,7 +548,7 @@ sohl:
 **Apparent Occupation**: Hideworker
 **Apparent Wealth**: Moderate
 **Weapons**: Broadsword, dagger
-**Armour**: Mail byrnie
+**Armor**: Mail byrnie
 **Companions**: Mercenaries
 **Other obvious features**: None
 

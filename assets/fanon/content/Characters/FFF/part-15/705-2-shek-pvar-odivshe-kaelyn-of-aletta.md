@@ -853,7 +853,7 @@ sohl:
 **Apparent Occupation**: Clerk
 **Apparent Wealth**: Rich
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Knight
 **Other obvious features**: None
 

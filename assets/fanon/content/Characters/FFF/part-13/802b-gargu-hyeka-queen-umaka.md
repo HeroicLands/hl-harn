@@ -139,7 +139,7 @@ hm3:
 **Apparent Occupation**: Queen
 **Apparent Wealth**: Moderate
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Gargun
 **Other obvious features**: None
 

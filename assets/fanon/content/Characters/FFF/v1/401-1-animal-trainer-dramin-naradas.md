@@ -546,7 +546,7 @@ sohl:
 **Apparent Occupation**: Servant
 **Apparent Wealth**: Some
 **Weapons**: Club
-**Armour**: None
+**Armor**: None
 **Companions**: Andel, his scribe, servant and two men-at-arms
 **Other obvious features**: None
 

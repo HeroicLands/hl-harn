@@ -512,7 +512,7 @@ sohl:
 **Apparent Occupation**: None
 **Apparent Wealth**: Little
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Other children
 **Other obvious features**: None
 

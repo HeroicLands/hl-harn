@@ -536,7 +536,7 @@ sohl:
 **Apparent Occupation**: Camp Follower
 **Apparent Wealth**: Some
 **Weapons**: Dagger
-**Armour**: Cloth Gown, crude fur cloak
+**Armor**: Cloth Gown, crude fur cloak
 **Companions**: Baggage Train, Roughnecks
 **Other obvious features**: None
 

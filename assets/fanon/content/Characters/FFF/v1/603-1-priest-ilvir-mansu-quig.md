@@ -621,7 +621,7 @@ sohl:
 **Apparent Occupation**: Ilviran Priest
 **Apparent Wealth**: Little
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Musty smell
 

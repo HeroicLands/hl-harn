@@ -657,7 +657,7 @@ sohl:
 **Apparent Occupation**: Noblewoman
 **Apparent Wealth**: Rich
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Daughter and/or female knights
 **Other obvious features**: Foreign accent
 

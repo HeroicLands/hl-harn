@@ -579,7 +579,7 @@ sohl:
 **Apparent Occupation**: Skirmisher
 **Apparent Wealth**: Little
 **Weapons**: Mace, Falchion, Dagger
-**Armour**: Leather
+**Armor**: Leather
 **Companions**: Roughnecks, baggage train
 **Other obvious features**: None
 

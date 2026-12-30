@@ -573,7 +573,7 @@ sohl:
 **Apparent Occupation**: Exchequer Clerk
 **Apparent Wealth**: Rich
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Scribe, two servants, two men-at-arms
 **Other obvious features**: None
 

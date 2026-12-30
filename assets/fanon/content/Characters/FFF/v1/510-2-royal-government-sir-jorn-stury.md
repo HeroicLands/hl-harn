@@ -565,7 +565,7 @@ sohl:
 **Apparent Occupation**: Knight
 **Apparent Wealth**: Wealthy
 **Weapons**: Broadsword and dagger
-**Armour**: None worn
+**Armor**: None worn
 **Companions**: Gwyn and Toris, warhorse—Raus
 **Other obvious features**: His left leg has a slight limp
 

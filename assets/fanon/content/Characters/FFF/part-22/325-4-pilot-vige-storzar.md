@@ -581,7 +581,7 @@ sohl:
 **Apparent Occupation**: Pilot
 **Apparent Wealth**: Little
 **Weapons**: Handaxe, dagger and shortbow
-**Armour**: Leather wrist guard
+**Armor**: Leather wrist guard
 **Companions**: Wulfric's Raiders
 **Other obvious features**: None
 

@@ -577,7 +577,7 @@ sohl:
 **Apparent Occupation**: Hunter
 **Apparent Wealth**: Little
 **Weapons**: Shortsword, handaxe, roundshield
-**Armour**: Fur tunic (quilt)
+**Armor**: Fur tunic (quilt)
 **Companions**: Wulfric's Raiders
 **Other obvious features**: Bald with a beard and Kuboran ritual Arus facial branding
 

@@ -597,7 +597,7 @@ sohl:
 **Apparent Occupation**: Hunter / forester
 **Apparent Wealth**: Moderate
 **Weapons**: Bow, dagger
-**Armour**: Cloth & leather
+**Armor**: Cloth & leather
 **Companions**: None
 **Other obvious features**: None
 

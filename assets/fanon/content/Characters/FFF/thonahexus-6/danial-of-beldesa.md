@@ -644,7 +644,7 @@ sohl:
 **Apparent Occupation**: Priest
 **Apparent Wealth**: Some
 **Weapons**: Axe
-**Armour**: Mail Hauberk, Halfhelm and Shield
+**Armor**: Mail Hauberk, Halfhelm and Shield
 **Companions**: None
 **Other obvious features**: None
 

@@ -145,7 +145,7 @@ hm3:
 **Apparent Occupation**: Warrior
 **Apparent Wealth**: Poor
 **Weapons**: Spear
-**Armour**: Chain byrnie and plate vambraces
+**Armor**: Chain byrnie and plate vambraces
 **Companions**: Wolves, foxes, and dogs
 **Other obvious features**: Heavily scarred face, bear claw totem necklace
 

@@ -517,7 +517,7 @@ sohl:
 **Apparent Occupation**: Alchemist
 **Apparent Wealth**: Poor
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Moustache & beard
 

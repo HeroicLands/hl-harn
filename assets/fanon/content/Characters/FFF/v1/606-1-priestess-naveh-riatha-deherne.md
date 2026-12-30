@@ -656,7 +656,7 @@ sohl:
 **Apparent Occupation**: Cook / servant
 **Apparent Wealth**: Little
 **Weapons**: Knife
-**Armour**: None
+**Armor**: None
 **Companions**: Andel, his scribe, manservant and two men-at-arms
 **Other obvious features**: None
 

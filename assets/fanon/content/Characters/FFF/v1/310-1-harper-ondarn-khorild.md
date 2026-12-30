@@ -509,7 +509,7 @@ sohl:
 **Apparent Occupation**: Master Harper
 **Apparent Wealth**: Moderate
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Very long fingers
 

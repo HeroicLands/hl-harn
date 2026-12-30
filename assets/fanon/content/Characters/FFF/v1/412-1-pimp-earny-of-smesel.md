@@ -501,7 +501,7 @@ sohl:
 **Apparent Occupation**: Pimp
 **Apparent Wealth**: Some
 **Weapons**: Club, dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Six prostitutes
 **Other obvious features**: Very violent
 

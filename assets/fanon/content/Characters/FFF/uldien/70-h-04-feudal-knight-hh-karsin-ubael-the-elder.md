@@ -563,7 +563,7 @@ sohl:
 **Apparent Occupation**: Baron
 **Apparent Wealth**: Wealthy
 **Weapons**: Broadsword, dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Men-at-arms
 **Other obvious features**: Moustache
 

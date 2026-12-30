@@ -561,7 +561,7 @@ sohl:
 **Apparent Occupation**: Porter
 **Apparent Wealth**: Little
 **Weapons**: Hatchet, knife, stick, staff sling
-**Armour**: Cloth, fur cloak
+**Armor**: Cloth, fur cloak
 **Companions**: Baggage train
 **Other obvious features**: None
 

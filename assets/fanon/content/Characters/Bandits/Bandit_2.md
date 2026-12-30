@@ -410,7 +410,7 @@ sohl:
 | **Apparent Occupation**    | Bandit          |
 | **Apparent Wealth**        |                 |
 | **Weapons**                |                 |
-| **Armour**                 |                 |
+| **Armor**                  |                 |
 | **Companions**             |                 |
 | **Other obvious features** | side braid hair |
 

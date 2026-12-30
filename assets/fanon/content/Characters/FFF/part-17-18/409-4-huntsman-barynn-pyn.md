@@ -657,7 +657,7 @@ sohl:
 **Apparent Occupation**: Forester, member of Morgal’s Rangers
 **Apparent Wealth**: Moderate
 **Weapons**: Short bow, longknife, spear
-**Armour**: Leather tunic, cap, and leggings; cloth surcoat and hood; kurbul vambraces
+**Armor**: Leather tunic, cap, and leggings; cloth surcoat and hood; kurbul vambraces
 **Companions**: None
 **Other obvious features**: None
 

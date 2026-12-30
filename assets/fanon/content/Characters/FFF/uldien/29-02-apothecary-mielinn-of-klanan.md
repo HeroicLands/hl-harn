@@ -560,7 +560,7 @@ sohl:
 **Apparent Occupation**: Apothecary
 **Apparent Wealth**: Well-off
 **Weapons**: Knife
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Smiles a lot
 

@@ -644,7 +644,7 @@ sohl:
 **Apparent Occupation**: Priestess
 **Apparent Wealth**: Some
 **Weapons**: Sword
-**Armour**: Shield
+**Armor**: Shield
 **Companions**: None
 **Other obvious features**: None
 

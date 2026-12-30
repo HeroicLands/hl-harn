@@ -539,7 +539,7 @@ sohl:
 **Apparent Occupation**: Teamster
 **Apparent Wealth**: Little
 **Weapons**: Heavy cudgel, dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Worin the groomsman
 **Other obvious features**: Moustache and beard
 

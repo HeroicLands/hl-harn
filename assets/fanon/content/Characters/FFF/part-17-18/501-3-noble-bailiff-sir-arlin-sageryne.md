@@ -567,7 +567,7 @@ sohl:
 **Apparent Occupation**: Bailiff
 **Apparent Wealth**: Rich
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Men-at-arms, servants
 **Other obvious features**: None
 

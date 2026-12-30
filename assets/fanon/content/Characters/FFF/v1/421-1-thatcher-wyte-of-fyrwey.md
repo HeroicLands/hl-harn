@@ -532,7 +532,7 @@ sohl:
 **Apparent Occupation**: Thatcher
 **Apparent Wealth**: Well off
 **Weapons**: Club, Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Three teenage sons
 **Other obvious features**: Moustache and beard
 

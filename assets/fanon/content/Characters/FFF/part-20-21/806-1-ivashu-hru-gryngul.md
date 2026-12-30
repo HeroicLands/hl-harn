@@ -546,7 +546,7 @@ sohl:
 **Apparent Occupation**: N/A
 **Apparent Wealth**: None
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Sometimes Ilviran priests
 **Other obvious features**: None
 

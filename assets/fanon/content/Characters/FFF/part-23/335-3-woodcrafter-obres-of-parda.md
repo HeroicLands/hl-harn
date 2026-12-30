@@ -566,7 +566,7 @@ sohl:
 **Apparent Occupation**: Woodcrafter
 **Apparent Wealth**: Some
 **Weapons**: Spiked club, knife, shorkana
-**Armour**: None
+**Armor**: None
 **Companions**: Baggage Train
 **Other obvious features**: None
 

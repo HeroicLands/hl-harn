@@ -596,7 +596,7 @@ sohl:
 **Apparent Occupation**: Man-at-arms
 **Apparent Wealth**: Moderate
 **Weapons**: Hammer-axe, dagger, shortsword
-**Armour**: Mail hauberk
+**Armor**: Mail hauberk
 **Companions**: None
 **Other obvious features**: Moustache & beard
 

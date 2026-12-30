@@ -566,7 +566,7 @@ sohl:
 **Apparent Occupation**: Huntsman
 **Apparent Wealth**: Moderate
 **Weapons**: Spear, crossbow, shortsword
-**Armour**: Scale and leather
+**Armor**: Scale and leather
 **Companions**: None
 **Other obvious features**: Facial hair
 

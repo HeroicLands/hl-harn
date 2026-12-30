@@ -603,7 +603,7 @@ sohl:
 **Apparent Occupation**: Astrologer
 **Apparent Wealth**: Wealthy
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Varies
 **Other obvious features**: Beard and moustache
 

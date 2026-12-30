@@ -606,7 +606,7 @@ sohl:
 **Apparent Occupation**: Farmer
 **Apparent Wealth**: Low
 **Weapons**: Staff, billhook
-**Armour**: Leather and cloth
+**Armor**: Leather and cloth
 **Companions**: None
 **Other obvious features**: None
 

@@ -520,7 +520,7 @@ sohl:
 **Apparent Occupation**: Half-villein
 **Apparent Wealth**: Some
 **Weapons**: Longbow, Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Moustache and scrawny beard
 

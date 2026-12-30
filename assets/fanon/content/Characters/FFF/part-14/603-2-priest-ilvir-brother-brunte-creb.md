@@ -666,7 +666,7 @@ sohl:
 **Apparent Occupation**: Ilviran Priest
 **Apparent Wealth**: Average
 **Weapons**: Dagger, staff
-**Armour**: None
+**Armor**: None
 **Companions**: Another man, who is missing the top joints of his fore and little fingers
 **Other obvious features**: Moustache and beard
 

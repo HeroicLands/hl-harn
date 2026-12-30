@@ -503,7 +503,7 @@ sohl:
 **Apparent Occupation**: Dilettante
 **Apparent Wealth**: Wealthy
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Bodyguards
 **Other obvious features**: None
 

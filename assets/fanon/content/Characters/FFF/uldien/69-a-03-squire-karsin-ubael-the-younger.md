@@ -541,7 +541,7 @@ sohl:
 **Apparent Occupation**: Squire
 **Apparent Wealth**: Well-off
 **Weapons**: Shortsword, dagger
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: None
 

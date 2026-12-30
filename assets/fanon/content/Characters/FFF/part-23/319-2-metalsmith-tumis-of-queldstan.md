@@ -597,7 +597,7 @@ sohl:
 **Apparent Occupation**: Blacksmith
 **Apparent Wealth**: Moderate
 **Weapons**: Falchion, hammer, dagger, knife
-**Armour**: Leather Apron
+**Armor**: Leather Apron
 **Companions**: Londal of Sauras, Apprentice, Baggage train
 **Other obvious features**: Moustache and beard
 

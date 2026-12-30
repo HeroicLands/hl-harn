@@ -573,7 +573,7 @@ sohl:
 **Apparent Occupation**: Infantry Medium Foot
 **Apparent Wealth**: Some
 **Weapons**: Falchion, Dagger, Spear
-**Armour**: Mail byrnie, Plate nasal ½ Helm
+**Armor**: Mail byrnie, Plate nasal ½ Helm
 **Companions**: Roughnecks/Baggage Train
 **Other obvious features**: None
 

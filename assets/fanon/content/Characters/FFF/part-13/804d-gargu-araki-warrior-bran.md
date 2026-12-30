@@ -138,7 +138,7 @@ hm3:
 **Apparent Occupation**: Warrior
 **Apparent Wealth**: Moderate
 **Weapons**: Mang
-**Armour**: Chainmail byrnie, plate greaves
+**Armor**: Chainmail byrnie, plate greaves
 **Companions**: Pinka
 **Other obvious features**: None
 

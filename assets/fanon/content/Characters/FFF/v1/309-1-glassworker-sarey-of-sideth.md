@@ -516,7 +516,7 @@ sohl:
 **Apparent Occupation**: Glassworker
 **Apparent Wealth**: Moderate
 **Weapons**: Shortsword
-**Armour**: Half-helm, round shield
+**Armor**: Half-helm, round shield
 **Companions**: Other guildsmen
 **Other obvious features**: None
 

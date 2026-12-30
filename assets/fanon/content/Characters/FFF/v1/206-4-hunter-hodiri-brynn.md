@@ -548,7 +548,7 @@ sohl:
 **Apparent Occupation**: Hunter
 **Apparent Wealth**: Moderate
 **Weapons**: Short bow, battle axe, spear, dagger
-**Armour**: Mail byrnie, round shield
+**Armor**: Mail byrnie, round shield
 **Companions**: Varies
 **Other obvious features**: Beard and tribal tattoos
 

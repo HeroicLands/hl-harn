@@ -557,7 +557,7 @@ sohl:
 **Apparent Occupation**: Shipwright
 **Apparent Wealth**: Rich
 **Weapons**: Handaxe, Broadsword, Keltan
-**Armour**: None
+**Armor**: None
 **Companions**: Two pack mules
 **Other obvious features**: Moustache and beard
 

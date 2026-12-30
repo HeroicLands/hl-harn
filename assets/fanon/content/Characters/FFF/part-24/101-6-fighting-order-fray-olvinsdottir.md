@@ -602,7 +602,7 @@ sohl:
 **Apparent Occupation**: Men at Arms
 **Apparent Wealth**: Moderate
 **Weapons**: Broadsword, dagger
-**Armour**: Mail Byrnie, Nasal ½ Helm
+**Armor**: Mail Byrnie, Nasal ½ Helm
 **Companions**: Roughnecks
 **Other obvious features**: None
 

@@ -563,7 +563,7 @@ sohl:
 **Apparent Occupation**: Cook
 **Apparent Wealth**: Some
 **Weapons**: Hatchet, knife, sling
-**Armour**: None
+**Armor**: None
 **Companions**: Baggage train
 **Other obvious features**: None
 

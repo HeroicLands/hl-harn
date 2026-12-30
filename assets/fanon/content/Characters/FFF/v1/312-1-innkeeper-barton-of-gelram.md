@@ -513,7 +513,7 @@ sohl:
 **Apparent Occupation**: Journeyman Innkeeper
 **Apparent Wealth**: Little
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Local patrons
 **Other obvious features**: None
 

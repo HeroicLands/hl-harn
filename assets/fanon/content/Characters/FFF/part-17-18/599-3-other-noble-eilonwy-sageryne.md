@@ -580,7 +580,7 @@ sohl:
 **Apparent Occupation**: Young noblewoman
 **Apparent Wealth**: Wealthy
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Family and servants
 **Other obvious features**: None
 

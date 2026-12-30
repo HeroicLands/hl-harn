@@ -554,7 +554,7 @@ sohl:
 **Apparent Occupation**: Yeoman Archer
 **Apparent Wealth**: Some
 **Weapons**: Falchion, Dagger, Longbow
-**Armour**: Quilt byrnie, Ring cowl
+**Armor**: Quilt byrnie, Ring cowl
 **Companions**: None
 **Other obvious features**: Moustache
 

@@ -578,7 +578,7 @@ sohl:
 **Apparent Occupation**: Viking Warrior
 **Apparent Wealth**: Some
 **Weapons**: Sword, seax
-**Armour**: Mail byrnie
+**Armor**: Mail byrnie
 **Companions**: Wulfric's Raiders
 **Other obvious features**: Recently healed wounds
 

@@ -583,7 +583,7 @@ sohl:
 **Apparent Occupation**: Lexigrapher
 **Apparent Wealth**: Moderate
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Two apprentices
 **Other obvious features**: None
 

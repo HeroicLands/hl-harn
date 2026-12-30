@@ -505,7 +505,7 @@ sohl:
 **Apparent Occupation**: Physician
 **Apparent Wealth**: Some
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Dresses all in black
 

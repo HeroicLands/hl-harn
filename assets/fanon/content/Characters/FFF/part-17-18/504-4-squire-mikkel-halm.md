@@ -600,7 +600,7 @@ sohl:
 **Apparent Occupation**: Squire
 **Apparent Wealth**: Moderate
 **Weapons**: Broadsword, dagger, boar spear
-**Armour**: Mail hauberk, kite shield, half-helm
+**Armor**: Mail hauberk, kite shield, half-helm
 **Companions**: Sir Alric and Maid Eilonwy
 **Other obvious features**: None
 

@@ -563,7 +563,7 @@ sohl:
 **Apparent Occupation**: Scribe
 **Apparent Wealth**: Well off
 **Weapons**: Dagger and staff
-**Armour**: None
+**Armor**: None
 **Companions**: Andel, his two servants and two men-at-arms
 **Other obvious features**: None
 

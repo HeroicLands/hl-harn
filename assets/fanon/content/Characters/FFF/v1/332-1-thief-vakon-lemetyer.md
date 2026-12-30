@@ -521,7 +521,7 @@ sohl:
 **Apparent Occupation**: Not obvious
 **Apparent Wealth**: Little
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: None
 

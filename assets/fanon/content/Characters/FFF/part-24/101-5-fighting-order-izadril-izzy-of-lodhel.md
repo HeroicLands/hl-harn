@@ -597,7 +597,7 @@ sohl:
 **Apparent Occupation**: Fighting Order Foot (CB)
 **Apparent Wealth**: Moderate
 **Weapons**: Buckler, crossbow, dagger, Shortsword
-**Armour**: Leather Coat, Leather Tabard, Plate ½ Helm
+**Armor**: Leather Coat, Leather Tabard, Plate ½ Helm
 **Companions**: Roughnecks, Baggage Train
 **Other obvious features**: None
 

@@ -562,7 +562,7 @@ sohl:
 **Apparent Occupation**: Herald
 **Apparent Wealth**: Rich
 **Weapons**: Broadsword, dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Various nobles
 **Other obvious features**: Moustache and beard
 

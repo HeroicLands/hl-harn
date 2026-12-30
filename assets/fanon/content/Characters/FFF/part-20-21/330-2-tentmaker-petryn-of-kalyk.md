@@ -564,7 +564,7 @@ sohl:
 **Apparent Occupation**: Tentmaker
 **Apparent Wealth**: Moderate
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Journeymen, apprentices and his wife
 **Other obvious features**: Thin moustache and beard
 

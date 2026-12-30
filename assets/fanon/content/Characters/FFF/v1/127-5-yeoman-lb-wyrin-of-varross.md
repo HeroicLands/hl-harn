@@ -559,7 +559,7 @@ sohl:
 **Apparent Occupation**: Longbowman
 **Apparent Wealth**: Moderate
 **Weapons**: Longbow, broadsword, dagger
-**Armour**: Mail byrnie (under his tunic)
+**Armor**: Mail byrnie (under his tunic)
 **Companions**: Grimhilda
 **Other obvious features**: Moustache and beard
 

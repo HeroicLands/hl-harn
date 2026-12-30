@@ -561,7 +561,7 @@ sohl:
 **Apparent Occupation**: Mercenary
 **Apparent Wealth**: Moderate
 **Weapons**: Spear, short sword, and dagger
-**Armour**: Plate half-helm, mail byrnie, round shield
+**Armor**: Plate half-helm, mail byrnie, round shield
 **Companions**: None
 **Other obvious features**: None
 

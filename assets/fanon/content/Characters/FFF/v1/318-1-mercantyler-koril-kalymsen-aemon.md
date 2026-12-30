@@ -530,7 +530,7 @@ sohl:
 **Apparent Occupation**: Factor
 **Apparent Wealth**: Wealthy
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: One or two journeymen or apprentices
 **Other obvious features**: Neat beard
 

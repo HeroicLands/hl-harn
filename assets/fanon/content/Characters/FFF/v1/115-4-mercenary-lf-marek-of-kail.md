@@ -543,7 +543,7 @@ sohl:
 **Apparent Occupation**: Mercenary
 **Apparent Wealth**: Moderate
 **Weapons**: Spear, broadsword
-**Armour**: Quilt gambeson, kite shield, plate half-helm
+**Armor**: Quilt gambeson, kite shield, plate half-helm
 **Companions**: Other mercenaries
 **Other obvious features**: None
 

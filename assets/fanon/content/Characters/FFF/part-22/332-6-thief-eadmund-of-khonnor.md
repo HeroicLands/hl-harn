@@ -560,7 +560,7 @@ sohl:
 **Apparent Occupation**: Fisherman
 **Apparent Wealth**: Moderate
 **Weapons**: Dagger, sling
-**Armour**: None
+**Armor**: None
 **Companions**: Wulfric's Raiders
 **Other obvious features**: Braided beard
 

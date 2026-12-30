@@ -547,7 +547,7 @@ sohl:
 **Apparent Occupation**: Mercantyler
 **Apparent Wealth**: Moderate
 **Weapons**: Shortsword, dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Caravan guards
 **Other obvious features**: None
 

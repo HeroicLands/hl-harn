@@ -556,7 +556,7 @@ sohl:
 **Apparent Occupation**: Mercantyler
 **Apparent Wealth**: Well-off
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Scribe
 **Other obvious features**: None
 

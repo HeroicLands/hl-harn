@@ -582,7 +582,7 @@ sohl:
 **Apparent Occupation**: Apothecary
 **Apparent Wealth**: Moderate
 **Weapons**: Dagger, staff, short bow
-**Armour**: None
+**Armor**: None
 **Companions**: Old Cloya
 **Other obvious features**: Long braided hair
 

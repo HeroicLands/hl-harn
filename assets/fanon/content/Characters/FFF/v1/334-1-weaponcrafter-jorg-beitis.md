@@ -532,7 +532,7 @@ sohl:
 **Apparent Occupation**: Smith
 **Apparent Wealth**: Moderate
 **Weapons**: Broadsword, dagger
-**Armour**: Round shield
+**Armor**: Round shield
 **Companions**: Other Vikings
 **Other obvious features**: Carry a long narrow package
 

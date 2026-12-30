@@ -536,7 +536,7 @@ sohl:
 **Apparent Occupation**: Knight
 **Apparent Wealth**: Moderate
 **Weapons**: Ball & chain, broadsword, and dagger
-**Armour**: Half-helm, mail hauberk and leggings, kite shield
+**Armor**: Half-helm, mail hauberk and leggings, kite shield
 **Companions**: None
 **Other obvious features**: Bad breath
 

@@ -539,7 +539,7 @@ sohl:
 **Apparent Occupation**: Jeweller
 **Apparent Wealth**: Wealthy
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Two well-armed bodyguards
 **Other obvious features**: Beard and moustache
 

@@ -561,7 +561,7 @@ sohl:
 **Apparent Occupation**: Man-at-arms
 **Apparent Wealth**: Moderate
 **Weapons**: Crossbow, axe, falchion and dagger
-**Armour**: Plate half-helm, ring byrnie
+**Armor**: Plate half-helm, ring byrnie
 **Companions**: Feudal lord
 **Other obvious features**: None
 

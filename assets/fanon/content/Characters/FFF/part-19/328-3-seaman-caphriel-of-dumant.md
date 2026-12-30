@@ -599,7 +599,7 @@ sohl:
 **Apparent Occupation**: Able Seaman
 **Apparent Wealth**: Well-off
 **Weapons**: Boarding axe, cat-o-nine-tails, dagger
-**Armour**: Quilt tunic
+**Armor**: Quilt tunic
 **Companions**: Other sailors
 **Other obvious features**: Able Seaman’s tattoo
 

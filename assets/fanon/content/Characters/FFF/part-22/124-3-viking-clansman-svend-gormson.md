@@ -568,7 +568,7 @@ sohl:
 **Apparent Occupation**: Viking Clansman
 **Apparent Wealth**: Some
 **Weapons**: Battleaxe, dagger
-**Armour**: Scale hauberk
+**Armor**: Scale hauberk
 **Companions**: Wulfric's Raiders
 **Other obvious features**: Clean shaven
 

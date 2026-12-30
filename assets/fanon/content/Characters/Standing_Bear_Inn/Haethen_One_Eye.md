@@ -587,7 +587,7 @@ sohl:
 **Apparent Occupation**: Viking Warrior
 **Apparent Wealth**: Well-off
 **Weapons**: Broadsword, battle axe, two shorkana, dagger
-**Armour**: Mail byrnie, round shield, plate half helm
+**Armor**: Mail byrnie, round shield, plate half helm
 **Companions**: Other vikings
 **Other obvious features**: Beard and moustache
 

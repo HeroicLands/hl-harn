@@ -563,7 +563,7 @@ sohl:
 **Apparent Occupation**: Farmer & Hostel Proprietor
 **Apparent Wealth**: Moderate
 **Weapons**: Handaxe, knife
-**Armour**: None
+**Armor**: None
 **Companions**: Wife, brothers
 **Other obvious features**: None
 

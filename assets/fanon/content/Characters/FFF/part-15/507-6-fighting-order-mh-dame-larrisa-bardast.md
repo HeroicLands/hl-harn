@@ -596,7 +596,7 @@ sohl:
 **Apparent Occupation**: Knight
 **Apparent Wealth**: Well off
 **Weapons**: Broadsword, dagger, handaxe
-**Armour**: Scale hauberk, plate half-helm, kite shield
+**Armor**: Scale hauberk, plate half-helm, kite shield
 **Companions**: Knights, soldiers
 **Other obvious features**: None
 

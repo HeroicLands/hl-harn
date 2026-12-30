@@ -517,7 +517,7 @@ sohl:
 **Apparent Occupation**: Groomsman
 **Apparent Wealth**: Little
 **Weapons**: Heavy dagger, club
-**Armour**: Leather vest
+**Armor**: Leather vest
 **Companions**: Romont the teamster
 **Other obvious features**: None
 

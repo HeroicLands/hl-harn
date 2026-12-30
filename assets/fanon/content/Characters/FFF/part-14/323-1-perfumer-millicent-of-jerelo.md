@@ -582,7 +582,7 @@ sohl:
 **Apparent Occupation**: Perfumer
 **Apparent Wealth**: Wealthy
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Two imposing and attentive footmen with clubs and a pretty serving girl
 **Other obvious features**: Very self assured
 

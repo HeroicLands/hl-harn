@@ -516,7 +516,7 @@ sohl:
 **Apparent Occupation**: Locksmith
 **Apparent Wealth**: Well off
 **Weapons**: Dagger, Club
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Moustache
 

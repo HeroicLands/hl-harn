@@ -522,7 +522,7 @@ sohl:
 **Apparent Occupation**: Thatcher / roofer
 **Apparent Wealth**: Moderate
 **Weapons**: Knife
-**Armour**: Leather vest
+**Armor**: Leather vest
 **Companions**: None
 **Other obvious features**: Beard and moustache
 

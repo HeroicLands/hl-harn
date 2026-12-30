@@ -525,7 +525,7 @@ sohl:
 **Apparent Occupation**: Not obvious
 **Apparent Wealth**: None
 **Weapons**: Stone-headed club, flint-headed spear
-**Armour**: None
+**Armor**: None
 **Companions**: Two–three Drughu woodsmen
 **Other obvious features**: Several large tattoos
 

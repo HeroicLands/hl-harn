@@ -594,7 +594,7 @@ sohl:
 **Apparent Occupation**: Man at Arms
 **Apparent Wealth**: Some
 **Weapons**: Mace, Whip
-**Armour**: Ring Hauberk
+**Armor**: Ring Hauberk
 **Companions**: Roughnecks, Baggage Train
 **Other obvious features**: None
 

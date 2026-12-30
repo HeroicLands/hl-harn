@@ -644,7 +644,7 @@ sohl:
 **Apparent Occupation**: Cartographer or Scout
 **Apparent Wealth**: Moderate
 **Weapons**: Shortbow, falchion, handaxe
-**Armour**: Leather
+**Armor**: Leather
 **Companions**: None
 **Other obvious features**: Balding
 

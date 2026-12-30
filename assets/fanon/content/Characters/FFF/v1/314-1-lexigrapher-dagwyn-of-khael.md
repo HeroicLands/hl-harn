@@ -498,7 +498,7 @@ sohl:
 **Apparent Occupation**: Lexigrapher
 **Apparent Wealth**: Moderate
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Brother and a black terrier
 **Other obvious features**: None
 

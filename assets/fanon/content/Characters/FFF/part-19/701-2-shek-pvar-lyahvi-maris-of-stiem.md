@@ -816,7 +816,7 @@ sohl:
 **Apparent Occupation**: Scholar
 **Apparent Wealth**: Well-off
 **Weapons**: Staff, dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Other unusual people
 **Other obvious features**: Beard
 

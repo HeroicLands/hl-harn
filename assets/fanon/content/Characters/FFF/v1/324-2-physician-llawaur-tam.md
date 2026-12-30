@@ -557,7 +557,7 @@ sohl:
 **Apparent Occupation**: Physician
 **Apparent Wealth**: Wealthy
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Crew of the Lorkin
 **Other obvious features**: Very well dressed, noticeable accent
 

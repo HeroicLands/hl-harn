@@ -532,7 +532,7 @@ sohl:
 **Apparent Occupation**: Viking
 **Apparent Wealth**: Well To Do
 **Weapons**: Battleaxe
-**Armour**: Mail Hauberk, Halfhelm and Shield
+**Armor**: Mail Hauberk, Halfhelm and Shield
 **Companions**: Huscarls
 **Other obvious features**: None
 

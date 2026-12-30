@@ -664,7 +664,7 @@ sohl:
 **Apparent Occupation**: Ilviran Priest
 **Apparent Wealth**: Some
 **Weapons**: Skaigeth Hook, shortsword, whip & dagger
-**Armour**: Quilt gambeson, ring byrnie, ¾ helm
+**Armor**: Quilt gambeson, ring byrnie, ¾ helm
 **Companions**: Other priests and acolytes
 **Other obvious features**: Moustache & beard
 

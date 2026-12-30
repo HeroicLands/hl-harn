@@ -412,7 +412,7 @@ sohl:
 | **Apparent Occupation**    | Bandit Archer |
 | **Apparent Wealth**        |               |
 | **Weapons**                |               |
-| **Armour**                 |               |
+| **Armor**                  |               |
 | **Companions**             |               |
 | **Other obvious features** |               |
 

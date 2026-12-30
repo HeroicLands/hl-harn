@@ -509,7 +509,7 @@ sohl:
 **Apparent Occupation**: Hideworker
 **Apparent Wealth**: Little
 **Weapons**: None
-**Armour**: Leather tunic
+**Armor**: Leather tunic
 **Companions**: Drinking buddies
 **Other obvious features**: Smells bad
 

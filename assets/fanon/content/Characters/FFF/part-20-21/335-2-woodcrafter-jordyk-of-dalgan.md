@@ -551,7 +551,7 @@ sohl:
 **Apparent Occupation**: Woodcrafter
 **Apparent Wealth**: Moderate
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Brother and two sons
 **Other obvious features**: None
 

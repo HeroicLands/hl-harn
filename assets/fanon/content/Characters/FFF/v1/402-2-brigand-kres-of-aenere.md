@@ -549,7 +549,7 @@ sohl:
 **Apparent Occupation**: Hunter
 **Apparent Wealth**: Little
 **Weapons**: Crossbow, shortsword, buckler
-**Armour**: Leather tunic
+**Armor**: Leather tunic
 **Companions**: Hunting party
 **Other obvious features**: Never smiles
 

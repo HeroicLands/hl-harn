@@ -544,7 +544,7 @@ sohl:
 **Apparent Occupation**: Yeoman
 **Apparent Wealth**: Little
 **Weapons**: Short bow, dagger
-**Armour**: Quilt tunic
+**Armor**: Quilt tunic
 **Companions**: None
 **Other obvious features**: Stammers a lot, very unsure of himself, bows to everyone
 

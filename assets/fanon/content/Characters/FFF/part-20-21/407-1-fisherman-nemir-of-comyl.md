@@ -530,7 +530,7 @@ sohl:
 **Apparent Occupation**: Labourer
 **Apparent Wealth**: Little
 **Weapons**: Club & dagger
-**Armour**: None
+**Armor**: None
 **Companions**: 3 – 5 other labourers
 **Other obvious features**: None
 

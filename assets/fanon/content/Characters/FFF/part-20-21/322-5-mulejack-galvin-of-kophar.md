@@ -621,7 +621,7 @@ sohl:
 **Apparent Occupation**: Mulejack
 **Apparent Wealth**: Some
 **Weapons**: Shortsword & dagger
-**Armour**: Kurbul half helm, quilt tunic and leather vest
+**Armor**: Kurbul half helm, quilt tunic and leather vest
 **Companions**: None
 **Other obvious features**: None
 

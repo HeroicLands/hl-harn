@@ -571,7 +571,7 @@ sohl:
 **Apparent Occupation**: Viking Warrior
 **Apparent Wealth**: Some
 **Weapons**: Battle axe, broadsword
-**Armour**: Plate breastplate
+**Armor**: Plate breastplate
 **Companions**: Wulfric's Raiders
 **Other obvious features**: Facial scars
 

@@ -147,7 +147,7 @@ hm3:
 **Apparent Occupation**: Gladiator
 **Apparent Wealth**: Poor
 **Weapons**: Spear, short sword
-**Armour**: Armlet
+**Armor**: Armlet
 **Companions**: None
 **Other obvious features**: None
 

@@ -533,7 +533,7 @@ sohl:
 **Apparent Occupation**: Embalmer
 **Apparent Wealth**: Well off
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Slight stoop
 

@@ -701,7 +701,7 @@ sohl:
 **Apparent Occupation**: Herbalist
 **Apparent Wealth**: Low
 **Weapons**: Staff, shortbow
-**Armour**: Leather
+**Armor**: Leather
 **Companions**: None
 **Other obvious features**: Facial hair
 

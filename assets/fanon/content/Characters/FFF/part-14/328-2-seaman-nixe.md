@@ -571,7 +571,7 @@ sohl:
 **Apparent Occupation**: Seaman
 **Apparent Wealth**: Average
 **Weapons**: Club, dagger
-**Armour**: Leather capelet & broad belt
+**Armor**: Leather capelet & broad belt
 **Companions**: 1 – 5 seamen
 **Other obvious features**: Guild tattoo
 

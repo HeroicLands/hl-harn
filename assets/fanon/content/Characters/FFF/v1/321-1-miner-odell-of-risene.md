@@ -548,7 +548,7 @@ sohl:
 **Apparent Occupation**: Miner
 **Apparent Wealth**: Moderate
 **Weapons**: Club, dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Other miners
 **Other obvious features**: None
 

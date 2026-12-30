@@ -580,7 +580,7 @@ sohl:
 **Apparent Occupation**: Physician
 **Apparent Wealth**: Little
 **Weapons**: Staff and dagger
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: None
 

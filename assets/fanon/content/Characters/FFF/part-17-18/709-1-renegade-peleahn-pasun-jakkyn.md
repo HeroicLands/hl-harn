@@ -721,7 +721,7 @@ sohl:
 **Apparent Occupation**: Not obvious
 **Apparent Wealth**: Wealthy
 **Weapons**: Shortsword and dagger
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Staff carved with skulls
 

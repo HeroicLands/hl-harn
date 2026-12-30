@@ -598,7 +598,7 @@ sohl:
 **Apparent Occupation**: Mercantyler
 **Apparent Wealth**: Wealthy
 **Weapons**: Maul, dagger, round shield
-**Armour**: Mail byrnie; kurbul vambraces
+**Armor**: Mail byrnie; kurbul vambraces
 **Companions**: Voldran Tharin Mulejacks
 **Other obvious features**: None
 

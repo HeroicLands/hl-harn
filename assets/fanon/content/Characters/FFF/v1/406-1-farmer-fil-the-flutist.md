@@ -522,7 +522,7 @@ sohl:
 **Apparent Occupation**: Farmer
 **Apparent Wealth**: Some
 **Weapons**: Staff, dagger
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Beard
 

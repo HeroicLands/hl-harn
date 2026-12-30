@@ -611,7 +611,7 @@ sohl:
 **Apparent Occupation**: Performer
 **Apparent Wealth**: Little
 **Weapons**: Dagger, knife
-**Armour**: None
+**Armor**: None
 **Companions**: Cloudy Mountain Players
 **Other obvious features**: None
 

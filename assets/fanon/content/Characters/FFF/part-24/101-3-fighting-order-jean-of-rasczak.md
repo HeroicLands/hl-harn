@@ -590,7 +590,7 @@ sohl:
 **Apparent Occupation**: Infantry Medium Foot
 **Apparent Wealth**: Some
 **Weapons**: Broadsword, Dagger, Mace
-**Armour**: Mail byrnie, mail cowl, plate ½ Helm, kite shield
+**Armor**: Mail byrnie, mail cowl, plate ½ Helm, kite shield
 **Companions**: Copper Hook Rough Necks/Baggage Train
 **Other obvious features**: Balding
 

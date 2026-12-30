@@ -507,7 +507,7 @@ sohl:
 **Apparent Occupation**: Bar maid
 **Apparent Wealth**: Little
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Local "patrons"
 **Other obvious features**: None
 

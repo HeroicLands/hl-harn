@@ -131,7 +131,7 @@ hm3:
 **Apparent Occupation**: Warrior
 **Apparent Wealth**: Poor
 **Weapons**: Big axe
-**Armour**: Kurbul half-helm
+**Armor**: Kurbul half-helm
 **Companions**: Bran
 **Other obvious features**: Stooped posture, drooling, confused look
 

@@ -669,7 +669,7 @@ sohl:
 **Apparent Occupation**: Ilviran Priest
 **Apparent Wealth**: Little
 **Weapons**: Staff
-**Armour**: None
+**Armor**: None
 **Companions**: Inanimate objects, ghosts
 **Other obvious features**: Unkempt
 

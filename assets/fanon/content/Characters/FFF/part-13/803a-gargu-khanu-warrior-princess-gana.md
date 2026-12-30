@@ -160,7 +160,7 @@ hm3:
 **Apparent Occupation**: Warrior
 **Apparent Wealth**: Moderate
 **Weapons**: Mace, hand axe, dagger
-**Armour**: Mail byrnie, plate ailette
+**Armor**: Mail byrnie, plate ailette
 **Companions**: Female gargun warriors
 **Other obvious features**: None
 

@@ -536,7 +536,7 @@ sohl:
 **Apparent Occupation**: Chippy
 **Apparent Wealth**: Some
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Crew of the Lorkin
 **Other obvious features**: Always bubbly and happy
 

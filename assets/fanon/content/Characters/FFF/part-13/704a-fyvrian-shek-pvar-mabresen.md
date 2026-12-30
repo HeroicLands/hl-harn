@@ -595,7 +595,7 @@ sohl:
 **Apparent Occupation**: Shek-Pvar
 **Apparent Wealth**: Poor
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Fetch and other Araki
 **Other obvious features**: Filthy clothes, stench, unkempt appearance, flies
 

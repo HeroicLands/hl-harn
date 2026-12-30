@@ -536,7 +536,7 @@ sohl:
 **Apparent Occupation**: Pilot
 **Apparent Wealth**: Moderate
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Crew of the Lorkin
 **Other obvious features**: Outrageous clothes
 

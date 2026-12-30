@@ -568,7 +568,7 @@ sohl:
 **Apparent Occupation**: Fighting Order Infantry
 **Apparent Wealth**: Some
 **Weapons**: Dagger, Falchion, Spear
-**Armour**: Mail Byrnie, round-shield, plate ½ helm
+**Armor**: Mail Byrnie, round-shield, plate ½ helm
 **Companions**: Roughnecks, baggage train
 **Other obvious features**: None
 

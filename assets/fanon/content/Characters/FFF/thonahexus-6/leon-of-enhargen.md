@@ -521,7 +521,7 @@ sohl:
 **Apparent Occupation**: Knight
 **Apparent Wealth**: Wealthy
 **Weapons**: Sword, Bow
-**Armour**: Mail Byrnie, Mail Leggings, Plate Halfhem, Shield
+**Armor**: Mail Byrnie, Mail Leggings, Plate Halfhem, Shield
 **Companions**: Alnu of Chawla
 **Other obvious features**: None
 

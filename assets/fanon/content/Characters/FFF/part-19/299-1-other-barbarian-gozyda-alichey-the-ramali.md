@@ -552,7 +552,7 @@ sohl:
 **Apparent Occupation**: None
 **Apparent Wealth**: None
 **Weapons**: Throwing stick and bone dagger
-**Armour**: Hides
+**Armor**: Hides
 **Companions**: None
 **Other obvious features**: None
 

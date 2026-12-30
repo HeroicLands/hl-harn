@@ -663,7 +663,7 @@ sohl:
 **Apparent Occupation**: Priestess
 **Apparent Wealth**: Moderate
 **Weapons**: Bastard sword, dagger, round shield
-**Armour**: Plate half-helm, ring hauberk
+**Armor**: Plate half-helm, ring hauberk
 **Companions**: Two knights, a cook, and a guardsman
 **Other obvious features**: None
 

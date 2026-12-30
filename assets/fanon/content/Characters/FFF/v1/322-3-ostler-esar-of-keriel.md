@@ -519,7 +519,7 @@ sohl:
 **Apparent Occupation**: Apprentice Ostler
 **Apparent Wealth**: Some
 **Weapons**: Iron-shod staff, ox-hide whip, dagger
-**Armour**: Padded leather tunic
+**Armor**: Padded leather tunic
 **Companions**: None
 **Other obvious features**: None
 

@@ -634,7 +634,7 @@ sohl:
 **Apparent Occupation**: Laranian Priest
 **Apparent Wealth**: Rich
 **Weapons**: Broadsword and dagger
-**Armour**: Ring byrnie
+**Armor**: Ring byrnie
 **Companions**: None
 **Other obvious features**: None
 

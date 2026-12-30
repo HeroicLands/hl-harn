@@ -154,7 +154,7 @@ hm3:
 **Apparent Occupation**: Amazon
 **Apparent Wealth**: Poor
 **Weapons**: Spear and mankar
-**Armour**: Ailettes and shield
+**Armor**: Ailettes and shield
 **Companions**: Gargun princesses
 **Other obvious features**: None
 

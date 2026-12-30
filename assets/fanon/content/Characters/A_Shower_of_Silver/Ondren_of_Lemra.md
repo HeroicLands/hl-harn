@@ -546,7 +546,7 @@ sohl:
 **Obvious Medical Traits**: Scars on both arms
 **Apparent Occupation**: Mercenary
 **Weapons**: Dagger, Falchion, Round shield, Spear
-**Armour**: Leather cowl, kurbul halfhelm, Ring Hauberk
+**Armor**: Leather cowl, kurbul halfhelm, Ring Hauberk
 
 # Dossier {#dossier}
 

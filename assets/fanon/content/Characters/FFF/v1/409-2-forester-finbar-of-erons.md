@@ -540,7 +540,7 @@ sohl:
 **Apparent Occupation**: Forester
 **Apparent Wealth**: Little
 **Weapons**: Short bow, hand axe, dagger
-**Armour**: Buckler
+**Armor**: Buckler
 **Companions**: Additional foresters
 **Other obvious features**: None
 

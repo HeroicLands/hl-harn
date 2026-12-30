@@ -590,7 +590,7 @@ sohl:
 **Apparent Occupation**: Ilviran Priest
 **Apparent Wealth**: Some
 **Weapons**: Knife
-**Armour**: None
+**Armor**: None
 **Companions**: Other priests and acolytes
 **Other obvious features**: None
 

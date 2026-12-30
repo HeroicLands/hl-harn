@@ -557,7 +557,7 @@ sohl:
 **Apparent Occupation**: Warrior
 **Apparent Wealth**: Some
 **Weapons**: Spear, dagger, short bow, round shield, broadsword
-**Armour**: Leather tunic, fur cloak
+**Armor**: Leather tunic, fur cloak
 **Companions**: None
 **Other obvious features**: None
 

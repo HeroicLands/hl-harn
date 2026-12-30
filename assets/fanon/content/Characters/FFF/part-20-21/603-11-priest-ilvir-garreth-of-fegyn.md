@@ -656,7 +656,7 @@ sohl:
 **Apparent Occupation**: Ilviran Acolyte
 **Apparent Wealth**: Little
 **Weapons**: Knife
-**Armour**: None
+**Armor**: None
 **Companions**: Other acolytes
 **Other obvious features**: None
 

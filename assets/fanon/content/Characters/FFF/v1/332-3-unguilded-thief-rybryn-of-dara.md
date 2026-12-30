@@ -517,7 +517,7 @@ sohl:
 **Apparent Occupation**: Not obvious
 **Apparent Wealth**: Little
 **Weapons**: Shortsword
-**Armour**: None
+**Armor**: None
 **Companions**: Unknown
 **Other obvious features**: Very quick and agile
 

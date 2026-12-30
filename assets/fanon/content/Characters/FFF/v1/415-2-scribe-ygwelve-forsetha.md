@@ -562,7 +562,7 @@ sohl:
 **Apparent Occupation**: Scribe
 **Apparent Wealth**: Moderate
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Sometimes her sis- ter, Grimhilda
 **Other obvious features**: Very long braided hair
 

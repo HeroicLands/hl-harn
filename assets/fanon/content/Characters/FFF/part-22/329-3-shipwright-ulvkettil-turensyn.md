@@ -631,7 +631,7 @@ sohl:
 **Apparent Occupation**: Chippy
 **Apparent Wealth**: Little
 **Weapons**: Handaxe, dagger, shortsword, roundshield
-**Armour**: Scale byrnie
+**Armor**: Scale byrnie
 **Companions**: Wulfric's Raiders
 **Other obvious features**: Beard & moustache
 

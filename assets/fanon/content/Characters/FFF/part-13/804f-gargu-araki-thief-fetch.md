@@ -149,7 +149,7 @@ hm3:
 **Apparent Occupation**: Thief
 **Apparent Wealth**: Poor
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Mabresen
 **Other obvious features**: None
 

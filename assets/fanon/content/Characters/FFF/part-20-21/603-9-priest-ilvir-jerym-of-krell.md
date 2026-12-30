@@ -610,7 +610,7 @@ sohl:
 **Apparent Occupation**: Ilviran Acolyte
 **Apparent Wealth**: Little
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Master of Pilgrims or other acolytes
 **Other obvious features**: None
 

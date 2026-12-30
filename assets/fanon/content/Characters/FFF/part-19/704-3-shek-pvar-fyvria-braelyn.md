@@ -800,7 +800,7 @@ sohl:
 **Apparent Occupation**: Physician
 **Apparent Wealth**: Well-off
 **Weapons**: Staff, knife
-**Armour**: None
+**Armor**: None
 **Companions**: A black cat named Boots
 **Other obvious features**: None
 

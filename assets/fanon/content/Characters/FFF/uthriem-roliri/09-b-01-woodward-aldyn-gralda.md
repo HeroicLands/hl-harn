@@ -564,7 +564,7 @@ sohl:
 **Apparent Occupation**: Woodward
 **Apparent Wealth**: Low
 **Weapons**: Bow, dagger
-**Armour**: Leather and quilt
+**Armor**: Leather and quilt
 **Companions**: Her father
 **Other obvious features**: Birthmark on neck
 

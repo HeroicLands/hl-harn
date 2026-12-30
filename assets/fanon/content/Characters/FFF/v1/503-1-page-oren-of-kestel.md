@@ -522,7 +522,7 @@ sohl:
 **Apparent Occupation**: Page
 **Apparent Wealth**: Moderate
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: His master (a knight)
 **Other obvious features**: None
 

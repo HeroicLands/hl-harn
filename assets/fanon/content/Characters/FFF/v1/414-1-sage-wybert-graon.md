@@ -552,7 +552,7 @@ sohl:
 **Apparent Occupation**: Sage / tutor
 **Apparent Wealth**: Well off
 **Weapons**: Knife
-**Armour**: None
+**Armor**: None
 **Companions**: Noble children
 **Other obvious features**: None
 

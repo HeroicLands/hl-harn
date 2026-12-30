@@ -537,7 +537,7 @@ sohl:
 **Apparent Occupation**: Man-at-arms
 **Apparent Wealth**: Moderate
 **Weapons**: Broadsword, dagger and club
-**Armour**: Plate half-helm, mail byrnie, round shield
+**Armor**: Plate half-helm, mail byrnie, round shield
 **Companions**: None
 **Other obvious features**: None
 

@@ -544,7 +544,7 @@ sohl:
 **Apparent Occupation**: Innkeeper
 **Apparent Wealth**: Wealthy
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Inn staff
 **Other obvious features**: None
 

@@ -753,7 +753,7 @@ sohl:
 **Apparent Occupation**: Laranian Cleric
 **Apparent Wealth**: Wealthy
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Matakea & Ashesa
 **Other obvious features**: None
 

@@ -572,7 +572,7 @@ sohl:
 **Eye Color**: Green
 **Apparent Occupation**: Yeoman
 **Weapons**: Dagger, Round Shield, Shortbow, Short sword, spear
-**Armour**: Quilt Cowl and Gambeson, Kurbul halfhelm, leather Guantlets and knee boots, cloth Leggings and Shirt.
+**Armor**: Quilt Cowl and Gambeson, Kurbul halfhelm, leather Guantlets and knee boots, cloth Leggings and Shirt.
 
 # Dossier {#dossier}
 

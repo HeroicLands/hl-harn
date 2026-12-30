@@ -529,7 +529,7 @@ sohl:
 **Apparent Occupation**: Apothecary
 **Apparent Wealth**: Well-off
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Her husband and/or children
 **Other obvious features**: None
 

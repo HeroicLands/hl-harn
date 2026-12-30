@@ -545,7 +545,7 @@ sohl:
 **Apparent Occupation**: Mercantyler
 **Apparent Wealth**: Wealthy
 **Weapons**: Knife
-**Armour**: Leather Vest, Good Boots
+**Armor**: Leather Vest, Good Boots
 **Companions**: None
 **Other obvious features**: None
 

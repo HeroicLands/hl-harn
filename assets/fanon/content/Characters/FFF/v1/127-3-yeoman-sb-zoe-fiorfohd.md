@@ -556,7 +556,7 @@ sohl:
 **Apparent Occupation**: First Mate
 **Apparent Wealth**: Some
 **Weapons**: Axe, short sword & dagger
-**Armour**: Leather vest
+**Armor**: Leather vest
 **Companions**: Crew of the Lorkin
 **Other obvious features**: Dark complexion and long curly hair
 

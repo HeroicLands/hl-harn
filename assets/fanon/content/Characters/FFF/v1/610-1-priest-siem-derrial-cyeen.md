@@ -623,7 +623,7 @@ sohl:
 **Apparent Occupation**: Inithiar (Shepherd) of Siem
 **Apparent Wealth**: Some
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Crew of the Lorkin
 **Other obvious features**: Moustache & short goatee
 

@@ -484,7 +484,7 @@ sohl:
 **Apparent Occupation**: Slave
 **Apparent Wealth**: None
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Overseer, other slaves
 **Other obvious features**: None
 

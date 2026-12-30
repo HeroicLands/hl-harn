@@ -560,7 +560,7 @@ sohl:
 **Apparent Occupation**: Sea Captain
 **Apparent Wealth**: Well off
 **Weapons**: Broadsword & dagger
-**Armour**: Brigandine vest
+**Armor**: Brigandine vest
 **Companions**: Crew of the Lorkin
 **Other obvious features**: None
 

@@ -584,7 +584,7 @@ sohl:
 **Apparent Occupation**: Servant
 **Apparent Wealth**: Moderate
 **Weapons**: Club, Knife
-**Armour**: Cloth gown, and apron
+**Armor**: Cloth gown, and apron
 **Companions**: Baggage train, Roughnecks
 **Other obvious features**: None
 

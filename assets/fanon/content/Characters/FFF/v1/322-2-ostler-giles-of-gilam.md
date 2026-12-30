@@ -524,7 +524,7 @@ sohl:
 **Apparent Occupation**: Journeyman Ostler
 **Apparent Wealth**: Some
 **Weapons**: Club
-**Armour**: None
+**Armor**: None
 **Companions**: Several horses
 **Other obvious features**: Freckles
 

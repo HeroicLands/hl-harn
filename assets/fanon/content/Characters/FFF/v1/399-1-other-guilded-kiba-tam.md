@@ -561,7 +561,7 @@ sohl:
 **Apparent Occupation**: None
 **Apparent Wealth**: None
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Crew of the Lorkin
 **Other obvious features**: Sometimes speaks in nonsense sentences
 

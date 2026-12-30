@@ -532,7 +532,7 @@ sohl:
 **Apparent Occupation**: Ostler
 **Apparent Wealth**: Wealthy
 **Weapons**: Shortsword, Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Wife, journeyman, two apprentices
 **Other obvious features**: Left-handed
 

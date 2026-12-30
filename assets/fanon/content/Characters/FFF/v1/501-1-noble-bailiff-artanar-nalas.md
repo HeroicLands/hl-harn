@@ -526,7 +526,7 @@ sohl:
 **Apparent Occupation**: Bailiff
 **Apparent Wealth**: Rich
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Clerk and runner
 **Other obvious features**: Trembling hands
 

@@ -653,7 +653,7 @@ sohl:
 **Apparent Occupation**: Pilot
 **Apparent Wealth**: Some
 **Weapons**: Knife
-**Armour**: Warm Clothes
+**Armor**: Warm Clothes
 **Companions**: Bertram of Werster
 **Other obvious features**: None
 

@@ -602,7 +602,7 @@ sohl:
 **Apparent Occupation**: Herald
 **Apparent Wealth**: Well-off
 **Weapons**: Broadsword, Dagger
-**Armour**: Kurbul breastplate
+**Armor**: Kurbul breastplate
 **Companions**: Wulfric's Raiders
 **Other obvious features**: Goatee
 

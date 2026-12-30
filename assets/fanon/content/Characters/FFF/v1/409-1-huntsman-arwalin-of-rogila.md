@@ -532,7 +532,7 @@ sohl:
 **Apparent Occupation**: Yeoman
 **Apparent Wealth**: Some
 **Weapons**: Short bow, axe and dagger
-**Armour**: Quilt tunic
+**Armor**: Quilt tunic
 **Companions**: None
 **Other obvious features**: None
 

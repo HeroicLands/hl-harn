@@ -699,7 +699,7 @@ sohl:
 **Apparent Occupation**: Weaponcrafter
 **Apparent Wealth**: Moderate
 **Weapons**: Hammer
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Beard and moustache
 

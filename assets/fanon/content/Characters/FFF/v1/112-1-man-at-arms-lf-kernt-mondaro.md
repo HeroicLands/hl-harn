@@ -542,7 +542,7 @@ sohl:
 **Apparent Occupation**: Man-at-arms
 **Apparent Wealth**: Moderate
 **Weapons**: Spear, axe, falchion and dagger
-**Armour**: Plate half-helm and quilt gambeson
+**Armor**: Plate half-helm and quilt gambeson
 **Companions**: Andel, his scribe, two servants and another man-at-arms
 **Other obvious features**: Missing his front tooth
 

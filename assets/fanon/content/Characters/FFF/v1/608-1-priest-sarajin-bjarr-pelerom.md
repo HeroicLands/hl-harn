@@ -641,7 +641,7 @@ sohl:
 **Apparent Occupation**: Not obvious
 **Apparent Wealth**: Moderate
 **Weapons**: Handaxe, Keltan
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Moustache and beard
 

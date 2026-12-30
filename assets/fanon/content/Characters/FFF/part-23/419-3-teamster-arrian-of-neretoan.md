@@ -612,7 +612,7 @@ sohl:
 **Apparent Occupation**: Teamster
 **Apparent Wealth**: Some
 **Weapons**: Spear, dagger, broadsword
-**Armour**: Cloth (Ring Long Vest)
+**Armor**: Cloth (Ring Long Vest)
 **Companions**: Roughnecks & Baggage Train
 **Other obvious features**: None
 

@@ -572,7 +572,7 @@ sohl:
 **Apparent Occupation**: N/A
 **Apparent Wealth**: None
 **Weapons**: Club
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: None
 

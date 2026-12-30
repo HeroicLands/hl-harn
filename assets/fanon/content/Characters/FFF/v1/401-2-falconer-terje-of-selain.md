@@ -545,7 +545,7 @@ sohl:
 **Apparent Occupation**: Falconer
 **Apparent Wealth**: Moderate
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Four falcons, two hawks
 **Other obvious features**: None
 

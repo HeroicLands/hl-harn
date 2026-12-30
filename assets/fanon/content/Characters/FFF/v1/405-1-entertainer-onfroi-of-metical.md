@@ -534,7 +534,7 @@ sohl:
 **Apparent Occupation**: Juggler
 **Apparent Wealth**: Little
 **Weapons**: Dagger, 3 axes, 6 taburi
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: None
 

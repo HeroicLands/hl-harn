@@ -651,7 +651,7 @@ sohl:
 **Apparent Occupation**: Shield maiden
 **Apparent Wealth**: Wealthy
 **Weapons**: Battleaxe, shorkana, dagger
-**Armour**: Mail hauberk, round shield, half-helm
+**Armor**: Mail hauberk, round shield, half-helm
 **Companions**: Two wolf hounds
 **Other obvious features**: None
 

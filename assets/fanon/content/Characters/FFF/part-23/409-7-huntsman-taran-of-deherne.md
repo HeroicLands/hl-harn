@@ -589,7 +589,7 @@ sohl:
 **Apparent Occupation**: Huntsman
 **Apparent Wealth**: Some
 **Weapons**: Billhook, club, dagger, short bow, hatchet
-**Armour**: Leather cloak, cowl w/ hood, calf boots; cloth tunic, pants, calves swaddle
+**Armor**: Leather cloak, cowl w/ hood, calf boots; cloth tunic, pants, calves swaddle
 **Companions**: Baggage train, Roughnecks
 **Other obvious features**: None
 

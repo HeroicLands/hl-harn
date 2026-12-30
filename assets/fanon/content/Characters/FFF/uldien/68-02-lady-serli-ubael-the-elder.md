@@ -566,7 +566,7 @@ sohl:
 **Apparent Occupation**: Baroness
 **Apparent Wealth**: Wealthy
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Man-at-arms
 **Other obvious features**: None
 

@@ -715,7 +715,7 @@ sohl:
 **Apparent Occupation**: Herbalist
 **Apparent Wealth**: Moderate
 **Weapons**: Staff
-**Armour**: None
+**Armor**: None
 **Companions**: Village or tribal folk
 **Other obvious features**: None
 

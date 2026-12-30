@@ -595,7 +595,7 @@ sohl:
 **Apparent Occupation**: Scribe
 **Apparent Wealth**: Little
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Sir Jorn and Gwyn
 **Other obvious features**: None
 

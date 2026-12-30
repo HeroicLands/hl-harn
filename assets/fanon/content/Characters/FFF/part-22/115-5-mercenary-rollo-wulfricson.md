@@ -576,7 +576,7 @@ sohl:
 **Apparent Occupation**: Viking Warrior
 **Apparent Wealth**: Some
 **Weapons**: Broad sword, round shield
-**Armour**: Quilt & mail byrnie
+**Armor**: Quilt & mail byrnie
 **Companions**: Wulfric's Raiders
 **Other obvious features**: Facial scar
 

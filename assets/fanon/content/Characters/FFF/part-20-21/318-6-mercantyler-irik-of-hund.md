@@ -606,7 +606,7 @@ sohl:
 **Apparent Occupation**: Mercantyler
 **Apparent Wealth**: Wealthy
 **Weapons**: Walking stick and dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Journeyman (female) and two bodyguards
 **Other obvious features**: None
 

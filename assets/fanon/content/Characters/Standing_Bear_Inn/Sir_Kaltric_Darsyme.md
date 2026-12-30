@@ -578,7 +578,7 @@ sohl:
 **Apparent Occupation**: Knight
 **Apparent Wealth**: Well-off
 **Weapons**: Broadsword, dagger
-**Armour**: Mail byrne, buckler
+**Armor**: Mail byrne, buckler
 **Companions**: Varies
 
 # Dossier {#dossier}

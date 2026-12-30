@@ -135,7 +135,7 @@ hm3:
 **Apparent Occupation**: Warrior
 **Apparent Wealth**: Poor
 **Weapons**: Great mankar
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: None
 

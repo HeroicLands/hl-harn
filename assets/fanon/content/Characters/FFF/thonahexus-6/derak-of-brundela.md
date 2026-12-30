@@ -530,7 +530,7 @@ sohl:
 **Apparent Occupation**: Knight of Larani
 **Apparent Wealth**: Some
 **Weapons**: Sword
-**Armour**: Mail Hauberk, Halfhelm and Shield
+**Armor**: Mail Hauberk, Halfhelm and Shield
 **Companions**: None
 **Other obvious features**: None
 

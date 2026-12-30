@@ -559,7 +559,7 @@ sohl:
 **Apparent Occupation**: Physician
 **Apparent Wealth**: Well-off
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Beard
 

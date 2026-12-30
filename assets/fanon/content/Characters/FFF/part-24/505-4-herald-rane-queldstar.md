@@ -594,7 +594,7 @@ sohl:
 **Apparent Occupation**: Herald
 **Apparent Wealth**: Moderate
 **Weapons**: Estoc, keltan, and mace
-**Armour**: Quilt Gambeson
+**Armor**: Quilt Gambeson
 **Companions**: Copper Hook Roughnecks & baggage train
 **Other obvious features**: None
 

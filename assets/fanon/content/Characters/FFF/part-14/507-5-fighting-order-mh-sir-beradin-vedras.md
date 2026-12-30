@@ -753,7 +753,7 @@ sohl:
 **Apparent Occupation**: Inquisitor
 **Apparent Wealth**: Wealthy
 **Weapons**: Broadsword, dagger
-**Armour**: Mail hauberk
+**Armor**: Mail hauberk
 **Companions**: Two Laranian men-at-arms
 **Other obvious features**: Powerful aura of confidence
 

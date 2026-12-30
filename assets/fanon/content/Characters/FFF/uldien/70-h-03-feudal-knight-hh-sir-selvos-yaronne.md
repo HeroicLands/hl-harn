@@ -553,7 +553,7 @@ sohl:
 **Apparent Occupation**: Constable
 **Apparent Wealth**: Well-off
 **Weapons**: Broadsword, dagger, knight shield
-**Armour**: Mail shirt
+**Armor**: Mail shirt
 **Companions**: 2 men-at-arms
 **Other obvious features**: Moustache & goatee
 

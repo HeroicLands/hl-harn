@@ -149,7 +149,7 @@ hm3:
 **Apparent Occupation**: Warrior
 **Apparent Wealth**: Rich
 **Weapons**: Spear, mankar, and battleaxe
-**Armour**: Scale byrnie, leggings, rerebraces, and shield
+**Armor**: Scale byrnie, leggings, rerebraces, and shield
 **Companions**: Gargun warriors
 **Other obvious features**: Beard kilt, Khuzdul- made scale armor and axe, fine cloak
 

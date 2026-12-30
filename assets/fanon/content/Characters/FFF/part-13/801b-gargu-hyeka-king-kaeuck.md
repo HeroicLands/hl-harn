@@ -137,7 +137,7 @@ hm3:
 **Apparent Occupation**: Warrior
 **Apparent Wealth**: Moderate
 **Weapons**: Mankar
-**Armour**: Chain byrnie, halfhelm, and shield
+**Armor**: Chain byrnie, halfhelm, and shield
 **Companions**: Gargun warriors
 **Other obvious features**: Belt of human hands, human hair tassels
 

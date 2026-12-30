@@ -576,7 +576,7 @@ sohl:
 **Apparent Occupation**: Squire
 **Apparent Wealth**: Moderate
 **Weapons**: Broadsword, dagger
-**Armour**: Cloth, mail
+**Armor**: Cloth, mail
 **Companions**: Sir Andro, other squires
 **Other obvious features**: None
 

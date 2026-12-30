@@ -510,7 +510,7 @@ sohl:
 **Apparent Occupation**: Squire
 **Apparent Wealth**: Little
 **Weapons**: Short sword, dagger
-**Armour**: Quilt tunic
+**Armor**: Quilt tunic
 **Companions**: None
 **Other obvious features**: Freckles
 

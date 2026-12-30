@@ -565,7 +565,7 @@ sohl:
 **Apparent Occupation**: Metalsmith
 **Apparent Wealth**: Moderate
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Up to five other men
 **Other obvious features**: Sideburns & moustache
 

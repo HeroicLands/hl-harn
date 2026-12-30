@@ -577,7 +577,7 @@ sohl:
 **Apparent Occupation**: Knight
 **Apparent Wealth**: Wealthy
 **Weapons**: Sword, dagger
-**Armour**: None worn
+**Armor**: None worn
 **Companions**: Wife, squire & several servants
 **Other obvious features**: Moustache & goatee
 

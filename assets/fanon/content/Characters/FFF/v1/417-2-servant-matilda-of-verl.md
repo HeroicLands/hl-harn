@@ -513,7 +513,7 @@ sohl:
 **Apparent Occupation**: Household cook
 **Apparent Wealth**: Little
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Sir Fuzzywhiskers (her cat)
 **Other obvious features**: None
 

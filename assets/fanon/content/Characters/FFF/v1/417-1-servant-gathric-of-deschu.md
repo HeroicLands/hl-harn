@@ -514,7 +514,7 @@ sohl:
 **Apparent Occupation**: Manservant
 **Apparent Wealth**: Little
 **Weapons**: Club and dagger
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Broken nose and scars
 

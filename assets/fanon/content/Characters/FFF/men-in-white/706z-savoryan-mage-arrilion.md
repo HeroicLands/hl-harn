@@ -718,7 +718,7 @@ sohl:
 **Apparent Occupation**: Lexigrapher
 **Apparent Wealth**: Moderate
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Talisman
 **Notes**:

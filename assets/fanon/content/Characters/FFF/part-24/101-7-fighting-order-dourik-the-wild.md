@@ -574,7 +574,7 @@ sohl:
 **Apparent Occupation**: Medium Infantry
 **Apparent Wealth**: Some
 **Weapons**: Flail, Sickle
-**Armour**: Mail Haubrerk, Mail cowl
+**Armor**: Mail Haubrerk, Mail cowl
 **Companions**: Roughnecks
 **Other obvious features**: Moustache, Big ears
 

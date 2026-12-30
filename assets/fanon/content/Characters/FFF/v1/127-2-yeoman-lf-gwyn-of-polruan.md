@@ -536,7 +536,7 @@ sohl:
 **Apparent Occupation**: Yeoman
 **Apparent Wealth**: Little
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Sir Jorn and Toris
 **Other obvious features**: None
 

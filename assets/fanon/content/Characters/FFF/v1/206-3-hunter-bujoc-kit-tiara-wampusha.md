@@ -538,7 +538,7 @@ sohl:
 **Apparent Occupation**: Hunter
 **Apparent Wealth**: Little
 **Weapons**: Short bow, short sword, dagger
-**Armour**: Buckler
+**Armor**: Buckler
 **Companions**: Varies
 **Other obvious features**: Hair is cut short like a man
 

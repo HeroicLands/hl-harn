@@ -590,7 +590,7 @@ sohl:
 **Apparent Occupation**: Advisor
 **Apparent Wealth**: Wealthy
 **Weapons**: Hand axe, keltan
-**Armour**: Plate half-helm, mail hauberk, round shield
+**Armor**: Plate half-helm, mail hauberk, round shield
 **Companions**: Human bodyguards
 **Other obvious features**: Always carrying a large book
 

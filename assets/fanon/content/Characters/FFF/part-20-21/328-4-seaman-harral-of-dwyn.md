@@ -573,7 +573,7 @@ sohl:
 **Apparent Occupation**: Ship’s Captain
 **Apparent Wealth**: Wealthy
 **Weapons**: Broadsword and dagger
-**Armour**: Kurbul breast and backplate
+**Armor**: Kurbul breast and backplate
 **Companions**: Other sailors
 **Other obvious features**: Able Seaman’s tattoo
 

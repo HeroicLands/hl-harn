@@ -650,7 +650,7 @@ sohl:
 **Apparent Occupation**: Knight
 **Apparent Wealth**: Wealthy
 **Weapons**: Bastard Sword, Dagger
-**Armour**: None or mail
+**Armor**: None or mail
 **Companions**: Zero–seven men
 **Other obvious features**: None
 

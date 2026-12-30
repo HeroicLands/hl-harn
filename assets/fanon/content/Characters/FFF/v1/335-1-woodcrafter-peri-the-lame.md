@@ -505,7 +505,7 @@ sohl:
 **Apparent Occupation**: Woodcrafter
 **Apparent Wealth**: Some
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Other guildsmen
 **Other obvious features**: None
 

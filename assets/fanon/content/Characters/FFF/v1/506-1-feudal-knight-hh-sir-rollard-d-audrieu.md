@@ -578,7 +578,7 @@ sohl:
 **Apparent Occupation**: Tournament knight
 **Apparent Wealth**: Wealthy
 **Weapons**: Lance, mace, bastard sword, dagger
-**Armour**: Full chain mail and plate helm, shield
+**Armor**: Full chain mail and plate helm, shield
 **Companions**: None
 **Other obvious features**: Strange accent
 

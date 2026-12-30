@@ -629,7 +629,7 @@ sohl:
 **Apparent Occupation**: Hunter / forester
 **Apparent Wealth**: Some
 **Weapons**: Bow, longknife
-**Armour**: Mail byrnie; plate vambraces; leather tunic, leggings, calf boots
+**Armor**: Mail byrnie; plate vambraces; leather tunic, leggings, calf boots
 **Companions**: Sammavael
 **Other obvious features**: None
 

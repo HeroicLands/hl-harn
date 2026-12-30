@@ -735,7 +735,7 @@ sohl:
 **Apparent Occupation**: Sea Captain
 **Apparent Wealth**: Wealthy
 **Weapons**: Longknife, keltan
-**Armour**: Quilt tunic, leather surcoat
+**Armor**: Quilt tunic, leather surcoat
 **Companions**: First mate and pilot
 **Other obvious features**: None
 

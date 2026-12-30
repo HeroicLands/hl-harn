@@ -675,7 +675,7 @@ sohl:
 **Apparent Occupation**: Glassblower
 **Apparent Wealth**: Moderate
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Arrilion, Danin, Gaerin, Khâl, and Korbin
 **Other obvious features**: None
 **Notes**:

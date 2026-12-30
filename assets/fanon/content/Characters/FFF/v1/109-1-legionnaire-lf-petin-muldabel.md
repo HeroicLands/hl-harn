@@ -522,7 +522,7 @@ sohl:
 **Apparent Occupation**: Man-at-arms
 **Apparent Wealth**: Moderate
 **Weapons**: Spear & dagger
-**Armour**: Round shield
+**Armor**: Round shield
 **Companions**: Andel, his scribe, two servants and a man-at-arms
 **Other obvious features**: None
 

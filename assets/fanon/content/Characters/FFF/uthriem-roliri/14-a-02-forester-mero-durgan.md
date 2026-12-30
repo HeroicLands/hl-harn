@@ -565,7 +565,7 @@ sohl:
 **Apparent Occupation**: Forester
 **Apparent Wealth**: Moderate
 **Weapons**: Longbow, falchion
-**Armour**: Leather
+**Armor**: Leather
 **Companions**: None
 **Other obvious features**: None
 

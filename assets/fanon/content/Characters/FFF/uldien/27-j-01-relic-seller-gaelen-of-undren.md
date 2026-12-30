@@ -562,7 +562,7 @@ sohl:
 **Apparent Occupation**: Pilgrim
 **Apparent Wealth**: Poor
 **Weapons**: Quarterstaff
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Carries a large bag
 

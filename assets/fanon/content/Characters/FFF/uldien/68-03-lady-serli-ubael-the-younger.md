@@ -570,7 +570,7 @@ sohl:
 **Apparent Occupation**: Lady-in-waiting
 **Apparent Wealth**: Well-off
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Man-at-arms or none
 **Other obvious features**: None
 

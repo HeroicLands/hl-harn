@@ -547,7 +547,7 @@ sohl:
 **Apparent Occupation**: Blacksmiths Apprentice
 **Apparent Wealth**: Little
 **Weapons**: Knife
-**Armour**: None
+**Armor**: None
 **Companions**: Tumis of Queldstan, Baggage train
 **Other obvious features**: Birthmarks
 

@@ -565,7 +565,7 @@ sohl:
 **Apparent Occupation**: Marine
 **Apparent Wealth**: Little
 **Weapons**: Battle axe, falchion & dagger
-**Armour**: Brigandine vest
+**Armor**: Brigandine vest
 **Companions**: Crew of the Lorkin
 **Other obvious features**: Crude and lecherous
 

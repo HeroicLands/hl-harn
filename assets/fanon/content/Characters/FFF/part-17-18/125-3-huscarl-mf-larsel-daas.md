@@ -586,7 +586,7 @@ sohl:
 **Apparent Occupation**: Mercenary
 **Apparent Wealth**: Moderate
 **Weapons**: Spear, handaxe, 2 shorkana, dagger
-**Armour**: Scale byrnie and roundshield
+**Armor**: Scale byrnie and roundshield
 **Companions**: Other mercenaries
 **Other obvious features**: Poor Hârnic
 

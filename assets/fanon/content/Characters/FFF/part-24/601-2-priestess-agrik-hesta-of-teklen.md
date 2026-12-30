@@ -686,7 +686,7 @@ sohl:
 **Apparent Occupation**: Cleric
 **Apparent Wealth**: Moderate
 **Weapons**: Dagger, Mace, Sickle
-**Armour**: Cloth Robe, Leather vest
+**Armor**: Cloth Robe, Leather vest
 **Companions**: Roughnecks and baggage train
 **Other obvious features**: None
 

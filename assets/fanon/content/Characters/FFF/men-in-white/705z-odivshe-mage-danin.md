@@ -650,7 +650,7 @@ sohl:
 **Apparent Occupation**: Pilot
 **Apparent Wealth**: Moderate
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Arrilion, Gaerin, Khâl, Korbin, and Silan
 **Other obvious features**: None
 **Notes**:

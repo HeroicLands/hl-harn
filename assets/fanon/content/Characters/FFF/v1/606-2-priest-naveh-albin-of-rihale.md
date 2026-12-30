@@ -673,7 +673,7 @@ sohl:
 **Apparent Occupation**: Harper
 **Apparent Wealth**: Moderate
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: None
 

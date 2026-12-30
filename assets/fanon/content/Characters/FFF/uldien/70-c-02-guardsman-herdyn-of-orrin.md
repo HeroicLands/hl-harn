@@ -532,7 +532,7 @@ sohl:
 **Apparent Occupation**: Nightwatchman
 **Apparent Wealth**: Poor
 **Weapons**: Poleaxe, club, dagger
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Beard
 

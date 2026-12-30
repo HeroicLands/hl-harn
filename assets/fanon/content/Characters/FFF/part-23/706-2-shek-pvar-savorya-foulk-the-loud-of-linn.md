@@ -618,7 +618,7 @@ sohl:
 **Apparent Occupation**: Teamster
 **Apparent Wealth**: Some
 **Weapons**: Knife, staff and whip
-**Armour**: Leather great coat, cowl and hood
+**Armor**: Leather great coat, cowl and hood
 **Companions**: Baggage train, roughnecks
 **Other obvious features**: None
 

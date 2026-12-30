@@ -572,7 +572,7 @@ sohl:
 **Apparent Occupation**: Knight
 **Apparent Wealth**: Well-off
 **Weapons**: Broadsword, dagger
-**Armour**: Mail hauberk, leggings and cowl
+**Armor**: Mail hauberk, leggings and cowl
 **Other obvious features**: Moustache and goatee
 
 # Dossier {#dossier}

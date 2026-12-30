@@ -551,7 +551,7 @@ sohl:
 **Eye Color**: Hazel
 **Apparent Occupation**: Ostler
 **Weapons**: Dagger, Round Shield, Spear
-**Armour**: Quilt Cowl and Tunic, Leather breeches and boots
+**Armor**: Quilt Cowl and Tunic, Leather breeches and boots
 
 # Dossier {#dossier}
 

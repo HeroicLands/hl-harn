@@ -652,7 +652,7 @@ sohl:
 **Apparent Occupation**: Silversmith
 **Apparent Wealth**: Wealthy
 **Weapons**: Dagger, staff
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: None
 

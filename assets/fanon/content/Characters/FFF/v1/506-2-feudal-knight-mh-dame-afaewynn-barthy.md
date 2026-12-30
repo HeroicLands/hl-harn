@@ -552,7 +552,7 @@ sohl:
 **Apparent Occupation**: Knight
 **Apparent Wealth**: Rich
 **Weapons**: Lance, broadsword, and dagger
-**Armour**: Plate 3/4 helm, mail cowl, hauberk and leggings, kite shield
+**Armor**: Plate 3/4 helm, mail cowl, hauberk and leggings, kite shield
 **Companions**: Warhorse
 **Other obvious features**: None
 

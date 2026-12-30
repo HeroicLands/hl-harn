@@ -539,7 +539,7 @@ sohl:
 **Apparent Occupation**: Clothier
 **Apparent Wealth**: Wealthy
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Two journeymen
 **Other obvious features**: A purple birthmark on his right hand
 

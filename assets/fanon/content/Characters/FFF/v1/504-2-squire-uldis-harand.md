@@ -545,7 +545,7 @@ sohl:
 **Apparent Occupation**: Squire
 **Apparent Wealth**: Moderate
 **Weapons**: Broadsword, handaxe, dagger
-**Armour**: Mail hauberk, knight shield, half-helm
+**Armor**: Mail hauberk, knight shield, half-helm
 **Companions**: None
 **Other obvious features**: None
 

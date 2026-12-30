@@ -687,7 +687,7 @@ sohl:
 **Apparent Occupation**: Charcoaler
 **Apparent Wealth**: Moderate
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Arrilion, Danin, Gaerin, Khâl, and Silan
 **Other obvious features**: None
 **Notes**:

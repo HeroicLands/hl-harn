@@ -513,7 +513,7 @@ sohl:
 **Apparent Occupation**: Page
 **Apparent Wealth**: Moderate
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Father—Sir Tarris
 **Other obvious features**: Expensive, foppish clothes
 

@@ -633,7 +633,7 @@ sohl:
 **Apparent Occupation**: Priestess
 **Apparent Wealth**: Little
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: A scribe and guards of the Order of the Checkered Shield
 **Other obvious features**: None
 

@@ -554,7 +554,7 @@ sohl:
 **Apparent Occupation**: Madam
 **Apparent Wealth**: Rich
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Dangerous-looking bouncer, courtesans
 **Other obvious features**: None
 

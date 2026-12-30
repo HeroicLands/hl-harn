@@ -652,7 +652,7 @@ sohl:
 **Apparent Occupation**: Agrikan Priestess
 **Apparent Wealth**: Wealthy
 **Weapons**: Mace, dagger
-**Armour**: Leather
+**Armor**: Leather
 **Companions**: Priests and soldiers
 **Other obvious features**: None
 

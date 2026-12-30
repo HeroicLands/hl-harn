@@ -558,7 +558,7 @@ sohl:
 **Apparent Occupation**: Perfumer
 **Apparent Wealth**: Well off
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Other guildsmen
 **Other obvious features**: None
 

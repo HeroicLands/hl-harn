@@ -983,7 +983,7 @@ sohl:
 **Apparent Occupation**: Scholar
 **Apparent Wealth**: Well-off
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Apprentice Shirla
 **Other obvious features**: None
 

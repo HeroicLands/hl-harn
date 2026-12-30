@@ -580,7 +580,7 @@ sohl:
 **Apparent Occupation**: Shepherd
 **Apparent Wealth**: Little
 **Weapons**: Knife, sling, shepherd’s crook
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Very tall
 

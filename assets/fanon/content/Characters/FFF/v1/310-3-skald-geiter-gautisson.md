@@ -562,7 +562,7 @@ sohl:
 **Apparent Occupation**: Skald
 **Apparent Wealth**: Some
 **Weapons**: Short bow, dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Other Ivinians
 **Other obvious features**: None
 

@@ -533,7 +533,7 @@ sohl:
 **Apparent Occupation**: Street urchin
 **Apparent Wealth**: None
 **Weapons**: Knife
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: None
 

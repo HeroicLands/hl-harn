@@ -563,7 +563,7 @@ sohl:
 **Apparent Occupation**: Tent Maker
 **Apparent Wealth**: Moderate
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Baggage Train
 **Other obvious features**: Moustache
 

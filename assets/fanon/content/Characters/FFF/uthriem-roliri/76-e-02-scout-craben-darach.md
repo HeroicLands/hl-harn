@@ -614,7 +614,7 @@ sohl:
 **Apparent Occupation**: Scout
 **Apparent Wealth**: Low
 **Weapons**: Longbow, handaxe, longknife
-**Armour**: Leather
+**Armor**: Leather
 **Companions**: None
 **Other obvious features**: None
 

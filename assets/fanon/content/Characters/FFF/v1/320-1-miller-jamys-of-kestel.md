@@ -574,7 +574,7 @@ sohl:
 **Apparent Occupation**: Miller
 **Apparent Wealth**: Well off
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Wife and two sons, plus a journeyman and/or an apprentice or two
 **Other obvious features**: Moustache & beard
 

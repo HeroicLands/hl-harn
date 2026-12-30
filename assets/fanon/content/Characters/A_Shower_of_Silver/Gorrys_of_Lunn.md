@@ -556,7 +556,7 @@ sohl:
 **Eye Color**: Hazel
 **Apparent Occupation**: Hunter
 **Weapons**: Dagger, spear, shortbow
-**Armour**: Cloth shirt, leather cowl, trousers, coat, guantlets, and boots
+**Armor**: Cloth shirt, leather cowl, trousers, coat, guantlets, and boots
 
 # Dossier {#dossier}
 

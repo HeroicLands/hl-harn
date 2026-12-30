@@ -520,7 +520,7 @@ sohl:
 **Apparent Occupation**: Day labourer
 **Apparent Wealth**: None
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Speaks very slowly
 

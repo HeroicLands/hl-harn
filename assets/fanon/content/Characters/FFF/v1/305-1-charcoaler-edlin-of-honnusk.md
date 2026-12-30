@@ -511,7 +511,7 @@ sohl:
 **Apparent Occupation**: Charcoaler
 **Apparent Wealth**: Little
 **Weapons**: Axe
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: None
 

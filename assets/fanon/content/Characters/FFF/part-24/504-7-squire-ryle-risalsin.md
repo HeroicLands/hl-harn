@@ -561,7 +561,7 @@ sohl:
 **Apparent Occupation**: Squire
 **Apparent Wealth**: Rich
 **Weapons**: Broadsword, Taburi, Mace, Spear
-**Armour**: Quilt Gambeson, Plate ½ Helm, Kite Shield
+**Armor**: Quilt Gambeson, Plate ½ Helm, Kite Shield
 **Companions**: Roughnecks
 **Other obvious features**: None
 

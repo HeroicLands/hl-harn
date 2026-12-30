@@ -511,7 +511,7 @@ sohl:
 **Apparent Occupation**: Not obvious
 **Apparent Wealth**: Some
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Hus, a wiry terrier
 **Other obvious features**: None
 

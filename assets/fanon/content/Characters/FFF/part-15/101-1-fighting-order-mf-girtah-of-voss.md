@@ -578,7 +578,7 @@ sohl:
 **Apparent Occupation**: Mercenary
 **Apparent Wealth**: Moderate
 **Weapons**: Broadsword, dagger and round shield
-**Armour**: Quilt gambeson, leather leggings, mail byrnie
+**Armor**: Quilt gambeson, leather leggings, mail byrnie
 **Companions**: Other meken
 **Other obvious features**: None
 

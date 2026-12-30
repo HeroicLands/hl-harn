@@ -832,7 +832,7 @@ sohl:
 **Apparent Occupation**: Weaponcrafter
 **Apparent Wealth**: Well off
 **Weapons**: Bastard sword, shortsword, staff
-**Armour**: Leather apron
+**Armor**: Leather apron
 **Companions**: Varies
 **Other obvious features**: Bald, epic moustache, and sword tattoo on right cheek
 

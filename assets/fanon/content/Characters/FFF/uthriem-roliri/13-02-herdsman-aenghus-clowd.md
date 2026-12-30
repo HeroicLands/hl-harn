@@ -563,7 +563,7 @@ sohl:
 **Apparent Occupation**: Shepherd
 **Apparent Wealth**: Low
 **Weapons**: Staff, shortbow, handaxe
-**Armour**: Quilt and leather
+**Armor**: Quilt and leather
 **Companions**: Apprentice and dog
 **Other obvious features**: Facial hair
 

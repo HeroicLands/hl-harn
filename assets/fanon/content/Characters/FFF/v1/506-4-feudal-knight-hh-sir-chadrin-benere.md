@@ -549,7 +549,7 @@ sohl:
 **Apparent Occupation**: Knight
 **Apparent Wealth**: Wealthy
 **Weapons**: Broadsword, axe, dagger
-**Armour**: Khuzan plate armour, knight shield
+**Armor**: Khuzan plate armour, knight shield
 **Companions**: Varies
 **Other obvious features**: Often drinking or drunk
 

@@ -537,7 +537,7 @@ sohl:
 **Apparent Occupation**: Chatelaine
 **Apparent Wealth**: Well off
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Lady-in-waiting and a man-at-arms
 **Other obvious features**: None
 

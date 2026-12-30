@@ -551,7 +551,7 @@ sohl:
 **Apparent Occupation**: Falconer
 **Apparent Wealth**: Moderate
 **Weapons**: Shortsword, Longbow
-**Armour**: Leather Vest
+**Armor**: Leather Vest
 **Companions**: Falcons, hawks
 **Other obvious features**: Beard
 

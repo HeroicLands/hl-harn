@@ -548,7 +548,7 @@ sohl:
 **Apparent Occupation**: Villein/scout
 **Apparent Wealth**: Moderate
 **Weapons**: Spear, short bow, long knife, dagger
-**Armour**: Black leather tunic, leggings, boots
+**Armor**: Black leather tunic, leggings, boots
 **Companions**: Other scouts
 **Other obvious features**: Reddish beard and moustache, bald
 

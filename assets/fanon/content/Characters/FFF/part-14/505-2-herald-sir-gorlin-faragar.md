@@ -604,7 +604,7 @@ sohl:
 **Apparent Occupation**: Knight
 **Apparent Wealth**: Wealthy
 **Weapons**: Broadsword and dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Other nobles and several servants
 **Other obvious features**: Uses a cane
 

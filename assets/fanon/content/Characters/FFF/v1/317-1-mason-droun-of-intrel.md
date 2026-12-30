@@ -520,7 +520,7 @@ sohl:
 **Apparent Occupation**: Mason
 **Apparent Wealth**: Well off
 **Weapons**: Staff, Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Journeyman and one-two apprentices
 **Other obvious features**: Moustache and goatee
 

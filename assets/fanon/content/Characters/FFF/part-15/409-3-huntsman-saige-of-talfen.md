@@ -644,7 +644,7 @@ sohl:
 **Apparent Occupation**: Hunter or guide
 **Apparent Wealth**: Some
 **Weapons**: Longbow, staff, knife, axe
-**Armour**: Leather
+**Armor**: Leather
 **Companions**: Herding dog & other woodsmen
 **Other obvious features**: None
 

@@ -529,7 +529,7 @@ sohl:
 **Apparent Occupation**: Labourer
 **Apparent Wealth**: Little
 **Weapons**: Short bow, axe
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: None
 

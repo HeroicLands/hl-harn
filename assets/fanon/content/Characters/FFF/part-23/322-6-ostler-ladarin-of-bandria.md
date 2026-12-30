@@ -562,7 +562,7 @@ sohl:
 **Apparent Occupation**: Ostler
 **Apparent Wealth**: Some
 **Weapons**: Crescent-shaped knife, shortsword, and whip
-**Armour**: Leather Long Cowl, Leather Long Coat
+**Armor**: Leather Long Cowl, Leather Long Coat
 **Companions**: Baggage train, Roughnecks
 **Other obvious features**: None
 

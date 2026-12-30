@@ -508,7 +508,7 @@ sohl:
 **Apparent Occupation**: Acolyte
 **Apparent Wealth**: Little
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: Thick accent
 

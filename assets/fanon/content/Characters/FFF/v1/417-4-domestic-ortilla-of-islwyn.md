@@ -553,7 +553,7 @@ sohl:
 **Apparent Occupation**: Domestic
 **Apparent Wealth**: Moderate
 **Weapons**: Knife
-**Armour**: None
+**Armor**: None
 **Companions**: Husband—Huw
 **Other obvious features**: None
 

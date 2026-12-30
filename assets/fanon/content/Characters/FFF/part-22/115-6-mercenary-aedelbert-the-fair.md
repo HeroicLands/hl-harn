@@ -554,7 +554,7 @@ sohl:
 **Apparent Occupation**: Mercenary
 **Apparent Wealth**: Little
 **Weapons**: Falchion, short bow
-**Armour**: Quilt and mail
+**Armor**: Quilt and mail
 **Companions**: Wulfric's Raiders
 **Other obvious features**: Facial scar
 

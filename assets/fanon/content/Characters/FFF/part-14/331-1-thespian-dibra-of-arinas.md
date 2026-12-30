@@ -559,7 +559,7 @@ sohl:
 **Apparent Occupation**: Thespian
 **Apparent Wealth**: Low
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Other thespians
 **Other obvious features**: None
 

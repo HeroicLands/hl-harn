@@ -531,7 +531,7 @@ sohl:
 **Apparent Occupation**: Jailer
 **Apparent Wealth**: Moderate
 **Weapons**: Club, dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Other guards
 **Other obvious features**: None
 

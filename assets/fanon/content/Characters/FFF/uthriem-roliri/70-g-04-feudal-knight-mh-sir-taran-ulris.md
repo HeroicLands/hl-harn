@@ -663,7 +663,7 @@ sohl:
 **Apparent Occupation**: Knight
 **Apparent Wealth**: Moderate
 **Weapons**: Sword
-**Armour**: Leather
+**Armor**: Leather
 **Companions**: Squire, retainers
 **Other obvious features**: None
 

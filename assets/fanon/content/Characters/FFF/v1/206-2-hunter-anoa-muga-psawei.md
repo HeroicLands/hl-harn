@@ -553,7 +553,7 @@ sohl:
 **Apparent Occupation**: Hunter
 **Apparent Wealth**: Little
 **Weapons**: Spear, short sword, dagger
-**Armour**: Leather & round shield
+**Armor**: Leather & round shield
 **Companions**: None
 **Other obvious features**: Well groomed beard and moustache
 

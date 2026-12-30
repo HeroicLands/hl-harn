@@ -613,7 +613,7 @@ sohl:
 **Apparent Occupation**: Assistant Huntsman
 **Apparent Wealth**: Moderate
 **Weapons**: Short bow, handaxe, dagger
-**Armour**: Cloth dress, over-tunic and hood
+**Armor**: Cloth dress, over-tunic and hood
 **Companions**: Father
 **Other obvious features**: None
 

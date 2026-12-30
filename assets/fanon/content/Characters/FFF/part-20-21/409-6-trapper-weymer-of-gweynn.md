@@ -581,7 +581,7 @@ sohl:
 **Apparent Occupation**: Trapper
 **Apparent Wealth**: Little
 **Weapons**: Longbow, handaxe, dagger
-**Armour**: Fur tunic and cap
+**Armor**: Fur tunic and cap
 **Companions**: Two sons
 **Other obvious features**: Long moustache
 

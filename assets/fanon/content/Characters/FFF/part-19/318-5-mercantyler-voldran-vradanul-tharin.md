@@ -606,7 +606,7 @@ sohl:
 **Apparent Occupation**: Mercantyler
 **Apparent Wealth**: Wealthy
 **Weapons**: Battle axe, two shorkana
-**Armour**: Mail hauberk; plate breastplate, backplate, and vambraces; quilted gambeson
+**Armor**: Mail hauberk; plate breastplate, backplate, and vambraces; quilted gambeson
 **Companions**: Balavan Tharin Mulejacks
 **Other obvious features**: None
 

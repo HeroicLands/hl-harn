@@ -504,7 +504,7 @@ sohl:
 **Apparent Occupation**: Tentmaker
 **Apparent Wealth**: Moderate
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Grandson's family
 **Other obvious features**: None
 

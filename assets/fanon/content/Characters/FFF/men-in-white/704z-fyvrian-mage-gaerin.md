@@ -683,7 +683,7 @@ sohl:
 **Apparent Occupation**: Physician
 **Apparent Wealth**: Moderate
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Arrilion, Danin, Gaerin, Korbin, and Silan
 **Other obvious features**: None
 **Notes**:

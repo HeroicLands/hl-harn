@@ -544,7 +544,7 @@ sohl:
 **Apparent Occupation**: Not obvious
 **Apparent Wealth**: Moderate
 **Weapons**: Dagger, shortbow
-**Armour**: Leather vest
+**Armor**: Leather vest
 **Companions**: None
 **Other obvious features**: Mute
 

@@ -567,7 +567,7 @@ sohl:
 **Apparent Occupation**: Soldier
 **Apparent Wealth**: Moderate
 **Weapons**: Spear, falchion, 2 x daggers, roundshield
-**Armour**: Ring vest, plate half helm
+**Armor**: Ring vest, plate half helm
 **Companions**: Wulfric's Raiders
 **Other obvious features**: None
 

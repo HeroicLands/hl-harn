@@ -508,7 +508,7 @@ sohl:
 **Apparent Occupation**: Ratter
 **Apparent Wealth**: Little
 **Weapons**: Staff and Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Small Trierzi terrier
 **Other obvious features**: None
 

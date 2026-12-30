@@ -517,7 +517,7 @@ sohl:
 **Apparent Occupation**: Not obvious
 **Apparent Wealth**: Little
 **Weapons**: Club, dagger, short bow
-**Armour**: Leather vest, crude fur cloak
+**Armor**: Leather vest, crude fur cloak
 **Companions**: Two–six men
 **Other obvious features**: None
 

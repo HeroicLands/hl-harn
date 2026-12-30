@@ -601,7 +601,7 @@ sohl:
 **Apparent Occupation**: Hermit
 **Apparent Wealth**: Low
 **Weapons**: Staff, bow
-**Armour**: Cloth
+**Armor**: Cloth
 **Companions**: None
 **Other obvious features**: White beard and mustache
 

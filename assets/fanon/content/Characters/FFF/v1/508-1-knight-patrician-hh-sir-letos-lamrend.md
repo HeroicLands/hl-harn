@@ -547,7 +547,7 @@ sohl:
 **Apparent Occupation**: Knight
 **Apparent Wealth**: Well off
 **Weapons**: Bastard sword, dagger
-**Armour**: Scale hauberk, round shield
+**Armor**: Scale hauberk, round shield
 **Companions**: Legionnaires
 **Other obvious features**: Missing a front tooth
 

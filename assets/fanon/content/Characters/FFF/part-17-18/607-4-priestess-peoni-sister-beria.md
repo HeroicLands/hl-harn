@@ -681,7 +681,7 @@ sohl:
 **Apparent Occupation**: Peonian priestess
 **Apparent Wealth**: None
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: None
 

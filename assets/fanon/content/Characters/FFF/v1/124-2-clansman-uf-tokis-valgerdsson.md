@@ -537,7 +537,7 @@ sohl:
 **Apparent Occupation**: Clansman
 **Apparent Wealth**: Little
 **Weapons**: Short bow, keltan, spear
-**Armour**: None
+**Armor**: None
 **Companions**: Other vikings
 **Other obvious features**: None
 

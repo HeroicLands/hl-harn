@@ -535,7 +535,7 @@ sohl:
 **Apparent Occupation**: Manservant
 **Apparent Wealth**: Little
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Merrimam the Astrologer
 **Other obvious features**: Extensive scars on his legs
 

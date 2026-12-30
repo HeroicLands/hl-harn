@@ -688,7 +688,7 @@ sohl:
 **Apparent Occupation**: Glassworker
 **Apparent Wealth**: Some
 **Weapons**: Knife
-**Armour**: None
+**Armor**: None
 **Companions**: None
 **Other obvious features**: None
 

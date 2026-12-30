@@ -680,7 +680,7 @@ sohl:
 **Apparent Occupation**: Bounty Hunter
 **Apparent Wealth**: Moderate
 **Weapons**: Spear, shortbow
-**Armour**: Quilt and leather
+**Armor**: Quilt and leather
 **Companions**: None
 **Other obvious features**: Facial scarring
 

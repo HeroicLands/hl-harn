@@ -145,7 +145,7 @@ hm3:
 **Apparent Occupation**: Hunter
 **Apparent Wealth**: None
 **Weapons**: Axe, club, bow
-**Armour**: Hides
+**Armor**: Hides
 **Companions**: None
 **Other obvious features**: None
 

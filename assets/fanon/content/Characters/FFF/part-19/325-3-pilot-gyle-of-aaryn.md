@@ -720,7 +720,7 @@ sohl:
 **Apparent Occupation**: Pilot
 **Apparent Wealth**: Well-off
 **Weapons**: Dagger, staff
-**Armour**: Quilt tunic
+**Armor**: Quilt tunic
 **Companions**: Crew of the Celig Tur
 **Other obvious features**: Circular serpent tattoo
 

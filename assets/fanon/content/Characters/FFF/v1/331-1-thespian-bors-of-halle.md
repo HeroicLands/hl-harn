@@ -510,7 +510,7 @@ sohl:
 **Apparent Occupation**: Thespian
 **Apparent Wealth**: Moderate
 **Weapons**: Dagger
-**Armour**: None
+**Armor**: None
 **Companions**: Other actors (the Wolfmen)
 **Other obvious features**: None
 

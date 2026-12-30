@@ -644,7 +644,7 @@ sohl:
 **Apparent Occupation**: Courtesan
 **Apparent Wealth**: Wealthy
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: One or two Solithar
 **Other obvious features**: None
 

@@ -546,7 +546,7 @@ sohl:
 **Apparent Occupation**: Potter
 **Apparent Wealth**: Moderate
 **Weapons**: Knife
-**Armour**: None
+**Armor**: None
 **Companions**: Two apprentices and a brown and white dog
 **Other obvious features**: None
 

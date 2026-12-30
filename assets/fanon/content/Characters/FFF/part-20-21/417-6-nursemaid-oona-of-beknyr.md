@@ -554,7 +554,7 @@ sohl:
 **Apparent Occupation**: Domestic
 **Apparent Wealth**: Moderate
 **Weapons**: None
-**Armour**: None
+**Armor**: None
 **Companions**: Servant (Colum) and mule (Tyd)
 **Other obvious features**: None
 
