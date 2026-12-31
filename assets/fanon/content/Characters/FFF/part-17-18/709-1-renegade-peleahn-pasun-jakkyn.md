@@ -248,7 +248,7 @@ sohl:
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 33}}
     - {model: commons-sohl-skill-mtlc, system: {masteryLevelBase: 18}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 18}}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

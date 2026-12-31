@@ -231,7 +231,7 @@ sohl:
       name: Gemcutter (Jewelcraft)
       system: {shortcode: jewlgemcutterjewelcraft, masteryLevelBase: 50}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 30}}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: "Save-K'nor", type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: "Save-K'nor"
       type: skill

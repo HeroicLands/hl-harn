@@ -214,7 +214,7 @@ sohl:
     - {model: commons-sohl-skill-embl, system: {masteryLevelBase: 33}}
     - {model: commons-sohl-skill-hrld, name: "Heraldry: Tharda", system: {masteryLevelBase: 50}}
     - {model: commons-sohl-skill-law, system: {masteryLevelBase: 33}}
-    - {model: sohl-sohl-miscgear-holysymgold}
+    - {model: commons-sohl-miscgear-holysymgold}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

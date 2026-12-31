@@ -208,9 +208,9 @@ sohl:
     - {model: commons-sohl-skill-fltch, system: {masteryLevelBase: 74}}
     - {model: commons-sohl-skill-hide, system: {masteryLevelBase: 51}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 74}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-armorgear-ltmntl}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-armorgear-ltmntl}
+    - {model: commons-sohl-containergear-quiverlgsh}
     - {name: K'orr, type: affiliation, system: {shortcode: korr, subType: divine}}
     - name: K'orr
       type: skill

@@ -227,7 +227,7 @@ sohl:
     - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 30}}
     - {model: commons-sohl-skill-law, system: {masteryLevelBase: 27}}
     - {model: commons-sohl-mysticalability-tarot, system: {masteryLevelBase: 34}}
-    - {model: sohl-sohl-weapongear-stf}
+    - {model: commons-sohl-weapongear-stf}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

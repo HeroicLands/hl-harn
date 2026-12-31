@@ -219,8 +219,8 @@ sohl:
       system: {shortcode: scriptrunic, masteryLevelBase: 86}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 67}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 33}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-containergear-inkwellgla}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-inkwellgla}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

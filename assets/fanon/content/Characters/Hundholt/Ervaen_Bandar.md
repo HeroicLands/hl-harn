@@ -199,15 +199,15 @@ sohl:
     - model: commons-sohl-skill-script
       name: "Script: Lakise"
       system: {shortcode: scriptlakise, masteryLevelBase: 82}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Coin purse, leather"}
-    - {model: sohl-sohl-containergear-bgsmcvs, name: "Backbag, small, canvas"}
-    - {model: sohl-sohl-miscgear-groomkitcom, name: "Comb, wood"}
-    - {model: sohl-sohl-miscgear-tndrbx, name: "Flint & steel"}
-    - {model: sohl-sohl-miscgear-spoonpewte, name: "Spoon, wood"}
-    - {model: sohl-sohl-miscgear-tankardpew, name: "Tankard, wood"}
-    - {model: sohl-sohl-containergear-wtrskin, name: "Wineskin, small"}
-    - {model: sohl-sohl-armorgear-krebr}
-    - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
+    - {model: commons-sohl-containergear-beltpouchl3, name: "Coin purse, leather"}
+    - {model: commons-sohl-containergear-bgsmcvs, name: "Backbag, small, canvas"}
+    - {model: commons-sohl-miscgear-groomkitcom, name: "Comb, wood"}
+    - {model: commons-sohl-miscgear-tndrbx, name: "Flint & steel"}
+    - {model: commons-sohl-miscgear-spoonpewte, name: "Spoon, wood"}
+    - {model: commons-sohl-miscgear-tankardpew, name: "Tankard, wood"}
+    - {model: commons-sohl-containergear-wtrskin, name: "Wineskin, small"}
+    - {model: commons-sohl-armorgear-krebr}
+    - {model: commons-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
   system:
     body:
       structure:

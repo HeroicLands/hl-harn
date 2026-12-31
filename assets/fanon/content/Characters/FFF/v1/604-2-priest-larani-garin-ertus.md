@@ -210,7 +210,7 @@ sohl:
     - {model: commons-sohl-skill-embl, system: {masteryLevelBase: 28}}
     - {model: commons-sohl-skill-hrld, system: {masteryLevelBase: 45}}
     - {model: commons-sohl-skill-law, system: {masteryLevelBase: 33}}
-    - {model: sohl-sohl-miscgear-holysymsilver}
+    - {model: commons-sohl-miscgear-holysymsilver}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

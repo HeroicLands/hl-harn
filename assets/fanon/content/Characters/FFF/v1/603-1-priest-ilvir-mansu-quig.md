@@ -208,7 +208,7 @@ sohl:
       system: {masteryLevelBase: 85}
     - {model: commons-sohl-skill-law, system: {masteryLevelBase: 28}}
     - {model: commons-sohl-mysticalability-tarot, system: {masteryLevelBase: 40}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

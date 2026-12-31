@@ -220,11 +220,11 @@ sohl:
     - {model: commons-sohl-skill-hrld, system: {masteryLevelBase: 39}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 36}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-weapongear-lbw50, name: "Shortbow"}
-    - {model: sohl-sohl-projectilegear-arwstd, name: "Arrow", system: {quantity: 12}}
-    - {model: sohl-sohl-armorgear-gtnc, name: "Quilt Gambeson"}
-    - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
-    - {model: sohl-sohl-containergear-quiversmsh}
+    - {model: commons-sohl-weapongear-lbw50, name: "Shortbow"}
+    - {model: commons-sohl-projectilegear-arwstd, name: "Arrow", system: {quantity: 12}}
+    - {model: commons-sohl-armorgear-gtnc, name: "Quilt Gambeson"}
+    - {model: commons-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
+    - {model: commons-sohl-containergear-quiversmsh}
   system:
     body:
       structure:

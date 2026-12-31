@@ -286,7 +286,7 @@ sohl:
     - {model: commons-sohl-skill-pilt, system: {masteryLevelBase: 58}}
     - {model: commons-sohl-skill-smsh, system: {masteryLevelBase: 95}}
     - {model: commons-sohl-skill-shpw, system: {masteryLevelBase: 67}}
-    - {model: sohl-sohl-containergear-quiversmsh}
+    - {model: commons-sohl-containergear-quiversmsh}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

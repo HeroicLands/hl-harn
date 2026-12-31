@@ -205,10 +205,10 @@ sohl:
     - model: commons-sohl-skill-lang
       name: "Language: Hârnic"
       system: {shortcode: langharnic, masteryLevelBase: 72}
-    - {model: sohl-sohl-weapongear-lbw50, name: "Shortbow"}
-    - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
-    - {model: sohl-sohl-projectilegear-arwstd, name: "Arrow", system: {quantity: 12}}
-    - {model: sohl-sohl-containergear-quiversmsh}
+    - {model: commons-sohl-weapongear-lbw50, name: "Shortbow"}
+    - {model: commons-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
+    - {model: commons-sohl-projectilegear-arwstd, name: "Arrow", system: {quantity: 12}}
+    - {model: commons-sohl-containergear-quiversmsh}
   system:
     body:
       structure:

@@ -204,11 +204,11 @@ sohl:
     - model: commons-sohl-skill-script
       name: "Script: Lakise"
       system: {shortcode: scriptlakise, masteryLevelBase: 83}
-    - {model: sohl-sohl-containergear-beltpouchl3, name: "Coin purse, leather"}
-    - {model: sohl-sohl-containergear-bgsmcvs, name: "Backbag, small, canvas"}
-    - {model: sohl-sohl-miscgear-tankardpew, name: "Tankard, wood"}
-    - {model: sohl-sohl-armorgear-krebr}
-    - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
+    - {model: commons-sohl-containergear-beltpouchl3, name: "Coin purse, leather"}
+    - {model: commons-sohl-containergear-bgsmcvs, name: "Backbag, small, canvas"}
+    - {model: commons-sohl-miscgear-tankardpew, name: "Tankard, wood"}
+    - {model: commons-sohl-armorgear-krebr}
+    - {model: commons-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
   system:
     body:
       structure:

@@ -230,8 +230,8 @@ sohl:
       system: {masteryLevelBase: 70}
     - {model: commons-sohl-skill-mill, system: {masteryLevelBase: 75}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 30}}
-    - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-ltmntl}
+    - {model: commons-sohl-armorgear-gtnc}
+    - {model: commons-sohl-armorgear-ltmntl}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

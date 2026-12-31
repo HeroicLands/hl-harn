@@ -201,7 +201,7 @@ sohl:
     - {model: commons-sohl-skill-fltch, name: Shortbow (Fletching), system: {masteryLevelBase: 94}}
     - {model: commons-sohl-skill-hrld, system: {masteryLevelBase: 34}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 33}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

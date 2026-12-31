@@ -188,8 +188,8 @@ sohl:
     - model: commons-sohl-skill-ritual
       name: "Larani"
       system: {shortcode: larani, masteryLevelBase: 11}
-    - {model: sohl-sohl-weapongear-lbw50, name: "Shortbow"}
-    - {model: sohl-sohl-projectilegear-arwstd, name: "Arrow", system: {quantity: 12}}
+    - {model: commons-sohl-weapongear-lbw50, name: "Shortbow"}
+    - {model: commons-sohl-projectilegear-arwstd, name: "Arrow", system: {quantity: 12}}
   system:
     body:
       structure:

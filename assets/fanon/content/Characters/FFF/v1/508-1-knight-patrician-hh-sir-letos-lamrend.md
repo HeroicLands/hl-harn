@@ -203,8 +203,8 @@ sohl:
       system: {masteryLevelBase: 70}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 62}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 34}}
-    - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-ltmntl}
+    - {model: commons-sohl-armorgear-gtnc}
+    - {model: commons-sohl-armorgear-ltmntl}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

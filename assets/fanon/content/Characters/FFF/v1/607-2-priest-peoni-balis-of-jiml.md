@@ -165,7 +165,7 @@ sohl:
       name: Mulecraft (Animalcraft)
       system: {masteryLevelBase: 56}
     - {model: commons-sohl-skill-lock, system: {masteryLevelBase: 43}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

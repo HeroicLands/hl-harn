@@ -251,8 +251,8 @@ sohl:
     - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 32}}
     - {model: commons-sohl-skill-hide, system: {masteryLevelBase: 38}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 75}}
-    - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-miscgear-fletchkit}
+    - {model: commons-sohl-containergear-quiversmsh}
+    - {model: commons-sohl-miscgear-fletchkit}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

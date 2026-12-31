@@ -213,9 +213,9 @@ sohl:
       name: Horsecraft (Animalcraft)
       system: {masteryLevelBase: 51}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 25}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-armorgear-ltmntl}
-    - {model: sohl-sohl-armorgear-krebr}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-armorgear-ltmntl}
+    - {model: commons-sohl-armorgear-krebr}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

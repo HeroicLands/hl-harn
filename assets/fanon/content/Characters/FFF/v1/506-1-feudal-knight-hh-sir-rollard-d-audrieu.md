@@ -234,8 +234,8 @@ sohl:
       name: Horsecraft (Animalcraft)
       system: {masteryLevelBase: 52}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 38}}
-    - {model: sohl-sohl-armorgear-ltmntl}
-    - {model: sohl-sohl-armorgear-gtnc}
+    - {model: commons-sohl-armorgear-ltmntl}
+    - {model: commons-sohl-armorgear-gtnc}
     - {name: Christian, type: affiliation, system: {shortcode: christian, subType: divine}}
     - name: Christian
       type: skill

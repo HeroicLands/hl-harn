@@ -243,11 +243,11 @@ sohl:
       system: {masteryLevelBase: 114}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 70}}
     - {model: commons-sohl-skill-mtlc, system: {masteryLevelBase: 65}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-armorgear-ltmntl}
-    - {model: sohl-sohl-miscgear-ringgold, system: {quantity: 2}}
-    - {model: sohl-sohl-miscgear-ringsilver}
-    - {model: sohl-sohl-miscgear-broochgold}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-armorgear-ltmntl}
+    - {model: commons-sohl-miscgear-ringgold, system: {quantity: 2}}
+    - {model: commons-sohl-miscgear-ringsilver}
+    - {model: commons-sohl-miscgear-broochgold}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

@@ -225,7 +225,7 @@ sohl:
     - model: commons-sohl-skill-wpnc
       name: Valuation (Weaponcraft)
       system: {masteryLevelBase: 60}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-containergear-quiverlgsh}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

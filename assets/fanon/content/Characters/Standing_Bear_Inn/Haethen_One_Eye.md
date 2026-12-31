@@ -222,11 +222,11 @@ sohl:
     - {model: commons-sohl-skill-pilt, system: {masteryLevelBase: 33}}
     - {model: commons-sohl-skill-smsh, system: {masteryLevelBase: 80}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 30}}
-    - model: sohl-sohl-containergear-beltpouchl3
+    - model: commons-sohl-containergear-beltpouchl3
       name: "Beltpouch, leather"
       system: {shortcode: beltpouchleather}
-    - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
-    - {model: sohl-sohl-weapongear-haxe, name: "Shorkana", system: {quantity: 2}}
+    - {model: commons-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
+    - {model: commons-sohl-weapongear-haxe, name: "Shorkana", system: {quantity: 2}}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin
       type: skill

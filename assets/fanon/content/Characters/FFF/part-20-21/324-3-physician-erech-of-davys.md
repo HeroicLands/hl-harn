@@ -198,7 +198,7 @@ sohl:
     - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 73}}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 35}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 27}}
-    - {model: sohl-sohl-miscgear-medsupil}
+    - {model: commons-sohl-miscgear-medsupil}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

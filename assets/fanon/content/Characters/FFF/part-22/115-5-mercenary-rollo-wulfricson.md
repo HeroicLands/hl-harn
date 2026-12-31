@@ -215,7 +215,7 @@ sohl:
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 39}}
     - {model: commons-sohl-skill-pilt, system: {masteryLevelBase: 24}}
     - {model: commons-sohl-skill-smsh, system: {masteryLevelBase: 36}}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin
       type: skill

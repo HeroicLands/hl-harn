@@ -178,8 +178,8 @@ sohl:
     - {model: commons-sohl-skill-lang, name: "Language: Harnic", system: {masteryLevelBase: 63}}
     - {model: commons-sohl-skill-eng, system: {masteryLevelBase: 39}}
     - {model: commons-sohl-skill-lock, system: {masteryLevelBase: 51}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-miscgear-grphook, system: {quantity: 2}}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-miscgear-grphook, system: {quantity: 2}}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

@@ -221,8 +221,8 @@ sohl:
       system: {masteryLevelBase: 46}
     - {model: commons-sohl-skill-law, system: {masteryLevelBase: 79}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 43}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-armorgear-gtnc}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-armorgear-gtnc}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

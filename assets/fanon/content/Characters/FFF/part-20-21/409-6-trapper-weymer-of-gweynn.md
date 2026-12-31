@@ -218,9 +218,9 @@ sohl:
     - model: commons-sohl-skill-wpnc
       name: Longbow (Weaponcraft)
       system: {shortcode: wpnclongbowweaponcraft, masteryLevelBase: 66}
-    - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-miscgear-fletchkit}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-containergear-quiversmsh}
+    - {model: commons-sohl-miscgear-fletchkit}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

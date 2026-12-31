@@ -199,7 +199,7 @@ sohl:
     - {model: commons-sohl-skill-pilt, system: {masteryLevelBase: 27}}
     - {model: commons-sohl-skill-smsh, system: {masteryLevelBase: 61}}
     - {model: commons-sohl-skill-shpw, system: {masteryLevelBase: 25}}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Naveh, type: affiliation, system: {shortcode: naveh, subType: divine}}
     - name: Naveh
       type: skill

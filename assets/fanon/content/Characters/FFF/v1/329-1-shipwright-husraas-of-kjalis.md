@@ -214,7 +214,7 @@ sohl:
     - {model: commons-sohl-skill-shpw, system: {masteryLevelBase: 99}}
     - {model: commons-sohl-skill-timb, system: {masteryLevelBase: 58}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 37}}
-    - {model: sohl-sohl-armorgear-qcoat}
+    - {model: commons-sohl-armorgear-qcoat}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin
       type: skill

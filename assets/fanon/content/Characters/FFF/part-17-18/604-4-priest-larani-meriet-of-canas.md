@@ -275,8 +275,8 @@ sohl:
     - {model: commons-sohl-skill-hide, system: {masteryLevelBase: 33}}
     - {model: commons-sohl-skill-law, system: {masteryLevelBase: 50}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 28}}
-    - {model: sohl-sohl-miscgear-medsupil, name: Medical kit}
-    - {model: sohl-sohl-miscgear-sewkit}
+    - {model: commons-sohl-miscgear-medsupil, name: Medical kit}
+    - {model: commons-sohl-miscgear-sewkit}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

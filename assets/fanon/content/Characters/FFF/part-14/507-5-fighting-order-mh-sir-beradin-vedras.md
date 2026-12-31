@@ -289,8 +289,8 @@ sohl:
       name: Torture (Physician)
       system: {shortcode: pysntorturephysician, masteryLevelBase: 52}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-containergear-quiversmsh}
+    - {model: commons-sohl-armorgear-gtnc}
+    - {model: commons-sohl-containergear-quiversmsh}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

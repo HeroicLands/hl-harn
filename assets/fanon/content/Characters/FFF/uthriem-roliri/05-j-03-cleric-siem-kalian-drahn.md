@@ -220,7 +220,7 @@ sohl:
       name: Tree Care (Timbercraft)
       system: {shortcode: timbtreecaretimbercraft, masteryLevelBase: 80}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 48}}
-    - {model: sohl-sohl-armorgear-gtnc}
+    - {model: commons-sohl-armorgear-gtnc}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

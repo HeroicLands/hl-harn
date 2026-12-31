@@ -264,8 +264,8 @@ sohl:
       system: {shortcode: lawtrehaenlaw, masteryLevelBase: 61}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 34}}
     - {model: commons-sohl-mysticalability-tarot, system: {masteryLevelBase: 29}}
-    - {model: sohl-sohl-miscgear-herbkit}
-    - {model: sohl-sohl-miscgear-medsupil}
+    - {model: commons-sohl-miscgear-herbkit}
+    - {model: commons-sohl-miscgear-medsupil}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

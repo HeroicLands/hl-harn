@@ -215,7 +215,7 @@ sohl:
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 39}}
     - {model: commons-sohl-skill-mtlc, system: {masteryLevelBase: 62}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 39}}
-    - {model: sohl-sohl-armorgear-ltmntl}
+    - {model: commons-sohl-armorgear-ltmntl}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - {name: Save-K'nor, type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - {name: Jmorvi, type: affiliation, system: {shortcode: jmorvi, subType: arcane}}

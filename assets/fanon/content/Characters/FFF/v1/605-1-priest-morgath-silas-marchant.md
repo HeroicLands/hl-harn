@@ -209,7 +209,7 @@ sohl:
     - {model: commons-sohl-skill-hide, system: {masteryLevelBase: 28}}
     - {model: commons-sohl-skill-law, system: {masteryLevelBase: 26}}
     - {model: commons-sohl-mysticalability-tarot, system: {masteryLevelBase: 26}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Morgath, type: affiliation, system: {shortcode: morgath, subType: divine}}
     - name: Morgath
       type: skill

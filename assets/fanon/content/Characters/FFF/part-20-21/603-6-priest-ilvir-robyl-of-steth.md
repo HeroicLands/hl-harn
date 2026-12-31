@@ -279,7 +279,7 @@ sohl:
       name: Ivashu (Tracking)
       system: {shortcode: trakivashutracking, masteryLevelBase: 84}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 29}}
-    - {model: sohl-sohl-armorgear-gtnc}
+    - {model: commons-sohl-armorgear-gtnc}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

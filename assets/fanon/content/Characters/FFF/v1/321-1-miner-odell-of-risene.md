@@ -204,8 +204,8 @@ sohl:
     - {model: commons-sohl-skill-jewl, system: {masteryLevelBase: 15}}
     - {model: commons-sohl-skill-mtlc, system: {masteryLevelBase: 49}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 36}}
-    - {model: sohl-sohl-containergear-lanternmet}
-    - {model: sohl-sohl-containergear-flaskmetal}
+    - {model: commons-sohl-containergear-lanternmet}
+    - {model: commons-sohl-containergear-flaskmetal}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

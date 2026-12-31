@@ -212,8 +212,8 @@ sohl:
     - {model: commons-sohl-skill-smsh, system: {masteryLevelBase: 62}}
     - {model: commons-sohl-skill-shpw, system: {masteryLevelBase: 27}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 58}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-quiverlgsh}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

@@ -219,7 +219,7 @@ sohl:
       system: {shortcode: anmcfthorsesanimalcraft, masteryLevelBase: 46}
     - {model: commons-sohl-skill-hrld, system: {masteryLevelBase: 47}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 31}}
-    - {model: sohl-sohl-armorgear-gtnc}
+    - {model: commons-sohl-armorgear-gtnc}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

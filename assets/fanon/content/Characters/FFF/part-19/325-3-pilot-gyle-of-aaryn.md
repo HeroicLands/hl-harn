@@ -273,7 +273,7 @@ sohl:
     - {model: commons-sohl-skill-smsh, system: {masteryLevelBase: 91}}
     - {model: commons-sohl-skill-shpw, system: {masteryLevelBase: 63}}
     - {model: commons-sohl-mysticalability-tarot, system: {masteryLevelBase: 57}}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

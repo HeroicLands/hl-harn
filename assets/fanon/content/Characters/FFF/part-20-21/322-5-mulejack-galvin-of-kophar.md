@@ -260,7 +260,7 @@ sohl:
       name: Coracle (Seamanship)
       system: {shortcode: smshcoracleseamanship, masteryLevelBase: 74}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 34}}
-    - {model: sohl-sohl-miscgear-medsupil}
+    - {model: commons-sohl-miscgear-medsupil}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

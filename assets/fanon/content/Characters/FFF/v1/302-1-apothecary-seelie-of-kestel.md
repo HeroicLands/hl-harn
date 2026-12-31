@@ -186,7 +186,7 @@ sohl:
       system: {masteryLevelBase: 42}
     - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 78}}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 26}}
-    - {model: sohl-sohl-containergear-vialglassm, system: {quantity: 5}}
+    - {model: commons-sohl-containergear-vialglassm, system: {quantity: 5}}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

@@ -174,7 +174,7 @@ sohl:
     - {model: commons-sohl-skill-script, name: "Script: Lakise", system: {masteryLevelBase: 85}}
     - {model: commons-sohl-skill-lock, system: {masteryLevelBase: 64}}
     - {model: commons-sohl-skill-txtl, system: {masteryLevelBase: 47}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

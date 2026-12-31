@@ -221,8 +221,8 @@ sohl:
     - {model: commons-sohl-skill-shpw, system: {masteryLevelBase: 25}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 59}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 32}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-quiverlgsh}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

@@ -240,8 +240,8 @@ sohl:
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 38}}
     - {model: commons-sohl-mysticalability-runecft, system: {masteryLevelBase: 57}}
     - {model: commons-sohl-mysticalability-tarot, system: {masteryLevelBase: 54}}
-    - {model: sohl-sohl-armorgear-ltcowl, system: {shortcode: ltcowl2}}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-armorgear-ltcowl, system: {shortcode: ltcowl2}}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: "Save-K'nor", type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: "Save-K'nor"
       type: skill

@@ -271,7 +271,7 @@ sohl:
     - {model: commons-sohl-skill-txtl, system: {masteryLevelBase: 34}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 59}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 24}}
-    - {model: sohl-sohl-containergear-quiversmsh}
+    - {model: commons-sohl-containergear-quiversmsh}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

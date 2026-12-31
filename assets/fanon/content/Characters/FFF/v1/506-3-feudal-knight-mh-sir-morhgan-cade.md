@@ -193,7 +193,7 @@ sohl:
     - {model: commons-sohl-skill-script, name: "Script: Lakise", system: {masteryLevelBase: 83}}
     - {model: commons-sohl-skill-agri, system: {masteryLevelBase: 30}}
     - {model: commons-sohl-skill-hrld, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Morgath, type: affiliation, system: {shortcode: morgath, subType: divine}}
     - name: Morgath
       type: skill

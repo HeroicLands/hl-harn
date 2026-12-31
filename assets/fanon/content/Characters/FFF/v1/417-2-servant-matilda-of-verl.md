@@ -170,7 +170,7 @@ sohl:
     - {model: commons-sohl-skill-agri, system: {masteryLevelBase: 40}}
     - {model: commons-sohl-skill-anmcft, system: {masteryLevelBase: 60}}
     - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 36}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

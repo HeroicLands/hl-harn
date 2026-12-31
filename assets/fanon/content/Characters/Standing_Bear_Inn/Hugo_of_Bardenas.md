@@ -232,8 +232,8 @@ sohl:
     - model: commons-sohl-skill-wood
       name: "Cooper (Woodcraft)"
       system: {shortcode: woodwoodcraftcooper, masteryLevelBase: 74}
-    - {model: sohl-sohl-weapongear-stk, name: "Heavy stick"}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-weapongear-stk, name: "Heavy stick"}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

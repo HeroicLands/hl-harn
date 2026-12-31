@@ -235,7 +235,7 @@ sohl:
     - {model: commons-sohl-skill-law, system: {masteryLevelBase: 81}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 80}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 31}}
-    - {model: sohl-sohl-armorgear-krebr}
+    - {model: commons-sohl-armorgear-krebr}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

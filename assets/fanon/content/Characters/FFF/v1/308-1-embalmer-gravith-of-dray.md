@@ -190,7 +190,7 @@ sohl:
     - {model: commons-sohl-skill-embl, system: {masteryLevelBase: 91}}
     - {model: commons-sohl-skill-herb, name: "Herblore: Poison", system: {masteryLevelBase: 70}}
     - {model: commons-sohl-skill-pfmy, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

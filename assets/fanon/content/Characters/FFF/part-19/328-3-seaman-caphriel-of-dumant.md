@@ -238,7 +238,7 @@ sohl:
     - {model: commons-sohl-skill-pilt, system: {masteryLevelBase: 36}}
     - {model: commons-sohl-skill-smsh, system: {masteryLevelBase: 82}}
     - {model: commons-sohl-skill-shpw, system: {masteryLevelBase: 41}}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

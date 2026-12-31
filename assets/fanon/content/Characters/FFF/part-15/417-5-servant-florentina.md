@@ -183,9 +183,9 @@ sohl:
       name: "Script: Lakise"
       system: {shortcode: scriptlakise, masteryLevelBase: 87}
     - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 40}}
-    - {model: sohl-sohl-containergear-potcooking2, system: {quantity: 2}}
-    - {model: sohl-sohl-weapongear-dgr, system: {shortcode: dgr2}}
-    - {model: sohl-sohl-weapongear-wcxbw160}
+    - {model: commons-sohl-containergear-potcooking2, system: {quantity: 2}}
+    - {model: commons-sohl-weapongear-dgr, system: {shortcode: dgr2}}
+    - {model: commons-sohl-weapongear-wcxbw160}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

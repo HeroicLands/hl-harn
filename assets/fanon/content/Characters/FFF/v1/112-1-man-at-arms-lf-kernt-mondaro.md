@@ -198,8 +198,8 @@ sohl:
     - {model: commons-sohl-skill-agri, name: Cows (Agriculture), system: {masteryLevelBase: 60}}
     - {model: commons-sohl-skill-hrld, system: {masteryLevelBase: 24}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 27}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-armorgear-gtnc}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-armorgear-gtnc}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

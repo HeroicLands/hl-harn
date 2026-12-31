@@ -208,8 +208,8 @@ sohl:
     - {model: commons-sohl-skill-brew, system: {masteryLevelBase: 29}}
     - {model: commons-sohl-skill-fish, system: {masteryLevelBase: 44}}
     - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 16}}
-    - {model: sohl-sohl-weapongear-clb, name: "Frying Pan"}
-    - model: sohl-sohl-containergear-beltpouchl3
+    - {model: commons-sohl-weapongear-clb, name: "Frying Pan"}
+    - model: commons-sohl-containergear-beltpouchl3
       name: "Beltpouch, leather"
       system: {shortcode: beltpouchleather}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}

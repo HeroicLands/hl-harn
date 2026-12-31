@@ -201,7 +201,7 @@ sohl:
     - {model: commons-sohl-skill-hrld, system: {masteryLevelBase: 56}}
     - {model: commons-sohl-skill-law, system: {masteryLevelBase: 70}}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 91}}
-    - {model: sohl-sohl-containergear-inkwellgla}
+    - {model: commons-sohl-containergear-inkwellgla}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - {name: Save-K'nor, type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: Larani

@@ -186,7 +186,7 @@ sohl:
     - model: commons-sohl-skill-anmcft
       name: "Horsecraft (Animalcraft)"
       system: {shortcode: anmcftanimalcrafhorsecraft, masteryLevelBase: 102}
-    - model: sohl-sohl-containergear-beltpouchl3
+    - model: commons-sohl-containergear-beltpouchl3
       name: "Beltpouch, leather"
       system: {shortcode: beltpouchleather}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}

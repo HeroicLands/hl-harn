@@ -241,7 +241,7 @@ sohl:
       system: {shortcode: hrldthardaheraldry, masteryLevelBase: 65}
     - {model: commons-sohl-skill-law, system: {masteryLevelBase: 45}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 16}}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

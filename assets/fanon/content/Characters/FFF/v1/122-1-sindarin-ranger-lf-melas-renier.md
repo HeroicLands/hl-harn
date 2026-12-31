@@ -253,7 +253,7 @@ sohl:
       system: {masteryLevelBase: 83}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 95}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 72}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Cord of Querelia-Sim, type: miscgear, system: {value: 0, weight: 1}}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem

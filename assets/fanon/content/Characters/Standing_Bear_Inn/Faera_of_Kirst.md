@@ -192,7 +192,7 @@ sohl:
       system: {shortcode: scriptlakise, masteryLevelBase: 83}
     - {model: commons-sohl-skill-brew, system: {masteryLevelBase: 90}}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 33}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

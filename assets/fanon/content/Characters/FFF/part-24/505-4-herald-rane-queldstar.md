@@ -232,8 +232,8 @@ sohl:
     - model: commons-sohl-skill-math
       name: Bookkeeping (Mathematics)
       system: {shortcode: mathbookkeepingmathematics, masteryLevelBase: 74}
-    - {model: sohl-sohl-armorgear-ltcboot, system: {shortcode: ltcboot2}}
-    - {model: sohl-sohl-armorgear-gtnc}
+    - {model: commons-sohl-armorgear-ltcboot, system: {shortcode: ltcboot2}}
+    - {model: commons-sohl-armorgear-gtnc}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

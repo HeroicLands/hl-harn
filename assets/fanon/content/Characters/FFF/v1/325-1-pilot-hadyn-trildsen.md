@@ -190,7 +190,7 @@ sohl:
     - {model: commons-sohl-skill-pilt, system: {masteryLevelBase: 81}}
     - {model: commons-sohl-skill-smsh, system: {masteryLevelBase: 62}}
     - {model: commons-sohl-skill-shpw, system: {masteryLevelBase: 39}}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-containergear-quiverlgsh}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin
       type: skill

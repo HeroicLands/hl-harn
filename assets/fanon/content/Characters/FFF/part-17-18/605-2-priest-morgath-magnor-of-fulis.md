@@ -229,7 +229,7 @@ sohl:
     - model: commons-sohl-skill-wood
       name: Masks (Woodcraft)
       system: {shortcode: woodmaskswoodcraft, masteryLevelBase: 37}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Morgath, type: affiliation, system: {shortcode: morgath, subType: divine}}
     - name: Morgath
       type: skill

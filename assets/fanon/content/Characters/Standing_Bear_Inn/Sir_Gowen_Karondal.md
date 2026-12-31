@@ -205,11 +205,11 @@ sohl:
       system: {shortcode: scriptlakise, masteryLevelBase: 79}
     - {model: commons-sohl-skill-hrld, system: {masteryLevelBase: 31}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 15}}
-    - model: sohl-sohl-containergear-beltpouchl3
+    - model: commons-sohl-containergear-beltpouchl3
       name: "Beltpouch, leather"
       system: {shortcode: beltpouchleather}
-    - {model: sohl-sohl-miscgear-holysymsilver}
-    - {model: sohl-sohl-miscgear-ringgold}
+    - {model: commons-sohl-miscgear-holysymsilver}
+    - {model: commons-sohl-miscgear-ringgold}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

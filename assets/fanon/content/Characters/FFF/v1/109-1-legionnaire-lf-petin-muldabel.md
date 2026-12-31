@@ -178,8 +178,8 @@ sohl:
     - {model: commons-sohl-skill-lang, name: "Language: Harnic", system: {masteryLevelBase: 69}}
     - {model: commons-sohl-skill-hrld, system: {masteryLevelBase: 33}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 36}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-armorgear-gtnc}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-armorgear-gtnc}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

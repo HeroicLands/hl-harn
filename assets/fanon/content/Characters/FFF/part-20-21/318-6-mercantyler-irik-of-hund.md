@@ -245,7 +245,7 @@ sohl:
     - model: commons-sohl-skill-txtl
       name: "Assess* (Textilecraft)"
       system: {shortcode: txtlassesstextilecraft, masteryLevelBase: 74}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

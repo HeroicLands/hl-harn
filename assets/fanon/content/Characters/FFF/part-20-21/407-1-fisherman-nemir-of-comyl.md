@@ -169,7 +169,7 @@ sohl:
     - {model: commons-sohl-skill-pilt, system: {masteryLevelBase: 23}}
     - {model: commons-sohl-skill-smsh, system: {masteryLevelBase: 75}}
     - {model: commons-sohl-skill-shpw, system: {masteryLevelBase: 26}}
-    - {model: sohl-sohl-miscgear-lkpickkit}
+    - {model: commons-sohl-miscgear-lkpickkit}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

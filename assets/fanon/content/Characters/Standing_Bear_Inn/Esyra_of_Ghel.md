@@ -196,8 +196,8 @@ sohl:
     - model: commons-sohl-skill-txtl
       name: "Tailoring (Textilecraft)"
       system: {shortcode: txtltextilecratailoring, masteryLevelBase: 88}
-    - {model: sohl-sohl-weapongear-haxe, name: "Cleaver"}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-weapongear-haxe, name: "Cleaver"}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

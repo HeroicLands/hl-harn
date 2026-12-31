@@ -196,7 +196,7 @@ sohl:
     - {model: commons-sohl-skill-hide, system: {masteryLevelBase: 30}}
     - {model: commons-sohl-skill-agri, name: Oxcraft (Agriculture), system: {masteryLevelBase: 71}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 34}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

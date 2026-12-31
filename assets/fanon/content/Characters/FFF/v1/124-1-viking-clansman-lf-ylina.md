@@ -225,10 +225,10 @@ sohl:
       name: Mulecraft (Animalcraft)
       system: {masteryLevelBase: 45}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-weapongear-wcxbw160}
-    - {model: sohl-sohl-armorgear-ltmntl}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-weapongear-wcxbw160}
+    - {model: commons-sohl-armorgear-ltmntl}
+    - {model: commons-sohl-containergear-quiverlgsh}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin
       type: skill

@@ -269,8 +269,8 @@ sohl:
     - model: commons-sohl-skill-wood
       name: Carving (Woodcraft)
       system: {shortcode: woodcarvingwoodcraft, masteryLevelBase: 104}
-    - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-containergear-quiversmsh}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin
       type: skill

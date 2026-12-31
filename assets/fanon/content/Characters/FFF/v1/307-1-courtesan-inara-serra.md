@@ -209,8 +209,8 @@ sohl:
     - model: commons-sohl-skill-txtl
       name: Embroidery (Textilecraft)
       system: {masteryLevelBase: 44}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-quiverlgsh}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

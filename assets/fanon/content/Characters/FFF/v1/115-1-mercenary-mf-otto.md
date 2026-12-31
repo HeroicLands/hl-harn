@@ -216,9 +216,9 @@ sohl:
     - {model: commons-sohl-skill-law, system: {masteryLevelBase: 30}}
     - {model: commons-sohl-skill-lock, system: {masteryLevelBase: 58}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 31}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-armorgear-ltmntl}
-    - {model: sohl-sohl-containergear-vialglassm, system: {quantity: 2}}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-armorgear-ltmntl}
+    - {model: commons-sohl-containergear-vialglassm, system: {quantity: 2}}
     - {name: Naveh, type: affiliation, system: {shortcode: naveh, subType: divine}}
     - name: Naveh
       type: skill

@@ -212,7 +212,7 @@ sohl:
     - {model: commons-sohl-skill-pilt, system: {masteryLevelBase: 45}}
     - {model: commons-sohl-skill-smsh, system: {masteryLevelBase: 72}}
     - {model: commons-sohl-skill-shpw, system: {masteryLevelBase: 24}}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

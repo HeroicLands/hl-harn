@@ -185,7 +185,7 @@ sohl:
       system: {shortcode: langharnic, masteryLevelBase: 71}
     - {model: commons-sohl-skill-hrld, system: {masteryLevelBase: 24}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 26}}
-    - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
+    - {model: commons-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
   system:
     body:
       structure:

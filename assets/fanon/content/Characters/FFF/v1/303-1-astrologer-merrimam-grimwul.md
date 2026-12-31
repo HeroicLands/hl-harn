@@ -260,7 +260,7 @@ sohl:
     - {model: commons-sohl-skill-law, system: {masteryLevelBase: 38}}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 55}}
     - {model: commons-sohl-mysticalability-tarot, system: {masteryLevelBase: 74}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Save-K'nor, type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: Save K'nor
       type: skill

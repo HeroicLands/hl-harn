@@ -194,8 +194,8 @@ sohl:
     - {model: commons-sohl-skill-fltch, system: {masteryLevelBase: 80}}
     - {model: commons-sohl-skill-hide, system: {masteryLevelBase: 70}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 85}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-quiverlgsh}
     - {name: Sha, type: affiliation, system: {shortcode: sha, subType: divine}}
     - name: Sha
       type: skill

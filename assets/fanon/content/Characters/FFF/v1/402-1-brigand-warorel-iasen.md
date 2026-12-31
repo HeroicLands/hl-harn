@@ -182,7 +182,7 @@ sohl:
       system: {masteryLevelBase: 44}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 33}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 24}}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-containergear-quiverlgsh}
   system:
     body:
       structure:

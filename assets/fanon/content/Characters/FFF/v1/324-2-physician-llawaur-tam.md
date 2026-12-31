@@ -213,8 +213,8 @@ sohl:
     - {model: commons-sohl-mysticalability-alch, system: {masteryLevelBase: 74}}
     - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 77}}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 39}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-miscgear-medsupil}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-miscgear-medsupil}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

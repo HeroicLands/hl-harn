@@ -193,7 +193,7 @@ sohl:
     - {model: commons-sohl-skill-smsh, system: {masteryLevelBase: 78}}
     - {model: commons-sohl-skill-shpw, name: Ropes (Shipwright), system: {masteryLevelBase: 98}}
     - {model: commons-sohl-skill-timb, system: {masteryLevelBase: 51}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

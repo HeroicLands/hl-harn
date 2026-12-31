@@ -222,7 +222,7 @@ sohl:
       name: Parchment/Vellum (Hidework)
       system: {shortcode: hideparchmentvellumhidework, masteryLevelBase: 96}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 31}}
-    - {model: sohl-sohl-weapongear-kni}
+    - {model: commons-sohl-weapongear-kni}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

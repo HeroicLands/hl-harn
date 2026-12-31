@@ -199,8 +199,8 @@ sohl:
     - {model: commons-sohl-skill-fltch, system: {masteryLevelBase: 51}}
     - {model: commons-sohl-skill-hrld, system: {masteryLevelBase: 30}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 30}}
-    - {model: sohl-sohl-weapongear-wcxbw160}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-weapongear-wcxbw160}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

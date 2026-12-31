@@ -183,7 +183,7 @@ sohl:
     - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 22}}
     - {model: commons-sohl-skill-timb, system: {masteryLevelBase: 42}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 48}}
-    - {model: sohl-sohl-weapongear-wcxbw160}
+    - {model: commons-sohl-weapongear-wcxbw160}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

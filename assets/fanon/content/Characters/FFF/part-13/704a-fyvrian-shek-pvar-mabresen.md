@@ -208,7 +208,7 @@ sohl:
     - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 77}}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 82}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 67}}
-    - {model: sohl-sohl-containergear-inkwellgla}
+    - {model: commons-sohl-containergear-inkwellgla}
     - {name: Save-K'nor, type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - {name: Fyvria, type: affiliation, system: {shortcode: fyvria, subType: arcane}}
     - {name: Neutral, type: affiliation, system: {shortcode: neutral, subType: arcane}}

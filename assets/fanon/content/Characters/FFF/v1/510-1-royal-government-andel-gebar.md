@@ -222,7 +222,7 @@ sohl:
     - model: commons-sohl-skill-math
       name: Bookkeeping (Mathematics)
       system: {masteryLevelBase: 72}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - {name: Save-K'nor, type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: Halea

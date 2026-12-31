@@ -238,12 +238,12 @@ sohl:
     - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 42}}
     - {model: commons-sohl-skill-timb, system: {masteryLevelBase: 36}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-miscgear-woodwrkkit}
-    - {model: sohl-sohl-miscgear-wpnsup}
-    - {model: sohl-sohl-miscgear-bowlcer}
-    - {model: sohl-sohl-miscgear-groomkit}
-    - {model: sohl-sohl-miscgear-fletchkit}
+    - {model: commons-sohl-containergear-quiversmsh}
+    - {model: commons-sohl-miscgear-woodwrkkit}
+    - {model: commons-sohl-miscgear-wpnsup}
+    - {model: commons-sohl-miscgear-bowlcer}
+    - {model: commons-sohl-miscgear-groomkit}
+    - {model: commons-sohl-miscgear-fletchkit}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

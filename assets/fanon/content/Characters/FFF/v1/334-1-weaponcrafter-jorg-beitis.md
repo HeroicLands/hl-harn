@@ -189,7 +189,7 @@ sohl:
     - {model: commons-sohl-skill-fltch, system: {masteryLevelBase: 60}}
     - {model: commons-sohl-skill-mtlc, system: {masteryLevelBase: 95}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 100}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin
       type: skill

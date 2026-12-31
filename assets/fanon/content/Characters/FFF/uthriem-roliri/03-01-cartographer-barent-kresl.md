@@ -201,7 +201,7 @@ sohl:
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 28}}
     - {model: commons-sohl-skill-timb, system: {masteryLevelBase: 54}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 102}}
-    - {model: sohl-sohl-miscgear-fletchkit}
+    - {model: commons-sohl-miscgear-fletchkit}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

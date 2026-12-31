@@ -226,9 +226,9 @@ sohl:
     - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 47}}
     - {model: commons-sohl-skill-timb, system: {masteryLevelBase: 24}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 63}}
-    - {model: sohl-sohl-miscgear-fletchkit}
-    - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-miscgear-fletchkit}
+    - {model: commons-sohl-containergear-quiversmsh}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

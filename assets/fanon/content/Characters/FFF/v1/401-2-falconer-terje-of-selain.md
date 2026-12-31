@@ -201,8 +201,8 @@ sohl:
     - {model: commons-sohl-skill-hide, system: {masteryLevelBase: 36}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 66}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 29}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-quiverlgsh}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

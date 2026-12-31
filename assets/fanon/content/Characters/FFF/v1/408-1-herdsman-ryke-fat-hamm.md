@@ -196,7 +196,7 @@ sohl:
     - {model: commons-sohl-skill-brew, system: {masteryLevelBase: 49}}
     - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 47}}
     - {model: commons-sohl-skill-trak, name: Sheep (Tracking), system: {masteryLevelBase: 90}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

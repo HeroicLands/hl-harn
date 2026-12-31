@@ -242,7 +242,7 @@ sohl:
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 35}}
     - {model: commons-sohl-skill-mtlc, system: {masteryLevelBase: 15}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 20}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Save-K'nor, type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - {name: Peleahn, type: affiliation, system: {shortcode: peleahn, subType: arcane}}
     - {name: Neutral, type: affiliation, system: {shortcode: neutral, subType: arcane}}

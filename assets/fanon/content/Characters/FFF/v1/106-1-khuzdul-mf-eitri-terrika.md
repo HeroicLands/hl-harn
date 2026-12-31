@@ -253,7 +253,7 @@ sohl:
       system: {masteryLevelBase: 54}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 87}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 90}}
-    - {model: sohl-sohl-armorgear-gtnc}
+    - {model: commons-sohl-armorgear-gtnc}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

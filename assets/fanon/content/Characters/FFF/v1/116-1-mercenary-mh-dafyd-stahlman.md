@@ -196,7 +196,7 @@ sohl:
       name: Horsecraft (Animalcraft)
       system: {masteryLevelBase: 60}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 26}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

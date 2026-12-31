@@ -200,8 +200,8 @@ sohl:
       name: Horsecraft (Animalcraft)
       system: {shortcode: anmcfthorsecraftanimalcraft, masteryLevelBase: 75}
     - {model: commons-sohl-skill-hide, system: {masteryLevelBase: 60}}
-    - {model: sohl-sohl-armorgear-ltcowl, system: {shortcode: ltcowl2}}
-    - {model: sohl-sohl-weapongear-kni, system: {shortcode: kni2}}
+    - {model: commons-sohl-armorgear-ltcowl, system: {shortcode: ltcowl2}}
+    - {model: commons-sohl-weapongear-kni, system: {shortcode: kni2}}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

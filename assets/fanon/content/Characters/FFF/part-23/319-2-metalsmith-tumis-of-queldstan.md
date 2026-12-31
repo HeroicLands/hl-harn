@@ -219,7 +219,9 @@ sohl:
       name: "Script: Lakise"
       system: {shortcode: scriptlakise, masteryLevelBase: 82}
     - {model: commons-sohl-mysticalability-alch, system: {masteryLevelBase: 50}}
-    - {model: commons-sohl-mysticalability-alch, system: {masteryLevelBase: 72}}
+    - model: commons-sohl-mysticalability-alch
+      name: Bog iron (Alchemy)
+      system: {shortcode: alchbogironalchemy, masteryLevelBase: 72}
     - {model: commons-sohl-skill-anmcft, system: {masteryLevelBase: 36}}
     - model: commons-sohl-skill-draw
       name: Sketching (Drawing)

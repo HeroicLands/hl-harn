@@ -207,10 +207,10 @@ sohl:
     - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 42}}
     - {model: commons-sohl-skill-law, system: {masteryLevelBase: 45}}
     - {model: commons-sohl-skill-txtl, system: {masteryLevelBase: 32}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-containergear-bgsmcvs}
-    - {model: sohl-sohl-containergear-inkwellgla}
-    - {model: sohl-sohl-miscgear-booktrvl}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-bgsmcvs}
+    - {model: commons-sohl-containergear-inkwellgla}
+    - {model: commons-sohl-miscgear-booktrvl}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

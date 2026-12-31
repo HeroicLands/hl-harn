@@ -171,8 +171,8 @@ sohl:
     - {model: commons-sohl-skill-hide, system: {masteryLevelBase: 37}}
     - {model: commons-sohl-skill-law, system: {masteryLevelBase: 30}}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 45}}
-    - {model: sohl-sohl-miscgear-mirrorbron}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-miscgear-mirrorbron}
+    - {model: commons-sohl-containergear-quiverlgsh}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Halea
       type: skill

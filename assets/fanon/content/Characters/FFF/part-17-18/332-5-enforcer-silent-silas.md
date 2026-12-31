@@ -183,7 +183,7 @@ sohl:
       system: {shortcode: scriptlakise, masteryLevelBase: 33}
     - {model: commons-sohl-skill-fltch, system: {masteryLevelBase: 27}}
     - {model: commons-sohl-skill-lock, system: {masteryLevelBase: 51}}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Naveh, type: affiliation, system: {shortcode: naveh, subType: divine}}
     - name: Naveh
       type: skill

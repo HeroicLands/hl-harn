@@ -195,7 +195,7 @@ sohl:
     - model: commons-sohl-skill-txtl
       name: "Needlework (Textilecraft)"
       system: {shortcode: txtltextilecraneedlework, masteryLevelBase: 64}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

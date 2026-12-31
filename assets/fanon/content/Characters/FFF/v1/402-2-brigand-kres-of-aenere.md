@@ -197,8 +197,8 @@ sohl:
       system: {masteryLevelBase: 60}
     - {model: commons-sohl-skill-hide, system: {masteryLevelBase: 50}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 75}}
-    - {model: sohl-sohl-weapongear-wcxbw160}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-weapongear-wcxbw160}
+    - {model: commons-sohl-containergear-quiverlgsh}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Peoni

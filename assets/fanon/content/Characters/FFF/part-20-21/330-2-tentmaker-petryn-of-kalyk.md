@@ -202,8 +202,8 @@ sohl:
       name: Ropemaking (Textilecraft)
       system: {shortcode: txtlropemakingtextilecraft, masteryLevelBase: 76}
     - {model: commons-sohl-skill-wood, system: {masteryLevelBase: 57}}
-    - {model: sohl-sohl-containergear-quiversmsh}
-    - {model: sohl-sohl-miscgear-sewkit}
+    - {model: commons-sohl-containergear-quiversmsh}
+    - {model: commons-sohl-miscgear-sewkit}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

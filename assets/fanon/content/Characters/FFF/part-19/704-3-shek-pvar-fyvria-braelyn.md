@@ -270,8 +270,8 @@ sohl:
     - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 65}}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 60}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 85}}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
-    - {model: sohl-sohl-miscgear-spoonpewte}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-miscgear-spoonpewte}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

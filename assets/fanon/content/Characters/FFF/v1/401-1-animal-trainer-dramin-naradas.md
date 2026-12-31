@@ -202,8 +202,8 @@ sohl:
     - {model: commons-sohl-skill-hide, system: {masteryLevelBase: 37}}
     - {model: commons-sohl-skill-mtlc, name: Chains (Metalcraft), system: {masteryLevelBase: 44}}
     - {model: commons-sohl-skill-trak, name: Bears (Tracking), system: {masteryLevelBase: 74}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-quiverlgsh}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

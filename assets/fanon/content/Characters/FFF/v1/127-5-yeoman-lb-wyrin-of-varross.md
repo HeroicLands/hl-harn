@@ -206,9 +206,9 @@ sohl:
     - {model: commons-sohl-skill-hrld, name: "Heraldry: Chybisa", system: {masteryLevelBase: 48}}
     - {model: commons-sohl-skill-hide, system: {masteryLevelBase: 42}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 30}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-weapongear-lbw50}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-weapongear-lbw50}
+    - {model: commons-sohl-containergear-quiverlgsh}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Peoni

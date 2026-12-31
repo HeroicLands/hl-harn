@@ -193,8 +193,8 @@ sohl:
     - {model: commons-sohl-skill-pilt, system: {masteryLevelBase: 35}}
     - {model: commons-sohl-skill-smsh, system: {masteryLevelBase: 70}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 28}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-quiverlgsh}
     - {name: Sarajin, type: affiliation, system: {shortcode: sarajin, subType: divine}}
     - name: Sarajin
       type: skill

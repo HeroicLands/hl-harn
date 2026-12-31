@@ -181,7 +181,7 @@ sohl:
     - {model: commons-sohl-skill-pilt, system: {masteryLevelBase: 34}}
     - {model: commons-sohl-skill-smsh, system: {masteryLevelBase: 85}}
     - {model: commons-sohl-skill-shpw, system: {masteryLevelBase: 37}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - {name: Eder, type: affiliation, system: {shortcode: eder, subType: divine}}
     - name: Peoni

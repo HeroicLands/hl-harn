@@ -238,7 +238,7 @@ sohl:
     - {model: commons-sohl-mysticalability-tarot, system: {masteryLevelBase: 37}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 50}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 31}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Siem, type: affiliation, system: {shortcode: siem, subType: divine}}
     - name: Siem
       type: skill

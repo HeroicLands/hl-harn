@@ -200,7 +200,7 @@ sohl:
       system: {shortcode: scriptlakise, masteryLevelBase: 83}
     - {model: commons-sohl-skill-hrld, system: {masteryLevelBase: 28}}
     - {model: commons-sohl-skill-law, system: {masteryLevelBase: 24}}
-    - {model: sohl-sohl-armorgear-gtnc}
+    - {model: commons-sohl-armorgear-gtnc}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

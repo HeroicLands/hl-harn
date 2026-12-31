@@ -234,7 +234,7 @@ sohl:
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 30}}
     - {model: commons-sohl-skill-mtlc, system: {masteryLevelBase: 76}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 95}}
-    - {model: sohl-sohl-miscgear-lkpickkit}
+    - {model: commons-sohl-miscgear-lkpickkit}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

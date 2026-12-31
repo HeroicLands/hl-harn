@@ -178,7 +178,7 @@ sohl:
     - {model: commons-sohl-skill-slng, system: {masteryLevelBase: 55}}
     - {model: commons-sohl-skill-brew, system: {masteryLevelBase: 42}}
     - {model: commons-sohl-skill-lock, system: {masteryLevelBase: 42}}
-    - {model: sohl-sohl-containergear-bgsmcvs}
+    - {model: commons-sohl-containergear-bgsmcvs}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

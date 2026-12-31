@@ -228,7 +228,7 @@ sohl:
     - {model: commons-sohl-skill-lock, system: {masteryLevelBase: 49}}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 36}}
     - {model: commons-sohl-skill-txtl, system: {masteryLevelBase: 38}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Naveh, type: affiliation, system: {shortcode: naveh, subType: divine}}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Naveh

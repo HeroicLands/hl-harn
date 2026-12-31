@@ -176,7 +176,7 @@ sohl:
       name: Horsecraft (Animalcraft)
       system: {masteryLevelBase: 67}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 62}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

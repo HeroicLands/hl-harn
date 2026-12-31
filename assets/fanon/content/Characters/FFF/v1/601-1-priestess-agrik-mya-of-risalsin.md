@@ -232,7 +232,7 @@ sohl:
     - {model: commons-sohl-skill-embl, system: {masteryLevelBase: 28}}
     - {model: commons-sohl-skill-hrld, system: {masteryLevelBase: 42}}
     - {model: commons-sohl-skill-law, system: {masteryLevelBase: 32}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - name: Agrik
       type: skill

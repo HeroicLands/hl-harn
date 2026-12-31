@@ -215,7 +215,7 @@ sohl:
       system: {shortcode: scriptlakise, masteryLevelBase: 115}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 48}}
     - {model: commons-sohl-mysticalability-tarot, system: {masteryLevelBase: 48}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Savorya, type: affiliation, system: {shortcode: savorya, subType: arcane}}
     - {name: Neutral, type: affiliation, system: {shortcode: neutral, subType: arcane}}
     - name: Savorya

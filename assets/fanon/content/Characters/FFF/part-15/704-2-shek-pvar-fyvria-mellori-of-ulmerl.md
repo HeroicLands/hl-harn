@@ -261,11 +261,11 @@ sohl:
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 39}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 34}}
     - {model: commons-sohl-skill-wood, system: {masteryLevelBase: 14}}
-    - {model: sohl-sohl-miscgear-bowlcer}
-    - {model: sohl-sohl-miscgear-spoonpewte}
-    - {model: sohl-sohl-containergear-potcooking2}
-    - {model: sohl-sohl-miscgear-medsupil}
-    - {model: sohl-sohl-miscgear-sewkit}
+    - {model: commons-sohl-miscgear-bowlcer}
+    - {model: commons-sohl-miscgear-spoonpewte}
+    - {model: commons-sohl-containergear-potcooking2}
+    - {model: commons-sohl-miscgear-medsupil}
+    - {model: commons-sohl-miscgear-sewkit}
     - {model: sohl-sohl-concoctiongear-berilik, system: {quantity: 2}}
     - {name: "Save-K'nor", type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: "Save-K'nor"

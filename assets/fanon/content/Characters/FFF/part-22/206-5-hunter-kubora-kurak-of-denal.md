@@ -214,9 +214,9 @@ sohl:
     - {model: commons-sohl-skill-hide, system: {masteryLevelBase: 52}}
     - {model: commons-sohl-skill-smsh, system: {masteryLevelBase: 64}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 76}}
-    - {model: sohl-sohl-armorgear-lttunic, system: {shortcode: lttunic2}}
-    - {model: sohl-sohl-containergear-quiversmsh, system: {quantity: 24}}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-armorgear-lttunic, system: {shortcode: lttunic2}}
+    - {model: commons-sohl-containergear-quiversmsh, system: {quantity: 24}}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Kemlar, type: affiliation, system: {shortcode: kemlar, subType: divine}}
     - name: Kemlar
       type: skill

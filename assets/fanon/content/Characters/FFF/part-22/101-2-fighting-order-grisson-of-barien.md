@@ -205,8 +205,8 @@ sohl:
     - {model: commons-sohl-skill-smsh, system: {masteryLevelBase: 26}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 30}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 44}}
-    - {model: sohl-sohl-armorgear-ctunic, system: {shortcode: ctunic2}}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-armorgear-ctunic, system: {shortcode: ctunic2}}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

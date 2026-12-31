@@ -172,7 +172,7 @@ sohl:
       name: Valuation (Jewelcraft)
       system: {shortcode: jewlvaluationjewelcraft, masteryLevelBase: 35}
     - {model: commons-sohl-skill-lock, system: {masteryLevelBase: 79}}
-    - {model: sohl-sohl-miscgear-lkpickkit}
+    - {model: commons-sohl-miscgear-lkpickkit}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

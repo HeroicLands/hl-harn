@@ -209,9 +209,9 @@ sohl:
     - model: commons-sohl-skill-wpnc
       name: "Weaponcraft: Longbow"
       system: {masteryLevelBase: 86}
-    - {model: sohl-sohl-weapongear-lbw50}
-    - {model: sohl-sohl-armorgear-ltmntl}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-weapongear-lbw50}
+    - {model: commons-sohl-armorgear-ltmntl}
+    - {model: commons-sohl-containergear-quiverlgsh}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

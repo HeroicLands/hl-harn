@@ -189,7 +189,7 @@ sohl:
     - {model: commons-sohl-skill-hrld, system: {masteryLevelBase: 40}}
     - {model: commons-sohl-skill-hide, system: {masteryLevelBase: 49}}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 66}}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-containergear-quiverlgsh}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - {name: Halea, type: affiliation, system: {shortcode: halea, subType: divine}}
     - name: Larani

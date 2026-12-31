@@ -174,7 +174,7 @@ sohl:
     - {model: commons-sohl-mysticalability-alch, system: {masteryLevelBase: 84}}
     - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 76}}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 70}}
-    - {model: sohl-sohl-containergear-bgsmcvs}
+    - {model: commons-sohl-containergear-bgsmcvs}
     - {name: Save-K'nor, type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - name: Save K'nor
       type: skill

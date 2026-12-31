@@ -189,8 +189,8 @@ sohl:
     - {model: commons-sohl-skill-mtlc, system: {masteryLevelBase: 32}}
     - {model: commons-sohl-skill-timb, system: {masteryLevelBase: 45}}
     - {model: commons-sohl-skill-wood, system: {masteryLevelBase: 88}}
-    - {model: sohl-sohl-weapongear-kni}
-    - {model: sohl-sohl-weapongear-clb}
+    - {model: commons-sohl-weapongear-kni}
+    - {model: commons-sohl-weapongear-clb}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill

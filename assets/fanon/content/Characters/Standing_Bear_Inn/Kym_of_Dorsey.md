@@ -197,7 +197,7 @@ sohl:
     - model: commons-sohl-skill-folklr
       name: "Meselyneshire (Folklore)"
       system: {shortcode: folklrfolkloremeselynesh, masteryLevelBase: 74}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

@@ -192,7 +192,7 @@ sohl:
     - {model: commons-sohl-skill-agri, name: Flowers (Agriculture), system: {masteryLevelBase: 80}}
     - {model: commons-sohl-skill-herb, system: {masteryLevelBase: 42}}
     - {model: commons-sohl-skill-txtl, system: {masteryLevelBase: 52}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-pouchbuckram}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

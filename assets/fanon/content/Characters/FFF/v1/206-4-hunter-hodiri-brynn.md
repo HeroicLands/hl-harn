@@ -212,8 +212,8 @@ sohl:
       system: {masteryLevelBase: 77}
     - {model: commons-sohl-skill-law, name: "Law: Hodiri", system: {masteryLevelBase: 40}}
     - {model: commons-sohl-skill-agri, name: Oxcraft (Agriculture), system: {masteryLevelBase: 33}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-containergear-quiverlgsh}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-quiverlgsh}
   system:
     body:
       structure:

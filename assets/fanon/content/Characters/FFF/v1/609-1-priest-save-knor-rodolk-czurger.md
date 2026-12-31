@@ -252,8 +252,8 @@ sohl:
     - {model: commons-sohl-skill-law, system: {masteryLevelBase: 58}}
     - {model: commons-sohl-skill-lock, system: {masteryLevelBase: 36}}
     - {model: commons-sohl-skill-math, system: {masteryLevelBase: 69}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-containergear-inkwellgla}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-containergear-inkwellgla}
     - {name: Save-K'nor, type: affiliation, system: {shortcode: saveknor, subType: divine}}
     - {name: Agrik, type: affiliation, system: {shortcode: agrik, subType: divine}}
     - {name: Morgath, type: affiliation, system: {shortcode: morgath, subType: divine}}

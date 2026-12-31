@@ -175,7 +175,7 @@ sohl:
       name: Horsecraft (Animalcraft)
       system: {masteryLevelBase: 28}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 21}}
-    - {model: sohl-sohl-armorgear-ltmntl}
+    - {model: commons-sohl-armorgear-ltmntl}
   system:
     body:
       structure:

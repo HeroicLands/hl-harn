@@ -216,8 +216,8 @@ sohl:
       system: {shortcode: anmcftanimalcrafhorsecraft, masteryLevelBase: 43}
     - {model: commons-sohl-skill-trak, system: {masteryLevelBase: 47}}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 32}}
-    - {model: sohl-sohl-armorgear-mlhbk, name: "Long Mail Hauberk"}
-    - {model: sohl-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
+    - {model: commons-sohl-armorgear-mlhbk, name: "Long Mail Hauberk"}
+    - {model: commons-sohl-armorgear-ltmntl, name: "Leather Gauntlets"}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

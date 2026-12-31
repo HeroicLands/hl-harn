@@ -207,9 +207,9 @@ sohl:
       name: Embroidery (Textilecraft)
       system: {masteryLevelBase: 54}
     - {model: commons-sohl-skill-wpnc, system: {masteryLevelBase: 35}}
-    - {model: sohl-sohl-containergear-pouchbuckram}
-    - {model: sohl-sohl-armorgear-gtnc}
-    - {model: sohl-sohl-armorgear-ltmntl}
+    - {model: commons-sohl-containergear-pouchbuckram}
+    - {model: commons-sohl-armorgear-gtnc}
+    - {model: commons-sohl-armorgear-ltmntl}
     - {name: Larani, type: affiliation, system: {shortcode: larani, subType: divine}}
     - name: Larani
       type: skill

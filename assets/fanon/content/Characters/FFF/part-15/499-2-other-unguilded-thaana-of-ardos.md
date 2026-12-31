@@ -219,7 +219,7 @@ sohl:
     - model: commons-sohl-skill-txtl
       name: Weaving (Textilecraft)
       system: {shortcode: txtlweavingtextilecraft, masteryLevelBase: 64}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Peoni, type: affiliation, system: {shortcode: peoni, subType: divine}}
     - name: Peoni
       type: skill

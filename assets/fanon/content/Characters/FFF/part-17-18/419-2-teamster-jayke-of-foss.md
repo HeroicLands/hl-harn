@@ -212,7 +212,7 @@ sohl:
     - model: commons-sohl-skill-wood
       name: Wheelwright (Woodcraft)
       system: {shortcode: woodwheelwrightwoodcraft, masteryLevelBase: 74}
-    - {model: sohl-sohl-containergear-pouchbuckram, name: Coin purse}
+    - {model: commons-sohl-containergear-pouchbuckram, name: Coin purse}
     - {name: Ilvir, type: affiliation, system: {shortcode: ilvir, subType: divine}}
     - name: Ilvir
       type: skill
