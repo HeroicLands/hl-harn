@@ -1,5 +1,23 @@
 # hl-harn
 
+## 0.0.3
+
+Update package-build to 25.13.34.
+
+Update package-build to 25.13.35.
+
+Update the file headers to 2027.
+
+Add hm3 blocks to the seven shared Arcane skills and nine shared Ritual skills.
+
+Respell Armour to Armor in the Appearance tables of the fanon characters.
+
+Remove the folder notes that nothing uses.
+
+Re-address gear references from sohl-sohl to commons-sohl.
+
+Re-address skill, attribute and mystical ability references from sohl-sohl to commons-sohl.
+
 ## 0.0.2
 
 **Compendiums**
